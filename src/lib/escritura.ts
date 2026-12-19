@@ -45,6 +45,9 @@ ${texto.trim()}
 Contéstame en ESPAÑOL (esto es corrección, no práctica del idioma) y en este orden:
 1) UNA cosa concreta que hizo bien.
 2) LOS ERRORES, máximo 6, uno por línea, con esta forma: lo que escribió → cómo se dice bien → por qué, en una frase corta. Di de cada uno si es de gramática, de vocabulario o de ortografía. Si no hay errores, dilo claramente en vez de inventarte alguno.
-3) SU TEXTO REESCRITO BIEN, sin salirte de las palabras que él conoce, para que compare línea a línea.
-4) Cuántas palabras tiene su texto y si entra en el límite.${bloqueVeredictoEscritura(meta)}`
+3) SU TEXTO REESCRITO BIEN en inglés norteamericano natural, sin salirte de las palabras que él conoce, para que compare línea a línea.
+4) Cuántas palabras tiene su texto y si entra en el límite.
+5) Si hubo errores, añade un bloque copiable exacto con una línea por error para que lo pegue en el cuaderno de errores de su app:
+ERRORES_PARA_GUARDAR:
+❌ lo que escribió | ✅ forma correcta | 💡 regla corta${bloqueVeredictoEscritura(meta)}`
 }

@@ -8,7 +8,8 @@ import type {
   PracticaPron,
   PlanEstudio,
   AbreviacionSabida,
-  HojaVocab
+  HojaVocab,
+  ErrorPropio
 } from './types'
 
 // Base local del progreso. Sin backend ni auth: todo vive en el dispositivo.
@@ -22,6 +23,7 @@ export class IdiomasDB extends Dexie {
   plan!: Table<PlanEstudio, string>
   abreviaciones!: Table<AbreviacionSabida, string>
   hojasVocab!: Table<HojaVocab, string>
+  erroresPropios!: Table<ErrorPropio, string>
 
   constructor() {
     super('idiomas')
@@ -248,6 +250,19 @@ export class IdiomasDB extends Dexie {
       plan: 'id',
       abreviaciones: 'id',
       hojasVocab: 'id'
+    })
+    // v11: cuaderno personal de errores importados de speaking/writing. Tabla aditiva suelta.
+    this.version(11).stores({
+      palabras: 'id, estado, proximoRepaso, fechaAprendida',
+      progresoTema: 'temaId, estado',
+      progresoBloque: 'bloqueId, estado',
+      progresoNivel: 'id, estado',
+      historialExamenes: '++id, tipo, fecha',
+      practicaPron: 'id',
+      plan: 'id',
+      abreviaciones: 'id',
+      hojasVocab: 'id',
+      erroresPropios: 'id, fecha'
     })
   }
 }

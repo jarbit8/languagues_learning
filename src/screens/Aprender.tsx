@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useLocation } from 'react-router-dom'
 import { temaEnCurso } from '../lib/progreso'
@@ -30,8 +30,13 @@ const TABS: { id: Sub; icono: string; label: string }[] = [
 export default function Aprender() {
   const tema = useLiveQuery(() => temaEnCurso(), [], 1)
   // Un enlace "practicar este sonido" desde una tarjeta de vocabulario entra con ?pron=<id>.
-  const hayPron = new URLSearchParams(useLocation().search).has('pron')
+  // Se sincroniza con useEffect porque al pulsar el enlace ya estamos montados en /aprender.
+  const { search } = useLocation()
+  const hayPron = new URLSearchParams(search).has('pron')
   const [sub, setSub] = useState<Sub>(hayPron ? 'pronunciar' : 'vocab')
+  useEffect(() => {
+    if (hayPron) setSub('pronunciar')
+  }, [hayPron, search])
   const pack = tema ? getVocabPack(tema) : undefined
 
   return (

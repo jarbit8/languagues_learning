@@ -87,10 +87,10 @@ export async function registrarExamenTema(tema: number, notas: NotasBloque): Pro
     ? Math.round(habilidades.reduce((a, b) => a + b, 0) / habilidades.length)
     : 0
   const notaGramatica = notas.gramatica ?? 0
-  // SIN VOCABULARIO (2026-09-13). Hasta ese día la sección de vocabulario pedía el 100 %; ahora
-  // las palabras van por el examen diario en papel y el examen de bloque, y el de tema mide
-  // gramática y las cuatro destrezas.
-  const aprobado = notaGramatica >= 80 && promedioHabilidades >= 75
+  // SIN VOCABULARIO (2026-09-13). Piso mínimo objetivo: Listening y Reading ≥ 60% cada uno,
+  // para que dos 100% de autoevaluación en Writing/Speaking no aprueben un 50% de comprensión.
+  const minComprension = (notas.listening ?? 0) >= 60 && (notas.reading ?? 0) >= 60
+  const aprobado = notaGramatica >= 80 && promedioHabilidades >= 75 && minComprension
   const todas = [notaGramatica, ...habilidades]
   const nota = Math.round(todas.reduce((a, b) => a + b, 0) / todas.length)
   const pr = (await db.progresoTema.get(tema)) ?? baseProgreso(tema)

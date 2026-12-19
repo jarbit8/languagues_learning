@@ -15,6 +15,7 @@ export default function Writing() {
   const dia = 1
   const [consignaIdx, setConsignaIdx] = useState<number | null>(null)
   const [veredicto, setVeredicto] = useState<'listo' | 'aun_no' | null>(null)
+  const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
   const pack = getWriting(bloqueDeTema(temaSel))
@@ -27,8 +28,9 @@ export default function Writing() {
 
   if (pack && consignaIdx !== null) {
     const consigna = pack.consignas[consignaIdx]
-    // Solo el LISTO de la IA marca el módulo. Un AÚN NO no es un fracaso ni resta nada: es
-    // volver a escribirlo, que es exactamente lo que pidió al cambiar el checklist por la IA.
+    const delTema = pack.consignas.map((c, i) => ({ c, i })).filter(({ c }) => c.tema === temaSel)
+    const esPrincipal = delTema[0]?.i === consignaIdx
+    // Solo el LISTO de la IA marca el módulo (y solo para la consigna principal del día 1).
     if (veredicto) {
       const aprobado = veredicto === 'listo'
       return (
@@ -38,7 +40,9 @@ export default function Writing() {
             <span className="font-semibold">{aprobado ? '¡Aprobado por la IA!' : 'Todavía no'}</span>
             <span className="text-center text-sm text-slate-500 dark:text-slate-400">
               {aprobado
-                ? 'Este texto ya cuenta en el avance del tema.'
+                ? esPrincipal
+                  ? 'Este texto ya cuenta en el avance del tema.'
+                  : 'Práctica extra completada ✓ (no altera el avance obligatorio del tema).'
                 : 'Arregla lo que te marcó y vuelve a escribirlo: no cuenta hasta que te dé LISTO.'}
             </span>
           </div>
@@ -64,7 +68,7 @@ export default function Writing() {
           dia={2}
           meta={`si su texto del tema ${temaSel} ya está bien o si tiene que volver a escribirlo`}
           onDone={async (_nota, aprobado) => {
-            if (aprobado) await marcarHecho(temaSel, claveEscribir(consignaIdx))
+            if (aprobado && esPrincipal) await marcarHecho(temaSel, claveEscribir(consignaIdx))
             setVeredicto(aprobado ? 'listo' : 'aun_no')
           }}
         />
@@ -110,6 +114,37 @@ export default function Writing() {
             </div>
           ))
       )}
+
+      {pack &&
+        ![6, 12, 18, 20, 24].includes(temaSel) &&
+        pack.consignas.filter((c) => c.tema === temaSel).length >= 3 && (
+          <div className="flex flex-col gap-3">
+            <button
+              onClick={() => setVerExtra((v) => !v)}
+              className="btn bg-slate-100 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              {verExtra ? '▲ Ocultar consigna extra' : '➕ Consigna extra del tema (opcional)'}
+            </button>
+            {verExtra &&
+              pack.consignas
+                .map((c, i) => ({ c, i }))
+                .filter(({ c }) => c.tema === temaSel)
+                .filter((_, n) => n === 1)
+                .map(({ c, i }) => (
+                  <div key={i} className="tarjeta flex flex-col gap-3">
+                    <div className="flex items-center gap-2">
+                      <span className="flex shrink-0 items-center justify-center rounded-full bg-en px-2 py-1 text-[10px] font-black text-white">
+                        {c.tema ? `T${c.tema} · Extra` : i + 1}
+                      </span>
+                      <p className="flex-1 text-sm font-semibold">{c.consigna}</p>
+                    </div>
+                    <button onClick={() => setConsignaIdx(i)} className="btn-primary">
+                      Escribir ({c.minPalabras}–{c.maxPalabras} palabras)
+                    </button>
+                  </div>
+                ))}
+          </div>
+        )}
     </div>
   )
 }

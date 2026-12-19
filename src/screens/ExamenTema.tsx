@@ -175,9 +175,9 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
     ? Math.round(habilidades.reduce((a, b) => a + b, 0) / habilidades.length)
     : 0
   const FILAS: [string, number | undefined, number][] = [
-    ['Gramática', notas.gramatica, 80],
-    ['Listening', notas.listening, 75],
-    ['Reading', notas.reading, 75],
+    ['Gramática (mín. 80%)', notas.gramatica, 80],
+    ['Listening (mín. 60%)', notas.listening, 60],
+    ['Reading (mín. 60%)', notas.reading, 60],
     ['Writing', notas.writing, 75],
     ['Speaking', notas.speaking, 75]
   ]
@@ -191,7 +191,7 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
         <span className="text-center text-sm text-slate-500 dark:text-slate-400">
           {aprobado
             ? 'Tema siguiente desbloqueado'
-            : 'Necesitas 80% en gramática y 75% de promedio en las destrezas'}
+            : 'Necesitas 80% en gramática, 75% de promedio en destrezas y mínimo 60% en Listening y Reading'}
         </span>
       </div>
       <div className="tarjeta grid grid-cols-2 gap-3 text-center text-sm">

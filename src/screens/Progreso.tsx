@@ -49,7 +49,7 @@ function ReiniciarCurso() {
       <p className="font-semibold text-rose-600 dark:text-rose-400">¿Borrar todo y empezar de cero?</p>
       <p className="text-sm text-slate-500 dark:text-slate-400">
         Se borran las palabras aprendidas y sus repasos, los temas y bloques aprobados, el historial de exámenes, la
-        pronunciación practicada, las abreviaciones marcadas y el cronograma. No se puede deshacer. Si tienes la cuenta
+        pronunciación practicada, las abreviaciones marcadas, tu cuaderno de errores y el cronograma. No se puede deshacer. Si tienes la cuenta
         conectada se borra también en la nube y en tu otro aparato, que se vacía solo la próxima vez que abra la app.
       </p>
       {error && (

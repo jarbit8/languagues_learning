@@ -68,6 +68,23 @@ export function preguntaSignificadoEscrito(concepto: Concepto): Pregunta {
   }
 }
 
+// Entrenamiento libre opcional de PRODUCCIÓN ACTIVA (ES → EN) en Aprendido.
+// No se usa en ningún examen oficial (todos los exámenes siguen siendo EN → ES).
+export function preguntaProduccionActiva(concepto: Concepto): Pregunta {
+  const texto = concepto.texto.trim()
+  const aceptadas: string[] = []
+  if (/^to\s+/i.test(texto)) aceptadas.push(texto.replace(/^to\s+/i, '').trim())
+  return {
+    tipo: 'traducir',
+    enunciado: `¿Cómo se dice "${concepto.es}" en inglés?`,
+    audioTexto: concepto.texto,
+    respuesta: concepto.texto,
+    aceptadas,
+    palabraId: concepto.id,
+    pista: /^to\s+/i.test(texto) ? 'verbo en inglés (con o sin "to")' : undefined
+  }
+}
+
 // Convierte una pregunta de listening en una pregunta para el runner.
 // 'vf' se traduce a opción múltiple Verdadero/Falso; el resto queda como texto libre.
 export function preguntaDeListening(p: PreguntaListening): Pregunta {

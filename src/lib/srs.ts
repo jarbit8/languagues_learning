@@ -7,13 +7,17 @@ import { existeConcepto } from '../data/packs'
 // pregunta. Los días se cuentan desde la medianoche de hoy, así que "vuelve en 2 días" es un
 // día del calendario y no 48 horas exactas: si te examinas de noche, no se te adelanta.
 //
-//   caja 0 (📌 marcada / ❌ fallada)  → mañana
+// SRS de seis escalones con cola larga (retención real inter-nivel a ~3.5 meses).
+//
+//   caja 0 (📌 marcada / ❌ fallada)  → mañana (+1d)
 //   caja 1 (⭐)                        → +2 días
 //   caja 2 (⭐⭐)                       → +5 días
-//   caja 3 (⭐⭐⭐)                      → +7 días
-//   acierto desde la caja 3           → 🏆 dominada, fuera del examen diario
-const ESPERA = [1, 2, 5, 7]
-const ULTIMA_CAJA = 3
+//   caja 3 (⭐⭐⭐)                      → +12 días
+//   caja 4 (⭐⭐⭐⭐)                     → +25 días
+//   caja 5 (⭐⭐⭐⭐⭐)                    → +60 días
+//   acierto desde la caja 5           → 🏆 dominada, fuera del examen diario
+const ESPERA = [1, 2, 5, 12, 25, 60]
+const ULTIMA_CAJA = 5
 
 export async function estadoDe(id: string) {
   return db.palabras.get(id)
@@ -52,7 +56,9 @@ export async function registrarResultado(id: string, acierto: boolean, desde = D
   const actual = Number.isFinite(p.cajaSRS) ? p.cajaSRS : 0
   if (acierto) {
     const caja = actual + 1
-    if (caja > ULTIMA_CAJA) {
+    // Si ya era `dominada` (por ejemplo con cajaSRS=3 de la escalera anterior), acertarla en un
+    // examen de bloque o final nunca debe degradarla de vuelta a `aprendida`.
+    if (p.estado === 'dominada' || caja > ULTIMA_CAJA) {
       await db.palabras.update(id, {
         estado: 'dominada',
         cajaSRS: ULTIMA_CAJA,

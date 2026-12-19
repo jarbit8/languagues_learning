@@ -8,6 +8,7 @@ import { baraja } from '../lib/preguntas'
 import { db } from '../db'
 import { guardarResultado, marcarClaro } from '../lib/pronunciacion'
 import AvisoVoz from '../components/AvisoVoz'
+import GrabadoraShadowing from '../components/GrabadoraShadowing'
 
 
 // --- Entrenador de oído: suena UNA de las dos palabras del par y hay que acertar cuál fue.
@@ -139,6 +140,7 @@ function GrupoCard({
   abrirInicial?: boolean
 }) {
   const [abierto, setAbierto] = useState(!!abrirInicial)
+  const [ejemploSel, setEjemploSel] = useState(0)
   const caja = useRef<HTMLDivElement>(null)
 
   // Al llegar desde una tarjeta de vocabulario ("¿cómo se hace este sonido?") el grupo se
@@ -180,8 +182,15 @@ function GrupoCard({
             {grupo.ejemplos.map((ej, i) => (
               <button
                 key={i}
-                onClick={() => hablar(ej.palabra)}
-                className="flex min-h-[52px] items-center gap-3 rounded-xl bg-slate-50 px-3 py-2 text-left dark:bg-slate-900"
+                onClick={() => {
+                  setEjemploSel(i)
+                  hablar(ej.palabra)
+                }}
+                className={`flex min-h-[52px] items-center gap-3 rounded-xl px-3 py-2 text-left ${
+                  ejemploSel === i
+                    ? 'bg-indigo-50 ring-1 ring-indigo-300 dark:bg-indigo-950/40 dark:ring-indigo-500/40'
+                    : 'bg-slate-50 dark:bg-slate-900'
+                }`}
               >
                 <span className="flex flex-1 flex-col">
                   <span className="text-sm font-semibold">
@@ -193,6 +202,14 @@ function GrupoCard({
               </button>
             ))}
           </div>
+
+          {grupo.ejemplos[ejemploSel] && (
+            <GrabadoraShadowing
+              key={ejemploSel}
+              textoModelo={grupo.ejemplos[ejemploSel].palabra}
+              etiqueta={`Imitar "${grupo.ejemplos[ejemploSel].palabra}":`}
+            />
+          )}
 
           {!!grupo.pares?.length && (
             <button onClick={onEntrenar} className="btn-primary">

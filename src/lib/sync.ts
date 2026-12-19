@@ -3,6 +3,7 @@ import { db } from '../db'
 import { getDbRemota } from './firebase'
 import type {
   AbreviacionSabida,
+  ErrorPropio,
   HistorialExamen,
   HojaVocab,
   NotasBloque,
@@ -26,7 +27,7 @@ import type {
 // El orden es siempre: traer lo remoto → fusionar con lo local → guardar en las dos partes.
 // Así da igual por dónde se empiece.
 
-const RAMAS = ['palabras', 'progresoTema', 'progresoBloque', 'progresoNivel', 'historialExamenes', 'practicaPron', 'plan', 'abreviaciones', 'hojasVocab'] as const
+const RAMAS = ['palabras', 'progresoTema', 'progresoBloque', 'progresoNivel', 'historialExamenes', 'practicaPron', 'plan', 'abreviaciones', 'hojasVocab', 'erroresPropios'] as const
 type Rama = (typeof RAMAS)[number]
 
 interface Paquete {
@@ -39,11 +40,13 @@ interface Paquete {
   abreviaciones: AbreviacionSabida[]
   plan: PlanEstudio[]
   hojasVocab: HojaVocab[]
+  erroresPropios: ErrorPropio[]
 }
 
 const vacio = (): Paquete => ({
   palabras: [], progresoTema: [], progresoBloque: [], progresoNivel: [],
-  historialExamenes: [], practicaPron: [], plan: [], abreviaciones: [], hojasVocab: []
+  historialExamenes: [], practicaPron: [], plan: [], abreviaciones: [], hojasVocab: [],
+  erroresPropios: []
 })
 
 // --- reglas de fusión, una por tabla ---
@@ -162,7 +165,11 @@ function mezclaPaquetes(local: Paquete, remoto: Paquete): Paquete {
     // Una hoja calificada en un aparato no puede volver a quedar pendiente por la copia del
     // otro: se calificaría dos veces. Entre dos pendientes, la última que se imprimió.
     hojasVocab: une(local.hojasVocab, remoto.hojasVocab, (x) => x.id, (a, b) =>
-      a.calificada ? a : b.calificada ? b : a.impresa >= b.impresa ? a : b)
+      a.calificada ? a : b.calificada ? b : a.impresa >= b.impresa ? a : b),
+    // Como un error se puede marcar dominado, volver a repasar, re-importar o descartar,
+    // gana el cambio más reciente (`actualizado`), igual que `plan`.
+    erroresPropios: une(local.erroresPropios, remoto.erroresPropios, (x) => x.id, (a, b) =>
+      (a.actualizado ?? a.fecha) >= (b.actualizado ?? b.fecha) ? a : b)
   }
 }
 
@@ -170,19 +177,20 @@ function mezclaPaquetes(local: Paquete, remoto: Paquete): Paquete {
 
 async function leerLocal(): Promise<Paquete> {
   const [palabras, progresoTema, progresoBloque, progresoNivel, historialExamenes, practicaPron, plan,
-    abreviaciones, hojasVocab] =
+    abreviaciones, hojasVocab, erroresPropios] =
     await Promise.all([
       db.palabras.toArray(), db.progresoTema.toArray(), db.progresoBloque.toArray(),
       db.progresoNivel.toArray(), db.historialExamenes.toArray(), db.practicaPron.toArray(),
-      db.plan.toArray(), db.abreviaciones.toArray(), db.hojasVocab.toArray()
+      db.plan.toArray(), db.abreviaciones.toArray(), db.hojasVocab.toArray(),
+      db.erroresPropios.toArray()
     ])
   return { palabras, progresoTema, progresoBloque, progresoNivel, historialExamenes, practicaPron, plan,
-    abreviaciones, hojasVocab }
+    abreviaciones, hojasVocab, erroresPropios }
 }
 
 async function escribirLocal(p: Paquete): Promise<void> {
   await db.transaction('rw', [db.palabras, db.progresoTema, db.progresoBloque, db.progresoNivel,
-    db.historialExamenes, db.practicaPron, db.plan, db.abreviaciones, db.hojasVocab], async () => {
+    db.historialExamenes, db.practicaPron, db.plan, db.abreviaciones, db.hojasVocab, db.erroresPropios], async () => {
     await db.palabras.bulkPut(p.palabras)
     await db.progresoTema.bulkPut(p.progresoTema)
     await db.progresoBloque.bulkPut(p.progresoBloque)
@@ -191,6 +199,7 @@ async function escribirLocal(p: Paquete): Promise<void> {
     await db.plan.bulkPut(p.plan)
     await db.abreviaciones.bulkPut(p.abreviaciones)
     await db.hojasVocab.bulkPut(p.hojasVocab)
+    await db.erroresPropios.bulkPut(p.erroresPropios)
     // el historial se reescribe entero porque las claves se renumeran al unir
     await db.historialExamenes.clear()
     await db.historialExamenes.bulkAdd(p.historialExamenes)
@@ -216,6 +225,7 @@ const apuntarReinicio = (uid: string, fecha: number) => localStorage.setItem(cla
 // Recorre `db.tables` en vez de nombrarlas: al añadir `abreviaciones` (v5) la lista escrita a
 // mano se quedó atrás y el reinicio dejaba vivas las marcadas.
 async function vaciarLocal(): Promise<void> {
+  localStorage.removeItem('idiomas:examenFinal:progreso')
   await db.transaction('rw', db.tables, async () => {
     await Promise.all(db.tables.map((t) => t.clear()))
   })

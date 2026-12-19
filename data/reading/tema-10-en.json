@@ -31,7 +31,7 @@
      "opciones": [
       "between the bed and the door",
       "in the kitchen, near the fridge",
-      "on the wall of the living room"
+      "on the living room wall"
      ],
      "respuesta": "between the bed and the door"
     },
@@ -67,7 +67,7 @@
   },
   {
    "titulo": "La casa de los abuelos",
-   "texto": "Laura's house's grandparents is very big. There is a garden and there is a garage too. In the garden there is a table and four chairs, near the door of the kitchen. The house has two floors and there are stairs between them. On the first floor there is a living room with a big sofa, and there is a bathroom near the door. On the second floor there are three bedrooms. In every bedroom there is a bed, a closet and a lamp. There is a mirror on the wall of the bathroom. The window of the living room is under the roof of the balcony. In the kitchen there is a fridge next to the window. The key of the house is on the table, near the door. This is not an apartment: it is a house!",
+   "texto": "Laura's grandparents' house is very big. There is a garden and there is a garage too. In the garden there is a table and four chairs, near the kitchen door. The house has two floors and there are stairs between them. On the first floor there is a living room with a big sofa, and there is a bathroom near the door. On the second floor there are three bedrooms. In every bedroom there is a bed, a closet and a lamp. There is a mirror on the bathroom wall. The living room window is under the balcony roof. In the kitchen there is a fridge next to the window. The house key is on the table, near the door. This is not an apartment: it is a house!",
    "preguntas": [
     {
      "tipo": "opcion_multiple",
@@ -118,10 +118,10 @@
      "enunciado": "Where is the mirror?",
      "opciones": [
       "in the garden, near the door",
-      "on the wall of the bathroom",
-      "under the roof of the balcony"
+      "on the bathroom wall",
+      "under the balcony roof"
      ],
-     "respuesta": "on the wall of the bathroom"
+     "respuesta": "on the bathroom wall"
     },
     {
      "tipo": "completar_dato",

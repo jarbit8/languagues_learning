@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import type { Concepto, PalabraEstado } from '../types'
 import { hablar } from '../lib/audio'
 import { consejoDePalabra } from '../lib/pronunciacion'
+import GrabadoraShadowing from './GrabadoraShadowing'
 
 export default function VocabCard({
   concepto,
@@ -105,6 +106,7 @@ export default function VocabCard({
             >
               {concepto.ejemplo} <span className="not-italic">🔊</span>
             </button>
+            <GrabadoraShadowing textoModelo={concepto.ejemplo || concepto.texto} etiqueta="Shadowing del ejemplo:" />
           </div>
           {concepto.nota && (
             <p className="rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800 dark:bg-amber-900/30 dark:text-amber-200">

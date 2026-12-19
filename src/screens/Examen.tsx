@@ -197,7 +197,7 @@ export default function Examen() {
           <p className="font-semibold">Examen de tema {info.tema}</p>
           {gt.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 5 secciones · 80% en gramática, 75% en destrezas
+              Disponible · 5 secciones · 80% gramática, 75% promedio destrezas, mín. 60% escuchar/leer
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -241,7 +241,7 @@ export default function Examen() {
             <p className="text-sm text-emerald-600 dark:text-emerald-400">¡Nivel certificado! 🎓</p>
           ) : gf.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 85% vocab / 80% habilidades
+              Disponible · 85% vocab / 80% gramática / 80% habilidades
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">

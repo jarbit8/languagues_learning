@@ -51,10 +51,10 @@
   },
   {
    "titulo": "Un verbo en español, varios en inglés",
-   "nota": "«Hacer» no tiene una sola traducción: unas veces es do, otras make y otras take, y no hay regla — van por parejas fijas que se memorizan. Aquí lo tachado es el inglés MAL dicho, el que sale de traducir «hacer» a lo bruto. Del mismo grupo son dos que ya tienes de tarjeta: make the bed y have breakfast.",
+   "nota": "«Hacer» no tiene una sola traducción: unas veces es do, otras make, take o play, y no hay regla — van por parejas fijas que se memorizan. Aquí lo tachado es el inglés MAL dicho, el que sale de traducir «hacer» a lo bruto. Del mismo grupo son dos que ya tienes de tarjeta: make the bed y have breakfast.",
    "expresiones": [
     { "texto":"to do homework", "nivel":"A1", "es":"hacer la tarea", "literal":"make homework", "pron":"tu du JOUM-uerk", "ejemplo":"I do my homework after dinner.", "tema":9},
-    { "texto":"to do sport", "nivel":"A1", "es":"hacer deporte", "literal":"make sport", "pron":"tu du SPORT", "ejemplo":"I do sport on Saturday.", "tema":20},
+    { "texto":"to play sports", "nivel":"A1", "es":"hacer deporte", "literal":"make sport", "pron":"tu plei SPORTS", "ejemplo":"I play sports on Saturday.", "tema":20},
     { "texto":"to do the shopping", "nivel":"A1", "es":"hacer las compras", "literal":"make the shopping", "pron":"tu du de SHO-ping", "ejemplo":"My mother does the shopping on Friday.", "tema":15},
     { "texto":"to take a photo", "nivel":"A1", "es":"sacar una foto", "literal":"make a photo", "pron":"tu teik a FOU-tou", "ejemplo":"I take a photo of the mountain.", "tema":22},
     { "texto":"to have a party", "nivel":"A1", "es":"hacer una fiesta", "literal":"make a party", "pron":"tu jav a PAR-ti", "ejemplo":"We have a party on my birthday.", "tema":20}

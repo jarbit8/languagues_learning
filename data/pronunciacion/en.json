@@ -1228,12 +1228,12 @@
     },
     {
      "palabra": "hospital",
-     "pron": "JOS-pi-tal",
+     "pron": "JAS-pi-tal",
      "es": "hospital"
     },
     {
      "palabra": "chocolate",
-     "pron": "CHOK-let",
+     "pron": "CHAK-let",
      "es": "chocolate"
     },
     {
@@ -1307,6 +1307,119 @@
      "palabra": "what do you",
      "pron": "suena UA-du-yu",
      "es": "qué haces tú"
+    }
+   ],
+   "pares": []
+  },
+  {
+   "id": "er-americana",
+   "titulo": "La vocal R norteamericana: bird, work, girl, first",
+   "dificultad": "ir / er / ur / or suenan exactamente igual",
+   "explicacion": "En español leemos la vocal que está escrita: 'girl' con i, 'work' con o, 'Thursday' con u. En inglés de EE.UU. y Canadá las cuatro combinaciones (ir, er, ur y wor-) desaparecen dentro de una sola R profunda y tensa: la lengua se retrae hacia atrás sin tocar el paladar en ningún momento.",
+   "truco": "Olvida la vocal escrita en bird, first, girl, shirt, work, world, nurse, Thursday y learn. Pon la boca casi cerrada, tensa la lengua hacia atrás como un gruñido suave 'errr' y pasa directo de la primera consonante a esa R: 'w-rrrk', 'g-rrrl', 'f-rrrst'.",
+   "ejemplos": [
+    {
+     "palabra": "work",
+     "pron": "UERK (con R tensa, nunca uórk)",
+     "es": "trabajar"
+    },
+    {
+     "palabra": "first",
+     "pron": "FERST (nunca fírst)",
+     "es": "primero"
+    },
+    {
+     "palabra": "girl",
+     "pron": "GERL (nunca guírl)",
+     "es": "chica, niña"
+    },
+    {
+     "palabra": "Thursday",
+     "pron": "ZERS-dei (nunca túrs-dei)",
+     "es": "jueves"
+    },
+    {
+     "palabra": "world",
+     "pron": "UERLD",
+     "es": "mundo"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "shirt",
+      "es": "camisa (vocal R cerrada)"
+     },
+     "b": {
+      "palabra": "short",
+      "es": "corto / bajo (con O abierta)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "work",
+      "es": "trabajar (R tensa: uérk)"
+     },
+     "b": {
+      "palabra": "walk",
+      "es": "caminar (sin R: uók)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "bird",
+      "es": "pájaro (bérd)"
+     },
+     "b": {
+      "palabra": "beard",
+      "es": "barba (bírd)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "first",
+      "es": "primero (férst)"
+     },
+     "b": {
+      "palabra": "fast",
+      "es": "rápido (fást)"
+     }
+    }
+   ],
+   "prioridad": 4,
+   "patron": "^(bird|word|work|world|girl|shirt|skirt|first|third|thirsty|thursday|learn|early|nurse|turn|hurt|person|german)s?$"
+  },
+  {
+   "id": "habla-conectada",
+   "titulo": "Habla conectada y la T suave (water, city, check in)",
+   "dificultad": "Por qué sabes las palabras pero no las reconoces juntas",
+   "explicacion": "En Norteamérica pasan dos cosas todo el tiempo: 1) cuando una palabra termina en consonante y la siguiente empieza en vocal, se PEGAN sin pausa ('an apple' suena 'a-NA-pel', 'turn off' suena 'ter-NAF'); 2) la T o TT entre dos vocales suena exactamente como la R suave del español en 'pero' o 'cara' (Flap T): 'water' suena 'UA-rer', 'city' suena 'SI-ri' y 'better' suena 'BE-rer'.",
+   "truco": "No cortes el aire entre palabras: enlaza consonante final con vocal siguiente como si fuera una sola palabra larga. Y en water, better, city, forty o get up, toca el paladar rapidísimo como en la r suave de 'para'.",
+   "ejemplos": [
+    {
+     "palabra": "water",
+     "pron": "UA-rer (T como r suave de 'para')",
+     "es": "agua"
+    },
+    {
+     "palabra": "city",
+     "pron": "SI-ri (T suave norteamericana)",
+     "es": "ciudad"
+    },
+    {
+     "palabra": "better",
+     "pron": "BE-rer",
+     "es": "mejor"
+    },
+    {
+     "palabra": "get up",
+     "pron": "gue-RAP (se pegan y la T se suaviza)",
+     "es": "levantarse"
+    },
+    {
+     "palabra": "an apple",
+     "pron": "a-NA-pel (se enlaza sin pausa)",
+     "es": "una manzana"
     }
    ],
    "pares": []

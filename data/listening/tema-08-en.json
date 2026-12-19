@@ -26,7 +26,7 @@
     },
     {
      "hablante": "B",
-     "texto": "Yes, and at ten o'clock it is night."
+     "texto": "Yes, from quarter past eight to ten o'clock at night."
     },
     {
      "hablante": "A",
@@ -62,7 +62,7 @@
     },
     {
      "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora dice B que ya es de noche?",
+     "enunciado": "¿Hasta qué hora de la noche trabaja B?",
      "respuesta": "10:00",
      "aceptadas": [
       "ten o'clock",

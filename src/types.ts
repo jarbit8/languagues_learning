@@ -29,12 +29,14 @@ export interface VocabPack {
 // preguntado todavía, y «en repaso» tapaba con la misma etiqueta la que llevas bien y la que
 // fallaste ayer. El número del escalón vive en `cajaSRS` y se pinta con estrellas.
 //
-//   📌 marcada   caja 0 · la marcaste, aún sin examinar     → vuelve mañana
-//   ❌ fallada   caja 0 · la fallaste en el último examen   → vuelve mañana
-//   ⭐ aprendida  caja 1 · un acierto                        → +2 días
-//   ⭐⭐ aprendida caja 2 · dos aciertos                       → +5 días
-//   ⭐⭐⭐ aprendida caja 3 · tres aciertos                      → +7 días
-//   🏆 dominada  cuatro aciertos · sale del examen diario
+//   📌 marcada      caja 0 · la marcaste, aún sin examinar     → vuelve mañana
+//   ❌ fallada      caja 0 · la fallaste en el último examen   → vuelve mañana
+//   ⭐ aprendida     caja 1 · 1 acierto                         → +2 días
+//   ⭐⭐ aprendida    caja 2 · 2 aciertos                        → +5 días
+//   ⭐⭐⭐ aprendida   caja 3 · 3 aciertos                        → +12 días
+//   ⭐⭐⭐⭐ aprendida  caja 4 · 4 aciertos                        → +25 días
+//   ⭐⭐⭐⭐⭐ aprendida caja 5 · 5 aciertos                        → +60 días
+//   🏆 dominada     6 aciertos · memoria de largo plazo verificada
 export type EstadoPalabra = 'nueva' | 'marcada' | 'fallada' | 'aprendida' | 'dominada'
 
 export interface PalabraEstado {
@@ -450,4 +452,18 @@ export interface ConsignaWriting {
 export interface WritingPack {
   bloque: number
   consignas: ConsignaWriting[]
+}
+
+// --- Cuaderno personal de errores (importados desde correcciones de IA o escritos a mano) ---
+export interface ErrorPropio {
+  id: string
+  dijo: string
+  correcto: string
+  regla: string
+  fecha: number
+  /** Último cambio (toggle o borrado). Lo usa sync.ts para propagar "volver a repasar" y borrados. */
+  actualizado?: number
+  dominado?: boolean
+  /** Borrado lógico (tombstone): evita que la fusión por unión de sync.ts resucite un error borrado. */
+  descartado?: boolean
 }

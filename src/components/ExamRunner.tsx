@@ -23,20 +23,30 @@ const TEXTO_LIBRE: Pregunta['tipo'][] = [
   'deletreo'
 ]
 
+export interface EstadoRunner {
+  idx: number
+  aciertos: number
+  restante: number
+}
+
 export default function ExamRunner({
   preguntas,
   onAnswer,
   onFinish,
   etiqueta,
-  tiempoSegundos
+  tiempoSegundos,
+  estadoInicial,
+  onAvance
 }: {
   preguntas: Pregunta[]
   onAnswer?: (pregunta: Pregunta, acierto: boolean) => void
   onFinish: (aciertos: number, total: number) => void
   etiqueta?: string
   tiempoSegundos?: number
+  estadoInicial?: EstadoRunner
+  onAvance?: (estado: EstadoRunner) => void
 }) {
-  const [idx, setIdx] = useState(0)
+  const [idx, setIdx] = useState(estadoInicial?.idx ?? 0)
   const [texto, setTexto] = useState('')
   const [tokens, setTokens] = useState<string[]>([])
   const [resultado, setResultado] = useState<Resultado>(null)
@@ -44,9 +54,16 @@ export default function ExamRunner({
   // "que tengas buen día") y la comparación de texto no lo ve. Si no coincide, la respuesta
   // queda sin registrar hasta que el usuario diga si lo suyo vale o no.
   const [pendiente, setPendiente] = useState(false)
-  const [aciertos, setAciertos] = useState(0)
-  const [restante, setRestante] = useState(tiempoSegundos ?? 0)
-  const aciertosRef = useRef(0)
+  const [aciertos, setAciertos] = useState(estadoInicial?.aciertos ?? 0)
+  const [restante, setRestante] = useState(estadoInicial?.restante ?? tiempoSegundos ?? 0)
+  const aciertosRef = useRef(estadoInicial?.aciertos ?? 0)
+  // `idxGuardadoRef` apunta al siguiente índice aún NO calificado: se adelanta en cuanto una
+  // respuesta queda decidida (comprobar/decidir) para evitar doble registro en SRS si el usuario
+  // pausa o recarga antes de pulsar «Siguiente».
+  const idxGuardadoRef = useRef(estadoInicial?.idx ?? 0)
+  const restanteRef = useRef(estadoInicial?.restante ?? tiempoSegundos ?? 0)
+  const onAvanceRef = useRef(onAvance)
+  onAvanceRef.current = onAvance
   const finRef = useRef(false)
 
   // Cronómetro opcional (examen cronometrado, estilo IELTS/TOEFL). Al llegar a 0 termina solo
@@ -54,19 +71,31 @@ export default function ExamRunner({
   useEffect(() => {
     if (!tiempoSegundos) return
     const id = setInterval(() => {
-      setRestante((r) => {
-        if (r <= 1) {
-          clearInterval(id)
-          if (!finRef.current) {
-            finRef.current = true
-            onFinish(aciertosRef.current, preguntas.length)
-          }
-          return 0
-        }
-        return r - 1
-      })
+      if (finRef.current) {
+        clearInterval(id)
+        return
+      }
+      const r = Math.max(0, restanteRef.current - 1)
+      restanteRef.current = r
+      setRestante(r)
+      if (r === 0) {
+        clearInterval(id)
+        finRef.current = true
+        onFinish(aciertosRef.current, preguntas.length)
+      } else if (r % 10 === 0) {
+        onAvanceRef.current?.({ idx: idxGuardadoRef.current, aciertos: aciertosRef.current, restante: r })
+      }
     }, 1000)
-    return () => clearInterval(id)
+    return () => {
+      clearInterval(id)
+      if (!finRef.current) {
+        onAvanceRef.current?.({
+          idx: idxGuardadoRef.current,
+          aciertos: aciertosRef.current,
+          restante: restanteRef.current
+        })
+      }
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tiempoSegundos])
 
@@ -110,8 +139,17 @@ export default function ExamRunner({
       setAciertos((n) => n + 1)
       aciertosRef.current += 1
     }
-    if (!bien && p.tipo === 'significado_escrito') setPendiente(true)
-    else onAnswer?.(p, bien)
+    if (!bien && p.tipo === 'significado_escrito') {
+      setPendiente(true)
+    } else {
+      onAnswer?.(p, bien)
+      idxGuardadoRef.current = idx + 1
+      onAvanceRef.current?.({
+        idx: idxGuardadoRef.current,
+        aciertos: aciertosRef.current,
+        restante: restanteRef.current
+      })
+    }
     // En el dictado el premio es oír por fin la palabra dicha de corrido, no deletreada.
     // Salvo cuando la respuesta ES una letra: ahí hay que volver a deletrearla, porque
     // hablar("A") suelta la vocal, no el nombre de la letra.
@@ -133,7 +171,14 @@ export default function ExamRunner({
       onFinish(aciertosRef.current, preguntas.length)
       return
     }
-    setIdx((i) => i + 1)
+    const nuevoIdx = idx + 1
+    idxGuardadoRef.current = Math.max(idxGuardadoRef.current, nuevoIdx)
+    onAvanceRef.current?.({
+      idx: idxGuardadoRef.current,
+      aciertos: aciertosRef.current,
+      restante: restanteRef.current
+    })
+    setIdx(nuevoIdx)
     setTexto('')
     setTokens([])
     setResultado(null)
@@ -146,6 +191,7 @@ export default function ExamRunner({
       aciertosRef.current += 1
     }
     onAnswer?.(p, vale)
+    idxGuardadoRef.current = idx + 1
     siguiente()
   }
 

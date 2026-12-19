@@ -15,6 +15,7 @@ import { preguntaDeListening } from '../lib/preguntas'
 import { sesionDeletreo, itemsDisponibles } from '../lib/deletreo'
 import ExamRunner from '../components/ExamRunner'
 import AvisoVoz from '../components/AvisoVoz'
+import GrabadoraShadowing from '../components/GrabadoraShadowing'
 import { porDia } from '../lib/porDia'
 import { marcarHecho, claveEscuchar, claveDeletreo } from '../lib/avance'
 
@@ -43,6 +44,7 @@ function DialogoCard({
 }) {
   const [transcripcion, setTranscripcion] = useState(false)
   const [lineaActiva, setLineaActiva] = useState(-1)
+  const [lineaShadow, setLineaShadow] = useState(0)
   // Los personajes del diálogo, en el mismo orden que reparte las voces. El chip que se
   // enciende dice QUIÉN habla sin destapar QUÉ dice: con la transcripción oculta —que es como
   // hay que escucharlo la primera vez— antes no había forma de saberlo.
@@ -118,13 +120,18 @@ function DialogoCard({
           {dialogo.lineas.map((l, i) => (
             <button
               key={i}
-              onClick={() =>
+              onClick={() => {
+                setLineaShadow(i)
                 reproducirLinea(l.texto, tema, {
                   idxHablante: [...new Set(dialogo.lineas.map((x) => x.hablante))].indexOf(l.hablante)
                 })
-              }
+              }}
               className={`flex items-start gap-2 rounded-lg px-2 py-1 text-left text-sm ${
-                lineaActiva === i ? 'bg-emerald-50 dark:bg-emerald-900/30' : ''
+                lineaActiva === i
+                  ? 'bg-emerald-50 dark:bg-emerald-900/30'
+                  : lineaShadow === i
+                    ? 'bg-indigo-50/70 dark:bg-indigo-950/30'
+                    : ''
               }`}
             >
               <span className="font-bold text-slate-400">{l.hablante}:</span>
@@ -132,6 +139,15 @@ function DialogoCard({
               <span>🔊</span>
             </button>
           ))}
+          {dialogo.lineas[lineaShadow] && (
+            <div className="mt-1">
+              <GrabadoraShadowing
+                key={lineaShadow}
+                textoModelo={dialogo.lineas[lineaShadow].texto}
+                etiqueta={`Shadowing línea ${lineaShadow + 1}:`}
+              />
+            </div>
+          )}
         </div>
       )}
 
@@ -150,6 +166,7 @@ export default function Listening() {
   const [examenDialogo, setExamenDialogo] = useState<number | null>(null)
   const [deletreo, setDeletreo] = useState<Pregunta[] | null>(null)
   const [resultado, setResultado] = useState<{ aciertos: number; total: number } | null>(null)
+  const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
   const pack = getListening(temaSel)
@@ -219,7 +236,9 @@ export default function Listening() {
           preguntas={preguntas}
           etiqueta={`Listening · ${dialogo.titulo}`}
           onFinish={async (aciertos, total) => {
-            await marcarHecho(temaSel, claveEscuchar(examenDialogo))
+            if (porDia(pack.dialogos, 1).includes(dialogo)) {
+              await marcarHecho(temaSel, claveEscuchar(examenDialogo))
+            }
             setResultado({ aciertos, total })
           }}
         />
@@ -255,6 +274,22 @@ export default function Listening() {
           const i = pack.dialogos.indexOf(d)
           return <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} onExamen={setExamenDialogo} />
         })
+      )}
+
+      {pack && porDia(pack.dialogos, 2).length > 0 && porDia(pack.dialogos, 2)[0] !== porDia(pack.dialogos, 1)[0] && (
+        <div className="flex flex-col gap-3">
+          <button
+            onClick={() => setVerExtra((v) => !v)}
+            className="btn bg-slate-100 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+          >
+            {verExtra ? '▲ Ocultar práctica extra' : '➕ Práctica extra del tema (2 diálogos más · opcional)'}
+          </button>
+          {verExtra &&
+            porDia(pack.dialogos, 2).map((d) => {
+              const i = pack.dialogos.indexOf(d)
+              return <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} onExamen={setExamenDialogo} />
+            })}
+        </div>
       )}
 
       {/* DELETREO (2026-09-07). El abecedario vivía solo en Pronunciar: 26 letras con audio y

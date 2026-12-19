@@ -80,6 +80,48 @@ export function hablar(texto: string, rate = velocidadGuardada) {
   window.speechSynthesis.speak(u)
 }
 
+// Habla el modelo y ejecuta `alTerminar` justo al acabar (con temporizador de respaldo por si
+// algún navegador móvil no dispara `onend`). Devuelve una función para cancelar ambos timers y
+// evitar que se reproduzca un audio revocado si el componente se desmonta o cambia de frase.
+export function hablarYDespues(texto: string, alTerminar: () => void, rate = velocidadGuardada): () => void {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+    alTerminar()
+    return () => {}
+  }
+  let listo = false
+  let pausaTimer: number | null = null
+  const palabras = Math.max(1, texto.trim().split(/\s+/).length)
+  const maxMs = Math.min(12000, Math.round((palabras / (rate * 2.1)) * 1000) + 1200)
+  const cerrar = () => {
+    if (listo) return
+    listo = true
+    clearTimeout(timer)
+    pausaTimer = window.setTimeout(() => {
+      pausaTimer = null
+      alTerminar()
+    }, 220)
+  }
+  const timer = window.setTimeout(cerrar, maxMs)
+  const u = new SpeechSynthesisUtterance(texto)
+  const voz = elegirVoz('en-US', 'en-GB')
+  if (voz) u.voice = voz
+  u.lang = 'en-US'
+  u.rate = rate
+  u.onend = cerrar
+  u.onerror = cerrar
+  window.speechSynthesis.cancel()
+  window.speechSynthesis.speak(u)
+  return () => {
+    listo = true
+    clearTimeout(timer)
+    if (pausaTimer !== null) {
+      clearTimeout(pausaTimer)
+      pausaTimer = null
+    }
+    window.speechSynthesis.cancel()
+  }
+}
+
 export function estadoVoces() {
   return { en: !!elegirVoz('en-US', 'en-GB'), total: voces.length }
 }

@@ -16,6 +16,7 @@ export default function Reading() {
   const dia = 1
   const [examen, setExamen] = useState<number | null>(null)
   const [resultado, setResultado] = useState<{ aciertos: number; total: number } | null>(null)
+  const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
   const pack = getReading(temaSel)
@@ -60,7 +61,9 @@ export default function Reading() {
           preguntas={preguntas}
           etiqueta={`Lectura · ${texto.titulo}`}
           onFinish={async (aciertos, total) => {
-            await marcarHecho(temaSel, claveLeer(examen))
+            if (porDia(pack.textos, 1).includes(texto)) {
+              await marcarHecho(temaSel, claveLeer(examen))
+            }
             setResultado({ aciertos, total })
           }}
         />
@@ -106,12 +109,41 @@ export default function Reading() {
               <h2 className="flex-1 font-bold">{t.titulo}</h2>
             </div>
             <TextoLeible texto={t} />
-            <button onClick={() => setExamen(i)} className="btn-primary">
-              Responder preguntas ({t.preguntas.length})
-            </button>
-          </div>
+              <button onClick={() => setExamen(i)} className="btn-primary">
+                Responder preguntas ({t.preguntas.length})
+              </button>
+            </div>
             )
           })
+      )}
+
+      {pack && porDia(pack.textos, 2).length > 0 && porDia(pack.textos, 2)[0] !== porDia(pack.textos, 1)[0] && (
+        <div className="flex flex-col gap-3">
+          <button
+            onClick={() => setVerExtra((v) => !v)}
+            className="btn bg-slate-100 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+          >
+            {verExtra ? '▲ Ocultar lecturas extra' : '➕ Práctica extra del tema (2 lecturas más · opcional)'}
+          </button>
+          {verExtra &&
+            porDia(pack.textos, 2).map((t) => {
+              const i = pack.textos.indexOf(t)
+              return (
+                <div key={i} className="tarjeta flex flex-col gap-3">
+                  <div className="flex items-center gap-2">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-en text-xs font-black text-white">
+                      {i + 1}
+                    </span>
+                    <h2 className="flex-1 font-bold">{t.titulo}</h2>
+                  </div>
+                  <TextoLeible texto={t} />
+                  <button onClick={() => setExamen(i)} className="btn-primary">
+                    Responder preguntas ({t.preguntas.length})
+                  </button>
+                </div>
+              )
+            })}
+        </div>
       )}
     </div>
   )
