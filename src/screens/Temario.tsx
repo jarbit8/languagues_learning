@@ -184,7 +184,7 @@ export default function Temario() {
 
         {esSemanal && (
           <p className="rounded-xl bg-slate-100 px-2.5 py-1.5 text-[11px] text-slate-600 dark:bg-slate-800/80 dark:text-slate-300">
-            ⏱️ <b>L–V (2 h 30 min + vocab):</b> 1 h gramática + 1 h práctica + 30 min con tu mamá · examen al despertar al día siguiente.
+            ⏱️ <b>L–V (3 h inglés):</b> 1 h examen de ayer + vocab · 45 m gramática · 45 m práctica · 30 m con tu mamá.
           </p>
         )}
 

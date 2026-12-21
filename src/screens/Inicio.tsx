@@ -80,7 +80,7 @@ export default function Inicio() {
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
           <p className="font-bold">🚀 Tu plan arranca el {fechaConDia(data.plan.fechaInicio)}</p>
           <p className="mt-0.5 opacity-90">
-            Rutina diaria (máx. 2 h 30 min + vocab): 1 h gramática · 1 h práctica · 30 min con tu mamá · examen al despertar al día siguiente.
+            Rutina diaria (3 h): 1 h examen + vocab · 45 m gramática · 45 m práctica · 30 m con tu mamá.
           </p>
         </div>
       )}
@@ -138,7 +138,7 @@ export default function Inicio() {
 
       {data.estadoPlan.modoHoy === 'tema' && data.semanal && (
         <div className="rounded-2xl bg-slate-100/90 px-3 py-2 text-[11px] text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
-          ⏱️ <b>Hoy (2 h 30 min + vocab):</b> examen de ayer al despertar · 1 h gramática · 1 h práctica · 30 min con tu mamá.
+          ⏱️ <b>Hoy (3 h):</b> 1 h examen de ayer + vocab · 45 m gramática · 45 m práctica · 30 m con tu mamá.
         </div>
       )}
 
