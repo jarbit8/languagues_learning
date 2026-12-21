@@ -1,0 +1,320 @@
+{
+  "tema": 3,
+  "dialogos": [
+    {
+      "titulo": "Excursión a la isla",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! How was your day trip on Saturday?" },
+        { "hablante": "Paul", "texto": "It was unforgettable! I took the ferry to a peaceful island." },
+        { "hablante": "Ana", "texto": "Did you leave early in the morning?" },
+        { "hablante": "Paul", "texto": "Yes, I bought a round-trip ticket and caught the eight o'clock ferry." },
+        { "hablante": "Ana", "texto": "What did you do on the island?" },
+        { "hablante": "Paul", "texto": "I rode a bike along the scenic coast and took pictures." },
+        { "hablante": "Ana", "texto": "Did you swim in the sea?" },
+        { "hablante": "Paul", "texto": "No, the water was too cold, so I explored the village instead." },
+        { "hablante": "Ana", "texto": "When did you get back?" },
+        { "hablante": "Paul", "texto": "I caught the six o'clock ferry back. It was worth it!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Paul travel to the island?",
+          "opciones": [
+            "by ferry",
+            "by train",
+            "by plane"
+          ],
+          "respuesta": "by ferry"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul bought a one-way ticket for the ferry.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time was Paul's morning ferry?",
+          "respuesta": "eight o'clock",
+          "aceptadas": ["eight", "8", "8:00"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul explored the village because the sea was cold.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul do along the coast?",
+          "opciones": [
+            "He went camping near the beach.",
+            "He rode a bike and took pictures.",
+            "He met up with his old cousin."
+          ],
+          "respuesta": "He rode a bike and took pictures."
+        }
+      ]
+    },
+    {
+      "titulo": "Campamento en el valle",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Did you go camping last weekend?" },
+        { "hablante": "Ben", "texto": "Yes! My brother and I drove to a campsite in a green valley." },
+        { "hablante": "Laura", "texto": "What did you pack in your backpack?" },
+        { "hablante": "Ben", "texto": "We brought our tent, warm jackets, snacks, and two flashlights." },
+        { "hablante": "Laura", "texto": "Did you go hiking on Sunday?" },
+        { "hablante": "Ben", "texto": "Yes, we climbed a long trail early in the morning." },
+        { "hablante": "Laura", "texto": "Was it difficult?" },
+        { "hablante": "Ben", "texto": "A little, but we saw a tall waterfall up there. What a view!" },
+        { "hablante": "Laura", "texto": "That sounds like an awesome adventure!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who went camping with Ben?",
+          "respuesta": "his brother",
+          "aceptadas": ["brother"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben and his brother drove to a valley campsite.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many flashlights did they pack?",
+          "opciones": [
+            "one flashlight",
+            "three flashlights",
+            "two flashlights"
+          ],
+          "respuesta": "two flashlights"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "They climbed the trail on Saturday night.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did they see after climbing the trail?",
+          "opciones": [
+            "a tall waterfall",
+            "a quiet island",
+            "an old cabin"
+          ],
+          "respuesta": "a tall waterfall"
+        }
+      ]
+    },
+    {
+      "titulo": "Perdidos en el sendero",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, how did your hiking trip with Joel go?" },
+        { "hablante": "Lucas", "texto": "It was a big adventure because we got lost in the forest!" },
+        { "hablante": "Emma", "texto": "Really? How did you get lost?" },
+        { "hablante": "Lucas", "texto": "We chose a new route in the middle of the mountain." },
+        { "hablante": "Emma", "texto": "Did you have a map on your phone?" },
+        { "hablante": "Lucas", "texto": "No, there was no wifi, and my battery was very low." },
+        { "hablante": "Emma", "texto": "How did you find the parking lot?" },
+        { "hablante": "Lucas", "texto": "Joel had a paper map and a flashlight in his backpack." },
+        { "hablante": "Emma", "texto": "Good thing you got back before night!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas and Joel got lost in the forest.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why didn't Lucas use a map on his phone?",
+          "opciones": [
+            "He forgot his phone back at home.",
+            "There was no wifi and low battery.",
+            "His phone fell into a cold river."
+          ],
+          "respuesta": "There was no wifi and low battery."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What map did Joel have in his backpack?",
+          "respuesta": "paper map",
+          "aceptadas": ["a paper map", "map", "a map"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas and Joel walked back to the parking lot after midnight.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did they get lost?",
+          "opciones": [
+            "The road was closed.",
+            "It started to snow hard.",
+            "They chose a new route."
+          ],
+          "respuesta": "They chose a new route."
+        }
+      ]
+    },
+    {
+      "titulo": "Viaje por carretera a la costa",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hi, Lee! I just got back from a road trip to the coast." },
+        { "hablante": "Lee", "texto": "Awesome! Who drove on the highway?" },
+        { "hablante": "Sofia", "texto": "Maria drove for three hours, and I read the map." },
+        { "hablante": "Lee", "texto": "Did you sleep in a tent near the beach?" },
+        { "hablante": "Sofia", "texto": "No, we stayed in a small white cabin near the sea." },
+        { "hablante": "Lee", "texto": "Was the weather sunny?" },
+        { "hablante": "Sofia", "texto": "Very sunny! We wore hats and used sunscreen every morning." },
+        { "hablante": "Lee", "texto": "Did you go sightseeing in the town?" },
+        { "hablante": "Sofia", "texto": "Yes, we explored the market and ate good fish by the coast." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who drove on the highway during the road trip?",
+          "respuesta": "Maria",
+          "aceptadas": ["maria"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Sofia and Maria stay?",
+          "opciones": [
+            "in a small cabin",
+            "in a green tent",
+            "in a big hotel"
+          ],
+          "respuesta": "in a small cabin"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The weather on the coast was rainy and cold.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sofia and Maria eat by the coast?",
+          "opciones": [
+            "cheese pizza",
+            "fish",
+            "vegetable soup"
+          ],
+          "respuesta": "fish"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia and Maria wore hats and used sunscreen.",
+          "respuesta": "verdadero"
+        }
+      ]
+    },
+    {
+      "titulo": "Paseo turístico en Montreal",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, did you take a trip to Montreal last Friday?" },
+        { "hablante": "Joel", "texto": "Yes! I took a day trip by train from Ottawa." },
+        { "hablante": "Maria", "texto": "Did you buy a round-trip ticket?" },
+        { "hablante": "Joel", "texto": "Yes, I bought it online two days before the trip." },
+        { "hablante": "Maria", "texto": "What did you do in Montreal?" },
+        { "hablante": "Joel", "texto": "I went sightseeing downtown and explored the old city center." },
+        { "hablante": "Maria", "texto": "Did you take many pictures?" },
+        { "hablante": "Joel", "texto": "Over sixty pictures! I also climbed a trail in the park." },
+        { "hablante": "Maria", "texto": "Did you catch the evening train home?" },
+        { "hablante": "Joel", "texto": "Yes, I got back to Ottawa at nine, tired and happy." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Joel traveled from Ottawa to Montreal by bus.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Joel buy his round-trip ticket?",
+          "respuesta": "online",
+          "aceptadas": ["on the internet"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Joel do in Montreal?",
+          "opciones": [
+            "He visited his uncle's house.",
+            "He went camping in a valley.",
+            "He went sightseeing downtown."
+          ],
+          "respuesta": "He went sightseeing downtown."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel got back to Ottawa at nine o'clock.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many pictures did Joel take?",
+          "opciones": [
+            "over sixty pictures",
+            "only ten pictures",
+            "about twenty pictures"
+          ],
+          "respuesta": "over sixty pictures"
+        }
+      ]
+    },
+    {
+      "titulo": "Una aventura inolvidable",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Lucas, where did you go on your university excursion?" },
+        { "hablante": "Lucas", "texto": "We went to a scenic valley far away from the city." },
+        { "hablante": "Ana", "texto": "How did you get there?" },
+        { "hablante": "Lucas", "texto": "We took a bus early in the morning at five thirty." },
+        { "hablante": "Ana", "texto": "Did you climb to the waterfall?" },
+        { "hablante": "Lucas", "texto": "Yes! On my way up, the sun was very hot, so sunscreen helped." },
+        { "hablante": "Ana", "texto": "Was the trail crowded?" },
+        { "hablante": "Lucas", "texto": "No, it was peaceful. We sat near the river and ate lunch." },
+        { "hablante": "Ana", "texto": "Would you go back there?" },
+        { "hablante": "Lucas", "texto": "Sure! The view was awesome, and the long trip was worth it." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did the excursion bus leave?",
+          "respuesta": "five thirty",
+          "aceptadas": ["5:30", "at five thirty", "at 5:30", "half past five"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What helped Lucas on the sunny trail?",
+          "opciones": [
+            "a flashlight",
+            "sunscreen",
+            "a warm jacket"
+          ],
+          "respuesta": "sunscreen"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The mountain trail was very crowded.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas ate lunch near the river.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Lucas feel about the excursion?",
+          "opciones": [
+            "He thinks it was boring.",
+            "He thinks it was too cold.",
+            "He thinks it was worth it."
+          ],
+          "respuesta": "He thinks it was worth it."
+        }
+      ]
+    }
+  ]
+}

@@ -212,7 +212,7 @@ for (const niv of NIVELES) {
       d.preguntas.forEach((p, j) => {
         ;(p.opciones ?? []).forEach((o, k) =>
           push(archivo, gTema, `diálogo ${i + 1} pregunta ${j + 1} opción ${k + 1}`, o))
-        push(archivo, gTema, `diálogo ${i + 1} pregunta ${j + 1} respuesta`, p.respuesta)
+        push(archivo, gTema, `diálogo ${i + 1} pregunta ${j + 1} respuesta`, p.respuesta, p.tipo === 'vf' || p.tipo === 'vfnd')
         if (pack.tema >= niv.listeningEnDesde) {
           push(archivo, gTema, `diálogo ${i + 1} pregunta ${j + 1} enunciado`, p.enunciado, true)
           if (pareceEspanol(p.enunciado ?? '')) {

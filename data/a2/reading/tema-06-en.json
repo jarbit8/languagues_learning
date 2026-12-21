@@ -1,0 +1,383 @@
+{
+  "tema": 6,
+  "textos": [
+    {
+      "titulo": "La boda en el jardín",
+      "texto": "Last Saturday, Laura's older sister Elena got married at a beautiful garden wedding in Lima. At first, Laura felt very nervous because she was helping as a host and wanted everything to go well. Early in the morning, she decorated the chairs with white flowers and checked the tables with her parents. At two o'clock, sixty guests arrived with gifts and big smiles. Then the wedding ceremony began under a tall green tree. The bride wore a long white dress, and the groom wore a dark blue jacket and pants. When they said their special words, everyone clapped warmly, and Laura's mother cried happy tears. After that, all the guests gathered in the garden for a special dinner and listened to two funny speeches from the groom's best friend and Elena's father. Right after the speeches, everyone held up a glass to make a toast and said, \"Cheers!\" In the end, they cut the white wedding cake and danced until midnight.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many guests arrived for Elena's wedding?",
+          "respuesta": "sixty",
+          "aceptadas": ["60", "sixty guests", "60 guests"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "At first, Laura felt nervous about helping as a host.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura decorate the chairs with?",
+          "opciones": [
+            "white flowers",
+            "pink balloons",
+            "small candles"
+          ],
+          "respuesta": "white flowers"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The wedding ceremony took place in a church.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who gave the two funny speeches at dinner?",
+          "opciones": [
+            "Laura and her older sister Elena",
+            "the groom's friend and Elena's dad",
+            "Elena's uncle and grandmother Rosa"
+          ],
+          "respuesta": "the groom's friend and Elena's dad"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena and her husband flew to Canada on Sunday.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did the guests arrive?",
+          "respuesta": "two o'clock",
+          "aceptadas": ["two", "2", "2:00", "at two", "at two o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did the guests do in the end?",
+          "opciones": [
+            "They watched big fireworks.",
+            "They played fun board games.",
+            "They ate cake and danced."
+          ],
+          "respuesta": "They ate cake and danced."
+        }
+      ]
+    },
+    {
+      "titulo": "El cumpleaños de la abuela",
+      "texto": "Last Sunday, Joel's family threw a special party to celebrate his grandmother Rosa's birthday because she turned eighty! They sent invitations to twenty-five family and old friends three weeks before the event. First, on Sunday morning, Joel and his cousins decorated his parents' backyard with pink balloons, yellow paper, and sweet flowers from the market. Then, at noon, all the guests gathered outdoors with gifts and warm smiles. Joel's grandmother was very surprised when she walked into the garden and heard everyone clap! After that, they had a big traditional lunch with chicken, potatoes, salad, and cold juice. Right after lunch, Joel's uncle gave a short speech about Rosa's kind heart, and everyone made a toast to her happy life. Finally, Joel brought out a big white cake with candles. Everyone sang \"Happy Birthday!\" together, and Rosa smiled, made a wish, and blew out all the candles in one try. In the end, she said it was her favorite birthday.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel's grandmother Rosa turned eighty years old.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did the family send the invitations?",
+          "opciones": [
+            "three weeks before",
+            "three days before",
+            "three months before"
+          ],
+          "respuesta": "three weeks before"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did the family throw the birthday party?",
+          "respuesta": "the backyard",
+          "aceptadas": ["backyard", "his parents' backyard", "parents' backyard", "in the backyard"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel's aunt gave the speech after lunch.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Joel bring out at the end of lunch?",
+          "opciones": [
+            "a bag of gifts",
+            "a cake with candles",
+            "a plate of fruit"
+          ],
+          "respuesta": "a cake with candles"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel bought his grandmother a red scarf as a gift.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Rosa make before blowing out the candles?",
+          "respuesta": "a wish",
+          "aceptadas": ["wish", "made a wish"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color balloons did Joel and his cousins use?",
+          "opciones": [
+            "white balloons",
+            "yellow balloons",
+            "pink balloons"
+          ],
+          "respuesta": "pink balloons"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre la graduación de Sofia",
+      "texto": "Hi Emma, I am writing to tell you my happy news: yesterday was my university graduation in Lima! At first, I felt really nervous while I was sitting in the big university hall with my classmates. Five years of hard classes and difficult exams finished on that special day! First, the university host gave a speech about our future goals. Then, they started calling every student's name to get their degree. When I heard my name, I walked up with a big smile, and my parents and brother clapped so hard that I cried happy tears! Right after the ceremony, all the families gathered outdoors in the campus garden to take pictures and say \"Congratulations!\" My parents surprised me with a beautiful watch as a graduation gift, and my aunt brought yellow flowers. Finally, twelve of us went downtown for a special celebration dinner, made a toast with \"Cheers!\" and ate sweet cake. I feel so proud today! Love, Sofia",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many years did Sofia study at the university?",
+          "opciones": [
+            "five years",
+            "four years",
+            "six years"
+          ],
+          "respuesta": "five years"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia felt very calm at the start of the ceremony.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What gift did Sofia's parents give her?",
+          "respuesta": "a watch",
+          "aceptadas": ["watch", "a beautiful watch"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia's aunt brought yellow flowers to the campus.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many people went to the celebration dinner downtown?",
+          "opciones": [
+            "twenty people",
+            "twelve people",
+            "six people"
+          ],
+          "respuesta": "twelve people"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia has a new job at a bank in Lima now.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who gave the first speech at the graduation ceremony?",
+          "respuesta": "the host",
+          "aceptadas": ["host", "university host", "the university host"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sofia eat at the end of dinner?",
+          "opciones": [
+            "cold ice cream",
+            "sweet apples",
+            "sweet cake"
+          ],
+          "respuesta": "sweet cake"
+        }
+      ]
+    },
+    {
+      "titulo": "El festival tradicional de agosto",
+      "texto": "Every August, Maria travels back to her hometown of Arequipa to celebrate the city's anniversary festival. This year was really special because her Canadian friend Lee visited Peru for the first time! First, on Saturday morning, they woke up early and walked downtown to watch the big traditional parade. Hundreds of people wore beautiful traditional clothes, played fun music, and danced down the big streets for hours. Lee took over eighty pictures and clapped for everyone! After that, Maria and Lee met up with her cousins near the big square, where a big crowd gathered outdoors to eat traditional Peruvian food and cold ice cream. In the evening, the weather got cool, so they put on warm sweaters and found a good place on the square. Right after nine o'clock, beautiful fireworks were in the dark sky over the old houses. Finally, they walked back to Maria's parents' house at eleven. Lee said it was an unforgettable celebration.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month does Arequipa celebrate its anniversary festival?",
+          "respuesta": "August",
+          "aceptadas": ["august", "in August"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lee visited Peru for the first time this year.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria and Lee watch first on Saturday morning?",
+          "opciones": [
+            "the traditional parade",
+            "a wedding ceremony",
+            "a soccer game downtown"
+          ],
+          "respuesta": "the traditional parade"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The beautiful fireworks started at midnight.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did they put on warm sweaters in the evening?",
+          "opciones": [
+            "It started to rain hard.",
+            "The weather got cool.",
+            "They went to a cold lake."
+          ],
+          "respuesta": "The weather got cool."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's cousins danced in the traditional parade.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did they walk back to Maria's parents' house?",
+          "respuesta": "at eleven",
+          "aceptadas": ["eleven", "11", "11:00", "eleven o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many pictures did Lee take during the parade?",
+          "opciones": [
+            "about thirty pictures",
+            "about fifty pictures",
+            "over eighty pictures"
+          ],
+          "respuesta": "over eighty pictures"
+        }
+      ]
+    },
+    {
+      "titulo": "Nuestra primera cena de Acción de Gracias",
+      "texto": "Last October, Paul and Ana celebrated Canadian Thanksgiving for the very first time in Ottawa. Two weeks before the event, their Canadian friend Lee sent them a warm invitation to dinner at his parents' house. At first, Paul and Ana felt a little nervous because they did not know Canadian Thanksgiving traditions well, so they brought flowers and a sweet apple cake as a gift for the hosts. When they arrived at five o'clock, Lee's parents welcomed all ten guests with warm smiles and hot tea. First, everyone sat in the living room, talked, and listened to quiet music. Then, they gathered at a long table decorated with orange flowers and candles for a big traditional dinner: chicken, potatoes, vegetables, salad, and warm bread. Right after dinner, Lee's father stood up, gave a short speech about friends and family, and made a toast. Everyone held up their glasses and said, \"Cheers!\" In the end, they ate apple cake and played fun board games together.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul and Ana celebrated Canadian Thanksgiving in October.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul and Ana bring as a gift?",
+          "opciones": [
+            "flowers and apple cake",
+            "soup and warm bread",
+            "coffee and popcorn"
+          ],
+          "respuesta": "flowers and apple cake"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many guests were at Lee's parents' house?",
+          "respuesta": "ten",
+          "aceptadas": ["10", "ten guests", "10 guests"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lee gave the speech and made the toast after dinner.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What decorated the long dinner table?",
+          "opciones": [
+            "pink balloons and gifts",
+            "orange flowers and candles",
+            "old photos and books"
+          ],
+          "respuesta": "orange flowers and candles"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul won the board game at the end of the night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Paul and Ana arrive at the house?",
+          "respuesta": "five o'clock",
+          "aceptadas": ["five", "5", "5:00", "at five", "at five o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did everyone talk and drink hot tea first?",
+          "opciones": [
+            "in the backyard",
+            "in the small kitchen",
+            "in the living room"
+          ],
+          "respuesta": "in the living room"
+        }
+      ]
+    },
+    {
+      "titulo": "Nochevieja inolvidable en Vancouver",
+      "texto": "Last December, Ben and Lucas wanted a quiet New Year's Eve in Vancouver. At first, they planned to stay in on the couch, eat pizza, and sleep before midnight. Two days before the event, their friend Emma called and invited them to a special New Year's Eve party at her apartment near the sea! They decided to go and bought soft drinks and snacks on their way. First, when they arrived at eight o'clock, fifteen guests were happily decorating the living room with white balloons and playing fun music. After that, Emma, the host, brought out hot pasta, salad, and sweet cake on a big table. Everyone told funny anecdotes from the past year and burst out laughing. At eleven fifty-five, all the guests put on warm coats and walked onto Emma's balcony. Right at midnight, beautiful fireworks were in the dark sky over the water! Everyone clapped, made a toast, and said, \"Cheers!\" In the end, Ben and Lucas felt happy they did not stay home.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who invited Ben and Lucas to the New Year's Eve party?",
+          "respuesta": "Emma",
+          "aceptadas": ["emma", "their friend Emma"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "At first, Ben and Lucas planned to stay home on New Year's Eve.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ben and Lucas buy on their way to the party?",
+          "opciones": [
+            "soft drinks and snacks",
+            "balloons and candles",
+            "pizza and hot soup"
+          ],
+          "respuesta": "soft drinks and snacks"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The guests went downtown to watch the fireworks.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time did Ben and Lucas arrive at Emma's apartment?",
+          "opciones": [
+            "at seven o'clock",
+            "at eight o'clock",
+            "at nine o'clock"
+          ],
+          "respuesta": "at eight o'clock"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma cooked the pasta with her sister Laura.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did the guests go at eleven fifty-five?",
+          "respuesta": "the balcony",
+          "aceptadas": ["balcony", "Emma's balcony", "onto Emma's balcony"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Emma bring out for dinner at the party?",
+          "opciones": [
+            "chicken, soup, and rice",
+            "warm cheese sandwiches",
+            "pasta, salad, and cake"
+          ],
+          "respuesta": "pasta, salad, and cake"
+        }
+      ]
+    }
+  ]
+}

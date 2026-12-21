@@ -1,0 +1,317 @@
+{
+  "tema": 1,
+  "dialogos": [
+    {
+      "titulo": "Un concierto en el centro",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! What did you do on the weekend?" },
+        { "hablante": "Paul", "texto": "Nothing much. I stayed in on Saturday and relaxed on the couch." },
+        { "hablante": "Ana", "texto": "Did you watch a movie?" },
+        { "hablante": "Paul", "texto": "Yes, I watched two movies and ate popcorn. What about you?" },
+        { "hablante": "Ana", "texto": "I met up with Sofia and went to a concert downtown." },
+        { "hablante": "Paul", "texto": "Awesome! How did it go?" },
+        { "hablante": "Ana", "texto": "It was really fun, but the crowd was big." },
+        { "hablante": "Paul", "texto": "Did you get back late?" },
+        { "hablante": "Ana", "texto": "Yes, I got back at midnight and felt exhausted on Sunday." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul do on Saturday?",
+          "opciones": [
+            "He stayed in and watched movies.",
+            "He went to a concert downtown.",
+            "He met up with Sofia at a café."
+          ],
+          "respuesta": "He stayed in and watched movies."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul ate pizza while watching movies.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who did Ana meet up with?",
+          "respuesta": "Sofia",
+          "aceptadas": ["sofia"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ana feel on Sunday?",
+          "opciones": [
+            "She felt hungry.",
+            "She felt exhausted.",
+            "She felt sick."
+          ],
+          "respuesta": "She felt exhausted."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana got back home at midnight.",
+          "respuesta": "verdadero"
+        }
+      ]
+    },
+    {
+      "titulo": "Parrillada en el patio",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Did you have a good time last weekend?" },
+        { "hablante": "Ben", "texto": "Yes! On Sunday we had a barbecue in my backyard." },
+        { "hablante": "Laura", "texto": "That sounds good! Who came to your house?" },
+        { "hablante": "Ben", "texto": "My parents, my sister, and three friends from university." },
+        { "hablante": "Laura", "texto": "What did you eat?" },
+        { "hablante": "Ben", "texto": "We cooked chicken, meat, and salad outdoors. What did you do?" },
+        { "hablante": "Laura", "texto": "I ran errands on Saturday morning and did chores at home." },
+        { "hablante": "Ben", "texto": "Did you relax on Sunday?" },
+        { "hablante": "Laura", "texto": "Yes, I went for a walk in the park and read a book." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben had a barbecue on Sunday.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where was Ben's barbecue?",
+          "respuesta": "his backyard",
+          "aceptadas": ["backyard", "in his backyard", "the backyard", "in the backyard"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura do on Saturday morning?",
+          "opciones": [
+            "She visited her parents.",
+            "She cooked chicken outdoors.",
+            "She ran errands and did chores."
+          ],
+          "respuesta": "She ran errands and did chores."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben had two classmates from his school at the barbecue.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Laura relax on Sunday?",
+          "opciones": [
+            "She walked in the park and read.",
+            "She stayed on the couch all day.",
+            "She went swimming at the pool."
+          ],
+          "respuesta": "She walked in the park and read."
+        }
+      ]
+    },
+    {
+      "titulo": "Tarde de bolos y pizza",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Hi, Lucas! Did you hang out with Joel last weekend?" },
+        { "hablante": "Lucas", "texto": "Yes, we met up at the mall on Saturday afternoon." },
+        { "hablante": "Emma", "texto": "Was the mall crowded?" },
+        { "hablante": "Lucas", "texto": "Very crowded! So we went bowling instead and had an awesome time." },
+        { "hablante": "Emma", "texto": "Did you grab a bite after bowling?" },
+        { "hablante": "Lucas", "texto": "We bought a big pizza and soft drinks. Why didn't you come?" },
+        { "hablante": "Emma", "texto": "I didn't feel like it. I worked a lot last week." },
+        { "hablante": "Lucas", "texto": "So did you take it easy at home?" },
+        { "hablante": "Emma", "texto": "Yes, I slept in until ten and spent time with my cat." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Lucas and Joel go bowling instead?",
+          "opciones": [
+            "The restaurant was closed.",
+            "The mall was very crowded.",
+            "Joel forgot his wallet."
+          ],
+          "respuesta": "The mall was very crowded."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What food did Lucas and Joel buy after bowling?",
+          "respuesta": "pizza",
+          "aceptadas": ["a pizza", "a big pizza"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma went to the mall with Lucas and Joel.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma slept in until ten o'clock.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Emma stay home on Saturday?",
+          "opciones": [
+            "She had many chores to do.",
+            "She felt sick in the morning.",
+            "She didn't feel like going out."
+          ],
+          "respuesta": "She didn't feel like going out."
+        }
+      ]
+    },
+    {
+      "titulo": "Picnic cerca del lago",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Good morning, Lee! How did your weekend go?" },
+        { "hablante": "Lee", "texto": "Great! On Saturday I went to the pool early and swam for an hour." },
+        { "hablante": "Sofia", "texto": "Nice! What did you do on Sunday?" },
+        { "hablante": "Lee", "texto": "I spent time with my brother and we played basketball outdoors." },
+        { "hablante": "Sofia", "texto": "That sounds good. Did you stay out all afternoon?" },
+        { "hablante": "Lee", "texto": "No, it got cold, so we got back at four. What did you do?" },
+        { "hablante": "Sofia", "texto": "Maria and I had a picnic near the lake on Saturday." },
+        { "hablante": "Lee", "texto": "Did you bring snacks?" },
+        { "hablante": "Sofia", "texto": "Yes, sandwiches, fruit, and juice. It was really relaxing." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Lee go on Saturday morning?",
+          "respuesta": "the pool",
+          "aceptadas": ["pool", "to the pool"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What sport did Lee play with his brother?",
+          "opciones": [
+            "basketball",
+            "soccer games",
+            "table tennis"
+          ],
+          "respuesta": "basketball"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee and his brother got back at four because it got cold.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Sofia and Maria have a picnic?",
+          "opciones": [
+            "in Maria's backyard",
+            "near the lake",
+            "at the city park"
+          ],
+          "respuesta": "near the lake"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia and Maria brought pizza and coffee to the picnic.",
+          "respuesta": "falso"
+        }
+      ]
+    },
+    {
+      "titulo": "Fin de semana ocupado",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hey, Joel! You look tired today. Did you have a busy schedule?" },
+        { "hablante": "Joel", "texto": "A little! On Saturday I hung out with Ben downtown all afternoon." },
+        { "hablante": "Maria", "texto": "What did you do downtown?" },
+        { "hablante": "Joel", "texto": "We visited a museum, grabbed a bite, and walked near the river." },
+        { "hablante": "Maria", "texto": "Did you sleep in on Sunday?" },
+        { "hablante": "Joel", "texto": "No, I woke up at seven to study for a math exam." },
+        { "hablante": "Maria", "texto": "I didn't rest either. I cleaned my apartment and ran errands." },
+        { "hablante": "Joel", "texto": "Did you go to the supermarket?" },
+        { "hablante": "Maria", "texto": "Yes, and then I helped my mom cook dinner. I am exhausted now." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who did Joel hang out with on Saturday?",
+          "opciones": [
+            "his mom",
+            "his friend Ben",
+            "his cousin Lee"
+          ],
+          "respuesta": "his friend Ben"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel slept in on Sunday morning.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What subject did Joel study on Sunday?",
+          "respuesta": "math",
+          "aceptadas": ["math exam"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria do after the supermarket?",
+          "opciones": [
+            "She went for a walk in the park.",
+            "She watched a movie at home.",
+            "She helped her mom cook dinner."
+          ],
+          "respuesta": "She helped her mom cook dinner."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria feels exhausted today.",
+          "respuesta": "verdadero"
+        }
+      ]
+    },
+    {
+      "titulo": "Planes cambiados",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Lucas, did you go to the mall on Saturday like we planned?" },
+        { "hablante": "Lucas", "texto": "No, I didn't. My cousin gave me two tickets for a soccer game." },
+        { "hablante": "Ana", "texto": "No, really? How did the game go?" },
+        { "hablante": "Lucas", "texto": "Our team won! The crowd at the stadium was awesome." },
+        { "hablante": "Ana", "texto": "I changed my schedule too. I didn't go to the mall." },
+        { "hablante": "Lucas", "texto": "Why not? Did you feel tired?" },
+        { "hablante": "Ana", "texto": "Yes, and it was rainy. I stayed in instead and made hot tea." },
+        { "hablante": "Lucas", "texto": "What did you do in the evening?" },
+        { "hablante": "Ana", "texto": "I sat on the couch, ate a snack, and finished a great book." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Lucas go on Saturday instead of the mall?",
+          "opciones": [
+            "to a soccer game",
+            "to a bowling place",
+            "to a music concert"
+          ],
+          "respuesta": "to a soccer game"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas's team won the game.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who gave Lucas the tickets?",
+          "respuesta": "his cousin",
+          "aceptadas": ["cousin"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana went shopping at the mall on Saturday.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana do on Saturday evening?",
+          "opciones": [
+            "She cooked a big dinner with her mom.",
+            "She went for a long walk in the rain.",
+            "She ate a snack and finished a book."
+          ],
+          "respuesta": "She ate a snack and finished a book."
+        }
+      ]
+    }
+  ]
+}

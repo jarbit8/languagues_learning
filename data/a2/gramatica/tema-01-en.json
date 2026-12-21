@@ -1,0 +1,300 @@
+{
+  "tema": 1,
+  "titulo": "Pasado simple: regulares, irregulares, didn't y Did…?",
+  "regla": "**Pasado simple para contar el fin de semana:** Se usa para acciones terminadas en un momento concreto del pasado ('yesterday', 'last night', 'last weekend', 'on Saturday').\n\n**Afirmativo regular ('-ed'):** La forma es igual para todos los sujetos ('I/you/he/she/we/they'). Reglas de escritura: verbo terminado en '-e' suma '-d' ('decide → decided'); consonante + 'y' cambia a '-ied' ('study → studied'); verbo corto consonante-vocal-consonante duplica la última consonante ('stop → stopped', 'plan → planned', 'grab → grabbed').\n\n**Afirmativo irregular del fin de semana:** Estos verbos cambian sin '-ed': 'go → went', 'have → had', 'do → did', 'hang out → hung out', 'meet up → met up', 'get back → got back', 'sleep in → slept in', 'spend → spent', 'run → ran', 'take → took'.\n\n**Negativo e interrogativo ('didn't' y 'Did…?'):** Entra el auxiliar 'did' y el verbo principal vuelve SIEMPRE a su forma base: 'I didn't go out', 'Did you sleep in?', 'What did you do last weekend?', 'How did it go?'. Respuestas cortas: 'Yes, I did' / 'No, I didn't'.",
+  "pronunciacion": "En inglés norteamericano, '-ed' nunca se lee como una sílaba extra salvo tras 't' o 'd': 'relaxed' suena con /t/ (ri-LAKST), 'stayed' suena con /d/ (STEID), y solo 'visited' o 'decided' añaden /ɪd/. Además, al hablar rápido 'What did you do?' se enlaza en 'wa-di-ya-DU' y 'did you' suena parecido a 'DI-yu'.",
+  "trampa": "En negativo y preguntas el pasado ya lo lleva 'did', así que el verbo vuelve a su forma base: di 'I didn't go' (nunca 'I didn't went') y 'Did you buy popcorn?' (nunca 'Did you bought'). Además, en inglés norteamericano el fin de semana siempre va con 'on': 'on the weekend' (y 'last weekend' sin 'the').",
+  "ejemplos": [
+    {
+      "frase": "We had a barbecue in the backyard on Saturday.",
+      "traduccion": "Hicimos una parrillada en el patio trasero el sábado.",
+      "comoSeLee": "ui jad a BAR-bi-kiu in da bak-YARD on SA-ter-dei"
+    },
+    {
+      "frase": "I hung out with Ben downtown and grabbed a bite.",
+      "traduccion": "Pasé el rato con Ben en el centro y comí algo rápido.",
+      "comoSeLee": "ai jang AUT uiz ben daun-TAUN and grabd a BAIT"
+    },
+    {
+      "frase": "Maria stayed in and relaxed on the couch all afternoon.",
+      "traduccion": "Maria se quedó en casa y se relajó en el sofá toda la tarde.",
+      "comoSeLee": "ma-RI-a steid IN and ri-LAKST on da KAUCH ol af-ter-NUN"
+    },
+    {
+      "frase": "I didn't go to the concert because I was exhausted.",
+      "traduccion": "No fui al concierto porque estaba agotado.",
+      "comoSeLee": "ai DI-dent gou tu da KAN-sert bi-KOZ ai uaz ig-ZOS-tid"
+    },
+    {
+      "frase": "Did you sleep in on Sunday morning? Yes, I did.",
+      "traduccion": "¿Dormiste hasta tarde el domingo por la mañana? Sí.",
+      "comoSeLee": "did yu slip IN on SAN-dei MOR-ning? ies, ai DID"
+    },
+    {
+      "frase": "What did you do last weekend? We went bowling.",
+      "traduccion": "¿Qué hiciste el fin de semana pasado? Fuimos al boliche.",
+      "comoSeLee": "uat did yu DU last UI-kend? ui uent BOU-ling"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ a barbecue in the backyard on Saturday. (have)",
+      "respuesta": "had"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Paul ___ in on Sunday morning. (sleep)",
+      "respuesta": "slept"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ out with Ana at the mall yesterday. (hang)",
+      "respuesta": "hung"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Laura ___ at home and watched a movie instead. (stay)",
+      "respuesta": "stayed"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We ___ up at a café downtown after the concert.",
+      "opciones": [
+        "meet",
+        "met",
+        "meeting"
+      ],
+      "respuesta": "met"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Joel ___ time with his family on the weekend.",
+      "opciones": [
+        "spend",
+        "spends",
+        "spent"
+      ],
+      "respuesta": "spent"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "It rained, so we ___ a bite near the movie theater.",
+      "opciones": [
+        "grabbed",
+        "grabbing",
+        "grabs"
+      ],
+      "respuesta": "grabbed"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: fui al centro el sábado.",
+      "opciones": [
+        "I",
+        "went",
+        "downtown",
+        "on",
+        "Saturday"
+      ],
+      "respuesta": "I went downtown on Saturday"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: hicimos diligencias ayer por la mañana.",
+      "opciones": [
+        "We",
+        "ran",
+        "errands",
+        "yesterday",
+        "morning"
+      ],
+      "respuesta": "We ran errands yesterday morning"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We go to the pool last weekend.",
+      "respuesta": "We went to the pool last weekend."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She relax on the couch on Sunday.",
+      "respuesta": "She relaxed on the couch on Sunday."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Pasé el rato con Emma el viernes.",
+      "respuesta": "I hung out with Emma on Friday.",
+      "aceptadas": [
+        "i hung out with emma on friday"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Nos juntamos en el centro comercial.",
+      "respuesta": "We met up at the mall.",
+      "aceptadas": [
+        "we met up at the mall"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ go to the mall because it was crowded. (negativo)",
+      "respuesta": "didn't",
+      "aceptadas": [
+        "did not"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you have a good time at the picnic? (pasado)",
+      "respuesta": "Did"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "What did you ___ on the weekend? (hacer)",
+      "respuesta": "do"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I didn't ___ like going out last night.",
+      "opciones": [
+        "feel",
+        "felt",
+        "feels"
+      ],
+      "respuesta": "feel"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How ___ your soccer game go yesterday?",
+      "opciones": [
+        "was",
+        "did",
+        "does"
+      ],
+      "respuesta": "did"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Did Lucas ___ back home early on Sunday?",
+      "opciones": [
+        "gets",
+        "got",
+        "get"
+      ],
+      "respuesta": "get"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿qué hiciste el fin de semana pasado?",
+      "opciones": [
+        "What",
+        "did",
+        "you",
+        "do",
+        "last",
+        "weekend"
+      ],
+      "respuesta": "What did you do last weekend"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no hice mis tareas domésticas el sábado.",
+      "opciones": [
+        "I",
+        "didn't",
+        "do",
+        "my",
+        "chores",
+        "on",
+        "Saturday"
+      ],
+      "respuesta": "I didn't do my chores on Saturday"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I didn't went bowling on Friday.",
+      "respuesta": "I didn't go bowling on Friday.",
+      "aceptadas": [
+        "I did not go bowling on Friday."
+      ]
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did you bought popcorn at the movie theater?",
+      "respuesta": "Did you buy popcorn at the movie theater?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No salimos; nos quedamos en casa.",
+      "respuesta": "We didn't go out; we stayed in.",
+      "aceptadas": [
+        "We did not go out; we stayed in.",
+        "We didn't go out, we stayed in.",
+        "We didn't go out. We stayed in.",
+        "We didn't go out; we stayed at home.",
+        "We didn't go out, we stayed at home."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Fuiste al concierto anoche?",
+      "respuesta": "Did you go to the concert last night?",
+      "aceptadas": [
+        "did you go to the concert last night"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Afirmativo en pasado: regulares (-ed) e irregulares",
+      "regla": "**Regulares:** Añaden '-ed' para todas las personas ('relaxed', 'stayed', 'grabbed', 'watched'). **Irregulares frecuentes del fin de semana:** 'have → had', 'go → went', 'hang out → hung out', 'meet up → met up', 'sleep in → slept in', 'spend → spent', 'run → ran'.",
+      "trampa": "Recuerda duplicar la consonante en verbos cortos como 'grab → grabbed' y 'stop → stopped', y nunca usar '-ed' con verbos irregulares.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Negativo y preguntas: didn't y Did…?",
+      "regla": "**Negativo:** 'didn't' + verbo base ('I didn't feel like it', 'We didn't go out'). **Preguntas:** 'Did' + sujeto + verbo base ('Did you sleep in?') o palabra interrogativa + 'did' + sujeto + verbo base ('What did you do last weekend?', 'How did it go?').",
+      "trampa": "Cuando aparece 'did' o 'didn't', el verbo principal SIEMPRE queda en forma base: 'Did you buy', nunca 'Did you bought'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

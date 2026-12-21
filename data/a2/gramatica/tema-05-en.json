@@ -1,0 +1,299 @@
+{
+  "tema": 5,
+  "titulo": "When vs. while: Pasado continuo + Pasado simple",
+  "regla": "**Contraste clave para contar anécdotas:** Combinamos el **Pasado continuo** ('was/were + -ing') para la acción larga de fondo con el **Pasado simple** para la acción corta que interrumpe de repente.\n\n**'when' + Pasado simple (la interrupción):** Introduce casi siempre el evento corto que corta la escena: 'Maria was holding a hot cup when the phone rang.' También puede abrir la oración con coma: 'When the power outage happened, we were watching a movie.'\n\n**'while' + Pasado continuo (la acción en progreso):** Introduce la acción larga que estaba ocurriendo: 'My phone rang while I was taking a nap.' / 'While Paul was telling a funny joke, everyone burst out laughing.'\n\n**Dos acciones largas a la vez con 'while':** Si dos acciones ocurrían en paralelo sin interrumpirse, ambas van en Pasado continuo: 'While Emma was driving, Lucas was looking at the map.' **Regla de coma:** Pon coma si 'When' o 'While' va al inicio; no pongas coma si va en medio.",
+  "pronunciacion": "En inglés norteamericano moderno, 'when' (/wen/, UEN) y 'while' (/waɪl/, UAIL) empiezan igual que 'w' (sin aspirar la 'h'). Ojo con la 'l' oscura al final de 'while' (UAIL, suena casi de dos golpes suaves 'uai-ol') y con 'rang' (/ræŋ/) frente a 'ring' (/rɪŋ/).",
+  "trampa": "El error número uno es poner los dos verbos en el mismo tiempo cuando uno interrumpe al otro: evita 'I was reading when my friend was calling' (debe ser 'called') y evita 'while + pasado simple' para acciones largas en progreso ('while I took a nap' → mejor 'while I was taking a nap').",
+  "ejemplos": [
+    {
+      "frase": "Maria was holding a hot cup when the phone rang.",
+      "traduccion": "Maria estaba sosteniendo una taza caliente cuando sonó el teléfono.",
+      "comoSeLee": "ma-RI-a uaz JOUL-ding a jat kap uen da foun rang"
+    },
+    {
+      "frase": "I was reading the map when a friendly stranger helped me.",
+      "traduccion": "Estaba leyendo el mapa cuando un desconocido amable me ayudó.",
+      "comoSeLee": "ai uaz RI-ding da map uen a FREND-li STREIN-yer jelpt mi"
+    },
+    {
+      "frase": "When the power outage happened, we were watching a movie.",
+      "traduccion": "Cuando ocurrió el apagón, estábamos viendo una película.",
+      "comoSeLee": "uen da PAU-er AU-tich JA-pend, ui uer WA-ching a MU-vi"
+    },
+    {
+      "frase": "My phone rang while I was taking a nap.",
+      "traduccion": "Mi teléfono sonó mientras estaba tomando una siesta.",
+      "comoSeLee": "mai foun rang uail ai uaz TEI-king a nap"
+    },
+    {
+      "frase": "While Paul was telling a funny joke, everyone burst out laughing.",
+      "traduccion": "Mientras Paul estaba contando un chiste gracioso, todos estallaron en risas.",
+      "comoSeLee": "uail pol uaz TE-ling a FA-ni youk, E-vri-uan berst aut LA-fing"
+    },
+    {
+      "frase": "While Emma was driving, Lucas was looking at the map.",
+      "traduccion": "Mientras Emma estaba conduciendo, Lucas estaba mirando el mapa.",
+      "comoSeLee": "uail E-ma uaz DRAI-ving, LU-kas uaz LU-king at da map"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I was sleeping in ___ my boss called me. (cuando)",
+      "respuesta": "when"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Ben was holding a glass when he ___ on the floor. (fall)",
+      "respuesta": "fell"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ talking quietly when the dog ran in. (be)",
+      "respuesta": "were"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Joel was taking a nap when his phone ___. (ring)",
+      "respuesta": "rang"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I was walking downtown when I ___ an old friend.",
+      "opciones": [
+        "meeting",
+        "meets",
+        "met"
+      ],
+      "respuesta": "met"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Sofia was crying when Ana ___ into the room.",
+      "opciones": [
+        "walked",
+        "walking",
+        "walks"
+      ],
+      "respuesta": "walked"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "When the car broke down, we ___ driving to the coast.",
+      "opciones": [
+        "was",
+        "were",
+        "are"
+      ],
+      "respuesta": "were"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: estaba esperando cuando sonó mi teléfono.",
+      "opciones": [
+        "I",
+        "was",
+        "waiting",
+        "when",
+        "my",
+        "phone",
+        "rang"
+      ],
+      "respuesta": "I was waiting when my phone rang"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: estábamos cenando cuando empezó la tormenta.",
+      "opciones": [
+        "We",
+        "were",
+        "having",
+        "dinner",
+        "when",
+        "the",
+        "storm",
+        "started"
+      ],
+      "respuesta": "We were having dinner when the storm started"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I was reading when my friend was calling me.",
+      "respuesta": "I was reading when my friend called me."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "When the cat sat on his keyboard, everyone laugh.",
+      "respuesta": "When the cat sat on his keyboard, everyone laughed."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Estaba sosteniendo una taza cuando sonó el teléfono.",
+      "respuesta": "I was holding a cup when the phone rang.",
+      "aceptadas": [
+        "i was holding a cup when the phone rang"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Me sentí avergonzado cuando derramé el café.",
+      "respuesta": "I felt embarrassed when I spilled the coffee.",
+      "aceptadas": [
+        "I was embarrassed when I spilled the coffee.",
+        "i felt embarrassed when i spilled the coffee"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I heard Ana's voice ___ I was waiting at the door. (mientras)",
+      "respuesta": "while"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Emma cried while she ___ watching the sad movie. (be)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "While Lucas was throwing the ball, it ___ the garage door. (hit)",
+      "respuesta": "hit"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ we were hiking, a storm started out of nowhere.",
+      "opciones": [
+        "While",
+        "Where",
+        "What"
+      ],
+      "respuesta": "While"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul was smiling ___ he was telling the anecdote.",
+      "opciones": [
+        "who",
+        "while",
+        "what"
+      ],
+      "respuesta": "while"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I was feeling nervous ___ my teacher called my name.",
+      "opciones": [
+        "where",
+        "while",
+        "when"
+      ],
+      "respuesta": "when"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: perdí mis llaves mientras estaba corriendo.",
+      "opciones": [
+        "I",
+        "lost",
+        "my",
+        "keys",
+        "while",
+        "I",
+        "was",
+        "running"
+      ],
+      "respuesta": "I lost my keys while I was running"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Laura estaba estudiando mientras Paul estaba cocinando.",
+      "opciones": [
+        "Laura",
+        "was",
+        "studying",
+        "while",
+        "Paul",
+        "was",
+        "cooking"
+      ],
+      "respuesta": "Laura was studying while Paul was cooking"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My phone rang while I took a nap.",
+      "respuesta": "My phone rang while I was taking a nap."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "While we walked in the park, we met Ben.",
+      "respuesta": "While we were walking in the park, we met Ben."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Escuché un rumor mientras estaba esperando el bus.",
+      "respuesta": "I heard a rumor while I was waiting for the bus.",
+      "aceptadas": [
+        "i heard a rumor while i was waiting for the bus"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Me asusté cuando ocurrió el apagón.",
+      "respuesta": "I got scared when the power outage happened.",
+      "aceptadas": [
+        "I was scared when the power outage happened.",
+        "I felt scared when the power outage happened."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Interrupciones con when (Pasado continuo + Pasado simple)",
+      "regla": "**Patrón principal:** Acción larga de fondo ('was/were + -ing') + 'when' + acción corta que interrumpe (Pasado simple): 'I was waiting when my phone rang.' Si 'When' va al principio, pon una coma antes de la segunda parte.",
+      "trampa": "La acción corta tras 'when' va en Pasado simple, no en continuo: 'when my friend called me' (no 'when my friend was calling me').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "while + Pasado continuo y contraste when vs. while",
+      "regla": "**'while' + acción larga ('was/were + -ing'):** 'I heard Ana's voice while I was waiting at the door.' **Dos acciones largas en paralelo:** 'Laura was studying while Paul was cooking.' **Resumen rápido:** 'while' suele ir delante del Pasado continuo; 'when' suele ir delante del Pasado simple.",
+      "trampa": "Después de 'while' para una acción en desarrollo usa 'was/were + -ing': 'while I was taking a nap', no 'while I took a nap'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

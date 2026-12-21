@@ -1,0 +1,293 @@
+{
+  "tema": 2,
+  "titulo": "Pasado de to be, there was/were, ago y lectura de años",
+  "regla": "**Pasado de 'to be' ('was' / 'were'):** Se usa para describir cómo eran personas, lugares y recuerdos de infancia: 'I/he/she/it was' (negativo 'wasn't') y 'you/we/they were' (negativo 'weren't'). En preguntas se invierte sin usar 'did': 'Was your teacher strict?', 'Were they noisy?'.\n\n**'There was' y 'There were' (había):** 'There was' va con singular o incontable ('There was a playground', 'There wasn't any wifi'). 'There were' va con plural ('There were many toys', 'There weren't many cars'). En pregunta: 'Was there…?' / 'Were there…?'.\n\n**Expresiones con 'ago' y recuerdos:** 'ago' significa «hace» y va SIEMPRE al final del período: 'ten years ago', 'two weeks ago' (nunca 'ago ten years'). También usamos 'when I was a kid', 'back then', 'in the past' y 'at that time'.\n\n**Cómo leer los años en inglés norteamericano:** Del 1900 al 1999 se parten en dos pares: '1998' = 'nineteen ninety-eight'. Del 2000 al 2009 se suele decir 'two thousand (and) + número': '2005' = 'two thousand five'. Desde 2010 lo más común en EE.UU. y Canadá es partir en dos: '2018' = 'twenty eighteen', '2024' = 'twenty twenty-four'. Antes de un año siempre va 'in': 'in 1998'.",
+  "pronunciacion": "En frases normales, 'was' y 'were' suelen sonar suaves y cortos ('uez', 'uer'), pero en negativo ('wasn't' /WA-zent/, 'weren't' /UER-ent/) llevan golpe de voz claro. En años como '1998' se marca el acento al final del segundo número: nain-tin nain-ti-EIT. Y en 'years ago', la 's' se enlaza con la 'a': yir-za-GOU.",
+  "trampa": "Tres errores muy frecuentes en hispanohablantes: 1) poner 'ago' delante ('ago ten years' está mal; siempre 'ten years ago'), 2) usar 'There was' con sustantivos en plural ('There was many toys' está mal; debe ser 'There were'), y 3) usar 'on' delante de un año ('on 2016' está mal; siempre 'in 2016').",
+  "ejemplos": [
+    {
+      "frase": "When I was a kid, my bedroom was always messy.",
+      "traduccion": "Cuando era niño, mi dormitorio siempre estaba desordenado.",
+      "comoSeLee": "uen ai uaz a KID, mai BED-rum uaz OL-ueiz ME-si"
+    },
+    {
+      "frase": "Our classmates were very noisy at recess.",
+      "traduccion": "Nuestros compañeros de clase eran muy ruidosos en el recreo.",
+      "comoSeLee": "aur KLAS-meits uer VE-ri NOI-zi at RI-ses"
+    },
+    {
+      "frase": "There was a small playground near my elementary school.",
+      "traduccion": "Había un pequeño parque infantil cerca de mi escuela primaria.",
+      "comoSeLee": "der uaz a smol PLEI-graund nir mai e-le-MEN-ta-ri skul"
+    },
+    {
+      "frase": "There weren't many cars in our hometown twenty years ago.",
+      "traduccion": "No había muchos autos en nuestra ciudad natal hace veinte años.",
+      "comoSeLee": "der uer-ent ME-ni karz in aur JOUM-taun TUEN-ti yir-za-GOU"
+    },
+    {
+      "frase": "My parents lived in a quiet village in 1998.",
+      "traduccion": "Mis padres vivieron en un pueblito tranquilo en 1998.",
+      "comoSeLee": "mai PE-rents livd in a KUAI-et VI-lich in nain-tin nain-ti-EIT"
+    },
+    {
+      "frase": "Were there comic books in your school library back then?",
+      "traduccion": "¿Había cómics en la biblioteca de tu escuela en aquel entonces?",
+      "comoSeLee": "uer der KA-mik buks in yor skul LAI-bre-ri bak DEN?"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "When I ___ a kid, I loved cartoons. (be)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My teachers in high school ___ very strict. (be)",
+      "respuesta": "were"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ was a big tree in our backyard. (Había)",
+      "respuesta": "There"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "There ___ many toys in my bedroom. (había, plural)",
+      "respuesta": "were"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Our old street ___ very quiet at night.",
+      "opciones": [
+        "was",
+        "were",
+        "are"
+      ],
+      "respuesta": "was"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "There ___ any wifi in our town back then.",
+      "opciones": [
+        "weren't",
+        "wasn't",
+        "isn't"
+      ],
+      "respuesta": "wasn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ there a playground near your elementary school?",
+      "opciones": [
+        "Were",
+        "Did",
+        "Was"
+      ],
+      "respuesta": "Was"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Ana era mi mejor amiga.",
+      "opciones": [
+        "Ana",
+        "was",
+        "my",
+        "best",
+        "friend"
+      ],
+      "respuesta": "Ana was my best friend"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: había dos escuelas en el pueblo.",
+      "opciones": [
+        "There",
+        "were",
+        "two",
+        "schools",
+        "in",
+        "the",
+        "town"
+      ],
+      "respuesta": "There were two schools in the town"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My cousins was very curious kids.",
+      "respuesta": "My cousins were very curious kids."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "There was many board games at home.",
+      "respuesta": "There were many board games at home."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "El salón de clases era ruidoso.",
+      "respuesta": "The classroom was noisy.",
+      "aceptadas": [
+        "the classroom was noisy"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Había un parque infantil cerca de mi casa.",
+      "respuesta": "There was a playground near my house.",
+      "aceptadas": [
+        "there was a playground near my house"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We lived in that small town ten years ___. (hace)",
+      "respuesta": "ago"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My sister was born ___ 2005. (en)",
+      "respuesta": "in"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ I was a kid, I played soccer all the time. (Cuando)",
+      "respuesta": "When"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How do you say 1995 in English?",
+      "opciones": [
+        "nineteen fifty-nine",
+        "nineteen ninety-five",
+        "nine ninety-five"
+      ],
+      "respuesta": "nineteen ninety-five"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How do you say 2018 in English?",
+      "opciones": [
+        "two zero eighteen",
+        "two thousand eight",
+        "twenty eighteen"
+      ],
+      "respuesta": "twenty eighteen"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My family moved to Canada five ___.",
+      "opciones": [
+        "years ago",
+        "ago years",
+        "last year"
+      ],
+      "respuesta": "years ago"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: mi papá construyó una mesa hace años.",
+      "opciones": [
+        "My",
+        "dad",
+        "built",
+        "a",
+        "table",
+        "years",
+        "ago"
+      ],
+      "respuesta": "My dad built a table years ago"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: en aquel entonces no teníamos teléfonos.",
+      "opciones": [
+        "We",
+        "didn't",
+        "have",
+        "phones",
+        "back",
+        "then"
+      ],
+      "respuesta": "We didn't have phones back then"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I lived in Arequipa ago ten years.",
+      "respuesta": "I lived in Arequipa ten years ago."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We moved to Toronto on 2016.",
+      "respuesta": "We moved to Toronto in 2016."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Mi abuelo nació en 1960.",
+      "respuesta": "My grandfather was born in 1960.",
+      "aceptadas": [
+        "my grandfather was born in 1960"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Estuvimos en esa escuela hace cinco años.",
+      "respuesta": "We were at that school five years ago.",
+      "aceptadas": [
+        "We were in that school five years ago.",
+        "we were at that school five years ago"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "was / were y there was / there were",
+      "regla": "**'was' / 'were':** Singular usa 'was' / 'wasn't'; plural y 'you' usan 'were' / 'weren't'. **'There was' / 'There were':** Para decir «había» en singular ('There was a playground') o en plural ('There were two schools'). En pregunta se invierte: 'Was there…?', 'Were there…?'.",
+      "trampa": "En inglés «había» cambia según singular o plural: nunca digas 'There was many toys', siempre 'There were many toys'.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "ago, expresiones de época y lectura de años",
+      "regla": "**'ago':** Va SIEMPRE al final del tiempo ('ten years ago', 'two months ago'). **Años:** Con 'in' ('in 1998', 'in 2018'). Se leen en dos mitades: '1995' = 'nineteen ninety-five', '2018' = 'twenty eighteen'; del 2000 al 2009 se dice 'two thousand five' (2005). **Recuerdos:** 'when I was a kid', 'back then', 'in the past', 'at that time'.",
+      "trampa": "Nunca pongas 'ago' al principio ('ago five years') ni 'on' antes de un año ('on 2016'); es 'five years ago' y 'in 2016'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

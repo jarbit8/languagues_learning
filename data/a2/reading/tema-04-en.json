@@ -1,0 +1,383 @@
+{
+  "tema": 4,
+  "textos": [
+    {
+      "titulo": "Un lunes con mala suerte",
+      "texto": "Last Monday started as a very clumsy morning for Paul. He woke up twenty minutes late, so he was walking fast in his apartment without being careful. While he was eating breakfast quickly in the kitchen, he hit his cup with his elbow and spilled hot tea on the table. The tea made a dark stain on his clean white shirt and a big mess on the floor. Paul changed his shirt in two minutes and ran out the door to catch the eight o'clock bus. Outdoors, it was raining, and the sidewalk near the corner was very slippery. Paul was running fast and looking at his watch when he suddenly fell hard on the sidewalk. He hurt his left knee, got a bruise on his wrist, and broke his glasses. A friendly salesperson from a store near the corner came out and asked, \"Are you okay?\" Thank goodness Paul did not have a serious injury, and he took a taxi to work instead.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul woke up twenty minutes late on Monday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Paul spill on the kitchen table?",
+          "respuesta": "hot tea",
+          "aceptadas": ["tea"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Paul doing when he fell on the sidewalk?",
+          "opciones": [
+            "running and looking at his watch",
+            "talking on his phone with a friend",
+            "taking a heavy bag of food"
+          ],
+          "respuesta": "running and looking at his watch"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul caught the eight o'clock bus to work.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul break when he fell?",
+          "opciones": [
+            "his left wrist",
+            "his glasses",
+            "his phone screen"
+          ],
+          "respuesta": "his glasses"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul's boss was angry because he arrived late.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who came out of a store near the corner to help Paul?",
+          "respuesta": "a salesperson",
+          "aceptadas": ["salesperson", "a friendly salesperson"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Paul go to work after his fall?",
+          "opciones": [
+            "on foot slowly",
+            "by city subway",
+            "by taxi"
+          ],
+          "respuesta": "by taxi"
+        }
+      ]
+    },
+    {
+      "titulo": "Problemas en el viaje por carretera",
+      "texto": "Last Saturday, Laura and Emma were driving to the coast for a relaxing day trip. The morning started well: the weather was sunny, they were singing along to music on the highway, and there was very little traffic. Suddenly, after an hour, Laura felt the car move badly, and the car began to slow down. They had a flat tire! Laura was careful and stopped the car on the right of the road. Then Emma looked at the screen in the car and saw a second problem: they were also running out of gas! Neither of them knew how to change a tire, so Laura called a mechanic from a gas station five minutes away. While they were waiting under the hot sun, a big traffic jam started behind them. At the last minute, before their phone batteries ran out, the mechanic arrived with a new tire and gas. He changed the flat tire in twenty minutes. Thank goodness they got back on the road well.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where were Laura and Emma driving on Saturday?",
+          "opciones": [
+            "to the coast",
+            "to the airport",
+            "to a mountain cabin"
+          ],
+          "respuesta": "to the coast"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There was a big traffic jam at the start of their trip.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What were Laura and Emma also running out of?",
+          "respuesta": "gas",
+          "aceptadas": ["running out of gas", "some gas"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura and Emma did not know how to change a tire.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How far away was the gas station?",
+          "opciones": [
+            "twenty minutes away",
+            "five minutes away",
+            "thirty minutes away"
+          ],
+          "respuesta": "five minutes away"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura paid forty dollars to the mechanic.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long did it take the mechanic to change the tire?",
+          "respuesta": "twenty minutes",
+          "aceptadas": ["20 minutes", "twenty"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What were Laura and Emma doing before the flat tire?",
+          "opciones": [
+            "eating cold sandwiches",
+            "reading a paper map",
+            "singing along to music"
+          ],
+          "respuesta": "singing along to music"
+        }
+      ]
+    },
+    {
+      "titulo": "El corte de luz en el apartamento",
+      "texto": "Yesterday evening, a big winter storm hit Toronto with strong wind and heavy snow. Ben was cooking pasta in the kitchen, and his younger sister Olivia was studying math on her computer in the living room. At seven thirty, all the lamps and the TV suddenly turned off: there was a power outage on all of their street! The apartment became very dark right away. Ben remembered that his flashlight was in the closet next to the front door, so he was walking slowly in the living room in the dark. He was trying to be careful, but he made a mistake and hit a small table with his leg. A water glass fell on the floor and broke! When Ben tried to clean up the glass in the dark, he cut his right finger, and there was some blood. Olivia turned on her phone light, found a clean bandage in the bathroom, and helped him. Thank goodness the lights came back on an hour later.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was Ben cooking when the storm hit?",
+          "respuesta": "pasta",
+          "aceptadas": ["some pasta"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The power outage happened at seven thirty.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was Ben's flashlight?",
+          "opciones": [
+            "in the closet",
+            "in the kitchen",
+            "in the bathroom"
+          ],
+          "respuesta": "in the closet"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Olivia broke the water glass in the kitchen.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ben cut his right finger?",
+          "opciones": [
+            "with a kitchen knife",
+            "on the broken glass",
+            "on the front door key"
+          ],
+          "respuesta": "on the broken glass"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Olivia ate cold salad after the lights came back.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Olivia find a clean bandage?",
+          "respuesta": "the bathroom",
+          "aceptadas": ["bathroom", "in the bathroom"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did the power outage last?",
+          "opciones": [
+            "thirty minutes",
+            "three hours",
+            "one hour"
+          ],
+          "respuesta": "one hour"
+        }
+      ]
+    },
+    {
+      "titulo": "Accidente en el parque",
+      "texto": "On Sunday afternoon, Sofia went to the city park to ride her blue bike. It was a warm, sunny day, so many families were spending time outdoors. Kids were playing soccer near the trees, and people were walking their dogs along the road. Sofia was riding carefully near the lake when a soccer ball came out of nowhere and hit her blue bike! A boy said, \"Watch out!\" at the last minute, but it was too late. Sofia fell off her bike onto the hard sidewalk. She got a bad bruise on her right ankle and a small cut on her wrist. A kind nurse was sitting on a chair near the lake and ran over right away. She checked Sofia's wrist and ankle, cleaned the small cut, and put a bandage on it. The boy's father came quickly and said, \"My bad! Are you okay?\" Sofia thanked the nurse and walked home slowly with her bike.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia was riding her bike near the lake.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What hit Sofia's blue bike?",
+          "opciones": [
+            "a soccer ball",
+            "a small dog",
+            "another bike"
+          ],
+          "respuesta": "a soccer ball"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Sofia get a bad bruise?",
+          "respuesta": "her ankle",
+          "aceptadas": ["ankle", "right ankle", "her right ankle"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "An ambulance took Sofia to the hospital.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who helped Sofia clean her cut and put on a bandage?",
+          "opciones": [
+            "a police officer",
+            "a kind nurse",
+            "a tall doctor"
+          ],
+          "respuesta": "a kind nurse"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia's bike needed a new front tire.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How did Sofia get back home?",
+          "respuesta": "she walked",
+          "aceptadas": ["on foot", "walked", "walked slowly"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the weather like on Sunday afternoon?",
+          "opciones": [
+            "cold and windy",
+            "rainy and cloudy",
+            "warm and sunny"
+          ],
+          "respuesta": "warm and sunny"
+        }
+      ]
+    },
+    {
+      "titulo": "Un choque cerca del centro",
+      "texto": "Last Tuesday morning, Joel was driving to his office downtown in heavy rain. Because of the bad weather, the roads were very slippery, and there was a slow traffic jam near the big bridge. At eight fifteen, Joel stopped his car at a red traffic light and waited calmly while listening to music. Behind him, a careless driver was looking at messages on his phone instead of watching the road. Suddenly, the man saw the red light at the last minute, tried to stop on the slippery street, and hit the back of Joel's car! It was a small crash, and both drivers got out in the rain to check the cars. \"Are you okay?\" the man asked. \"I'm really sorry, I didn't mean to hit you!\" Joel checked his neck and back: thank goodness no one got hurt, so they did not need to call 911. The back of Joel's car had a broken light, so he took the car to a mechanic after work.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Joel stop at the red traffic light?",
+          "respuesta": "eight fifteen",
+          "aceptadas": ["8:15", "at eight fifteen", "at 8:15", "quarter past eight"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did the other driver hit Joel's car?",
+          "opciones": [
+            "He was reading messages on his phone.",
+            "His car suddenly got a flat tire.",
+            "There was a power outage downtown."
+          ],
+          "respuesta": "He was reading messages on his phone."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel got hurt and called 911 right away.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The street was slippery because of heavy rain.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was the slow traffic jam?",
+          "opciones": [
+            "near the city park",
+            "near the big bridge",
+            "near the gas station"
+          ],
+          "respuesta": "near the big bridge"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The other driver was driving a red car.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Joel take his car after work?",
+          "respuesta": "a mechanic",
+          "aceptadas": ["mechanic", "to a mechanic"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Joel doing while waiting at the light?",
+          "opciones": [
+            "drinking hot coffee",
+            "calling his office",
+            "listening to music"
+          ],
+          "respuesta": "listening to music"
+        }
+      ]
+    },
+    {
+      "titulo": "El desastre en el café",
+      "texto": "Maria works as a waiter at a busy café downtown every Saturday. Last Saturday at noon, the café was very crowded, and customers were waiting at every table. Maria was taking two cups of hot coffee and a hot plate of tomato soup to table six. She was walking carefully between the chairs when a little boy suddenly ran out of nowhere! Maria stopped at the last minute so she did not hit the kid, but the plate fell from her hand. The hot soup spilled onto the floor and burned Maria's left hand! There was a big mess on the floor, and a brown coffee stain was on her black pants. The boy's father ran over right away and asked, \"Are you okay? My bad, he didn't mean to run into you!\" Maria cleaned her hand with cold water in the kitchen, put a bandage on the small burn, and rested for ten minutes. Thank goodness the boy did not get hurt.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The café was very crowded at noon on Saturday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Maria taking to table six?",
+          "opciones": [
+            "two coffees and tomato soup",
+            "orange juice and sandwiches",
+            "hot tea and cheese pizza"
+          ],
+          "respuesta": "two coffees and tomato soup"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Maria get a small burn?",
+          "respuesta": "her hand",
+          "aceptadas": ["left hand", "her left hand", "hand"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The little boy fell and got hurt.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color were Maria's pants?",
+          "opciones": [
+            "dark blue",
+            "black",
+            "light gray"
+          ],
+          "respuesta": "black"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria went home early after the accident.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long did Maria rest in the kitchen?",
+          "respuesta": "ten minutes",
+          "aceptadas": ["10 minutes", "ten"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Maria clean her burn in the kitchen?",
+          "opciones": [
+            "with warm tea",
+            "with sweet milk",
+            "with cold water"
+          ],
+          "respuesta": "with cold water"
+        }
+      ]
+    }
+  ]
+}

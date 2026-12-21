@@ -1,0 +1,383 @@
+{
+  "tema": 2,
+  "textos": [
+    {
+      "titulo": "Cuando era niño en Arequipa",
+      "texto": "Twenty years ago, I was a happy kid growing up in a small town near Arequipa. Life back then was very different from my life today. Every morning, I put on my gray school uniform and walked ten minutes to elementary school with my best friend Carlos. Our teachers were strict, so the classroom was always quiet, but recess was noisy and fun! At recess, all the kids ran to the playground and played soccer until the class began again. In the afternoon, I did my homework at the kitchen table and then watched cartoons on a small TV. We did not have phones or fast internet at that time, so we played outdoors all the time. On Sunday evenings, my family sat together and played board games for a long time. I do not live in that town anymore, but I still miss those good old days.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was the speaker's school uniform?",
+          "respuesta": "gray",
+          "aceptadas": ["a gray uniform"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The speaker walked to elementary school with Carlos.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was the classroom always quiet?",
+          "opciones": [
+            "The teachers were strict.",
+            "The kids were very tired.",
+            "The school was very small."
+          ],
+          "respuesta": "The teachers were strict."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The kids played basketball at recess.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did the speaker do after homework?",
+          "opciones": [
+            "He read comic books.",
+            "He watched cartoons.",
+            "He wrote in a diary."
+          ],
+          "respuesta": "He watched cartoons."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos still lives in the town near Arequipa.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did the family play on Sunday evenings?",
+          "respuesta": "board games",
+          "aceptadas": ["a board game"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does the speaker feel about his childhood?",
+          "opciones": [
+            "He forgot most of it.",
+            "He hated his hometown.",
+            "He misses those days."
+          ],
+          "respuesta": "He misses those days."
+        }
+      ]
+    },
+    {
+      "titulo": "El viejo álbum de la abuela",
+      "texto": "Last Sunday, Laura visited her grandmother and found a big blue album on a table in the living room. It was full of childhood photos from fifteen years ago! Laura opened the album and saw pictures of her and her brother Ben when they were kids. In one photo, Ben was six years old and his bedroom was really messy, with toys, shoes, and comic books on the floor. Laura remembered how curious Ben used to be: he always opened his toys to see how they worked, and he loved to build small houses in the garden. In another photo, Laura was hiding behind the sofa with her little cat. Her grandmother told her that back then the two kids got along very well and played together all the time. Now Laura and Ben are older and have very busy schedules, and they do not see each other every day, so looking at the album was a great memory.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Laura find the blue photo album?",
+          "opciones": [
+            "in her grandmother's living room",
+            "in Ben's really messy old bedroom",
+            "in her parents' big warm kitchen"
+          ],
+          "respuesta": "in her grandmother's living room"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The photos in the album were from fifteen years ago.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How old was Ben in the messy bedroom photo?",
+          "respuesta": "six",
+          "aceptadas": ["6", "six years old", "6 years old"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura and Ben did not get along as kids.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ben love to build in the garden?",
+          "opciones": [
+            "big board games",
+            "small houses",
+            "tall tables"
+          ],
+          "respuesta": "small houses"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura's grandmother took all the photos with a black camera.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was Laura hiding behind in the other photo?",
+          "respuesta": "the sofa",
+          "aceptadas": ["sofa", "behind the sofa"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why don't Laura and Ben see each other every day now?",
+          "opciones": [
+            "Ben lives abroad now.",
+            "They live far from town.",
+            "They have busy schedules."
+          ],
+          "respuesta": "They have busy schedules."
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre la escuela secundaria",
+      "texto": "Hi Sofia, Look who I saw at the café yesterday! I met Diego, our old classmate from high school. We did not see each other for eight years, so we talked for two hours! It brought back so many good memories. I remember when we were teenagers in high school ten years ago. Back then, I was very shy and quiet, and I used to sit in the back of the classroom. Diego was always funny and friendly, and he used to draw cartoons in his notebook during boring classes. Our math teacher, Mr. Smith, was very strict, and he never let us talk. At lunch, our friends always sat at the same noisy table near the window and talked about music and soccer. Diego told me he became an engineer in Montreal two years ago! I do not see many high school friends anymore, so talking with Diego made my day really good. Write soon! Emma",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Emma meet her old classmate Diego?",
+          "respuesta": "the café",
+          "aceptadas": ["café", "cafe", "at the café", "at the cafe"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma and Diego saw each other two years ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Diego use to draw in his notebook?",
+          "opciones": [
+            "cartoons",
+            "maps",
+            "houses"
+          ],
+          "respuesta": "cartoons"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mr. Smith was their strict math teacher.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Emma use to sit in high school?",
+          "opciones": [
+            "near the big window",
+            "in the back of class",
+            "next to the teacher"
+          ],
+          "respuesta": "in the back of class"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego is married and has two children.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What job did Diego get in Montreal?",
+          "respuesta": "engineer",
+          "aceptadas": ["an engineer"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was their lunch table like in high school?",
+          "opciones": [
+            "very quiet",
+            "very messy",
+            "very noisy"
+          ],
+          "respuesta": "very noisy"
+        }
+      ]
+    },
+    {
+      "titulo": "El pueblo tranquilo de Lee",
+      "texto": "When Lee was a kid, he lived in a small village in Canada, two hours from Ottawa. Twenty years ago, the village was very quiet and calm. There were only about five hundred people, one elementary school, and a small store near the river. Everyone knew each other by name. In the summer, Lee and his friends used to swim in the cold lake, hide in the forest, and build small houses in his parents' backyard. In the winter, there was a lot of snow, so they stayed in, drank hot milk, and played board games for hours. Lee's family moved to Toronto when he became a teenager, so he went to a big high school there. Last month, Lee visited his old village for the first time in ten years. It grew a lot! Now there are new streets, a noisy road, and many apartments. It is not a quiet village anymore, but Lee still loves his memories there.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lee's childhood village was two hours from Ottawa.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Lee and his friends do in the summer?",
+          "opciones": [
+            "They swam in the lake.",
+            "They played board games.",
+            "They went to a big mall."
+          ],
+          "respuesta": "They swam in the lake."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which city did Lee's family move to?",
+          "respuesta": "Toronto",
+          "aceptadas": ["toronto"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lee went to high school in his small village.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many people lived in the village twenty years ago?",
+          "opciones": [
+            "about two hundred",
+            "about five hundred",
+            "about one thousand"
+          ],
+          "respuesta": "about five hundred"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lee's parents still have a house in the village.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did the kids drink at home in the winter?",
+          "respuesta": "hot milk",
+          "aceptadas": ["milk"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the village like now?",
+          "opciones": [
+            "It is empty and cold.",
+            "It is quiet and small.",
+            "It grew and is noisy."
+          ],
+          "respuesta": "It grew and is noisy."
+        }
+      ]
+    },
+    {
+      "titulo": "Dos hermanas, dos recuerdos",
+      "texto": "Maria and Ana are twin sisters, and growing up together gave them many funny memories. When they were little kids, their parents saw how different they were. At elementary school, Maria was very quiet, serious, and curious. She loved reading books, writing in her pink diary every night, and keeping her bedroom clean. Ana was very different: she was noisy, funny, and a little messy. Her toys and comic books were always on the bed, under the chair, and on the floor. During recess, Maria liked talking with her best friend near the library, while Ana ran in the playground with a soccer ball. In the evening, the two sisters always got along very well. They used to watch their favorite cartoon on the couch and tell stories before bed. Today they both live in Lima, and they still talk about those good old days all the time.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria write in every night?",
+          "opciones": [
+            "her pink diary",
+            "her comic book",
+            "her photo album"
+          ],
+          "respuesta": "her pink diary"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana kept her bedroom very clean as a kid.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Ana run during recess?",
+          "respuesta": "the playground",
+          "aceptadas": ["playground", "across the playground"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria and Ana got along well in the evening.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did the twin sisters do together on the couch?",
+          "opciones": [
+            "They studied for math.",
+            "They watched a cartoon.",
+            "They played a board game."
+          ],
+          "respuesta": "They watched a cartoon."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria became a school teacher in Lima.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where do both sisters live today?",
+          "respuesta": "Lima",
+          "aceptadas": ["lima", "in Lima", "in lima"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Maria like to talk during recess?",
+          "opciones": [
+            "in the noisy classroom",
+            "in the school garden",
+            "near the school library"
+          ],
+          "respuesta": "near the school library"
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que solía hacer hace diez años",
+      "texto": "Last night I opened an old bag in my closet and found my comic books from ten years ago. At that time, I was a teenager in high school in Lima, and my life was much simpler. Every Saturday morning, I used to sleep in late and then meet up with my cousins at the park. We used to play basketball for two hours and buy cheap snacks at the corner store. On rainy Sundays, we stayed at my uncle's house and played board games for a long time. Back then, I also used to write songs on my old guitar and dream about music. I do not play the guitar anymore, and I rarely read comic books now because I work full days as a programmer. Still, finding those old comic books brought back warm childhood memories. I called my cousin Joel right away, and we talked about the good old days for an hour.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Lucas find in his closet last night?",
+          "respuesta": "comic books",
+          "aceptadas": ["his comic books", "old comic books"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ten years ago, Lucas was a teenager in high school.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What sport did Lucas play with his cousins on Saturdays?",
+          "opciones": [
+            "basketball",
+            "swimming",
+            "tennis"
+          ],
+          "respuesta": "basketball"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas still plays the guitar every weekend.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did they do on rainy Sundays?",
+          "opciones": [
+            "They went to a concert.",
+            "They played board games.",
+            "They watched old movies."
+          ],
+          "respuesta": "They played board games."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel kept all his old comic books too.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Lucas's job now?",
+          "respuesta": "programmer",
+          "aceptadas": ["a programmer"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who did Lucas call after finding the comic books?",
+          "opciones": [
+            "his old teacher",
+            "his sister Maria",
+            "his cousin Joel"
+          ],
+          "respuesta": "his cousin Joel"
+        }
+      ]
+    }
+  ]
+}

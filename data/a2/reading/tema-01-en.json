@@ -1,0 +1,383 @@
+{
+  "tema": 1,
+  "textos": [
+    {
+      "titulo": "El fin de semana relajado de Ana",
+      "texto": "Last week was very busy for Ana at the university, so on Friday night she felt exhausted. She did not want a full schedule on the weekend. On Saturday morning, she slept in until nine thirty and took a long shower. After breakfast, she did two small chores in her apartment: she cleaned the kitchen and made her bed. At noon, she met up with her friend Sofia at the park for a picnic. The weather was sunny and warm, and there was not a big crowd. They sat outdoors under a tall tree, ate chicken sandwiches and fruit, and talked for three hours. On Sunday, Ana did not feel like going downtown. She stayed in instead and took it easy. In the afternoon, she sat on the couch, ate popcorn, and watched an old movie. On Monday morning, Ana felt calm, happy, and well rested for her classes.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana felt exhausted on Friday night.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Ana wake up on Saturday?",
+          "respuesta": "nine thirty",
+          "aceptadas": ["9:30", "at nine thirty", "at 9:30", "half past nine"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ana and Sofia have their picnic?",
+          "opciones": [
+            "at the park",
+            "at the beach",
+            "in a backyard"
+          ],
+          "respuesta": "at the park"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The park was very crowded on Saturday.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana and Sofia eat at the picnic?",
+          "opciones": [
+            "hot soup and bread",
+            "sandwiches and fruit",
+            "cheese pizza and salad"
+          ],
+          "respuesta": "sandwiches and fruit"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia went to a concert on Sunday night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What snack did Ana eat on Sunday afternoon?",
+          "respuesta": "popcorn",
+          "aceptadas": ["some popcorn"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana do on Sunday?",
+          "opciones": [
+            "She ran errands downtown all day.",
+            "She went swimming at the new pool.",
+            "She stayed in and watched a movie."
+          ],
+          "respuesta": "She stayed in and watched a movie."
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de Paul desde Toronto",
+      "texto": "Hi Joel, How are you? I want to tell you about my last weekend here in Toronto. On Saturday morning, I woke up early and ran errands downtown. I went to the bank and the post office, and then I walked to the mall to buy new sneakers. The mall was very crowded, so I did not stay long. At four o'clock, I met up with Lee and Ben, and we went bowling. I lost the first game, but I won the second one! After that, we were really hungry, so we grabbed a bite at a small restaurant and ate a big cheese pizza together. On Sunday, the weather was warm, so I spent time with my Canadian cousins. We had a great barbecue in their backyard and played music outdoors. I got back to my apartment at eight and relaxed on the couch. How did your weekend go? Write soon! Paul",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Paul go to the mall on Saturday?",
+          "opciones": [
+            "to buy new sneakers",
+            "to meet up with Ben",
+            "to eat cheese pizza"
+          ],
+          "respuesta": "to buy new sneakers"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul stayed at the mall for three hours.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Paul meet up with Lee and Ben?",
+          "respuesta": "four o'clock",
+          "aceptadas": ["4:00", "four", "4", "at four", "at four o'clock"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul won the second bowling game.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul do on Sunday?",
+          "opciones": [
+            "He went to a museum downtown.",
+            "He had a barbecue with cousins.",
+            "He stayed in and cleaned his room."
+          ],
+          "respuesta": "He had a barbecue with cousins."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul's cousins live near a lake.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Paul and his friends eat after bowling?",
+          "respuesta": "cheese pizza",
+          "aceptadas": ["pizza", "a cheese pizza", "a large cheese pizza"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul do at eight on Sunday?",
+          "opciones": [
+            "He called Joel on the phone.",
+            "He studied for a math class.",
+            "He got back home and relaxed."
+          ],
+          "respuesta": "He got back home and relaxed."
+        }
+      ]
+    },
+    {
+      "titulo": "El diario de Laura",
+      "texto": "Sunday night. This weekend did not go like my first plan, and that was really good. On Friday evening, I felt exhausted after five long days at the office. My friend Emma asked me to go to a big concert downtown on Saturday night, but I didn't feel like it. Concerts have a very big crowd, and I needed a relaxing weekend. On Saturday, I slept in, drank hot coffee, and stayed in all day. I cooked vegetable soup for lunch, read half of my favorite book, and took a short nap on the couch. On Sunday morning, I felt much better and went outdoors early. I walked to the pool near my street and swam for forty minutes. In the afternoon, I went for a walk with my dog, bought sweet fruit at the market, and came home at five. Now I feel calm and happy for Monday.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura went to a concert downtown with Emma.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Laura feel exhausted on Friday evening?",
+          "opciones": [
+            "She ran errands all Friday.",
+            "She worked five days at the office.",
+            "She went swimming for two hours."
+          ],
+          "respuesta": "She worked five days at the office."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Laura cook for lunch on Saturday?",
+          "respuesta": "vegetable soup",
+          "aceptadas": ["soup"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma liked the concert on Saturday night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did Laura swim on Sunday morning?",
+          "opciones": [
+            "for forty minutes",
+            "for fifteen minutes",
+            "for sixty minutes"
+          ],
+          "respuesta": "for forty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura went for a walk with her dog on Sunday afternoon.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Laura buy at the market?",
+          "respuesta": "fruit",
+          "aceptadas": ["fresh fruit"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time did Laura get home on Sunday?",
+          "opciones": [
+            "at three o'clock",
+            "at seven o'clock",
+            "at five o'clock"
+          ],
+          "respuesta": "at five o'clock"
+        }
+      ]
+    },
+    {
+      "titulo": "Un sábado en el centro con Ben",
+      "texto": "Last Saturday, Ben and Emma decided to spend the day downtown. They did not drive because the streets downtown are very crowded, so they took the subway at nine in the morning. First, they visited the history museum near the big city square. They spent two hours looking at old maps and pictures of the city. At eleven thirty, they felt hungry and stopped at a small café to grab a bite. Ben ordered a chicken sandwich and cold tea, and Emma had a salad and orange juice. After lunch, they walked near the river and saw a big crowd near the park. There was a free concert outdoors! A young man played the guitar and sang awesome songs. Ben and Emma sat on the wall and listened for an hour. At six o'clock, they got back home on the subway. They were tired, but they had a really good time together.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ben and Emma go downtown?",
+          "opciones": [
+            "by subway",
+            "by taxi",
+            "by bike"
+          ],
+          "respuesta": "by subway"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Emma spent two hours at the history museum.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Emma eat at the café?",
+          "respuesta": "a salad",
+          "aceptadas": ["salad"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Emma paid twenty dollars for the concert.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did the young man play at the concert outdoors?",
+          "opciones": [
+            "a chess game",
+            "a guitar",
+            "soccer"
+          ],
+          "respuesta": "a guitar"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Emma bought a song from the young man.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did they get back home?",
+          "respuesta": "six o'clock",
+          "aceptadas": ["six", "6", "6:00", "at six", "at six o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why didn't they drive to downtown?",
+          "opciones": [
+            "Ben sold his old blue car.",
+            "The road downtown was closed.",
+            "The streets are very crowded."
+          ],
+          "respuesta": "The streets are very crowded."
+        }
+      ]
+    },
+    {
+      "titulo": "Domingo de tareas y familia",
+      "texto": "Every Sunday, Maria helps her parents at their house in Arequipa, and last Sunday was no different. She got up at seven thirty and drank a cup of warm coffee in the kitchen. At eight, she walked to the market near the square to run errands with her mother. They bought chicken, potatoes, tomatoes, onions, and sweet fruit for dessert. When they got back, Maria did her chores quickly: she cleaned the living room, cleaned the kitchen floor, and put clean plates on the big table in the backyard. At noon, her grandparents, her aunt, and her uncle arrived for a family barbecue. Maria's father cooked meat and chicken outdoors while everyone talked and listened to Peruvian music. After lunch, Maria's cousins played soccer in the garden, and Maria relaxed on a chair with her grandmother. At seven, everyone left, and Maria felt tired but very happy.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Maria get up on Sunday?",
+          "respuesta": "seven thirty",
+          "aceptadas": ["7:30", "at seven thirty", "at 7:30", "half past seven"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who went to the market with Maria?",
+          "opciones": [
+            "her mother",
+            "her father",
+            "her sister"
+          ],
+          "respuesta": "her mother"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria cleaned the living room before noon.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's uncle cooked the meat and chicken.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria's cousins do after lunch?",
+          "opciones": [
+            "They watched a movie.",
+            "They played soccer.",
+            "They went to the mall."
+          ],
+          "respuesta": "They played soccer."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's grandmother brought sweet bread to lunch.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did everyone leave?",
+          "respuesta": "at seven",
+          "aceptadas": ["seven", "7", "7:00", "seven o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was the big table for lunch?",
+          "opciones": [
+            "in the small kitchen",
+            "in the living room",
+            "in the backyard"
+          ],
+          "respuesta": "in the backyard"
+        }
+      ]
+    },
+    {
+      "titulo": "Dos fines de semana diferentes",
+      "texto": "Lucas and Sofia are classmates at the university, and last weekend they did very different activities. Lucas loves being outdoors and never likes to stay in. On Saturday morning, he ran in the park for an hour and then went to the pool. In the afternoon, he met up with three friends, played bowling at the mall, and ate pizza. On Sunday, he drove to the beach with his brother and swam in the sea until four o'clock. Sofia had a very different schedule. She worked late on Friday and felt exhausted, so she decided to take it easy. On Saturday, she slept in until ten, made eggs and warm bread for breakfast, and stayed on the couch all afternoon. On Sunday, she did one small errand at the pharmacy, went for a short walk in the park, and ate a snack while reading. Both friends enjoyed their weekends in a different way.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas likes to stay in on the weekend.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Lucas do on Saturday afternoon?",
+          "opciones": [
+            "He went bowling and ate pizza.",
+            "He stayed in and read a book.",
+            "He ran errands at the pharmacy."
+          ],
+          "respuesta": "He went bowling and ate pizza."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who did Lucas go to the beach with on Sunday?",
+          "respuesta": "his brother",
+          "aceptadas": ["brother"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas won all the bowling games.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Sofia decide to take it easy?",
+          "opciones": [
+            "She had a cold on Friday.",
+            "She felt exhausted after work.",
+            "The weather was very rainy."
+          ],
+          "respuesta": "She felt exhausted after work."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia slept in until ten on Saturday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Sofia do one small errand on Sunday?",
+          "respuesta": "the pharmacy",
+          "aceptadas": ["pharmacy", "at the pharmacy"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sofia do on Saturday afternoon?",
+          "opciones": [
+            "She went to the sea with friends.",
+            "She visited her parents in Lima.",
+            "She stayed on the couch at home."
+          ],
+          "respuesta": "She stayed on the couch at home."
+        }
+      ]
+    }
+  ]
+}

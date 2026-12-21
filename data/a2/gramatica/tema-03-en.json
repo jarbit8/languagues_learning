@@ -1,0 +1,302 @@
+{
+  "tema": 3,
+  "titulo": "Verbos irregulares en pasado para narrar viajes",
+  "regla": "**Verbos irregulares clave para viajes y excursiones:** En afirmaciones de pasado simple, estos verbos cambian de forma en lugar de añadir '-ed'.\n\n**Grupo A2 de viajes y vida diaria:** 'catch → caught' (atrapar/tomar bus), 'choose → chose' (elegir), 'ride → rode' (montar), 'wake up → woke up' (despertarse), 'grow → grew' (crecer/cultivar), 'bring → brought' (traer), 'drive → drove' (conducir), 'spend → spent' (pasar tiempo/gastar), 'lose → lost' (perder), 'get / get lost → got / got lost' (conseguir/perderse), 'meet → met' (conocer/encontrarse).\n\n**Repaso de irregulares esenciales de A1:** 'go → went', 'take → took', 'see → saw', 'buy → bought', 'leave → left', 'sleep → slept', 'fly → flew', 'eat → ate', 'find → found'.\n\n**Regla de oro con 'didn't' y 'Did…?':** En negaciones y preguntas, el verbo irregular regresa SIEMPRE a su forma base: 'We didn't catch the ferry', 'Did you choose the scenic route?', 'Where did you buy your ticket?'.",
+  "pronunciacion": "En inglés norteamericano, 'caught' (/kɔːt/, KOT) y 'brought' (/brɔːt/, BROT) tienen la 'gh' completamente muda y suenan con una 'o' abierta; no pronuncies la 'u' ni la 'gh'. En 'chose' (/tʃoʊz/), 'rode' (/roʊd/), 'woke' (/woʊk/) y 'drove' (/droʊv/), la vocal suena como 'ou' larga.",
+  "trampa": "Dos fallos clásicos al narrar viajes: 1) añadir '-ed' a un verbo irregular o dejarlo en presente ('I catch the ferry yesterday' o 'I choose the route' — debe ser 'caught' y 'chose'), y 2) usar el pasado irregular después de 'did' o 'didn't' ('We didn't woke up early' está mal; debe ser 'We didn't wake up early').",
+  "ejemplos": [
+    {
+      "frase": "We woke up early in the morning and caught the ferry.",
+      "traduccion": "Nos despertamos temprano en la mañana y tomamos el ferri.",
+      "comoSeLee": "ui uouk ap ER-li in da MOR-ning and kot da FE-ri"
+    },
+    {
+      "frase": "Paul chose the scenic route and drove along the coast.",
+      "traduccion": "Paul eligió la ruta pintoresca y condujo por la costa.",
+      "comoSeLee": "pol chouz da SI-nik rut and drouv a-LONG da koust"
+    },
+    {
+      "frase": "Lucas rode his bike on the trail and took pictures.",
+      "traduccion": "Lucas montó su bicicleta en el sendero y tomó fotos.",
+      "comoSeLee": "LU-kas roud jiz baik on da treil and tuk PIK-cherz"
+    },
+    {
+      "frase": "We brought snacks and a flashlight, so we didn't get lost.",
+      "traduccion": "Trajimos bocadillos y una linterna, así que no nos perdimos.",
+      "comoSeLee": "ui brot snaks and a FLASH-lait, sou ui DI-dent guet lost"
+    },
+    {
+      "frase": "Did you spend two days at the campsite near the waterfall?",
+      "traduccion": "¿Pasaste dos días en el campamento cerca de la cascada?",
+      "comoSeLee": "did yu spend tu deiz at da KAMP-sait nir da UO-ter-fol?"
+    },
+    {
+      "frase": "Ana lost her map, but she met a kind guide in the valley.",
+      "traduccion": "Ana perdió su mapa, pero conoció a un guía amable en el valle.",
+      "comoSeLee": "A-na lost jer map, bat shi met a kaind gaid in da VA-li"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "We ran fast and ___ the early ferry. (catch)",
+      "respuesta": "caught"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Emma ___ the window seat on the plane. (choose)",
+      "respuesta": "chose"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Ben ___ his bike along the river trail. (ride)",
+      "respuesta": "rode"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ up at five o'clock for our road trip. (wake)",
+      "respuesta": "woke"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My grandmother ___ red tomatoes in her garden.",
+      "opciones": [
+        "grow",
+        "grown",
+        "grew"
+      ],
+      "respuesta": "grew"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Joel ___ water and sunscreen in his backpack.",
+      "opciones": [
+        "brought",
+        "bringing",
+        "bring"
+      ],
+      "respuesta": "brought"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul ___ on the highway to the coast.",
+      "opciones": [
+        "drive",
+        "drove",
+        "driven"
+      ],
+      "respuesta": "drove"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: pasamos tres días en una cabaña.",
+      "opciones": [
+        "We",
+        "spent",
+        "three",
+        "days",
+        "in",
+        "a",
+        "cabin"
+      ],
+      "respuesta": "We spent three days in a cabin"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: nos perdimos en medio del bosque.",
+      "opciones": [
+        "We",
+        "got",
+        "lost",
+        "in",
+        "the",
+        "middle",
+        "of",
+        "the",
+        "forest"
+      ],
+      "respuesta": "We got lost in the middle of the forest"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Sofia catch the bus to the island.",
+      "respuesta": "Sofia caught the bus to the island."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We choose a peaceful campsite near the lake.",
+      "respuesta": "We chose a peaceful campsite near the lake."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Condujimos por la costa el domingo.",
+      "respuesta": "We drove along the coast on Sunday.",
+      "aceptadas": [
+        "we drove along the coast on sunday"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Lucas montó su bicicleta en el sendero.",
+      "respuesta": "Lucas rode his bike on the trail.",
+      "aceptadas": [
+        "lucas rode his bike on the trail"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ my map in the parking lot, so I asked a guide. (lose)",
+      "respuesta": "lost"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ a friendly Canadian tourist on the ferry. (meet)",
+      "respuesta": "met"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We didn't ___ the train because we woke up late. (catch)",
+      "respuesta": "catch"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Did you ___ a flashlight for the campsite?",
+      "opciones": [
+        "brought",
+        "bring",
+        "brings"
+      ],
+      "respuesta": "bring"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Maria didn't ___ her car; she took the bus.",
+      "opciones": [
+        "drove",
+        "driven",
+        "drive"
+      ],
+      "respuesta": "drive"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Where did you ___ your round-trip ticket?",
+      "opciones": [
+        "buy",
+        "bought",
+        "buying"
+      ],
+      "respuesta": "buy"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿tomaste fotos de la cascada?",
+      "opciones": [
+        "Did",
+        "you",
+        "take",
+        "pictures",
+        "of",
+        "the",
+        "waterfall"
+      ],
+      "respuesta": "Did you take pictures of the waterfall"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no nos perdimos en la excursión.",
+      "opciones": [
+        "We",
+        "didn't",
+        "get",
+        "lost",
+        "on",
+        "the",
+        "excursion"
+      ],
+      "respuesta": "We didn't get lost on the excursion"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did you chose the scenic route?",
+      "respuesta": "Did you choose the scenic route?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We didn't woke up early in the morning.",
+      "respuesta": "We didn't wake up early in the morning.",
+      "aceptadas": [
+        "We did not wake up early in the morning."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Despertamos temprano en la mañana y tomamos el ferri.",
+      "respuesta": "We woke up early in the morning and caught the ferry.",
+      "aceptadas": [
+        "We woke up early in the morning and took the ferry.",
+        "we woke up early in the morning and caught the ferry"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No perdimos nuestro equipaje en el viaje.",
+      "respuesta": "We didn't lose our luggage on the trip.",
+      "aceptadas": [
+        "We did not lose our luggage on the trip.",
+        "We didn't lose our luggage during the trip."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Irregulares de viaje en afirmativo",
+      "regla": "**Verbos irregulares de movimiento y experiencia:** 'catch → caught', 'choose → chose', 'ride → rode', 'wake up → woke up', 'grow → grew', 'bring → brought', 'drive → drove', 'spend → spent', 'get lost → got lost'. Todos mantienen la misma forma para cualquier sujeto.",
+      "trampa": "No confundas el pasado con el participio ni con el presente: se dice 'Paul drove' (no 'driven') y 'We caught the ferry' (no 'catch').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Narrar viajes: lose/meet y preguntas con Did…?",
+      "regla": "**Más irregulares clave:** 'lose → lost', 'meet → met', 'take → took', 'buy → bought'. **En negativo e interrogativo:** Con 'didn't' o 'Did…?', el verbo irregular vuelve siempre a su forma base ('Did you bring a flashlight?', 'We didn't lose our luggage').",
+      "trampa": "Después de 'did' o 'didn't' nunca va el pasado irregular: es 'Did you choose…?' y 'We didn't wake up', no 'chose' ni 'woke'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

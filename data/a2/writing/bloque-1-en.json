@@ -1,0 +1,341 @@
+{
+  "bloque": 1,
+  "consignas": [
+    {
+      "tema": 1,
+      "consigna": "Escribe un email informal a un amigo en Canadá contándole qué hiciste el fin de semana pasado: qué planes sí hiciste el sábado, qué no hiciste el domingo y por qué, y pregúntale cómo le fue.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Ben! Last weekend was really awesome. On Saturday morning I did my chores, and then I met up with Ana downtown. We grabbed a bite and went to a big concert. On Sunday I didn't go out because I was exhausted, so I stayed in and relaxed on the couch. How did your weekend go?",
+      "checklist": [
+        "Saludé y cerré con una pregunta en pasado",
+        "Usé verbos regulares e irregulares en pasado simple",
+        "Incluí al menos una frase negativa con didn't",
+        "Usé vocabulario del fin de semana (chores, downtown, stayed in, relaxed...)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 1,
+      "consigna": "Escribe un mensaje a un compañero de clase sobre un fin de semana ocupado: qué diligencias y actividades hiciste el sábado, si fuiste al centro comercial y cómo descansaste el domingo.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Laura! My schedule last weekend was very busy. On Saturday I ran errands downtown with my mom and went to the mall. It was crowded, so we didn't stay long. In the evening I hung out with Paul and we ordered pizza. On Sunday I slept in and took it easy at home all afternoon.",
+      "checklist": [
+        "Conté qué hice el sábado y el domingo",
+        "Usé expresiones del tema (ran errands, hung out, slept in, took it easy)",
+        "Incluí al menos una frase negativa con didn't",
+        "Usé vocabulario norteamericano (mall, mom, all afternoon)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 1,
+      "consigna": "Examen: escribe un email a un amigo contándole un fin de semana genial: qué hiciste al aire libre el sábado, qué comiste, qué no hiciste el domingo porque no tenías ganas y hazle una pregunta final en pasado.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Lucas! I had a great time on the weekend. On Saturday my family had a barbecue in the backyard, and we spent all afternoon outdoors. We cooked chicken and ate snacks together. On Sunday I didn't go to the pool because I didn't feel like it. I watched a movie instead. What did you do?",
+      "checklist": [
+        "Usé on the weekend (forma norteamericana)",
+        "Conté actividades al aire libre y qué comimos",
+        "Expliqué con didn't por qué no hice un plan el domingo",
+        "Cerré con una pregunta en pasado usando did",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 1,
+      "consigna": "Examen de bloque: escribe un correo breve a un amigo sobre un fin de semana cuyo plan cambió por el clima: qué querías hacer, qué hiciste en cambio, con quién estuviste y a qué hora regresaste a casa.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Emma! Last Saturday my friends and I planned a picnic in the park, but it rained all morning. We didn't stay outdoors; we went bowling and saw a movie instead. We bought popcorn and had a relaxing afternoon. After dinner, I got back home at ten o'clock. Did you have a good time last weekend?",
+      "checklist": [
+        "Expliqué el plan inicial y el cambio por el clima",
+        "Usé instead y al menos una negación con didn't",
+        "Combiné pasados regulares e irregulares correctamente",
+        "Dije a qué hora regresé a casa y cerré con una pregunta",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 2,
+      "consigna": "Escribe un email a un amigo nuevo describiendo tu ciudad natal cuando eras niño: cómo eran las calles, qué había cerca de tu escuela primaria y qué hacías en el recreo.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Sarah! When I was a kid, I lived in a quiet town in Peru. There was a small playground near my elementary school, and there were many tall trees on our street. My teachers were strict but kind. At recess, my best friend and I played soccer all the time. Growing up there was great!",
+      "checklist": [
+        "Usé was y were para describir personas y lugares",
+        "Usé there was y there were correctamente",
+        "Incluí vocabulario de infancia (elementary school, playground, recess...)",
+        "Mencioné qué hacía con mi mejor amigo",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 2,
+      "consigna": "Escribe un párrafo sobre cómo era tu vida hace diez años: qué te gustaba ver o leer en casa, con quién te llevabas bien y qué ya no haces hoy.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Ten years ago, my childhood was happy and fun. We didn't have fast internet back then, so I watched cartoons every Saturday morning and read comic books in my messy bedroom. My sister and I got along well and played board games on rainy days. I don't have those toys anymore, but I miss them.",
+      "checklist": [
+        "Usé ago al final de la expresión de tiempo",
+        "Usé back then o in the past",
+        "Hablé de actividades de infancia (cartoons, comic books, board games...)",
+        "Usé not ... anymore para contrastar con el presente",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 2,
+      "consigna": "Examen: describe un recuerdo especial de tu infancia: menciona un año o 'years ago', describe el lugar usando there was/there were y was/were, y cuenta qué hiciste con tu familia o amigos.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "I have a great memory from 2012, when I was a curious kid. My family visited my grandfather's small village in the mountains. There wasn't any wifi there, and there were many flowers in his garden. My cousins and I hid behind the big trees and built a little house. Those were good old days.",
+      "checklist": [
+        "Mencioné un año o una expresión con ago",
+        "Usé there was / there wasn't y there were",
+        "Usé was / were para describir el recuerdo",
+        "Incluí verbos irregulares de infancia (hid, built...)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 2,
+      "consigna": "Examen de bloque: escribe un email a un amigo extranjero comparando tu ciudad natal hace quince años con hoy: cómo era antes, qué había cerca de tu casa y qué recuerdos extrañas.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi David! My hometown Arequipa was very different fifteen years ago. Back then, our street was quiet and safe, and there weren't many big stores or crowded malls. Near my house there was a small park where kids played after school. I used to walk there with my best friend. I really miss those days!",
+      "checklist": [
+        "Usé years ago y back then en la posición correcta",
+        "Usé was/were y there was/there weren't",
+        "Usé used to para un hábito pasado",
+        "Expresé qué extraño de esa época",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 3,
+      "consigna": "Escribe un email a un familiar contándole una excursión de un día o viaje por carretera reciente: a qué hora salieron, qué ruta eligieron, qué vieron y si valió la pena.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Mom! Last Sunday Paul and I took a day trip to a peaceful valley. We woke up early in the morning and drove along the scenic route. We brought water and snacks in our backpacks, climbed a small mountain, and saw an awesome waterfall. We took many pictures. It was long, but really worth it!",
+      "checklist": [
+        "Usé al menos cinco verbos irregulares en pasado (took, woke, drove, brought, saw...)",
+        "Describí la ruta y el paisaje con vocabulario del tema",
+        "Dije qué llevamos en la mochila y qué hicimos",
+        "Cerré diciendo si valió la pena (worth it)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 3,
+      "consigna": "Escribe un mensaje a un amigo recomendando una escapada a una isla o zona de campamento: cómo llegaste, qué llevaste en tu mochila, dónde dormiste y qué actividad disfrutaste más.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Sofia! You must visit Vancouver Island next summer. Last month we bought round-trip tickets and caught the early ferry. I packed sunscreen, a warm jacket, and a flashlight in my backpack. We slept in a tent at a quiet campsite near the coast. On Sunday we rode bikes and went sightseeing. What a view!",
+      "checklist": [
+        "Usé vocabulario norteamericano (round-trip ticket, flashlight, backpack)",
+        "Usé pasados irregulares del tema (bought, caught, slept, rode, went)",
+        "Dije dónde nos quedamos y qué actividades hicimos",
+        "Incluí una recomendación clara al inicio",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 3,
+      "consigna": "Examen: escribe un email a un amigo contándole un viaje inolvidable: di cuándo fueron, qué transporte usaron, qué hicieron allá, un pequeño problema (como perderse) y cómo terminó.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Carlos! Last summer my friends and I took an unforgettable road trip in Canada. We left our car in a parking lot and explored a long forest trail. On the way back, we lost our map and got lost for an hour, but we met a friendly guide who helped us. It was an awesome adventure!",
+      "checklist": [
+        "Dije cuándo fue el viaje y qué transporte usamos",
+        "Usé pasados irregulares (took, left, lost, got lost, met)",
+        "Conté el problema y cómo lo resolvimos",
+        "Usé vocabulario de viajes (road trip, parking lot, trail, adventure)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 3,
+      "consigna": "Examen de bloque: cuenta una excursión de fin de semana a una cabaña en el bosque: a qué hora despertaste, cómo llegaron, qué exploraron durante el día y qué hicieron en la noche.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Last weekend we went on an excursion to a cabin in the middle of the forest. We woke up early, drove on the highway, and arrived at noon. We chose a scenic trail, went hiking near a lake, and took photos. At night we cooked pasta and sat outdoors under the stars. We spent two peaceful days.",
+      "checklist": [
+        "Usé verbos irregulares variados (went, woke, drove, chose, took, sat, spent)",
+        "Incluí vocabulario del bloque (excursion, cabin, highway, scenic trail, hiking)",
+        "Narré el día desde la mañana hasta la noche",
+        "Mantuve todos los verbos en pasado de forma coherente",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 4,
+      "consigna": "Escribe un mensaje a tu jefe o profesor explicando por qué llegaste tarde hoy: qué estabas haciendo de camino, qué imprevisto ocurrió en la calle o autopista y cómo lo resolviste.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Mr. Smith, I am sorry I arrived late this morning. At seven thirty I was driving on the highway in a bad traffic jam. Suddenly, my car got a flat tire near a gas station. I stopped carefully and waited for a mechanic. He helped me quickly, so I wasn't very late. Thank you for understanding.",
+      "checklist": [
+        "Me disculpé con tono cordial y práctico",
+        "Usé Pasado continuo (was driving) para la escena de fondo",
+        "Usé vocabulario norteamericano de accidentes (highway, traffic jam, flat tire, gas station)",
+        "Expliqué cómo lo resolví con ayuda de un mecánico",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 4,
+      "consigna": "Escribe una nota breve a un amigo contándole un pequeño accidente en casa: qué estabas haciendo en la cocina o sala, qué se rompió o derramó y si alguien se lastimó.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Maria! I was so clumsy yesterday evening. I was cooking soup and texting on my phone at the kitchen table. I wasn't looking carefully, so I spilled hot soup on the floor and broke a glass. I got a small burn on my hand and made a big mess. Thank goodness I didn't cut my finger!",
+      "checklist": [
+        "Usé Pasado continuo en afirmativo y negativo (was cooking, wasn't looking)",
+        "Conté qué derramé o rompí (spilled, broke)",
+        "Mencioné si hubo alguna lesión (burn, didn't cut)",
+        "Usé vocabulario del tema (clumsy, mess, Thank goodness)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 4,
+      "consigna": "Examen: escribe un email a un amigo contándole un accidente o imprevisto al aire libre: describe qué estabas haciendo con was/were + -ing, qué pasó de repente, si te lastimaste y quién te ayudó.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Paul! Something bad happened yesterday afternoon. I was riding my bike near the park, and it was raining hard. The sidewalk was slippery, and I wasn't going slowly. Suddenly, I fell off my bike and hurt my ankle and elbow. A kind woman stopped and asked, \"Are you okay?\" Thank goodness it wasn't a serious injury.",
+      "checklist": [
+        "Describí el fondo y el clima con Pasado continuo",
+        "Usé suddenly y Pasado simple para la caída",
+        "Nombré partes del cuerpo y vocabulario de lesiones (ankle, elbow, injury)",
+        "Dije quién me ayudó y cómo terminó",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 4,
+      "consigna": "Examen de bloque: escribe un mensaje a un familiar contando un apagón inesperado en tu casa: qué estaba haciendo cada persona de la familia en ese momento, qué pasó después y cómo resolvieron la situación.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Dad! Last night we had a power outage during a storm. At eight o'clock, Mom was cooking dinner, my sister was studying on her computer, and I was watching TV on the couch. Everything went dark out of nowhere! I found a flashlight in my backpack, and we ate sandwiches together. Thank goodness everyone was safe.",
+      "checklist": [
+        "Usé Pasado continuo para describir qué hacía cada persona",
+        "Usé vocabulario de imprevistos (power outage, out of nowhere, Thank goodness)",
+        "Conecté las acciones de fondo con lo que pasó después",
+        "Expliqué cómo resolvieron la situación en familia",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 5,
+      "consigna": "Escribe un email a un amigo contándole una anécdota graciosa o incómoda que te pasó hace poco: usa when y while para explicar qué estabas haciendo cuando pasó y cómo te sentiste.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Kevin! Guess what happened to me yesterday? While I was walking into a café downtown, I was texting my boss and wasn't looking. Suddenly, I hit the glass door and spilled my cold coffee! I felt really embarrassed and awkward when everyone looked at me, but a friendly stranger smiled and helped me clean the mess.",
+      "checklist": [
+        "Usé while + Pasado continuo para la acción de fondo",
+        "Usé when + Pasado simple para la interrupción",
+        "Describí mis emociones con adjetivos del tema (embarrassed, awkward)",
+        "Conté cómo reaccionó otra persona",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 5,
+      "consigna": "Escribe un mensaje a un familiar contándole una sorpresa inesperada: qué estabas haciendo, quién te llamó o apareció de repente y cuál fue tu reacción.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Ana! Believe it or not, I had an awesome surprise yesterday. While I was waiting for the subway in Toronto, I heard a voice behind me. When I turned, I saw my old classmate Lucas! I was shocked and excited at the same time. We talked for an hour, and I left in a good mood.",
+      "checklist": [
+        "Usé una expresión de anécdota (Believe it or not, at the same time, in a good mood)",
+        "Combiné while + Pasado continuo y when + Pasado simple",
+        "Expresé mi reacción emocional (shocked, excited)",
+        "Expliqué brevemente qué pasó después del encuentro",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 5,
+      "consigna": "Examen: escribe un correo a un amigo contándole un momento en el que te preocupaste o entraste en pánico y luego te sentiste aliviado: usa when y while y contrasta pasado continuo y pasado simple.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Elena! Yesterday I freaked out at the airport. While I was waiting at my gate, I looked for my passport in my backpack, but it wasn't there! I panicked and felt worried. I was asking a worker when my phone rang. My mom had my passport in her bag! I was relieved. What a relief!",
+      "checklist": [
+        "Usé while + Pasado continuo y when + Pasado simple correctamente",
+        "Incluí verbos y emociones del tema (freaked out, panicked, worried, relieved)",
+        "Describí el problema y el momento en que sonó el teléfono (rang)",
+        "Cerré expresando alivio (What a relief!)",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 5,
+      "consigna": "Examen de bloque: escribe una anécdota corta sobre un error por accidente que terminó en risas: describe el fondo con pasado continuo, la interrupción con pasado simple y la reacción de todos.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Last Friday I was sending a funny photo to my sister while I was sitting in class. All of a sudden, I sent it to our teacher by accident! I felt shocked and nervous when he opened his phone. He looked at the screen, smiled, and burst out laughing. Then everyone laughed. In the end, he wasn't angry.",
+      "checklist": [
+        "Usé dos acciones en Pasado continuo con while",
+        "Usé expresiones del tema (All of a sudden, by accident, burst out laughing)",
+        "Contrasté el susto inicial con la reacción graciosa al final",
+        "Mantuve coherencia entre Pasado continuo y Pasado simple",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 6,
+      "consigna": "Escribe un email de agradecimiento a un amigo que organizó una fiesta de cumpleaños especial: cuenta el evento en orden usando first, then, after that y finally.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Sofia! Thank you for being a great host last Saturday. Your birthday celebration was really special. First, all the guests gathered in your backyard and looked at the balloons. Then, we ate delicious food and made a toast. After that, you made a wish and blew out the candles. Finally, we ate cake and danced. Cheers!",
+      "checklist": [
+        "Agradecí al anfitrión (host) al inicio del correo",
+        "Usé los cuatro conectores: first, then, after that y finally",
+        "Incluí vocabulario de celebraciones (guests, balloons, toast, wish, candles, cake)",
+        "Mantuve todos los verbos de la historia en pasado",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 6,
+      "consigna": "Escribe un mensaje a un compañero contándole cómo celebraron una graduación o aniversario familiar: usa conectores de secuencia y di cómo se sintieron.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Diego! Last weekend my family celebrated my sister's graduation. First, we went to the ceremony at her university, and everyone clapped after her speech. Right after the ceremony, we took many family pictures. Then, we drove to a nice restaurant downtown. Later, we opened her gifts and made a toast. My parents were so proud!",
+      "checklist": [
+        "Usé conectores variados (First, Right after, Then, Later)",
+        "Incluí vocabulario del tema (graduation, ceremony, speech, clapped, gifts, toast)",
+        "Expresé cómo se sintió la familia (proud)",
+        "Narré los momentos en orden cronológico claro",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 6,
+      "consigna": "Examen: escribe un email a un amigo contándole una boda o festival tradicional al que fuiste: narra el evento de principio a fin con first, then, after that, later y finally o in the end.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Hi Lisa! Last Saturday I went to my cousin's wedding in Vancouver. First, fifty guests gathered in a peaceful garden for the ceremony. The bride wore a beautiful white dress, and the groom smiled. Then, we had a traditional dinner. After that, my uncle made a funny toast. Later, everyone danced, and finally we watched fireworks. Unforgettable!",
+      "checklist": [
+        "Usé al menos cinco conectores narrativos (First, Then, After that, Later, finally)",
+        "Incluí vocabulario de bodas y celebraciones (wedding, bride, groom, traditional, fireworks)",
+        "Mantuve todos los verbos en pasado simple correcto",
+        "Cerré con una valoración del evento",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    },
+    {
+      "tema": 6,
+      "consigna": "Examen de bloque: escribe una historia completa sobre una celebración inolvidable (Año Nuevo, Acción de Gracias o una fiesta sorpresa): cuenta cómo empezó al principio, qué imprevisto pasó en medio y cómo terminó todo al final.",
+      "minPalabras": 45,
+      "maxPalabras": 60,
+      "respuestaModelo": "Last December we threw a New Year's Eve party at my apartment. At first we decorated the living room and invited twenty friends. Then, while we were cooking dinner, a power outage happened! Everyone felt surprised, so we used candles. Later, the power came back. Finally, we watched fireworks at midnight. In the end, it was awesome!",
+      "checklist": [
+        "Usé At first y In the end para contrastar inicio y cierre",
+        "Combiné Pasado continuo con while y Pasado simple para el imprevisto",
+        "Usé conectores de secuencia (Then, Later, Finally)",
+        "Integré vocabulario de todo el Bloque 1",
+        "Escribí entre 45 y 60 palabras"
+      ]
+    }
+  ]
+}

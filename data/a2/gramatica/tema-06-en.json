@@ -1,0 +1,306 @@
+{
+  "tema": 6,
+  "titulo": "Conectores narrativos: first, then, after that, later, finally, in the end",
+  "regla": "**Cómo ordenar una historia completa en pasado:** Los conectores de secuencia guían al lector paso a paso y elevan muchísimo tu nivel en exámenes como CELPIP e IELTS.\n\n**Inicio de la historia:** 'First,' marca el primer paso de una secuencia ('First, we decorated the backyard.'). 'At first' significa «al principio» y prepara un contraste porque la situación cambia después ('At first I was nervous, but then I calmed down.').\n\n**Pasos intermedios:** 'Then' («luego / entonces»), 'After that' («después de eso»), 'Right after + sustantivo' («justo después de»: 'Right after the ceremony…') y 'Later' («más tarde», cuando ha pasado un rato).\n\n**Cierre de la historia:** 'Finally,' introduce el último paso de la serie ('Finally, Ben blew out the candles.'). 'In the end,' expresa el resultado definitivo tras un problema, una espera o un cambio ('We got lost, but in the end we arrived on time.'). **Consistencia verbal:** Mantén los verbos principales en pasado simple (y pasado continuo para escenas de fondo).",
+  "pronunciacion": "En inglés norteamericano, la 't' de 'later' suena como una 'd' o 'r' suave entre vocales (LEI-der), y en 'right after' la 't' se enlaza suavemente con 'after' (rai-DAF-ter). En 'in the end', como 'end' empieza por vocal, 'the' se pronuncia 'di': in-di-END.",
+  "trampa": "Tres errores clásicos en hispanohablantes: 1) decir 'after' solo sin 'that' ni sustantivo ('and after we ate cake' → debe ser 'and after that we ate cake'), 2) traducir «al principio» como 'in first' (siempre es 'at first'), y 3) traducir «al final» como 'on the end' (para el desenlace de una historia siempre es 'in the end').",
+  "ejemplos": [
+    {
+      "frase": "First, we decorated the backyard with balloons for the celebration.",
+      "traduccion": "Primero, decoramos el patio trasero con globos para la celebración.",
+      "comoSeLee": "ferst, ui DE-ko-rei-tid da bak-YARD uiz ba-LUNZ for da se-le-BREI-shon"
+    },
+    {
+      "frase": "Then, all the guests gathered and made a toast.",
+      "traduccion": "Luego, todos los invitados se reunieron e hicieron un brindis.",
+      "comoSeLee": "den, ol da guests GA-derd and meid a toust"
+    },
+    {
+      "frase": "We ate dinner, and after that we had birthday cake.",
+      "traduccion": "Cenamos, y después de eso comimos pastel de cumpleaños.",
+      "comoSeLee": "ui eit DI-ner, and AF-ter dat ui jad BERZ-dei keik"
+    },
+    {
+      "frase": "Later, the bride and groom danced while everyone clapped.",
+      "traduccion": "Más tarde, la novia y el novio bailaron mientras todos aplaudían.",
+      "comoSeLee": "LEI-der, da braid and grum danst uail E-vri-uan klapt"
+    },
+    {
+      "frase": "Finally, Ben made a wish and blew out all the candles.",
+      "traduccion": "Finalmente, Ben pidió un deseo y apagó todas las velas.",
+      "comoSeLee": "FAI-na-li, ben meid a uish and blu aut ol da KAN-delz"
+    },
+    {
+      "frase": "At first I was nervous about my speech, but in the end everyone loved it.",
+      "traduccion": "Al principio estaba nervioso por mi discurso, pero al final a todos les encantó.",
+      "comoSeLee": "at ferst ai uaz NER-ves a-BAUT mai spich, bat in di end E-vri-uan lavd it"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "___, we sent every invitation two weeks ago. (Primero)",
+      "respuesta": "First"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We went to the graduation ceremony, and ___ we had dinner. (luego)",
+      "respuesta": "then"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "First we ate traditional food, and ___ that we watched the parade. (después de)",
+      "respuesta": "after"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ first the groom looked nervous, but then he smiled. (Al principio)",
+      "respuesta": "At"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ the ceremony, we took family pictures together.",
+      "opciones": [
+        "At first",
+        "Right after",
+        "In the end"
+      ],
+      "respuesta": "Right after"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___, we cleaned the house; then we decorated the living room.",
+      "opciones": [
+        "First",
+        "Finally",
+        "Later"
+      ],
+      "respuesta": "First"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul opened his gifts, and ___ we sang Happy Birthday.",
+      "opciones": [
+        "at first",
+        "in the end",
+        "after that"
+      ],
+      "respuesta": "after that"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: primero decoramos la sala con globos.",
+      "opciones": [
+        "First",
+        "we",
+        "decorated",
+        "the",
+        "living",
+        "room",
+        "with",
+        "balloons"
+      ],
+      "respuesta": "First we decorated the living room with balloons"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: justo después de la cena vimos los fuegos artificiales.",
+      "opciones": [
+        "Right",
+        "after",
+        "dinner",
+        "we",
+        "watched",
+        "the",
+        "fireworks"
+      ],
+      "respuesta": "Right after dinner we watched the fireworks"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We had dinner, and after we had birthday cake.",
+      "respuesta": "We had dinner, and after that we had birthday cake.",
+      "aceptadas": [
+        "We had dinner, and then we had birthday cake."
+      ]
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "In first I was shy at the wedding, then I talked to everyone.",
+      "respuesta": "At first I was shy at the wedding, then I talked to everyone."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Primero nos reunimos en la casa de mi abuela.",
+      "respuesta": "First, we gathered at my grandmother's house.",
+      "aceptadas": [
+        "First we gathered at my grandmother's house.",
+        "first we gathered at my grandmother's house"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Al principio estaba nervioso, pero luego me calmé.",
+      "respuesta": "At first I was nervous, but then I calmed down.",
+      "aceptadas": [
+        "At first, I was nervous, but then I calmed down."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We celebrated at a restaurant, and ___ we went to the festival. (más tarde)",
+      "respuesta": "later"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We got lost on the way, but in the ___ we arrived on time. (al final)",
+      "respuesta": "end"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "First we danced, then we made a toast, and ___ we watched the fireworks. (finalmente)",
+      "respuesta": "finally"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "At first it rained, but ___ the parade was awesome.",
+      "opciones": [
+        "first",
+        "after that",
+        "in the end"
+      ],
+      "respuesta": "in the end"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We ate dinner at seven; ___, at midnight, we said Cheers!",
+      "opciones": [
+        "at first",
+        "later",
+        "first"
+      ],
+      "respuesta": "later"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "First we sang, then Ben made a wish, and ___ he blew out the candles.",
+      "opciones": [
+        "finally",
+        "at first",
+        "right now"
+      ],
+      "respuesta": "finally"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: al final todos pasaron un buen momento.",
+      "opciones": [
+        "In",
+        "the",
+        "end",
+        "everyone",
+        "had",
+        "a",
+        "good",
+        "time"
+      ],
+      "respuesta": "In the end everyone had a good time"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: más tarde hicimos un brindis por los novios.",
+      "opciones": [
+        "Later",
+        "we",
+        "made",
+        "a",
+        "toast",
+        "to",
+        "the",
+        "bride",
+        "and",
+        "groom"
+      ],
+      "respuesta": "Later we made a toast to the bride and groom"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We had a traffic jam, but on the end we arrived on time.",
+      "respuesta": "We had a traffic jam, but in the end we arrived on time."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We threw a surprise party, and after that we blow out the candles.",
+      "respuesta": "We threw a surprise party, and after that we blew out the candles."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Finalmente, todos aplaudieron después del discurso.",
+      "respuesta": "Finally, everyone clapped after the speech.",
+      "aceptadas": [
+        "Finally everyone clapped after the speech.",
+        "finally everyone clapped after the speech"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Al final, la boda fue inolvidable.",
+      "respuesta": "In the end, the wedding was unforgettable.",
+      "aceptadas": [
+        "In the end the wedding was unforgettable.",
+        "in the end the wedding was unforgettable"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Secuencia inicial: first, at first, then, after that, right after",
+      "regla": "**Inicio y pasos siguientes:** 'First,' arranca una secuencia de hechos; 'At first' indica «al principio» antes de un cambio. Luego encadenas con 'then', 'after that' («después de eso») y 'right after + sustantivo' («justo después de»).",
+      "trampa": "No uses 'after' suelto sin 'that' o un sustantivo ('after that we ate', no 'after we ate' sin nada más), y escribe 'at first' (nunca 'in first').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Avanzar y cerrar el relato: later, finally e in the end",
+      "regla": "**Cierre y contraste:** 'Later' añade algo que ocurrió más tarde; 'Finally,' introduce el último paso de la lista; 'In the end,' muestra el desenlace final tras una dificultad o cambio ('At first it rained, but in the end the parade was awesome.').",
+      "trampa": "Para el resultado final se dice 'in the end' (nunca 'on the end'), y todos los verbos de la historia se mantienen en pasado ('threw… blew out').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

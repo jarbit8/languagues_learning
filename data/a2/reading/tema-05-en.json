@@ -1,0 +1,383 @@
+{
+  "tema": 5,
+  "textos": [
+    {
+      "titulo": "La bolsa equivocada en el autobús",
+      "texto": "Last Wednesday afternoon, Ana was taking the bus home from the university after a long day of classes. She was tired, so while she was sitting near the back window, she listened to quiet music and held her black bag on her legs. A young stranger sat next to her with a black bag that looked just like hers. All of a sudden, the bus stopped downtown, and the stranger stood up quickly, grabbed Ana's bag by accident, and ran off the bus! Ana looked down two minutes later and felt shocked when she saw the wrong bag. She panicked and felt very worried because her computer, wallet, and class notes were in her bag! She got off at the next stop and opened the stranger's bag carefully to look for a name. Believe it or not, at that same time, the stranger came running back down the sidewalk holding Ana's bag! Both of them felt relieved and burst out laughing. What a relief!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana was sitting near the back window of the bus.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was Ana's bag?",
+          "respuesta": "black",
+          "aceptadas": ["a black bag"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did the stranger take Ana's bag?",
+          "opciones": [
+            "He took it by accident.",
+            "He did it on purpose.",
+            "Ana gave it to him."
+          ],
+          "respuesta": "He took it by accident."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana kept her phone and keys in her black bag.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ana feel when she saw the wrong bag?",
+          "opciones": [
+            "proud and excited",
+            "shocked and worried",
+            "shy and awkward"
+          ],
+          "respuesta": "shocked and worried"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The stranger was a student at the same university.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did the stranger run back to bring Ana's bag?",
+          "respuesta": "the sidewalk",
+          "aceptadas": ["sidewalk", "the next stop", "down the sidewalk"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana and the stranger do when they met again?",
+          "opciones": [
+            "They went to a café.",
+            "They called the driver.",
+            "They burst out laughing."
+          ],
+          "respuesta": "They burst out laughing."
+        }
+      ]
+    },
+    {
+      "titulo": "El secreto que casi se arruina",
+      "texto": "Last Friday, Paul and Sofia were planning a surprise party for their friend Laura's birthday. Keeping the secret was very difficult because Laura lived in the same apartment house as Sofia! On Friday evening, while Paul was visiting Sofia in her kitchen, they were talking about the snacks, music, and time for Saturday night. All of a sudden, the kitchen door opened, and Laura walked in holding a plate of sweet fruit! Paul stopped speaking right away, and he looked very red. Laura looked confused and asked, \"Hey, what are you two talking about?\" Paul felt really nervous and awkward, and Sofia thought the secret was over. Then Paul smiled quickly and told a funny joke about a surprise barbecue for his uncle's dog! Believe it or not, Laura burst out laughing and did not ask another question. When Laura left two minutes later, Paul and Sofia sat down on the chairs and said quietly, \"What a relief!\"",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What were Paul and Sofia planning for Laura?",
+          "opciones": [
+            "a surprise party",
+            "a weekend road trip",
+            "a backyard picnic"
+          ],
+          "respuesta": "a surprise party"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura walked into the kitchen holding a plate of fruit.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When was the surprise party planned?",
+          "respuesta": "Saturday night",
+          "aceptadas": ["Saturday", "on Saturday", "on Saturday night"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura knew the secret right away.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul make a joke about?",
+          "opciones": [
+            "a trip to Vancouver",
+            "his uncle's dog",
+            "a boring math exam"
+          ],
+          "respuesta": "his uncle's dog"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia bought twenty snacks for the party.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How did Laura look when Paul stopped speaking?",
+          "respuesta": "confused",
+          "aceptadas": ["very confused"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Paul and Sofia feel after Laura left?",
+          "opciones": [
+            "very disappointed",
+            "still embarrassed",
+            "very relieved"
+          ],
+          "respuesta": "very relieved"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre un día de emociones",
+      "texto": "Hi Maria, Guess what happened to me downtown today! You know that I still feel nervous when I speak English with strangers here in Toronto. This morning, while I was waiting at the subway station, an older woman came up to me and asked in a friendly voice how to get to the city museum. At first, I felt scared and confused because she spoke very fast. While I was trying to answer, I forgot two simple words and stopped in the middle of my sentence! I felt so embarrassed and awkward that my ears got hot. Then I told myself to calm down, stopped to think slowly, and showed her the route street by street with my hands. Believe it or not, the woman understood everything! She smiled warmly, thanked me two times, and said my English was very good. I felt so proud and walked to work in a good mood all day! Love, Emma",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where was Emma waiting when the older woman talked to her?",
+          "respuesta": "subway station",
+          "aceptadas": ["the subway station", "at the subway station"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The older woman wanted to go to the city museum.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Emma feel confused at first?",
+          "opciones": [
+            "The woman spoke very fast.",
+            "The station was very noisy.",
+            "Emma forgot her glasses."
+          ],
+          "respuesta": "The woman spoke very fast."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The woman did not understand Emma's route.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Emma feel when she forgot two words?",
+          "opciones": [
+            "very excited and happy",
+            "embarrassed and awkward",
+            "very angry and tired"
+          ],
+          "respuesta": "embarrassed and awkward"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The older woman was visiting Toronto from Montreal.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How did Emma feel as she walked to work?",
+          "respuesta": "proud",
+          "aceptadas": ["so proud", "very proud", "in a great mood"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is Emma writing this email to?",
+          "opciones": [
+            "her friend Laura",
+            "her sister Ana",
+            "her friend Maria"
+          ],
+          "respuesta": "her friend Maria"
+        }
+      ]
+    },
+    {
+      "titulo": "Una noche de ruidos extraños",
+      "texto": "Last weekend, Ben stayed at his uncle's small cabin in a quiet forest valley. On Saturday night, his uncle went to a friend's house in the village, so Ben stayed in the cabin by himself. At ten o'clock, while Ben was reading a comic book in bed, he heard a different voice outdoors right next to the window! All of a sudden, the light wind moved the trees, and someone hit the glass quietly. Ben freaked out and felt really scared! He stood up slowly, held his flashlight in his right hand, and walked carefully to the window. He turned on his strong flashlight and looked outdoors. Believe it or not, his cousin Lucas was standing under the tree with a big smile! Lucas arrived early for Sunday's hiking trip and made the funny voice on purpose as a joke. Ben opened the door, felt very relieved, and they both burst out laughing for ten minutes.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben was reading a comic book in bed at ten o'clock.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ben hold while walking to the window?",
+          "opciones": [
+            "his flashlight",
+            "his phone",
+            "his umbrella"
+          ],
+          "respuesta": "his flashlight"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who was standing under the tree outdoors?",
+          "respuesta": "his cousin",
+          "aceptadas": ["Lucas", "his cousin Lucas", "cousin Lucas"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas made the funny voice by accident.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Lucas come to the cabin?",
+          "opciones": [
+            "for a backyard barbecue",
+            "for Sunday's hiking trip",
+            "to bring hot chicken soup"
+          ],
+          "respuesta": "for Sunday's hiking trip"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben's uncle came back to the cabin at midnight.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How did Ben feel when he opened the door?",
+          "respuesta": "relieved",
+          "aceptadas": ["super relieved", "very relieved"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was Ben's uncle on Saturday night?",
+          "opciones": [
+            "at the downtown mall",
+            "at the train station",
+            "at a friend's house"
+          ],
+          "respuesta": "at a friend's house"
+        }
+      ]
+    },
+    {
+      "titulo": "El rumor de la universidad",
+      "texto": "On Sunday evening, Joel and Lee were studying in the university library for their difficult history exam on Friday. While they were reading their notes quietly, a classmate walked over and told them a bad rumor: the teacher changed the schedule, and the exam was tomorrow morning at eight! Joel and Lee looked at each other at the same time and panicked. They felt shocked, worried, and very confused because they still had four notebooks of notes to study! Lee wanted to stay at the library all night, and Joel felt disappointed because he planned to sleep early. Then Joel told Lee, \"Calm down! Let's check first.\" Joel sent a kind email to their teacher and checked the university website. Twenty minutes later, his phone rang with a message from the teacher: the rumor was wrong, and the exam was still on Friday morning! Joel and Lee smiled, felt relieved, and went home in a good mood.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where were Joel and Lee studying on Sunday evening?",
+          "respuesta": "the library",
+          "aceptadas": ["library", "university library", "the university library"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which subject were Joel and Lee studying for?",
+          "opciones": [
+            "history",
+            "science",
+            "computer science"
+          ],
+          "respuesta": "history"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The teacher really moved the exam to Monday morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel sent an email to check with their teacher.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did Joel wait for the teacher's message?",
+          "opciones": [
+            "ten minutes",
+            "twenty minutes",
+            "forty minutes"
+          ],
+          "respuesta": "twenty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The classmate started the rumor on purpose as a joke.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What day was the exam really on?",
+          "respuesta": "Friday",
+          "aceptadas": ["Friday morning", "friday", "on Friday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Lee want to do when he heard the rumor?",
+          "opciones": [
+            "go to a quiet café downtown",
+            "call his parents at his house",
+            "stay at the library all night"
+          ],
+          "respuesta": "stay at the library all night"
+        }
+      ]
+    },
+    {
+      "titulo": "Una llamada inesperada",
+      "texto": "Last month, Lucas applied for an important university scholarship to study computer science abroad in Canada. He waited three long weeks for an email, and every day he felt more nervous and worried. By Thursday evening, he had no news, so he felt really disappointed and thought he did not get it. While he was cooking chicken in his small kitchen and listening to slow music, his phone rang all of a sudden. He looked at the screen and saw a new number from Canada. He held the phone with a nervous hand and said, \"Hello?\" A warm, friendly voice answered and told him the awesome news: Lucas won the full scholarship! For five seconds, Lucas stood very still, shocked, and could not say a word. Then happy tears came to his eyes, and he had a big smile. He called his parents right away, and they felt so proud and excited for his future.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas applied for a scholarship to study in Canada.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did Lucas wait for news about the scholarship?",
+          "opciones": [
+            "three weeks",
+            "three months",
+            "three days"
+          ],
+          "respuesta": "three weeks"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was Lucas cooking when his phone rang?",
+          "respuesta": "chicken",
+          "aceptadas": ["some chicken", "dinner"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas got the scholarship news by email.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Lucas feel on Thursday evening before the call?",
+          "opciones": [
+            "angry and clumsy",
+            "really disappointed",
+            "calm and tired"
+          ],
+          "respuesta": "really disappointed"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas is going to study at a university in Montreal.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who did Lucas call right after the good news?",
+          "respuesta": "his parents",
+          "aceptadas": ["parents"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Lucas's first reaction to the voice on the phone?",
+          "opciones": [
+            "He burst out laughing.",
+            "He broke a glass plate.",
+            "He stood still, shocked."
+          ],
+          "respuesta": "He stood still, shocked."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "tema": 3,
+  "textos": [
+    {
+      "titulo": "Un día en la isla",
+      "texto": "Last Saturday, Ana and Laura took a day trip to a quiet island near Vancouver. They woke up early in the morning at six thirty, packed water, sandwiches, and sunscreen in their backpacks, and walked to the station. At the ticket window, they bought two round-trip tickets and caught the eight o'clock ferry. The ride over the sea took forty minutes, and the cool wind felt great. On the island, they chose a scenic route by the coast and rode bikes for two hours. Along the way, they saw tall green trees, small boats, and a peaceful little village. At noon, they stopped near a small lake, ate their sandwiches, and took many pictures of the mountains far away. In the afternoon, they explored two small souvenir stores and drank cold juice at a café. At six o'clock, they caught the last ferry back to the city. Both friends were tired, but the day trip was unforgettable.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Ana and Laura wake up?",
+          "respuesta": "six thirty",
+          "aceptadas": ["6:30", "at six thirty", "at 6:30", "half past six"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The ferry ride over the sea took forty minutes.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ana and Laura explore the coast?",
+          "opciones": [
+            "They rode bikes.",
+            "They drove a car.",
+            "They took a bus."
+          ],
+          "respuesta": "They rode bikes."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana and Laura bought one-way tickets for the ferry.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did they eat their sandwiches at noon?",
+          "opciones": [
+            "at a small café",
+            "near a small lake",
+            "on the city ferry"
+          ],
+          "respuesta": "near a small lake"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura bought a red hat at the souvenir store.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did they drink at the café in the afternoon?",
+          "respuesta": "cold juice",
+          "aceptadas": ["juice"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did they catch the last ferry back?",
+          "opciones": [
+            "at four o'clock",
+            "at eight o'clock",
+            "at six o'clock"
+          ],
+          "respuesta": "at six o'clock"
+        }
+      ]
+    },
+    {
+      "titulo": "Campamento junto a la cascada",
+      "texto": "Last weekend, Ben and Lucas went camping in a peaceful valley two hours from Calgary. On Saturday morning, they drove down the highway, left their car in a small parking lot, and walked twenty minutes with their heavy backpacks. At the campsite, they chose a quiet place near the river and built their green tent together. After lunch, they decided to go hiking on the long trail to see a tall waterfall in the middle of the valley. They climbed slowly for an hour because the trail was very long and high. When they finally arrived at the waterfall, Lucas said, \"What a view!\" They sat near the water, ate apples and cheese, and took thirty pictures. That night, it got cold and dark, so they used their flashlights, wore warm sweaters, and slept in the tent. On Sunday afternoon, they drove back home. Their legs hurt a little, but the adventure was really worth it.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ben and Lucas leave their car?",
+          "opciones": [
+            "in a small parking lot",
+            "next to the waterfall",
+            "in the quiet village"
+          ],
+          "respuesta": "in a small parking lot"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Lucas built their tent near the river.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was their tent?",
+          "respuesta": "green",
+          "aceptadas": ["a green tent"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Lucas slept in a small cabin at night.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did they eat near the waterfall?",
+          "opciones": [
+            "bread and hot soup",
+            "apples and cheese",
+            "pizza and popcorn"
+          ],
+          "respuesta": "apples and cheese"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas saw two brown animals in the forest.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many pictures did they take at the waterfall?",
+          "respuesta": "thirty",
+          "aceptadas": ["30", "thirty pictures", "30 pictures"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did they use when it got dark at night?",
+          "opciones": [
+            "their warm hats",
+            "their paper maps",
+            "their flashlights"
+          ],
+          "respuesta": "their flashlights"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo desde la cabaña",
+      "texto": "Hi Emma, I am writing to tell you about our road trip last weekend! My sister and I left Lima early in the morning on Friday and drove away on the highway for four hours. We chose a scenic mountain route far away from the noisy city. In the afternoon, we arrived at a small cabin in a peaceful valley. The cabin had two beds, a small kitchen, and a big table outdoors with a great view of the mountains. On Saturday, we went sightseeing in two old villages and explored a busy market. I forgot my sunscreen in the car, so my nose got a little red from the sun! On Sunday morning, we walked a short trail near the river, drank hot coffee outdoors, and took a lot of pictures. On our way back to Lima, we stopped at a restaurant for chicken soup. It was a relaxing weekend, and we want to go back next spring. Love, Sofia",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia took the road trip with her sister.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours did they drive on Friday?",
+          "respuesta": "four",
+          "aceptadas": ["4", "four hours", "4 hours"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Sofia and her sister stay?",
+          "opciones": [
+            "in a small cabin",
+            "at a big hotel",
+            "in a blue tent"
+          ],
+          "respuesta": "in a small cabin"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia used sunscreen on Saturday morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did they do on Saturday?",
+          "opciones": [
+            "They climbed a waterfall.",
+            "They explored two villages.",
+            "They swam in a cold lake."
+          ],
+          "respuesta": "They explored two villages."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The cabin cost fifty dollars each night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did they eat on their way back to Lima?",
+          "respuesta": "chicken soup",
+          "aceptadas": ["soup"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When do they want to go back to the valley?",
+          "opciones": [
+            "next winter",
+            "next summer",
+            "next spring"
+          ],
+          "respuesta": "next spring"
+        }
+      ]
+    },
+    {
+      "titulo": "Cuando nos perdimos en el bosque",
+      "texto": "Last Sunday, Joel and Lee planned a short hiking excursion near Halifax. They arrived at the forest parking lot at seven thirty, put water and snacks in their backpacks, and began walking on the blue trail. For the first hour, everything went well, and the forest was very quiet and green. Then, in the middle of the forest, they saw a small river and chose a different trail to take pictures. After thirty minutes, they did not see any trail map, and they got lost! Lee checked his phone, but there was no internet in the valley. They did not feel happy at first, because clouds came into the sky and the wind got cold. Good thing Joel always keeps a paper map and a flashlight in his backpack. They sat down, studied the map together, and found the right route back to the river. One hour later, they saw the parking lot again. They learned an important thing: always bring a map!",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was the first trail Joel and Lee walked on?",
+          "respuesta": "blue",
+          "aceptadas": ["the blue trail"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel and Lee arrived at the parking lot at nine o'clock.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did they leave the first trail?",
+          "opciones": [
+            "to take pictures near a river",
+            "to find a small café for lunch",
+            "to meet up with their classmates"
+          ],
+          "respuesta": "to take pictures near a river"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There was no internet on Lee's phone in the valley.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What helped them find the right route back?",
+          "opciones": [
+            "a kind guide",
+            "Joel's paper map",
+            "a website on Lee's phone"
+          ],
+          "respuesta": "Joel's paper map"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "It rained heavily while they were in the forest.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long did it take them to see the parking lot after reading the map?",
+          "respuesta": "one hour",
+          "aceptadas": ["an hour", "1 hour"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What other thing did Joel keep in his backpack?",
+          "opciones": [
+            "a small tent",
+            "a green umbrella",
+            "a flashlight"
+          ],
+          "respuesta": "a flashlight"
+        }
+      ]
+    },
+    {
+      "titulo": "Recorriendo la costa en tren",
+      "texto": "Two weeks ago, Maria decided to take a Saturday excursion along the coast. She did not want to drive on the busy highway, so she went to the train station early in the morning. She bought a round-trip ticket for twenty-five dollars and found a seat next to the window. During the ninety-minute ride, Maria watched the blue sea, small islands, and white clouds out the window. She arrived in a scenic town on the coast at ten o'clock and began sightseeing on foot. First, she explored the old square and visited a small history museum. At noon, she sat at a quiet restaurant near the beach and ordered fish, rice, and orange juice. In the afternoon, she walked on the beach, took many pictures of the sea, and bought two small souvenirs for her parents. She caught the six o'clock train back home and read a book on the way. It was a peaceful and unforgettable day.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Maria take the train instead of driving?",
+          "opciones": [
+            "She didn't want the busy highway.",
+            "Her old car did not work that day.",
+            "The round-trip ticket was free."
+          ],
+          "respuesta": "She didn't want the busy highway."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much did Maria's round-trip ticket cost?",
+          "respuesta": "twenty-five dollars",
+          "aceptadas": ["25 dollars", "$25", "25", "twenty-five"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria arrived in the town on the coast at ten o'clock.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria rode a bike in the town on the coast.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria order for lunch near the beach?",
+          "opciones": [
+            "chicken and vegetable soup",
+            "fish, rice, and orange juice",
+            "cheese pizza and cold tea"
+          ],
+          "respuesta": "fish, rice, and orange juice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria met an old friend at the history museum.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Maria buy for her parents?",
+          "respuesta": "two souvenirs",
+          "aceptadas": ["souvenirs", "two small souvenirs"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria do on the train ride back home?",
+          "opciones": [
+            "She slept for an hour.",
+            "She watched a movie.",
+            "She read a book."
+          ],
+          "respuesta": "She read a book."
+        }
+      ]
+    },
+    {
+      "titulo": "La excursión escolar de Paul",
+      "texto": "Last month, Paul went on a university excursion to a scenic valley far away from Arequipa. Twenty students and two teachers met at the campus parking lot at six in the morning and took a big bus. Before leaving, their teacher told everyone to bring water, sunscreen, a hat, and good sneakers. After three hours on the highway, the bus stopped near a quiet village in the middle of the valley. First, a friendly guide showed them old houses and told stories about the history of the town. After lunch, the students went hiking on a mountain trail for two hours. Paul climbed all the way to the highest place with his classmate Diego. From there, they saw green valleys, a blue river, and white snow on tall mountains far away. \"What a view!\" Paul said, and he took pictures for his family. They got back to campus at nine at night, exhausted, but everyone said the trip was worth it.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Twenty students went on the university excursion.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours did the bus ride take?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three hours", "3 hours"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who showed the students the old houses in the village?",
+          "opciones": [
+            "a friendly guide",
+            "their math teacher",
+            "a university driver"
+          ],
+          "respuesta": "a friendly guide"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul climbed to the highest place with his brother.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul see from the highest place?",
+          "opciones": [
+            "a busy city highway",
+            "valleys, a river, and snow",
+            "an island and two boats"
+          ],
+          "respuesta": "valleys, a river, and snow"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The students ate hot chicken soup in the village.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did the students get back to campus?",
+          "respuesta": "at nine",
+          "aceptadas": ["nine", "9", "9:00", "nine o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did the students meet at six in the morning?",
+          "opciones": [
+            "at the downtown train station",
+            "at the city park square",
+            "at the campus parking lot"
+          ],
+          "respuesta": "at the campus parking lot"
+        }
+      ]
+    }
+  ]
+}

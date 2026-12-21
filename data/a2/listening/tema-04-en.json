@@ -1,0 +1,318 @@
+{
+  "tema": 4,
+  "dialogos": [
+    {
+      "titulo": "Una caída en las escaleras",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul! Why are you walking so slowly? What happened?" },
+        { "hablante": "Paul", "texto": "I had a bad accident at school this morning." },
+        { "hablante": "Ana", "texto": "Oh no! Are you okay?" },
+        { "hablante": "Paul", "texto": "I'm fine now. I was walking down the stairs quickly." },
+        { "hablante": "Ana", "texto": "Were the stairs slippery from the rain?" },
+        { "hablante": "Paul", "texto": "Yes! Suddenly I fell and hit my ankle on the floor." },
+        { "hablante": "Ana", "texto": "Did you go to the hospital?" },
+        { "hablante": "Paul", "texto": "Yes, the doctor checked my ankle and put a bandage on it." },
+        { "hablante": "Ana", "texto": "Thank goodness it isn't broken! Be more careful next time." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Paul have his accident?",
+          "opciones": [
+            "on the stairs at school",
+            "in his apartment kitchen",
+            "on a slippery sidewalk"
+          ],
+          "respuesta": "on the stairs at school"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Paul hurt when he fell?",
+          "respuesta": "his ankle",
+          "aceptadas": ["ankle"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul broke his ankle this morning.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The doctor put a bandage on Paul's ankle.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why were the stairs slippery?",
+          "opciones": [
+            "from spilled soup",
+            "from the rain",
+            "from cold snow"
+          ],
+          "respuesta": "from the rain"
+        }
+      ]
+    },
+    {
+      "titulo": "Llanta ponchada en la carretera",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! You were late for dinner last night. What happened?" },
+        { "hablante": "Ben", "texto": "My car got a flat tire on the highway!" },
+        { "hablante": "Laura", "texto": "Oh no! Where were you driving?" },
+        { "hablante": "Ben", "texto": "I was driving from my parents' town back to downtown." },
+        { "hablante": "Laura", "texto": "Was there a lot of traffic?" },
+        { "hablante": "Ben", "texto": "Yes, a big traffic jam! Suddenly I heard something bad and stopped." },
+        { "hablante": "Laura", "texto": "Did you call a mechanic?" },
+        { "hablante": "Ben", "texto": "I walked to a gas station near there, and a kind mechanic helped me." },
+        { "hablante": "Laura", "texto": "Thank goodness you were near a gas station!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben got a flat tire on the highway.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was Ben driving from?",
+          "opciones": [
+            "from the city airport",
+            "from his busy office",
+            "from his parents' town"
+          ],
+          "respuesta": "from his parents' town"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who helped Ben with his flat tire?",
+          "respuesta": "a mechanic",
+          "aceptadas": ["mechanic", "a kind mechanic"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "There was no traffic on the highway.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ben find the mechanic?",
+          "opciones": [
+            "at a gas station",
+            "at a parking lot",
+            "at a bus stop"
+          ],
+          "respuesta": "at a gas station"
+        }
+      ]
+    },
+    {
+      "titulo": "Accidente en la cocina",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, why do you have a bandage on your finger?" },
+        { "hablante": "Lucas", "texto": "I was cooking vegetable soup last night, and I made a mistake." },
+        { "hablante": "Emma", "texto": "Did you cut yourself with the knife?" },
+        { "hablante": "Lucas", "texto": "Yes! I was cutting carrots quickly and looking at my phone." },
+        { "hablante": "Emma", "texto": "That was careless! Was there a lot of blood?" },
+        { "hablante": "Lucas", "texto": "Only a little, thank goodness. I also got a small burn on my wrist." },
+        { "hablante": "Emma", "texto": "How did you burn your wrist?" },
+        { "hablante": "Lucas", "texto": "I spilled hot soup while I was moving the plate." },
+        { "hablante": "Emma", "texto": "Watch out next time, Lucas! Be careful in the kitchen." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was Lucas cooking last night?",
+          "respuesta": "vegetable soup",
+          "aceptadas": ["soup"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Lucas cut his finger?",
+          "opciones": [
+            "The kitchen floor was slippery.",
+            "He was looking at his phone.",
+            "There was a power outage."
+          ],
+          "respuesta": "He was looking at his phone."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "There was a lot of blood on Lucas's finger.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas got a small burn on his wrist.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Lucas cutting when he got hurt?",
+          "opciones": [
+            "potatoes",
+            "tomatoes",
+            "carrots"
+          ],
+          "respuesta": "carrots"
+        }
+      ]
+    },
+    {
+      "titulo": "Café derramado en el café",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, look at my white shirt! I have a big brown stain." },
+        { "hablante": "Lee", "texto": "What happened? Did you spill coffee on yourself?" },
+        { "hablante": "Sofia", "texto": "Not me! I was walking to my table at the café with hot coffee." },
+        { "hablante": "Lee", "texto": "And then what happened?" },
+        { "hablante": "Sofia", "texto": "A man was running out the door, and he hit my elbow." },
+        { "hablante": "Lee", "texto": "Oh no! Did the hot coffee burn your hand?" },
+        { "hablante": "Sofia", "texto": "No, thank goodness! It only made a mess on my shirt and the floor." },
+        { "hablante": "Lee", "texto": "Did the man say sorry?" },
+        { "hablante": "Sofia", "texto": "Yes, he said, 'My bad, I didn't mean to!' and bought me a new cup." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color is the stain on Sofia's shirt?",
+          "opciones": [
+            "brown",
+            "green",
+            "yellow"
+          ],
+          "respuesta": "brown"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The hot coffee burned Sofia's hand.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did the running man hit?",
+          "respuesta": "her elbow",
+          "aceptadas": ["elbow"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The man bought Sofia a new cup of coffee.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the man doing when he hit Sofia?",
+          "opciones": [
+            "He was sitting at a table.",
+            "He was running out the door.",
+            "He was paying at the checkout."
+          ],
+          "respuesta": "He was running out the door."
+        }
+      ]
+    },
+    {
+      "titulo": "Apagón y tráfico",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, did the storm make problems on your street last night?" },
+        { "hablante": "Joel", "texto": "Yes! First, I was driving home in a bad traffic jam." },
+        { "hablante": "Maria", "texto": "Were the traffic lights working?" },
+        { "hablante": "Joel", "texto": "No! Suddenly there was a power outage in the city center." },
+        { "hablante": "Maria", "texto": "That sounds dangerous! Did you see any crash?" },
+        { "hablante": "Joel", "texto": "No crash, thank goodness, because everyone was driving slowly." },
+        { "hablante": "Maria", "texto": "Did you get home okay?" },
+        { "hablante": "Joel", "texto": "No! My car broke down right near my apartment at the last minute!" },
+        { "hablante": "Maria", "texto": "What a night! Did you have a flashlight at home?" },
+        { "hablante": "Joel", "texto": "Yes, I used my flashlight and ate cold sandwiches for dinner." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "There was a power outage during the storm.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was there no crash in the traffic jam?",
+          "opciones": [
+            "The road was really empty.",
+            "Everyone was driving slowly.",
+            "Police officers closed the street."
+          ],
+          "respuesta": "Everyone was driving slowly."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel cooked hot pasta for dinner at home.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Joel eat for dinner last night?",
+          "respuesta": "cold sandwiches",
+          "aceptadas": ["sandwiches"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What happened to Joel's car near his apartment?",
+          "opciones": [
+            "It got a flat tire.",
+            "It ran out of gas.",
+            "It broke down."
+          ],
+          "respuesta": "It broke down."
+        }
+      ]
+    },
+    {
+      "titulo": "Choque en bicicleta",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Ben, you have a big bruise on your arm! Are you okay?" },
+        { "hablante": "Ben", "texto": "Yes, I am fine now. I fell off my bike yesterday afternoon." },
+        { "hablante": "Ana", "texto": "Watch out! How did you fall?" },
+        { "hablante": "Ben", "texto": "I was riding fast in the park when a dog ran out of nowhere." },
+        { "hablante": "Ana", "texto": "Did you hit the dog?" },
+        { "hablante": "Ben", "texto": "No! I turned at the last minute, fell on the sidewalk, and hurt my knee." },
+        { "hablante": "Ana", "texto": "Did someone call 911?" },
+        { "hablante": "Ben", "texto": "No, it wasn't an emergency. A kind woman gave me a bandage." },
+        { "hablante": "Ana", "texto": "Thank goodness you didn't break your wrist or your arm!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where was Ben riding his bike yesterday?",
+          "respuesta": "the park",
+          "aceptadas": ["park", "in the park"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What ran out of nowhere in front of Ben?",
+          "opciones": [
+            "a dog",
+            "a cat",
+            "a kid"
+          ],
+          "respuesta": "a dog"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben hit the dog with his bike.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "No one needed to call 911.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who gave Ben a bandage?",
+          "opciones": [
+            "a police officer",
+            "his friend Ana",
+            "a kind woman"
+          ],
+          "respuesta": "a kind woman"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "tema": 5,
+  "dialogos": [
+    {
+      "titulo": "Un encuentro incómodo",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul, guess what happened to me at the café this morning!" },
+        { "hablante": "Paul", "texto": "What? You look like you are in a good mood." },
+        { "hablante": "Ana", "texto": "Wait until you hear this awkward anecdote. I saw a man in a blue jacket." },
+        { "hablante": "Paul", "texto": "Did you think he was me?" },
+        { "hablante": "Ana", "texto": "Yes! While I was walking in, I walked up and said, 'Hi, Paul!'" },
+        { "hablante": "Paul", "texto": "No way! What was his reaction?" },
+        { "hablante": "Ana", "texto": "He turned back, looked confused, and smiled. He was a stranger!" },
+        { "hablante": "Paul", "texto": "You must have felt so embarrassed!" },
+        { "hablante": "Ana", "texto": "I did at first, then we both burst out laughing." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ana meet the stranger?",
+          "opciones": [
+            "at the café",
+            "at the mall",
+            "at the park"
+          ],
+          "respuesta": "at the café"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The man in the blue jacket was Paul's brother.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color jacket was the stranger wearing?",
+          "respuesta": "blue",
+          "aceptadas": ["a blue jacket"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana and the stranger burst out laughing.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did the stranger look at Ana?",
+          "opciones": [
+            "very angry and tired",
+            "confused and smiling",
+            "very scared and quiet"
+          ],
+          "respuesta": "confused and smiling"
+        }
+      ]
+    },
+    {
+      "titulo": "El teléfono perdido",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, why did you look so worried on the subway yesterday?" },
+        { "hablante": "Ben", "texto": "While I was getting off the train, I could not find my phone!" },
+        { "hablante": "Laura", "texto": "Oh no! Did you panic?" },
+        { "hablante": "Ben", "texto": "Yes, I really freaked out! I thought I lost it downtown." },
+        { "hablante": "Laura", "texto": "What did you do?" },
+        { "hablante": "Ben", "texto": "I asked a woman to call my number while I checked my backpack." },
+        { "hablante": "Laura", "texto": "And did it ring?" },
+        { "hablante": "Ben", "texto": "Believe it or not, it rang in my coat! I felt so relieved." },
+        { "hablante": "Laura", "texto": "What a relief! You need to calm down next time." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben was getting off the train when he looked for his phone.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who called Ben's phone number to help him?",
+          "opciones": [
+            "his friend Laura",
+            "a police officer",
+            "a woman near him"
+          ],
+          "respuesta": "a woman near him"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Ben's phone finally ring?",
+          "respuesta": "his coat",
+          "aceptadas": ["coat", "in his coat"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben lost his phone at a restaurant downtown.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ben feel when he found his phone?",
+          "opciones": [
+            "very relieved",
+            "very nervous",
+            "very confused"
+          ],
+          "respuesta": "very relieved"
+        }
+      ]
+    },
+    {
+      "titulo": "Broma en la oficina",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, did you hear the rumor about our boss moving to France?" },
+        { "hablante": "Lucas", "texto": "Yes! I heard it while I was drinking coffee in the kitchen." },
+        { "hablante": "Emma", "texto": "I was shocked and a little disappointed when Diego told me." },
+        { "hablante": "Lucas", "texto": "Me too! Everyone looked worried all morning." },
+        { "hablante": "Emma", "texto": "Guess what? It wasn't a plan. It was only a joke!" },
+        { "hablante": "Lucas", "texto": "You're kidding! Did Diego start that rumor on purpose?" },
+        { "hablante": "Emma", "texto": "Yes, our boss is only taking a two-week vacation in Paris." },
+        { "hablante": "Lucas", "texto": "What a relief! I really like working with her." },
+        { "hablante": "Emma", "texto": "Now everyone is laughing about our funny reaction." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the rumor about their boss?",
+          "opciones": [
+            "She was leaving her job.",
+            "She was moving to France.",
+            "She was closing the office."
+          ],
+          "respuesta": "She was moving to France."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who started the rumor at the office?",
+          "respuesta": "Diego",
+          "aceptadas": ["diego"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Their boss is really moving to France for work.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Their boss is taking a two-week vacation in Paris.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Lucas doing when he heard the rumor?",
+          "opciones": [
+            "reading an email",
+            "calling a friend",
+            "drinking coffee"
+          ],
+          "respuesta": "drinking coffee"
+        }
+      ]
+    },
+    {
+      "titulo": "Una gran sorpresa en el aeropuerto",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, guess what happened at the airport on Saturday night!" },
+        { "hablante": "Lee", "texto": "Tell me! Did your uncle's flight have a delay?" },
+        { "hablante": "Sofia", "texto": "No! While I was waiting near the arrival gate, I heard a voice I knew." },
+        { "hablante": "Lee", "texto": "Whose voice was it?" },
+        { "hablante": "Sofia", "texto": "My best friend Maria from Peru! She walked out right behind my uncle." },
+        { "hablante": "Lee", "texto": "No way! Was it a big surprise?" },
+        { "hablante": "Sofia", "texto": "Yes! They kept it a secret for two months!" },
+        { "hablante": "Lee", "texto": "What was your reaction?" },
+        { "hablante": "Sofia", "texto": "I was so surprised and excited that I cried and smiled at the same time." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who was Sofia waiting for at the airport?",
+          "respuesta": "her uncle",
+          "aceptadas": ["uncle"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who surprised Sofia at the arrival gate?",
+          "opciones": [
+            "her best friend Maria",
+            "her brother Lucas Lee",
+            "her older sister Laura"
+          ],
+          "respuesta": "her best friend Maria"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria and Sofia's uncle kept the visit a secret for two months.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia's uncle's flight arrived late.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sofia do when she saw Maria?",
+          "opciones": [
+            "She felt very awkward.",
+            "She cried and smiled.",
+            "She ran to the car."
+          ],
+          "respuesta": "She cried and smiled."
+        }
+      ]
+    },
+    {
+      "titulo": "Examen difícil y alivio",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hey, Joel! You have a big smile today. How did your English exam go?" },
+        { "hablante": "Joel", "texto": "I passed with a great grade! I feel so proud right now." },
+        { "hablante": "Maria", "texto": "Awesome! Were you nervous before it started?" },
+        { "hablante": "Joel", "texto": "Very nervous! While I was sitting in the classroom, my hands felt cold." },
+        { "hablante": "Maria", "texto": "Were the reading questions difficult?" },
+        { "hablante": "Joel", "texto": "At the start, I felt confused and scared I was going to fail." },
+        { "hablante": "Maria", "texto": "How did you finish on time?" },
+        { "hablante": "Joel", "texto": "I drank some water, told myself to calm down, and read slowly." },
+        { "hablante": "Maria", "texto": "What a relief! Let's grab a bite after class." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Joel passed his English exam with a great grade.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Joel feel at the start of the exam?",
+          "opciones": [
+            "calm and tired",
+            "confused and scared",
+            "happy and relaxed"
+          ],
+          "respuesta": "confused and scared"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Joel drink to help himself calm down?",
+          "respuesta": "water",
+          "aceptadas": ["some water"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel did not finish his exam on time.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Maria want to do after class?",
+          "opciones": [
+            "study in the library",
+            "watch a funny movie",
+            "grab a bite together"
+          ],
+          "respuesta": "grab a bite together"
+        }
+      ]
+    },
+    {
+      "titulo": "Dos mensajes al mismo tiempo",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Lucas, why did you look embarrassed at lunch today?" },
+        { "hablante": "Lucas", "texto": "Believe it or not, I sent a secret message to Ben by accident!" },
+        { "hablante": "Ana", "texto": "You're kidding! About his surprise party on Saturday?" },
+        { "hablante": "Lucas", "texto": "Yes! I was texting you and Ben at the same time." },
+        { "hablante": "Ana", "texto": "Did Ben see the message?" },
+        { "hablante": "Lucas", "texto": "He did! I panicked and called him right away." },
+        { "hablante": "Ana", "texto": "So now he knows about the party?" },
+        { "hablante": "Lucas", "texto": "No! I said it was a movie joke, and he believed me." },
+        { "hablante": "Ana", "texto": "What a relief! Be careful next time!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Lucas send the message to Ben?",
+          "opciones": [
+            "He sent it by accident.",
+            "He did it on purpose.",
+            "Ana told him to send it."
+          ],
+          "respuesta": "He sent it by accident."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The secret message was about a surprise party for Ben.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When is Ben's surprise party?",
+          "respuesta": "Saturday",
+          "aceptadas": ["on Saturday", "saturday", "on saturday"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben got angry because he knew about the party.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Lucas tell Ben on the phone?",
+          "opciones": [
+            "He lost his phone at school.",
+            "Ana sent the wrong message.",
+            "It was a joke about a movie."
+          ],
+          "respuesta": "It was a joke about a movie."
+        }
+      ]
+    }
+  ]
+}
