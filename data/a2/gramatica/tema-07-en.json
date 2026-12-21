@@ -1,0 +1,298 @@
+{
+  "tema": 7,
+  "titulo": "Comparativos y superlativos: -er/more, -est/most, as…as e irregulares",
+  "regla": "**Comparativos (comparar dos opciones):**\n• **Adjetivos cortos (1 sílaba o 2 terminados en '-y'):** agregan '-er' + 'than' ('cheaper than', 'brighter than', 'smaller than'). Ortografía: si acaba en '-e' suma '-r' ('safe → safer', 'nice → nicer'); consonante-vocal-consonante duplica la última consonante ('big → bigger', 'hot → hotter'); consonante + '-y' cambia a '-ier' ('cozy → cozier', 'noisy → noisier', 'friendly → friendlier').\n• **Adjetivos largos (2 o más sílabas):** usan 'more + adjetivo + than' ('more spacious than', 'more modern than', 'more comfortable than', 'more convenient than', 'more expensive than'). Para inferioridad usa 'less + adjetivo + than' ('less expensive than', 'less noisy than').\n• **Igualdad ('as…as'):** 'as + adjetivo + as' ('as big as') y en negativo 'not as + adjetivo + as' ('not as modern as'). Para reforzar un comparativo usa 'much' o 'way' ('much better', 'way more expensive').\n\n**Superlativos (el máximo o mínimo de un grupo de 3 o más):**\n• **Cortos:** 'the + adjetivo + -est' ('the cheapest', 'the brightest', 'the biggest', 'the quietest', 'the coziest').\n• **Largos:** 'the most + adjetivo' ('the most spacious', 'the most convenient', 'the most modern') o 'the least + adjetivo' ('the least expensive'). Con lugares o grupos se usa 'in' ('in the neighborhood', 'in the city').\n\n**Irregulares clave:** 'good → better → the best', 'bad → worse → the worst', 'far → farther/further'. Para enfatizar el superlativo en Norteamérica es muy común 'by far the best'.",
+  "pronunciacion": "En inglés norteamericano, 'than' y 'as' rara vez suenan fuertes: 'cheaper than' se enlaza como 'CHI-per den' (o 'CHI-per dn') y 'as big as' suena 'as BIG as'. En 'better', la doble 't' suena como una 'd' suave ('BE-der'), y en 'comfortable' se pronuncian solo tres sílabas ('KAMF-ter-bol').",
+  "trampa": "Nunca mezcles 'more' con '-er' ni 'most' con '-est': di 'cheaper' (nunca 'more cheaper') y 'better' (nunca 'more better'). Recuerda también no omitir 'the' en el superlativo ('the biggest apartment', no 'biggest apartment') y usar 'than' (no 'that') para comparar. En Norteamérica 'apartment' y 'elevator' son las formas estándar, y la planta baja es 'the first floor'.",
+  "ejemplos": [
+    {
+      "frase": "This bright apartment is cheaper and bigger than my old studio.",
+      "traduccion": "Este departamento luminoso es más barato y más grande que mi estudio anterior.",
+      "comoSeLee": "dis brait a-PART-ment is CHI-per and BI-guer den mai ould STU-di-ou"
+    },
+    {
+      "frase": "Rent downtown is way more expensive, and the neighborhood is less quiet.",
+      "traduccion": "El alquiler en el centro es muchísimo más caro y el vecindario es menos tranquilo.",
+      "comoSeLee": "rent daun-TAUN is uei mor iks-PEN-siv, and da NEI-ber-jud is les KUAI-et"
+    },
+    {
+      "frase": "The basement room is not as spacious as the living room on the second floor.",
+      "traduccion": "El cuarto del sótano no es tan espacioso como la sala del segundo piso.",
+      "comoSeLee": "da BEIS-ment rum is nat as SPEI-shas as da LI-ving rum an da SE-kond flor"
+    },
+    {
+      "frase": "Paul is the quietest tenant on this floor, and his studio is the coziest.",
+      "traduccion": "Paul es el inquilino más tranquilo de este piso y su estudio es el más acogedor.",
+      "comoSeLee": "pol is da KUAI-e-test TE-nant an dis flor, and jis STU-di-ou is da KOU-si-est"
+    },
+    {
+      "frase": "This modern apartment close to downtown is the most convenient place for my job.",
+      "traduccion": "Este departamento moderno cerca del centro es el lugar más conveniente para mi trabajo.",
+      "comoSeLee": "dis MA-dern a-PART-ment klous tu daun-TAUN is da moust kon-VI-nient pleis for mai YAB"
+    },
+    {
+      "frase": "This furnished apartment is by far the best place we saw today, and that old house was the worst.",
+      "traduccion": "Este departamento amoblado es por mucho el mejor lugar que vimos hoy, y esa casa vieja fue la peor.",
+      "comoSeLee": "dis FER-nisht a-PART-ment is bai far da BEST pleis ui so tu-DEI, and dat ould jaus uaz da UERST"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "The rent here is ___ than my old apartment. (cheap)",
+      "respuesta": "cheaper"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Our new landlord is ___ than the old one. (friendly)",
+      "respuesta": "friendlier"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "This modern kitchen is ___ spacious than my sister's kitchen. (comparativo)",
+      "respuesta": "more"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "The studio is not ___ big as a two-bedroom house. (igualdad)",
+      "respuesta": "as"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "This bright studio is ___ than my old bedroom.",
+      "opciones": [
+        "more big",
+        "bigger",
+        "biggest"
+      ],
+      "respuesta": "bigger"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Rent downtown is way ___ than in a quiet neighborhood.",
+      "opciones": [
+        "most expensive",
+        "as expensive",
+        "more expensive"
+      ],
+      "respuesta": "more expensive"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Our new hallway is ___ as the old one.",
+      "opciones": [
+        "not as noisy",
+        "not noisy as",
+        "not more noisy"
+      ],
+      "respuesta": "not as noisy"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: el ascensor es más rápido que las escaleras.",
+      "opciones": [
+        "The",
+        "elevator",
+        "is",
+        "faster",
+        "than",
+        "the",
+        "stairs"
+      ],
+      "respuesta": "The elevator is faster than the stairs"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: este vecindario es menos ruidoso que el centro.",
+      "opciones": [
+        "This",
+        "neighborhood",
+        "is",
+        "less",
+        "noisy",
+        "than",
+        "downtown"
+      ],
+      "respuesta": "This neighborhood is less noisy than downtown"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "This sofa is more cheaper than that old chair.",
+      "respuesta": "This sofa is cheaper than that old chair."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My new apartment is as modern than yours.",
+      "respuesta": "My new apartment is as modern as yours."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Este vecindario es más seguro que el centro.",
+      "respuesta": "This neighborhood is safer than downtown.",
+      "aceptadas": [
+        "this neighborhood is safer than downtown"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "El alquiler aquí es mucho mejor.",
+      "respuesta": "The rent here is much better.",
+      "aceptadas": [
+        "the rent here is much better",
+        "rent here is much better.",
+        "rent here is much better"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "With three huge windows, the kitchen is the ___ room in the house. (bright)",
+      "respuesta": "brightest"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "That pet-friendly apartment is the ___ convenient place near the subway. (superlativo)",
+      "respuesta": "most"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "This cozy apartment is much ___ than the basement studio. (good)",
+      "respuesta": "better"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul is ___ tenant on the second floor.",
+      "opciones": [
+        "the quietest",
+        "most quiet",
+        "quieter than"
+      ],
+      "respuesta": "the quietest"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "This modern apartment is by far ___ place we saw today.",
+      "opciones": [
+        "the better",
+        "the best",
+        "most good"
+      ],
+      "respuesta": "the best"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "That noisy basement room was ___ apartment in the neighborhood.",
+      "opciones": [
+        "the worse",
+        "more bad",
+        "the worst"
+      ],
+      "respuesta": "the worst"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: este es el departamento más espacioso de la ciudad.",
+      "opciones": [
+        "This",
+        "is",
+        "the",
+        "most",
+        "spacious",
+        "apartment",
+        "in",
+        "the",
+        "city"
+      ],
+      "respuesta": "This is the most spacious apartment in the city"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: el estudio de Laura es el lugar más acogedor.",
+      "opciones": [
+        "Laura's",
+        "studio",
+        "is",
+        "the",
+        "coziest",
+        "place"
+      ],
+      "respuesta": "Laura's studio is the coziest place"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "This new lease is more better than our old lease.",
+      "respuesta": "This new lease is better than our old lease."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My roommate found the most big bedroom in the house.",
+      "respuesta": "My roommate found the biggest bedroom in the house."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Este es el departamento más cómodo de todos.",
+      "respuesta": "This is the most comfortable apartment of all.",
+      "aceptadas": [
+        "this is the most comfortable apartment of all"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ese cuarto viejo era el peor lugar del vecindario.",
+      "respuesta": "That old room was the worst place in the neighborhood.",
+      "aceptadas": [
+        "that old room was the worst place in the neighborhood"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Comparativos: -er, more, less y as…as",
+      "regla": "**Cortos:** adjetivo + '-er' + 'than' ('cheaper than', 'bigger than', 'safer than', 'friendlier than'). **Largos:** 'more/less' + adjetivo + 'than' ('more spacious than', 'less noisy than'). **Igualdad:** 'as' + adjetivo + 'as' y 'not as' + adjetivo + 'as'.",
+      "trampa": "No uses 'more' delante de un adjetivo corto con '-er' ('cheaper', nunca 'more cheaper') y recuerda usar 'than' (no 'that') para comparar dos viviendas.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Superlativos (-est / the most) e irregulares",
+      "regla": "**Superlativos cortos:** 'the' + '-est' ('the brightest', 'the quietest', 'the coziest'). **Largos:** 'the most / the least' + adjetivo ('the most comfortable'). **Irregulares:** 'good → better → the best', 'bad → worse → the worst', 'far → farther/further'.",
+      "trampa": "Siempre coloca 'the' antes del superlativo ('the best place', 'the worst room') y nunca formes 'more better' ni 'the most big'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

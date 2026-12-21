@@ -1,0 +1,308 @@
+{
+  "tema": 11,
+  "titulo": "Habilidad y peticiones corteses: can, could y be able to",
+  "regla": "**Habilidad en presente y pasado general ('can' y 'could'):**\n• **Presente ('can / can't' + verbo base):** habilidades actuales en el trabajo ('I can manage a team', 'She can speak English fluently', 'Can you work full-time?').\n• **Pasado general ('could / couldn't' + verbo base):** habilidades generales que tenías o no tenías antes ('When I was an intern, I could handle simple emails', 'Two years ago, I couldn't lead a meeting in English').\n• **Peticiones corteses en entrevistas y oficina ('Could you…?' / 'Could I…?'):** más profesional y respetuoso que 'Can you…?' ('Could you tell me about your strengths?', 'Could I speak with the manager?').\n\n**'be able to' (presente, futuro e infinitivo, y logros puntuales en pasado):**\n• **¿Por qué existe 'be able to'?** Porque 'can' NO tiene futuro ni infinitivo. Usa **'will be able to'** para el futuro ('Will you be able to start on Monday?') y **'want/need/hope to be able to'** tras otro verbo ('I want to be able to lead a team').\n• **Logro concreto en el pasado ('was/were able to'):** cuando lograste algo difícil en UNA ocasión específica, usa 'was/were able to' ('We were able to finish before the deadline', 'She was able to get promoted last year'). En negativo pasado sirven tanto 'couldn't' como 'wasn't/weren't able to'.",
+  "pronunciacion": "En inglés norteamericano, 'can' afirmativo suele reducirse a 'kn' ('ai kn JAN-del it'), mientras 'can't' suena fuerte y claro con vocal abierta /æ/ ('KANT'). En 'Could you…?' se enlaza en 'KU-yu', y 'resume' se pronuncia en tres sílabas: 'RE-su-mei' (en Norteamérica suele escribirse sin tildes).",
+  "trampa": "Nunca combines 'will' o 'to' con 'can': di 'I will be able to work overtime' (nunca 'I will can') y 'I want to be able to manage a team' (nunca 'I want to can'). Para negar 'could' en pasado di 'couldn't' (nunca 'didn't could'). Además, en Norteamérica se dice 'resume' (no 'CV' para trabajos generales).",
+  "ejemplos": [
+    {
+      "frase": "I can lead client meetings and handle urgent emails on time.",
+      "traduccion": "Puedo liderar reuniones con clientes y encargarme de correos urgentes a tiempo.",
+      "comoSeLee": "ai kan lid KLAI-ent MI-tings and JAN-del ER-yent I-meils an taim"
+    },
+    {
+      "frase": "Three years ago, I couldn't speak English fluently during job interviews.",
+      "traduccion": "Hace tres años no podía hablar inglés con fluidez durante las entrevistas de trabajo.",
+      "comoSeLee": "zri yirs a-GOU, ai KU-dent spik ING-glish FLU-ent-li DU-ring yab IN-ter-vius"
+    },
+    {
+      "frase": "Could you tell me more about your experience and your biggest strength?",
+      "traduccion": "¿Podría contarme más sobre su experiencia y su mayor fortaleza?",
+      "comoSeLee": "KU-yu tel mi mor a-BAUT yur iks-PI-ri-ens and yur BI-guest STRENGZ"
+    },
+    {
+      "frase": "Will you be able to start the morning shift next Monday?",
+      "traduccion": "¿Podrás empezar el turno de la mañana el próximo lunes?",
+      "comoSeLee": "uil yu bi EI-bol tu start da MOR-ning shift nekst MAN-dei"
+    },
+    {
+      "frase": "The deadline was close, but our team was able to finish the project early.",
+      "traduccion": "La fecha límite estaba cerca, pero nuestro equipo pudo terminar el proyecto temprano.",
+      "comoSeLee": "da DED-lain uaz klous, bat aur tim uaz EI-bol tu FI-nish da PRA-yekt ER-li"
+    },
+    {
+      "frase": "Maria hopes to be able to do remote work full-time after she gets promoted.",
+      "traduccion": "Maria espera poder hacer trabajo remoto a tiempo completo después de ser ascendida.",
+      "comoSeLee": "ma-RI-a joups tu bi EI-bol tu du ri-MOUT uerk ful-TAIM AF-ter shi gets pro-MOU-ted"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "My coworker Paul ___ train the new interns this week. (habilidad presente)",
+      "respuesta": "can"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "When Ana was a student, she ___ work full-time because of her classes. (habilidad pasada negativa)",
+      "respuesta": "couldn't",
+      "aceptadas": [
+        "could not"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ I speak with the store manager about this job, please? (petición cortés)",
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you ___ me your new resume by email? (send)",
+      "respuesta": "send"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Laura is fluent in French, and she ___ speak Spanish too.",
+      "opciones": [
+        "able to",
+        "can to",
+        "can"
+      ],
+      "respuesta": "can"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Three years ago, Ben ___ lead a team meeting in English.",
+      "opciones": [
+        "couldn't",
+        "didn't can",
+        "can't"
+      ],
+      "respuesta": "couldn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ you tell me more about your work experience, please?",
+      "opciones": [
+        "Are",
+        "Could",
+        "Did"
+      ],
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: puedo manejar bien el presupuesto de la oficina.",
+      "opciones": [
+        "I",
+        "can",
+        "manage",
+        "the",
+        "office",
+        "budget",
+        "well"
+      ],
+      "respuesta": "I can manage the office budget well"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podrías encargarte de este cliente hoy?",
+      "opciones": [
+        "Could",
+        "you",
+        "handle",
+        "this",
+        "client",
+        "today"
+      ],
+      "respuesta": "Could you handle this client today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She can to speak English and Spanish with clients.",
+      "respuesta": "She can speak English and Spanish with clients."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Last year I didn't could lead a big meeting.",
+      "respuesta": "Last year I couldn't lead a big meeting.",
+      "aceptadas": [
+        "Last year I could not lead a big meeting."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Puedo trabajar tiempo completo a partir del lunes.",
+      "respuesta": "I can work full-time from Monday.",
+      "aceptadas": [
+        "i can work full-time from monday",
+        "I can work full-time starting Monday.",
+        "I can start full-time on Monday."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Podrías enviarme tu currículum hoy?",
+      "respuesta": "Could you send me your resume today?",
+      "aceptadas": [
+        "could you send me your resume today"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We will ___ able to hire two new programmers next month. (be)",
+      "respuesta": "be"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Yesterday Sofia ___ able to get a raise after her meeting. (be - pasado)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Are you ___ to work overtime on Friday evening? (capaz)",
+      "respuesta": "able"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Will you ___ come to the interview on Tuesday morning?",
+      "opciones": [
+        "can to",
+        "be able to",
+        "to be able"
+      ],
+      "respuesta": "be able to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "The deadline was close, but we ___ finish the project on time.",
+      "opciones": [
+        "can",
+        "was able to",
+        "were able to"
+      ],
+      "respuesta": "were able to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I want ___ manage a bigger team next year.",
+      "opciones": [
+        "to be able to",
+        "be able to",
+        "can be able"
+      ],
+      "respuesta": "to be able to"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: podré empezar el trabajo el próximo lunes.",
+      "opciones": [
+        "I",
+        "will",
+        "be",
+        "able",
+        "to",
+        "start",
+        "the",
+        "job",
+        "next",
+        "Monday"
+      ],
+      "respuesta": "I will be able to start the job next Monday"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Lucas pudo conseguir un ascenso el año pasado.",
+      "opciones": [
+        "Lucas",
+        "was",
+        "able",
+        "to",
+        "get",
+        "a",
+        "promotion",
+        "last",
+        "year"
+      ],
+      "respuesta": "Lucas was able to get a promotion last year"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Next week I will can train the new employee.",
+      "respuesta": "Next week I will be able to train the new employee."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "They was able to finish the work before noon.",
+      "respuesta": "They were able to finish the work before noon."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Podrás venir a la entrevista el jueves?",
+      "respuesta": "Will you be able to come to the interview on Thursday?",
+      "aceptadas": [
+        "will you be able to come to the interview on thursday",
+        "Can you come to the interview on Thursday?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Pudimos terminar el proyecto antes de la fecha límite.",
+      "respuesta": "We were able to finish the project before the deadline.",
+      "aceptadas": [
+        "we were able to finish the project before the deadline"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Habilidad presente/pasada y peticiones corteses: can y could",
+      "regla": "**Presente:** 'can / can't' + verbo base. **Pasado general:** 'could / couldn't' + verbo base. **Peticiones corteses en entrevistas y oficina:** 'Could you…?' y 'Could I…?'.",
+      "trampa": "Ni 'can' ni 'could' llevan 'to' después, y el pasado negativo es 'couldn't' (nunca 'didn't could').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Futuro, infinitivo y logros pasados: be able to",
+      "regla": "**Futuro:** 'will be able to' ('I will be able to start Monday'). **Tras otros verbos:** 'want/hope/need to be able to'. **Logro concreto pasado:** 'was/were able to' ('We were able to finish before the deadline').",
+      "trampa": "Nunca digas 'will can' ni 'want to can'; en futuro o después de otro verbo siempre entra 'be able to'. Y conjuga bien 'was' (singular) vs. 'were' (plural).",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

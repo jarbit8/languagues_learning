@@ -1,0 +1,305 @@
+{
+  "tema": 10,
+  "titulo": "Cuantificadores: much, many, a lot of, a few, a little, enough, too much y too many",
+  "regla": "**Contables vs. incontables con el dinero:**\n• **Incontables (no llevan plural):** 'money', 'cash', 'debt', 'interest', 'income', 'rent', 'time', 'coffee'. Usan **'much'** (sobre todo en negativos y preguntas: 'How much cash do you have?', 'I don't have much money') y **'a little'** (un poco: 'a little cash', 'a little extra income').\n• **Contables en plural:** 'dollars', 'coins', 'bills', 'fees', 'expenses', 'loans', 'cards', 'receipts'. Usan **'many'** ('How many coins?', 'There aren't many ATMs') y **'a few'** (unos pocos: 'a few dollars', 'a few fees').\n• **'a lot of':** sirve para AMBOS (contables e incontables) y es la opción más natural en afirmativo ('a lot of money', 'a lot of expenses').\n\n**Exceso ('too much' / 'too many') y suficiencia ('enough'):**\n• **'too much' + incontable:** más de lo deseable ('too much money', 'too much debt', 'too much interest').\n• **'too many' + contable plural:** demasiados ('too many fees', 'too many bills', 'too many credit cards').\n• **'enough' (suficiente):** cambia de posición según la palabra que acompaña:\n  - **ANTES de sustantivos:** 'enough money', 'enough cash', 'enough dollars', 'not enough income'.\n  - **DESPUÉS de adjetivos:** 'cheap enough', 'affordable enough', 'reasonable enough'.",
+  "pronunciacion": "En inglés norteamericano, 'a lot of' se reduce a 'a LA-da' en habla rápida ('a LA-da MA-ni'), y 'a little' suena 'a LI-dol' con una 'd' suave. En 'debt', la 'b' es muda ('DET'), y en 'enough', la 'gh' suena /f/ ('i-NAF').",
+  "trampa": "Recuerda que 'money' es INCONTABLE: nunca digas 'many money' ni 'too many money' (di 'much money', 'a lot of money', 'too much money'). Además, vigila la posición de 'enough': va ANTES del sustantivo ('enough cash') pero DESPUÉS del adjetivo ('affordable enough', nunca 'enough affordable'). Y en afirmativo prefiere 'a lot of' antes que 'much' solo.",
+  "ejemplos": [
+    {
+      "frase": "How much cash do we need? I only have a little money and a few coins.",
+      "traduccion": "¿Cuánto efectivo necesitamos? Solo tengo un poco de dinero y unas pocas monedas.",
+      "comoSeLee": "jau mach kash du ui nid? ai OUN-li jav a LI-dol MA-ni and a fiu KOINS"
+    },
+    {
+      "frase": "There aren't many ATMs here, and our checking account saves us a lot of fees.",
+      "traduccion": "No hay muchos cajeros automáticos aquí, y nuestra cuenta corriente nos ahorra muchas comisiones.",
+      "comoSeLee": "der arnt ME-ni ei-ti-EMS jir, and aur CHE-king a-KAUNT seivs as a LA-da FIS"
+    },
+    {
+      "frase": "She earns a lot of income now, so she puts a little money into savings every week.",
+      "traduccion": "Ella gana bastantes ingresos ahora, así que pone un poco de dinero en ahorros cada semana.",
+      "comoSeLee": "shi erns a LA-da IN-kam nau, sou shi puts a LI-dol MA-ni IN-tu SEI-vings E-vri UIK"
+    },
+    {
+      "frase": "Too much credit card debt can make you feel really stressed.",
+      "traduccion": "Demasiada deuda de tarjeta de crédito puede hacerte sentir muy estresado.",
+      "comoSeLee": "tu mach KRE-did kard det kan meik yu fil RI-li STREST"
+    },
+    {
+      "frase": "There are too many small fees on this bank loan.",
+      "traduccion": "Hay demasiadas comisiones pequeñas en este préstamo bancario.",
+      "comoSeLee": "der ar tu ME-ni smol fis an dis bank LOUN"
+    },
+    {
+      "frase": "We don't have enough savings yet, and that apartment isn't affordable enough for our budget.",
+      "traduccion": "Todavía no tenemos suficientes ahorros, y ese departamento no es lo bastante accesible para nuestro presupuesto.",
+      "comoSeLee": "ui dount jav i-NAF SEI-vings yet, and dat a-PART-ment I-zent a-FOR-da-bol i-NAF for aur BA-yet"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "How ___ interest does that bank loan have? (incontable)",
+      "respuesta": "much"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "How ___ bills do we have to pay this month? (contable)",
+      "respuesta": "many"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I only have a ___ cash in my wallet right now. (un poco)",
+      "respuesta": "little"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We saved a ___ of money by cooking at home every week. (mucho)",
+      "respuesta": "lot"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How ___ cash do you have in your wallet?",
+      "opciones": [
+        "many",
+        "much",
+        "a few"
+      ],
+      "respuesta": "much"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "There aren't ___ ATMs near my neighborhood.",
+      "opciones": [
+        "much",
+        "a little",
+        "many"
+      ],
+      "respuesta": "many"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I only need ___ extra dollars for the taxi tip.",
+      "opciones": [
+        "a few",
+        "a little",
+        "too much"
+      ],
+      "respuesta": "a few"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ella gana mucho dinero cada mes.",
+      "opciones": [
+        "She",
+        "earns",
+        "a",
+        "lot",
+        "of",
+        "money",
+        "every",
+        "month"
+      ],
+      "respuesta": "She earns a lot of money every month"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: solo tengo unas pocas monedas en mi bolso.",
+      "opciones": [
+        "I",
+        "only",
+        "have",
+        "a",
+        "few",
+        "coins",
+        "in",
+        "my",
+        "bag"
+      ],
+      "respuesta": "I only have a few coins in my bag"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I don't have many money in my checking account.",
+      "respuesta": "I don't have much money in my checking account.",
+      "aceptadas": [
+        "I do not have much money in my checking account."
+      ]
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Ben borrowed a little dollars from his brother.",
+      "respuesta": "Ben borrowed a few dollars from his brother."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Tengo un poco de dinero en mis ahorros.",
+      "respuesta": "I have a little money in my savings.",
+      "aceptadas": [
+        "i have a little money in my savings"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Cuántas tarjetas de crédito tienes?",
+      "respuesta": "How many credit cards do you have?",
+      "aceptadas": [
+        "how many credit cards do you have"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "You shouldn't waste ___ much money on coffee every morning. (exceso)",
+      "respuesta": "too"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We have too ___ monthly expenses right now. (contable)",
+      "respuesta": "many"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Do we have ___ cash to pay the cashier? (suficiente)",
+      "respuesta": "enough"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "He spent ___ money at the mall and now he is broke.",
+      "opciones": [
+        "too much",
+        "too many",
+        "a few"
+      ],
+      "respuesta": "too much"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "This credit card has ___ extra fees.",
+      "opciones": [
+        "too much",
+        "too many",
+        "a little"
+      ],
+      "respuesta": "too many"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "That studio is ___ for our monthly budget.",
+      "opciones": [
+        "enough affordable",
+        "too much cheap",
+        "affordable enough"
+      ],
+      "respuesta": "affordable enough"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: tenemos suficiente dinero para pagar la cuenta.",
+      "opciones": [
+        "We",
+        "have",
+        "enough",
+        "money",
+        "to",
+        "pay",
+        "the",
+        "bill"
+      ],
+      "respuesta": "We have enough money to pay the bill"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: este precio es lo suficientemente razonable.",
+      "opciones": [
+        "This",
+        "price",
+        "is",
+        "reasonable",
+        "enough"
+      ],
+      "respuesta": "This price is reasonable enough"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We spent too many time at the bank yesterday.",
+      "respuesta": "We spent too much time at the bank yesterday."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "This restaurant is not enough cheap for our budget.",
+      "respuesta": "This restaurant is not cheap enough for our budget.",
+      "aceptadas": [
+        "This restaurant isn't cheap enough for our budget."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Gasté demasiado dinero en el supermercado.",
+      "respuesta": "I spent too much money at the supermarket.",
+      "aceptadas": [
+        "i spent too much money at the supermarket"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Nuestro ingreso no es suficiente para ese alquiler.",
+      "respuesta": "Our income is not enough for that rent.",
+      "aceptadas": [
+        "our income is not enough for that rent",
+        "Our income isn't enough for that rent.",
+        "our income isn't enough for that rent"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Contables e incontables: much, many, a lot of, a few y a little",
+      "regla": "**Incontables ('money, cash, debt, interest, income'):** 'much' (negativos/preguntas), 'a little', 'a lot of'. **Contables plurales ('dollars, coins, bills, fees, expenses'):** 'many', 'a few', 'a lot of'.",
+      "trampa": "'Money' es siempre incontable ('much money', 'a little money', nunca 'many money' ni 'a few money'). Usa 'a few' para monedas/billetes y 'a little' para efectivo o dinero.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Exceso y suficiencia: too much, too many y enough",
+      "regla": "**Exceso:** 'too much' + incontable ('too much debt') y 'too many' + contable plural ('too many fees'). **Suficiencia ('enough'):** va ANTES del sustantivo ('enough cash') y DESPUÉS del adjetivo ('reasonable enough').",
+      "trampa": "Nunca pongas 'enough' delante de un adjetivo ('affordable enough', nunca 'enough affordable'), y recuerda distinguir 'too much' (incontable) de 'too many' (contable plural).",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

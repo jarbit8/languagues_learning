@@ -1,0 +1,323 @@
+{
+  "tema": 7,
+  "dialogos": [
+    {
+      "titulo": "Comparando dos departamentos",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! I visited two apartments for rent in Toronto this morning." },
+        { "hablante": "Paul", "texto": "Nice! How did you compare them?" },
+        { "hablante": "Ana", "texto": "The first apartment is close to downtown, so it is way more expensive." },
+        { "hablante": "Paul", "texto": "How much is the rent there?" },
+        { "hablante": "Ana", "texto": "One thousand eight hundred dollars a month, without utilities included." },
+        { "hablante": "Paul", "texto": "Oh, that is very high! What about the second apartment?" },
+        { "hablante": "Ana", "texto": "It is on the second floor in a quieter neighborhood, with utilities included." },
+        { "hablante": "Paul", "texto": "Is it bigger than the downtown one?" },
+        { "hablante": "Ana", "texto": "Yes, the living room is brighter, and the deposit is much cheaper." },
+        { "hablante": "Paul", "texto": "Then the second apartment is much better for you!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is the first apartment way more expensive?",
+          "opciones": [
+            "It is close to downtown.",
+            "It has a huge backyard.",
+            "It is a furnished studio."
+          ],
+          "respuesta": "It is close to downtown."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Utilities are included in the first apartment.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which floor is the second apartment on?",
+          "respuesta": "second floor",
+          "aceptadas": ["second", "the second", "the second floor", "2nd", "2nd floor"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ana say about the second apartment?",
+          "opciones": [
+            "It is noisier and darker.",
+            "It is brighter and cheaper.",
+            "It is smaller and older."
+          ],
+          "respuesta": "It is brighter and cheaper."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana visited two apartments in Toronto this morning.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Un estudio acogedor para mascotas",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Did you move in to your new studio on Saturday?" },
+        { "hablante": "Ben", "texto": "Yes, I moved in early in the morning with my dog Max." },
+        { "hablante": "Laura", "texto": "How do you like it? Is it spacious?" },
+        { "hablante": "Ben", "texto": "It is smaller than my old apartment, but it is way cozier and cleaner." },
+        { "hablante": "Laura", "texto": "Was it hard to find a pet-friendly place?" },
+        { "hablante": "Ben", "texto": "Yes, most landlords say no to dogs, so I felt really relieved." },
+        { "hablante": "Laura", "texto": "Is your new landlord nice?" },
+        { "hablante": "Ben", "texto": "He is the friendliest landlord I know, and he lives on the first floor." },
+        { "hablante": "Laura", "texto": "That is great! What is near the studio?" },
+        { "hablante": "Ben", "texto": "There is a quiet park right across the street for Max!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben's new studio is bigger than his old apartment.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Ben's dog's name?",
+          "respuesta": "Max",
+          "aceptadas": ["max"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ben say about his new studio?",
+          "opciones": [
+            "It is huge and very noisy.",
+            "It is older and more modern.",
+            "It is cozier and cleaner."
+          ],
+          "respuesta": "It is cozier and cleaner."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is right across the street from Ben's studio?",
+          "opciones": [
+            "a quiet park",
+            "a big subway",
+            "a busy mall"
+          ],
+          "respuesta": "a quiet park"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben says his new landlord is very friendly.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Compartiendo un departamento cerca del campus",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, did you find a roommate for the new semester?" },
+        { "hablante": "Lucas", "texto": "Yes! My cousin Diego and I are going to share a furnished apartment." },
+        { "hablante": "Emma", "texto": "Smart idea! Sharing rent is much easier to afford for students." },
+        { "hablante": "Lucas", "texto": "Yes! Our new place has two bedrooms, a huge kitchen, and modern furniture." },
+        { "hablante": "Emma", "texto": "Does the apartment have an elevator and laundry?" },
+        { "hablante": "Lucas", "texto": "Yes, the elevator is fast, and we do laundry in the basement." },
+        { "hablante": "Emma", "texto": "How far is it from the university?" },
+        { "hablante": "Lucas", "texto": "It is within walking distance, only a ten-minute walk to campus." },
+        { "hablante": "Emma", "texto": "Did you compare many apartments before deciding?" },
+        { "hablante": "Lucas", "texto": "We saw five places, and this one was by far the best!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is going to be Lucas's roommate?",
+          "respuesta": "Diego",
+          "aceptadas": ["diego", "his cousin", "his cousin diego"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where can Lucas and Diego do their laundry?",
+          "opciones": [
+            "in the huge kitchen",
+            "in the basement",
+            "in the hallway"
+          ],
+          "respuesta": "in the basement"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas and Diego compared five apartments before deciding.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "They must take a bus to go to the university.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is sharing an apartment a good idea for students?",
+          "opciones": [
+            "The basement is much warmer.",
+            "The furniture is much older.",
+            "The rent is easier to afford."
+          ],
+          "respuesta": "The rent is easier to afford."
+        }
+      ]
+    },
+    {
+      "titulo": "Firmando un nuevo contrato",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, I heard you are going to move out next month!" },
+        { "hablante": "Joel", "texto": "Yes! I signed a one-year lease yesterday afternoon." },
+        { "hablante": "Maria", "texto": "Why are you leaving your old place downtown?" },
+        { "hablante": "Joel", "texto": "The street was the noisiest in the city, and I had no parking spot." },
+        { "hablante": "Maria", "texto": "Tell me about the new neighborhood. Is it safer?" },
+        { "hablante": "Joel", "texto": "Yes, it is safer, greener, and much more peaceful at night." },
+        { "hablante": "Maria", "texto": "Does the new apartment have a parking spot for your car?" },
+        { "hablante": "Joel", "texto": "Yes, and a bigger balcony with a nice view of the mountains." },
+        { "hablante": "Maria", "texto": "What about the sofa and bed? Is it furnished?" },
+        { "hablante": "Joel", "texto": "Yes, and the new sofa is way more comfortable than my old one." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long is Joel's new lease?",
+          "opciones": [
+            "one year",
+            "two years",
+            "six months"
+          ],
+          "respuesta": "one year"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel's old apartment downtown had a big parking spot.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel's new apartment has a balcony with a mountain view.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When did Joel sign the new lease?",
+          "respuesta": "yesterday",
+          "aceptadas": ["yesterday afternoon"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Joel say about the new neighborhood?",
+          "opciones": [
+            "It is busier and hotter.",
+            "It is closer to downtown.",
+            "It is safer and quieter."
+          ],
+          "respuesta": "It is safer and quieter."
+        }
+      ]
+    },
+    {
+      "titulo": "El vecindario más conveniente",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, how is your new neighborhood in Vancouver?" },
+        { "hablante": "Lee", "texto": "It is much better than my old neighborhood in Calgary!" },
+        { "hablante": "Sofia", "texto": "Why do you like it more?" },
+        { "hablante": "Lee", "texto": "First, the weather is warmer in winter, and the streets are brighter." },
+        { "hablante": "Sofia", "texto": "Is it convenient for your errands?" },
+        { "hablante": "Lee", "texto": "Oh, yes! The supermarket, pharmacy, and subway station are within walking distance." },
+        { "hablante": "Sofia", "texto": "What about the other tenants on your floor?" },
+        { "hablante": "Lee", "texto": "Everyone in the hallway is friendly, and my neighbor Rosa is the kindest person." },
+        { "hablante": "Sofia", "texto": "Does she live with her family?" },
+        { "hablante": "Lee", "texto": "Yes, with her husband, and they invited me for coffee on my first day!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee used to live in Calgary before moving to Vancouver.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Lee's new neighborhood convenient?",
+          "opciones": [
+            "The rent is free for tenants.",
+            "Stores and subway are close.",
+            "The elevator is very modern."
+          ],
+          "respuesta": "Stores and subway are close."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is Lee's kind neighbor?",
+          "respuesta": "Rosa",
+          "aceptadas": ["rosa"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Rosa invited Lee to a barbecue in the basement.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How is winter weather in Vancouver compared to Calgary?",
+          "opciones": [
+            "It is warmer.",
+            "It is colder.",
+            "It is windier."
+          ],
+          "respuesta": "It is warmer."
+        }
+      ]
+    },
+    {
+      "titulo": "Alquilar un departamento o comprar una casa",
+      "lineas": [
+        { "hablante": "Elena", "texto": "David, do your parents own their house in Ottawa?" },
+        { "hablante": "David", "texto": "Yes, they own a spacious house with a garage and a big garden." },
+        { "hablante": "Elena", "texto": "Nice! Do you want to own a house in the future?" },
+        { "hablante": "David", "texto": "Maybe later, but right now a house is way more expensive than renting." },
+        { "hablante": "Elena", "texto": "You are right. I cannot afford a house on my salary." },
+        { "hablante": "David", "texto": "Also, utilities for a huge house are much higher in winter." },
+        { "hablante": "Elena", "texto": "Yes! My modern apartment has utilities included, and cleaning takes less time." },
+        { "hablante": "David", "texto": "Which room in your apartment is your favorite?" },
+        { "hablante": "Elena", "texto": "The kitchen! With two big windows, it is the brightest room." },
+        { "hablante": "David", "texto": "Renting a cozy apartment is really the smartest plan now." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "David's parents rent a small studio in Ottawa.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does David prefer renting right now?",
+          "opciones": [
+            "He hates having a big garden.",
+            "He wants to live with roommates.",
+            "Buying a house is more expensive."
+          ],
+          "respuesta": "Buying a house is more expensive."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which room is Elena's favorite in her apartment?",
+          "respuesta": "the kitchen",
+          "aceptadas": ["kitchen"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Elena's kitchen the brightest room?",
+          "opciones": [
+            "It has new modern lamps.",
+            "It has two big windows.",
+            "It has clean white walls."
+          ],
+          "respuesta": "It has two big windows."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Utilities are included in Elena's apartment.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

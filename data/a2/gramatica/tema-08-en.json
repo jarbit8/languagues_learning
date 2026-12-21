@@ -1,0 +1,312 @@
+{
+  "tema": 8,
+  "titulo": "Obligación y necesidad: need to, have to, don't have to, must y mustn't",
+  "regla": "**Obligación práctica y necesidad ('have to' y 'need to'):**\n• **'have to' / 'has to' + verbo base:** expresa obligaciones externas, responsabilidades de la casa o reglas prácticas ('I have to call a plumber', 'He has to fix the faucet'). En pasado usa 'had to' ('We had to replace the lock'). En pregunta usa 'Do/Does/Did + sujeto + have to + verbo' ('Do I have to wait at home?').\n• **'need to' / 'needs to' + verbo base:** expresa necesidad concreta ('We need to repair the heater before winter', 'She needs to buy a new light bulb').\n• **Falta de obligación ('don't have to' / 'doesn't have to' / 'don't need to'):** significa 'no hace falta' o 'no es obligatorio'. ¡OJO! NO significa prohibición: 'You don't have to pay for the repair' = no tienes que pagar (si quieres, podrías, pero no hace falta).\n\n**Obligación fuerte y prohibición ('must' y 'mustn't'):**\n• **'must' + verbo base:** obligación muy fuerte, regla importante o advertencia de seguridad. Es invariable para todas las personas y NUNCA lleva 'to' ('You must shut off the water', 'Tenants must put the garbage outside').\n• **'mustn't' / 'must not' + verbo base:** PROHIBICIÓN estricta ('está prohibido / no debes'). Ej.: 'You mustn't use a broken outlet' (es peligroso, está prohibido).",
+  "pronunciacion": "En inglés norteamericano, 'have to' suena con /f/ y se enlaza en 'JAF-ta', y 'has to' suena 'JAS-ta'. En 'plumber', la 'b' es completamente muda ('PLA-mer'). En 'mustn't', la primera 't' no se pronuncia: suena 'MA-sent' (o 'MA-snt').",
+  "trampa": "El error más común en español es confundir 'mustn't' con 'don't have to': 'You mustn't plug in that broken lamp' es PROHIBICIÓN (peligro), mientras que 'You don't have to buy tools' significa que NO HACE FALTA (es opcional). Además, 'must' nunca lleva 'to' después ('must unplug', nunca 'must to unplug').",
+  "ejemplos": [
+    {
+      "frase": "We need to call a plumber because the kitchen pipe has a big leak.",
+      "traduccion": "Necesitamos llamar a un plomero porque la tubería de la cocina tiene una gran fuga.",
+      "comoSeLee": "ui nid tu kol a PLA-mer bi-KOZ da KI-chen paip jas a big LIK"
+    },
+    {
+      "frase": "Ben has to take out the garbage every Tuesday evening.",
+      "traduccion": "Ben tiene que sacar la basura todos los martes por la noche.",
+      "comoSeLee": "ben JAS-ta teik aut da GAR-biy E-vri TUS-dei IV-ning"
+    },
+    {
+      "frase": "You don't have to pay for the new faucet; the landlord pays for maintenance.",
+      "traduccion": "No tienes que pagar por el grifo nuevo; el propietario paga el mantenimiento.",
+      "comoSeLee": "yu doun JAF-ta pei for da nu FO-set; da LAND-lord peis for MEIN-te-nans"
+    },
+    {
+      "frase": "You must unplug the lamp before you replace the broken light bulb.",
+      "traduccion": "Debes desenchufar la lámpara antes de reemplazar el foco roto.",
+      "comoSeLee": "yu mast an-PLAG da lamp bi-FOR yu ri-PLEIS da BROU-ken LAIT balb"
+    },
+    {
+      "frase": "You mustn't put cooking fat down the kitchen sink because the drain gets clogged.",
+      "traduccion": "No debes echar grasa de cocina por el lavadero porque el desagüe se atora.",
+      "comoSeLee": "yu MA-sent put KU-king fat daun da KI-chen sink bi-KOZ da drein gets KLAGD"
+    },
+    {
+      "frase": "We had to shut off the water right away, but we didn't have to call an electrician.",
+      "traduccion": "Tuvimos que cortar el agua de inmediato, pero no tuvimos que llamar a un electricista.",
+      "comoSeLee": "ui jad tu shat OF da UO-der rait a-UEI, bat ui DI-dent JAF-ta kol an i-lek-TRI-shan"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "The shower drain is clogged, so we ___ to call a plumber. (need)",
+      "respuesta": "need"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Maria ___ to text maintenance about the broken heater. (have)",
+      "respuesta": "has"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Yesterday the lock broke, so we ___ to replace it right away. (have - pasado)",
+      "respuesta": "had"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "You ___ have to bring tools; the technician has everything. (negativo)",
+      "respuesta": "don't",
+      "aceptadas": [
+        "do not"
+      ]
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "The landlord ___ replace the broken front door lock today.",
+      "opciones": [
+        "have to",
+        "need to",
+        "has to"
+      ],
+      "respuesta": "has to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You ___ pay for the pipe repair; the landlord pays for it.",
+      "opciones": [
+        "don't have to",
+        "doesn't have to",
+        "must not"
+      ],
+      "respuesta": "don't have to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ we have to wait at home for the technician?",
+      "opciones": [
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "respuesta": "Do"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: necesito arreglar el grifo de la cocina.",
+      "opciones": [
+        "I",
+        "need",
+        "to",
+        "fix",
+        "the",
+        "kitchen",
+        "faucet"
+      ],
+      "respuesta": "I need to fix the kitchen faucet"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: él no tiene que lavar hoy.",
+      "opciones": [
+        "He",
+        "doesn't",
+        "have",
+        "to",
+        "do",
+        "laundry",
+        "today"
+      ],
+      "respuesta": "He doesn't have to do laundry today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Paul have to inspect the loose switch this afternoon.",
+      "respuesta": "Paul has to inspect the loose switch this afternoon."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Does she has to stay home for the electrician?",
+      "respuesta": "Does she have to stay home for the electrician?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Tenemos que reparar el calentador antes del invierno.",
+      "respuesta": "We have to repair the heater before winter.",
+      "aceptadas": [
+        "we have to repair the heater before winter",
+        "We need to repair the heater before winter.",
+        "we need to repair the heater before winter"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No tienes que sacar la basura esta noche.",
+      "respuesta": "You don't have to take out the garbage this evening.",
+      "aceptadas": [
+        "you don't have to take out the garbage this evening",
+        "You do not have to take out the garbage this evening.",
+        "You don't need to take out the garbage this evening."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "You ___ shut off the water before you fix the pipe. (obligación fuerte)",
+      "respuesta": "must"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "You ___ plug in a broken heater; it is dangerous. (prohibición)",
+      "respuesta": "mustn't",
+      "aceptadas": [
+        "must not"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Tenants ___ put the garbage outside on Monday night. (regla obligatoria)",
+      "respuesta": "must"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You ___ unplug the lamp before you replace the light bulb.",
+      "opciones": [
+        "must to",
+        "must",
+        "have"
+      ],
+      "respuesta": "must"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "It is dangerous: you ___ use a broken wall outlet.",
+      "opciones": [
+        "don't have to",
+        "doesn't must",
+        "mustn't"
+      ],
+      "respuesta": "mustn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Tenants ___ leave garbage in the hallway; put it outside.",
+      "opciones": [
+        "must not",
+        "don't have to",
+        "not must"
+      ],
+      "respuesta": "must not"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: debes cortar el agua lo antes posible.",
+      "opciones": [
+        "You",
+        "must",
+        "shut",
+        "off",
+        "the",
+        "water",
+        "as",
+        "soon",
+        "as",
+        "possible"
+      ],
+      "respuesta": "You must shut off the water as soon as possible"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no debes usar el ascensor hoy.",
+      "opciones": [
+        "You",
+        "mustn't",
+        "use",
+        "the",
+        "elevator",
+        "today"
+      ],
+      "respuesta": "You mustn't use the elevator today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You must to call maintenance about the leak.",
+      "respuesta": "You must call maintenance about the leak."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You don't must open that broken outlet.",
+      "respuesta": "You mustn't open that broken outlet.",
+      "aceptadas": [
+        "You must not open that broken outlet."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Debes desenchufar la lámpara primero.",
+      "respuesta": "You must unplug the lamp first.",
+      "aceptadas": [
+        "you must unplug the lamp first"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No debes usar un tomacorriente roto.",
+      "respuesta": "You mustn't use a broken outlet.",
+      "aceptadas": [
+        "you mustn't use a broken outlet",
+        "You must not use a broken outlet.",
+        "you must not use a broken outlet"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Obligación práctica y ausencia de obligación: have to, need to y don't have to",
+      "regla": "**Obligación o necesidad:** 'have to / has to / had to' + verbo base y 'need to / needs to' + verbo base. **No hace falta (opcional):** 'don't / doesn't / didn't have to' + verbo base. **Preguntas:** 'Do/Does/Did + sujeto + have to + verbo?'.",
+      "trampa": "En tercera persona y preguntas con 'Does', el verbo vuelve a 'have to': 'Does she have to wait?' (nunca 'Does she has to?'). Recuerda que 'don't have to' NO prohíbe, solo quita la obligación.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Reglas estrictas y prohibición: must y mustn't",
+      "regla": "**'must' + verbo base:** obligación fuerte, regla del edificio o seguridad ('You must shut off the water'). **'mustn't' / 'must not' + verbo base:** prohibición estricta ('You mustn't use a broken outlet').",
+      "trampa": "'must' nunca lleva 'to' ni '-s', y su negativo es 'mustn't' / 'must not' (nunca 'don't must'). No confundas 'mustn't' (prohibido) con 'don't have to' (no hace falta).",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "tema": 7,
+  "textos": [
+    {
+      "titulo": "Buscando departamento en Toronto",
+      "texto": "Last month, Ana decided to move out of her small room and rent a nicer apartment in Toronto. She compared three places for rent in one busy weekend. The first place was a modern studio close to downtown. It was bright and clean, but the rent was two thousand dollars a month, which was way more expensive than her old room, and utilities were not included. The second place was a cheap basement apartment far from the subway. It had lower rent and a small deposit, but the hallway was dark, the rooms felt cold, and there were no big windows. On Sunday afternoon, Ana visited the third apartment on the second floor of a quiet street. It was bigger and more spacious than the studio, with a huge kitchen, a cozy bedroom, and a nice balcony. Utilities were included, and the supermarket was within walking distance. Ana felt happy because the third apartment was by far the best place she saw, so she signed a one-year lease on Monday morning.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana compared three different apartments in one weekend.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Ana not choose the downtown studio?",
+          "opciones": [
+            "It was way too expensive.",
+            "It had no kitchen windows.",
+            "It was far from the subway."
+          ],
+          "respuesta": "It was way too expensive."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much was the monthly rent for the downtown studio?",
+          "respuesta": "two thousand",
+          "aceptadas": ["2000", "2,000", "$2000", "$2,000", "two thousand dollars", "2000 dollars"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The second apartment was on the third floor of a noisy street.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana like about the third apartment?",
+          "opciones": [
+            "It had a free garage.",
+            "It was spacious and bright.",
+            "It was right near downtown."
+          ],
+          "respuesta": "It was spacious and bright."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana's sister helped her bring furniture into the new apartment.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When did Ana sign her one-year lease?",
+          "respuesta": "Monday morning",
+          "aceptadas": ["monday", "on monday", "on monday morning"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which store was within walking distance of the third apartment?",
+          "opciones": [
+            "a big clothes store",
+            "a small book store",
+            "the supermarket"
+          ],
+          "respuesta": "the supermarket"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de Lucas desde Vancouver",
+      "texto": "Hi Joel, How are you doing in Lima? I want to tell you about my new home here in Vancouver! My cousin Ben and I moved in on the first of May, and we share a spacious two-bedroom apartment near the university. Sharing rent with a roommate is much better than paying for a studio by myself, and we can easily afford it on our student salaries. Our apartment is furnished with a comfortable gray sofa, a big kitchen table, and two new beds. It is much more modern than my old apartment in Peru. There is a fast elevator right next to our door, and we do our laundry in the basement every Sunday afternoon. Our landlord, Mr. Lee, is very kind, and our neighbor next door is the friendliest tenant on the floor. The best thing is the short walk: campus is within walking distance, only twelve minutes on foot! There is also a cozy café right across the street where Ben and I study. Come visit us in summer! Lucas",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is Lucas's roommate in Vancouver?",
+          "opciones": [
+            "his cousin Ben",
+            "his friend Joel",
+            "his landlord Lee"
+          ],
+          "respuesta": "his cousin Ben"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas and Ben moved into the apartment on the first of May.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where do Lucas and Ben do their laundry on Sunday?",
+          "respuesta": "the basement",
+          "aceptadas": ["basement", "in the basement"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas and Ben had to buy all their own furniture.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long does it take Lucas to walk to campus?",
+          "opciones": [
+            "twenty minutes",
+            "twelve minutes",
+            "thirty minutes"
+          ],
+          "respuesta": "twelve minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel is going to fly to Vancouver in July.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color is the comfortable sofa in Lucas's apartment?",
+          "respuesta": "gray",
+          "aceptadas": ["a gray sofa"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is right across the street from Lucas's apartment?",
+          "opciones": [
+            "a quiet city park",
+            "a big subway stop",
+            "a cozy small café"
+          ],
+          "respuesta": "a cozy small café"
+        }
+      ]
+    },
+    {
+      "titulo": "Casa grande o departamento moderno",
+      "texto": "In Canada and the United States, many families compare renting a modern apartment with owning a spacious house. Both have good things, so the best place is different for every family and salary. A house is usually bigger and quieter than an apartment. It often has a garage, its own parking spot, and a green backyard where children and dogs can play outdoors. On the other hand, owning a house is way more expensive. People who own a house pay higher utilities in winter because warming a huge house costs more than warming a cozy two-bedroom apartment. Cleaning a big house also takes much more time every weekend. Renting an apartment close to downtown is often more convenient for young people and university students. Many apartments have utilities included, a fast elevator, and clean laundry rooms in the basement. You are also within walking distance of restaurants, libraries, and bus stops. For people who plan to move to another city soon, renting a bright apartment is easier and much more comfortable than owning a house.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Utilities for a huge house are usually higher in winter than for an apartment.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where can children and dogs play outdoors in a house?",
+          "respuesta": "the backyard",
+          "aceptadas": ["backyard", "a backyard", "a green backyard", "in the backyard"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is renting an apartment convenient for young people?",
+          "opciones": [
+            "It is close to buses and stores.",
+            "It always has a huge backyard.",
+            "It gives them a free new car."
+          ],
+          "respuesta": "It is close to buses and stores."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Cleaning a big house takes less time than cleaning an apartment.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who often prefers renting a bright apartment?",
+          "opciones": [
+            "people with five big dogs",
+            "people who may move soon",
+            "people who love big gardens"
+          ],
+          "respuesta": "people who may move soon"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most Canadian university students own a house before they graduate.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which time of year are utilities for a huge house more expensive?",
+          "respuesta": "winter",
+          "aceptadas": ["in winter"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do many apartments have in the basement?",
+          "opciones": [
+            "big green gardens",
+            "free parking spots",
+            "clean laundry rooms"
+          ],
+          "respuesta": "clean laundry rooms"
+        }
+      ]
+    },
+    {
+      "titulo": "Un lugar perfecto para mi perro",
+      "texto": "Finding a pet-friendly apartment in a big city is harder than I thought! Two months ago, I lived in a noisy apartment close to downtown, and my landlord did not like animals. When I wanted to bring my brown dog Max from my parents' house, I knew I had to move out. I searched online every evening and compared six different apartments. Three landlords said no pets at all, and two pet-friendly places were way more expensive than my salary could afford. Then, on a rainy Saturday morning, I visited a cozy apartment on the second floor in a calm neighborhood. The landlord, Mrs. Smith, loves dogs and met Max with a big smile! The living room is smaller than my old one, but the kitchen is brighter, and the floor is very easy to clean. Best of all, there is a huge green park right across the street where Max runs every morning. My deposit was cheaper than the other places, and this is by far the happiest home we have ever had.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer compared six apartments before finding the right one.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did the writer move out of her old apartment downtown?",
+          "opciones": [
+            "Her old landlord hated pets.",
+            "Her old kitchen was too bright.",
+            "Her old street was too quiet."
+          ],
+          "respuesta": "Her old landlord hated pets."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of the writer's new landlord?",
+          "respuesta": "Mrs. Smith",
+          "aceptadas": ["smith", "mrs smith", "mrs. smith"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The new living room is bigger than the writer's old living room.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the weather like when she visited the new apartment?",
+          "opciones": [
+            "It was very sunny.",
+            "It was rainy.",
+            "It was windy."
+          ],
+          "respuesta": "It was rainy."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mrs. Smith owns two brown dogs of her own.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where does Max run every morning?",
+          "respuesta": "the park",
+          "aceptadas": ["park", "a park", "in the park", "a huge green park"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many landlords said no to pets?",
+          "opciones": [
+            "two landlords",
+            "six landlords",
+            "three landlords"
+          ],
+          "respuesta": "three landlords"
+        }
+      ]
+    },
+    {
+      "titulo": "Guía para alquilar tu primer departamento",
+      "texto": "Renting your first apartment in Canada or the United States is fun, but you should compare every small thing before you sign a lease. First, always ask if utilities are included in the monthly rent. Sometimes a cheap apartment becomes way more expensive in winter when you pay for water and gas by yourself. Second, check the deposit plan carefully. Most landlords ask for a deposit of one month of rent before you move in, and they give it back when you move out if the rooms are clean. Third, look carefully at the neighborhood at different hours of the day. A quiet street at noon can become much noisier at night if it is close to a busy highway. Also check if a supermarket, pharmacy, and bus stop are within walking distance, or if the apartment comes with a parking spot for your car. Finally, decide if you want a furnished place or an empty one. A furnished studio costs a little more each month, but it is much easier when you arrive in a new city with only two suitcases.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why can a cheap apartment become more expensive in winter?",
+          "opciones": [
+            "Utilities may not be included.",
+            "Landlords change rent in snow.",
+            "Bus tickets cost more in cold."
+          ],
+          "respuesta": "Utilities may not be included."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most landlords ask for a deposit of one month of rent.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should you sign only after comparing apartments carefully?",
+          "respuesta": "a lease",
+          "aceptadas": ["lease", "the lease"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "A furnished studio is always cheaper than an empty apartment.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should you visit a neighborhood at different hours of the day?",
+          "opciones": [
+            "To meet all the new tenants.",
+            "To check if it gets noisier.",
+            "To ride the fast elevator."
+          ],
+          "respuesta": "To check if it gets noisier."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Landlords in Canada always say yes to dogs and cats in studios.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What can make a quiet street much noisier at night?",
+          "respuesta": "a highway",
+          "aceptadas": ["highway", "a busy highway", "busy highway"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "For whom is a furnished studio much easier?",
+          "opciones": [
+            "big families with three cars",
+            "people who own huge houses",
+            "people arriving with suitcases"
+          ],
+          "respuesta": "people arriving with suitcases"
+        }
+      ]
+    },
+    {
+      "titulo": "El vecindario más tranquilo de Ottawa",
+      "texto": "For three years, Elena and David lived in a small one-bedroom apartment right in the city center of Ottawa. At first, they enjoyed being close to downtown because they could walk to work in fifteen minutes. But the traffic was noisy all night, the hallway was messy, and their landlord never answered their messages. Last April, they decided to look for a safer, greener neighborhood farther from downtown. They compared four apartments and chose a bright place on the second floor of a clean modern house. The new living room is much more spacious, and the kitchen has three tall windows, making it the brightest room in their new home! Much better, they now have a free parking spot behind the house and a comfortable balcony for warm summer evenings. Their neighbor Rosa is by far the kindest tenant on the street; on their first weekend, she brought warm soup and bread to welcome them. David drives twenty minutes to work now, but both say this peaceful neighborhood is much better.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena and David lived in the city center of Ottawa for three years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month did Elena and David look for a new neighborhood?",
+          "respuesta": "April",
+          "aceptadas": ["april", "last april", "in april"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many apartments did Elena and David compare before choosing?",
+          "opciones": [
+            "four apartments",
+            "six apartments",
+            "two apartments"
+          ],
+          "respuesta": "four apartments"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Their old landlord always answered their messages quickly.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did their neighbor Rosa bring on their first weekend?",
+          "opciones": [
+            "sweet cake and hot tea",
+            "warm soup and bread",
+            "sweet fruit and coffee"
+          ],
+          "respuesta": "warm soup and bread"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena takes the subway to her office every morning.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes does David drive to work from the new apartment?",
+          "respuesta": "twenty",
+          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is their free parking spot?",
+          "opciones": [
+            "right across the street",
+            "in the dark basement",
+            "behind the modern house"
+          ],
+          "respuesta": "behind the modern house"
+        }
+      ]
+    }
+  ]
+}

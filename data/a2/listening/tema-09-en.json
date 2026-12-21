@@ -1,0 +1,324 @@
+{
+  "tema": 9,
+  "dialogos": [
+    {
+      "titulo": "Sacando una cita en la clínica",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Good morning! Could I make an appointment with Dr. Lee this week?" },
+        { "hablante": "Paul", "texto": "Of course! May I have your name and symptoms, please?" },
+        { "hablante": "Ana", "texto": "I am Ana. I have a sore throat, a stuffy nose, and a fever." },
+        { "hablante": "Paul", "texto": "Sorry you feel under the weather! When did your fever start?" },
+        { "hablante": "Ana", "texto": "Yesterday evening, and it hurts to swallow today." },
+        { "hablante": "Paul", "texto": "You should see the doctor soon. Could you come Wednesday at ten thirty?" },
+        { "hablante": "Ana", "texto": "Yes, ten thirty on Wednesday works well for me." },
+        { "hablante": "Paul", "texto": "Great. Bring your health insurance card and arrive ten minutes early." },
+        { "hablante": "Ana", "texto": "Should I take any medicine before the appointment?" },
+        { "hablante": "Paul", "texto": "You could drink warm tea with lemon and get some rest." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What symptoms does Ana have?",
+          "opciones": [
+            "sore throat, stuffy nose, fever",
+            "swollen knee, ear pain, allergy",
+            "chest pain, dizzy head, cough"
+          ],
+          "respuesta": "sore throat, stuffy nose, fever"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana's fever started last weekend.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What day is Ana's clinic appointment?",
+          "respuesta": "Wednesday",
+          "aceptadas": ["wednesday", "on wednesday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should Ana bring to the clinic?",
+          "opciones": [
+            "her old blood test notes",
+            "her health insurance card",
+            "her old cough syrup list"
+          ],
+          "respuesta": "her health insurance card"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul tells Ana she could drink warm tea with lemon and rest.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Consejos para la gripe",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hi, Ben! Your voice feels weak today. Are you okay?" },
+        { "hablante": "Ben", "texto": "Not really. I cannot stop sneezing, and my temperature is high." },
+        { "hablante": "Laura", "texto": "Oh no! Maybe you have the flu. Do you have a cough?" },
+        { "hablante": "Ben", "texto": "Yes, a bad cough and a runny nose. I feel exhausted." },
+        { "hablante": "Laura", "texto": "You shouldn't go to the office. Stay in bed and get some rest!" },
+        { "hablante": "Ben", "texto": "I know, but I wanted to finish a big project." },
+        { "hablante": "Laura", "texto": "No way! You should take care of yourself first." },
+        { "hablante": "Ben", "texto": "You're right. What could I do to recover faster?" },
+        { "hablante": "Laura", "texto": "Drink warm water and eat light soup." },
+        { "hablante": "Ben", "texto": "Thanks, Laura. I will text my boss and sleep now." },
+        { "hablante": "Laura", "texto": "Good plan! Get well soon, Ben!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Laura tells Ben he should go to the office to finish his project.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What health problem does Laura think Ben has?",
+          "respuesta": "the flu",
+          "aceptadas": ["flu"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should Ben eat and drink to recover?",
+          "opciones": [
+            "cold juice and cheese pizza",
+            "hot coffee and sweet cake",
+            "warm water and light soup"
+          ],
+          "respuesta": "warm water and light soup"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is Ben going to text before sleeping?",
+          "opciones": [
+            "his boss",
+            "his doctor",
+            "his sister"
+          ],
+          "respuesta": "his boss"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben has a high temperature, a cough, and a runny nose.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "En la farmacia con una receta",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Excuse me! Could you help me with this prescription?" },
+        { "hablante": "Lucas", "texto": "Sure! I am the pharmacist. Let me check it." },
+        { "hablante": "Emma", "texto": "My doctor prescribed these pills for my ear infection." },
+        { "hablante": "Lucas", "texto": "Here you are. Take one pill after breakfast and one after dinner." },
+        { "hablante": "Emma", "texto": "Should I take them for five days or seven days?" },
+        { "hablante": "Lucas", "texto": "Seven days. You shouldn't take them on an empty stomach, or you could feel nauseous." },
+        { "hablante": "Emma", "texto": "Good to know! Could I buy cough syrup for my brother too?" },
+        { "hablante": "Lucas", "texto": "Yes, you don't need a prescription for syrup. Try this lemon one." },
+        { "hablante": "Emma", "texto": "Should I finish all the pills if I feel better on day four?" },
+        { "hablante": "Lucas", "texto": "Yes, finish every pill so the infection heals properly." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days should Emma take her pills?",
+          "respuesta": "seven days",
+          "aceptadas": ["seven", "7", "7 days", "for seven days", "for 7 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why shouldn't Emma take the pills on an empty stomach?",
+          "opciones": [
+            "She could get a fever.",
+            "She could feel nauseous.",
+            "She could lose her voice."
+          ],
+          "respuesta": "She could feel nauseous."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma needs a doctor's prescription to buy cough syrup.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma has an ear infection.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must Emma do if she feels better on day four?",
+          "opciones": [
+            "Stop taking the medicine.",
+            "Drink cold tea with lemon.",
+            "Finish every pill properly."
+          ],
+          "respuesta": "Finish every pill properly."
+        }
+      ]
+    },
+    {
+      "titulo": "Una lesión después de correr",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, why are you walking slowly? Did you get hurt?" },
+        { "hablante": "Joel", "texto": "Yes, I ran in the park yesterday, and now my right knee is swollen." },
+        { "hablante": "Maria", "texto": "Oh no! Does your leg muscle hurt too?" },
+        { "hablante": "Joel", "texto": "My leg is very sore, and I feel weak on the stairs." },
+        { "hablante": "Maria", "texto": "You are injured! You shouldn't play soccer with friends on Saturday." },
+        { "hablante": "Joel", "texto": "I hate missing the game, but you are right." },
+        { "hablante": "Maria", "texto": "You should put ice on your knee for fifteen minutes and rest." },
+        { "hablante": "Joel", "texto": "Could I still walk to the supermarket later?" },
+        { "hablante": "Maria", "texto": "No, you shouldn't walk far! I can buy your food today." },
+        { "hablante": "Joel", "texto": "Thanks, Maria! If it doesn't heal by Monday, I will visit the clinic." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Joel hurt his knee?",
+          "opciones": [
+            "He went running in the park.",
+            "He played soccer on Saturday.",
+            "He fell down the tall stairs."
+          ],
+          "respuesta": "He went running in the park."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel's left shoulder is swollen.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria says she can buy food at the supermarket for Joel.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many minutes should Joel put ice on his knee?",
+          "respuesta": "fifteen",
+          "aceptadas": ["15", "fifteen minutes", "15 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Joel do if his knee does not heal by Monday?",
+          "opciones": [
+            "Go running slowly again.",
+            "Buy syrup at the pharmacy.",
+            "Go visit the clinic."
+          ],
+          "respuesta": "Go visit the clinic."
+        }
+      ]
+    },
+    {
+      "titulo": "Estrés, mareos y chequeo médico",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, I felt dizzy at work this morning and had a headache." },
+        { "hablante": "Lee", "texto": "Are you okay now? You look really tired and stressed." },
+        { "hablante": "Sofia", "texto": "I only slept five hours each night, and I missed breakfast today." },
+        { "hablante": "Lee", "texto": "Sofia, you shouldn't miss breakfast! Your body needs healthy food." },
+        { "hablante": "Sofia", "texto": "I drank three cups of coffee instead, and then I felt weak." },
+        { "hablante": "Lee", "texto": "You shouldn't drink so much coffee. Eat fruit, eggs, and drink water." },
+        { "hablante": "Sofia", "texto": "Should I make an appointment with a doctor?" },
+        { "hablante": "Lee", "texto": "Yes! You could ask for a checkup and a blood test." },
+        { "hablante": "Sofia", "texto": "Good idea. I had my last checkup two years ago." },
+        { "hablante": "Lee", "texto": "Go home early tonight, take care of your health, and sleep eight hours." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia missed breakfast and drank three cups of coffee.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Sofia feel at work this morning?",
+          "opciones": [
+            "happy and relaxed",
+            "dizzy with a headache",
+            "nauseous with a cough"
+          ],
+          "respuesta": "dizzy with a headache"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours did Sofia sleep each night?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five hours", "5 hours"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia had a doctor checkup last month.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lee say Sofia could ask the doctor for?",
+          "opciones": [
+            "a checkup and a blood test",
+            "cough syrup and hot tea",
+            "an ambulance to the hospital"
+          ],
+          "respuesta": "a checkup and a blood test"
+        }
+      ]
+    },
+    {
+      "titulo": "Alergias de primavera en la clínica",
+      "lineas": [
+        { "hablante": "Elena", "texto": "Good afternoon, Dr. David! Every April I sneeze and get a runny nose." },
+        { "hablante": "David", "texto": "Hello, Elena. Do you have a fever or a sore throat?" },
+        { "hablante": "Elena", "texto": "No, my temperature is fine, and my throat does not hurt." },
+        { "hablante": "David", "texto": "Maybe you are allergic to spring flowers and trees. Breathe slowly, please." },
+        { "hablante": "Elena", "texto": "Okay. Is my chest healthy?" },
+        { "hablante": "David", "texto": "Yes, your chest is fine! I can prescribe an allergy pill for every morning." },
+        { "hablante": "Elena", "texto": "What else should I do at home in spring?" },
+        { "hablante": "David", "texto": "You should close bedroom windows on windy days and shower after walking outdoors." },
+        { "hablante": "Elena", "texto": "What if a patient feels chest pain or cannot breathe?" },
+        { "hablante": "David", "texto": "Then you must go straight to the emergency room." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Elena has a high fever and a sore throat.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Dr. David think gives Elena these symptoms?",
+          "opciones": [
+            "a bad winter flu",
+            "a strong ear infection",
+            "spring flowers and trees"
+          ],
+          "respuesta": "spring flowers and trees"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month does Elena sneeze every year?",
+          "respuesta": "April",
+          "aceptadas": ["april", "in april"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should Elena do on windy spring days?",
+          "opciones": [
+            "Go running in the park.",
+            "Close her bedroom windows.",
+            "Stop taking allergy pills."
+          ],
+          "respuesta": "Close her bedroom windows."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A patient who cannot breathe well must go to the emergency room.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "tema": 8,
+  "dialogos": [
+    {
+      "titulo": "Una fuga debajo del lavadero",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul, look! The pipe under the kitchen sink has a big leak!" },
+        { "hablante": "Paul", "texto": "Oh no! It is making a huge mess on the floor!" },
+        { "hablante": "Ana", "texto": "What must we do first?" },
+        { "hablante": "Paul", "texto": "We must shut off the water under the sink right away." },
+        { "hablante": "Ana", "texto": "Done! Now we need to call a plumber as soon as possible." },
+        { "hablante": "Paul", "texto": "Wait, we have to text our landlord first because it is urgent." },
+        { "hablante": "Ana", "texto": "Do we have to pay the plumber ourselves?" },
+        { "hablante": "Paul", "texto": "No, we don't have to pay. The landlord pays for pipe repairs." },
+        { "hablante": "Ana", "texto": "Thank goodness! Let's clean the water before it makes more damage." },
+        { "hablante": "Paul", "texto": "Good idea. I will call him while you clean." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must Ana and Paul do first?",
+          "opciones": [
+            "Shut off the water.",
+            "Replace the kitchen faucet.",
+            "Call their friendly neighbor."
+          ],
+          "respuesta": "Shut off the water."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana and Paul have to pay the plumber themselves.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where is the leaking pipe?",
+          "respuesta": "under the sink",
+          "aceptadas": ["kitchen sink", "the kitchen sink", "the sink", "kitchen", "in the kitchen"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who do they have to text about the urgent leak?",
+          "opciones": [
+            "the electrician",
+            "the landlord",
+            "the police"
+          ],
+          "respuesta": "the landlord"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The water leak made a mess on the kitchen floor.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Problemas con el enchufe y el interruptor",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, can you take a look at my bedroom outlet? It's not working." },
+        { "hablante": "Ben", "texto": "Did you try to plug in your phone in another room?" },
+        { "hablante": "Laura", "texto": "Yes, it charges fine in the living room. Also, this switch is loose." },
+        { "hablante": "Ben", "texto": "Watch out! You must not use a broken outlet or loose switch." },
+        { "hablante": "Laura", "texto": "You're right. Must I unplug the lamp next to the bed?" },
+        { "hablante": "Ben", "texto": "Yes, unplug the table lamp right away so it is safe." },
+        { "hablante": "Laura", "texto": "Okay, I unplugged it. Do I have to call an electrician?" },
+        { "hablante": "Ben", "texto": "No, you don't have to. Text maintenance, and they will send one." },
+        { "hablante": "Laura", "texto": "I will send maintenance a message right now." },
+        { "hablante": "Ben", "texto": "Great! The electrician has to inspect both tomorrow." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Laura's phone cannot charge in the living room.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who will inspect the outlet and switch tomorrow?",
+          "respuesta": "an electrician",
+          "aceptadas": ["electrician", "the electrician"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must Laura NOT do?",
+          "opciones": [
+            "Send maintenance a text.",
+            "Unplug the bedroom lamp.",
+            "Use the broken outlet."
+          ],
+          "respuesta": "Use the broken outlet."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is wrong with the bedroom light switch?",
+          "opciones": [
+            "It is loose.",
+            "It is clogged.",
+            "It is dirty."
+          ],
+          "respuesta": "It is loose."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura unplugged the lamp on the table to stay safe.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "La calefacción en pleno invierno",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Hello, is this maintenance? My heater broke down last night!" },
+        { "hablante": "Lucas", "texto": "Hi, Emma. Sorry! Are you very cold right now?" },
+        { "hablante": "Emma", "texto": "Yes, it is snowing outside, and my bedroom is really cold." },
+        { "hablante": "Lucas", "texto": "That is urgent. We need to send a technician as soon as possible." },
+        { "hablante": "Emma", "texto": "When can the technician come check out the heater?" },
+        { "hablante": "Lucas", "texto": "He can arrive at nine o'clock tomorrow to repair or replace it." },
+        { "hablante": "Emma", "texto": "Do I have to stay home all day?" },
+        { "hablante": "Lucas", "texto": "No, you don't have to stay all day, only until eleven." },
+        { "hablante": "Emma", "texto": "Must I shut off the heater before he arrives?" },
+        { "hablante": "Lucas", "texto": "Yes, please shut it off tonight so he can inspect it safely." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time will the technician arrive tomorrow morning?",
+          "respuesta": "nine o'clock",
+          "aceptadas": ["9", "9:00", "nine", "at nine", "at 9", "at 9:00", "at nine o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Emma's repair urgent?",
+          "opciones": [
+            "The kitchen sink is leaking.",
+            "It is cold and snowing.",
+            "The front lock is broken."
+          ],
+          "respuesta": "It is cold and snowing."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma has to wait at home until five o'clock.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas asks Emma to shut off the heater tonight.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will the technician do tomorrow morning?",
+          "opciones": [
+            "Clean the hallway floor.",
+            "Install new living furniture.",
+            "Repair or replace the heater."
+          ],
+          "respuesta": "Repair or replace the heater."
+        }
+      ]
+    },
+    {
+      "titulo": "Reglas del edificio y el ascensor",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hi, Joel! Why are you walking up the stairs with heavy bags?" },
+        { "hablante": "Joel", "texto": "Hey, Maria! The elevator is out of order this morning." },
+        { "hablante": "Maria", "texto": "Oh no! When is the technician going to fix it?" },
+        { "hablante": "Joel", "texto": "The landlord said a technician has to repair it this afternoon." },
+        { "hablante": "Maria", "texto": "Good! When do tenants have to take out the garbage?" },
+        { "hablante": "Joel", "texto": "We must put the garbage outside before eight on Tuesday night." },
+        { "hablante": "Maria", "texto": "Do we have to clean the basement laundry room too?" },
+        { "hablante": "Joel", "texto": "No, we don't have to. Maintenance cleans the hallway and basement every Friday." },
+        { "hablante": "Maria", "texto": "Great! Let me help you bring one bag to the third floor." },
+        { "hablante": "Joel", "texto": "Thank you, Maria! You are the kindest neighbor." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Joel taking the stairs today?",
+          "opciones": [
+            "The elevator is out of order.",
+            "He likes running up the stairs.",
+            "Maintenance is cleaning the hall."
+          ],
+          "respuesta": "The elevator is out of order."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Tenants have to clean the basement laundry room every Friday.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria helps Joel bring a bag to the third floor.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What night must tenants put the garbage outside?",
+          "respuesta": "Tuesday",
+          "aceptadas": ["tuesday", "tuesday night", "on tuesday", "on tuesday night"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who cleans the hallway and basement every Friday?",
+          "opciones": [
+            "the third-floor tenants",
+            "the kind landlord",
+            "the maintenance team"
+          ],
+          "respuesta": "the maintenance team"
+        }
+      ]
+    },
+    {
+      "titulo": "Desagüe atorado y cerradura dañada",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, do you have a tool? My kitchen chair is loose." },
+        { "hablante": "Lee", "texto": "Sure, I have one in the closet. Is anything else broken?" },
+        { "hablante": "Sofia", "texto": "Yes! The shower drain is clogged again, so water goes down slowly." },
+        { "hablante": "Lee", "texto": "That's bad. We also have to fix the front door lock." },
+        { "hablante": "Sofia", "texto": "What happened to the lock?" },
+        { "hablante": "Lee", "texto": "It is not closing properly, and we must keep the apartment safe." },
+        { "hablante": "Sofia", "texto": "You're right. I need to call a plumber and a technician today." },
+        { "hablante": "Lee", "texto": "Wait, maintenance can take a look at both problems tomorrow." },
+        { "hablante": "Sofia", "texto": "Really? Then we don't have to call two different people!" },
+        { "hablante": "Lee", "texto": "Right! Let's fix the loose chair now, and I will text maintenance." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia needs a tool to fix a loose kitchen chair.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the problem with the shower drain?",
+          "opciones": [
+            "It has a big leak.",
+            "It is clogged again.",
+            "It is very noisy now."
+          ],
+          "respuesta": "It is clogged again."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where does Lee keep his tool?",
+          "respuesta": "the closet",
+          "aceptadas": ["closet", "in the closet"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia and Lee have to call both a plumber and an electrician.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why must they fix the front door lock soon?",
+          "opciones": [
+            "To keep the apartment safe.",
+            "To stop the cold wind.",
+            "To help the noisy neighbor."
+          ],
+          "respuesta": "To keep the apartment safe."
+        }
+      ]
+    },
+    {
+      "titulo": "Revisando el aire acondicionado",
+      "lineas": [
+        { "hablante": "Elena", "texto": "Thanks for coming, David! My air conditioning is not working properly." },
+        { "hablante": "David", "texto": "No problem, Elena. Let me take a look right away." },
+        { "hablante": "Elena", "texto": "It turns on, but only warm wind comes out." },
+        { "hablante": "David", "texto": "I see the damage. A switch broke, so I need to replace it." },
+        { "hablante": "Elena", "texto": "Can you repair it today? Summer starts next week." },
+        { "hablante": "David", "texto": "I have to order a new switch and install it Friday at two." },
+        { "hablante": "Elena", "texto": "Okay. Also, the hallway light bulb broke. Must I change it myself?" },
+        { "hablante": "David", "texto": "You don't have to! I can unplug the lamp and replace it now." },
+        { "hablante": "Elena", "texto": "Thanks! Must I shut off the air conditioning until Friday?" },
+        { "hablante": "David", "texto": "Yes, you must leave it off to stop more damage." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Elena's air conditioning does not turn on at all.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will David install the new switch for the air conditioning?",
+          "opciones": [
+            "tomorrow at nine o'clock",
+            "Saturday at ten o'clock",
+            "Friday at two o'clock"
+          ],
+          "respuesta": "Friday at two o'clock"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What will David replace right now for Elena?",
+          "respuesta": "light bulb",
+          "aceptadas": ["the light bulb", "a light bulb", "hallway light bulb", "the hallway light bulb"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must Elena do until Friday?",
+          "opciones": [
+            "Buy a new modern hallway lamp.",
+            "Leave the air conditioning off.",
+            "Call a second repair technician."
+          ],
+          "respuesta": "Leave the air conditioning off."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David unplugs the lamp before changing the hallway light bulb.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

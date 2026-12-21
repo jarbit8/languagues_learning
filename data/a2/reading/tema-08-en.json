@@ -1,0 +1,383 @@
+{
+  "tema": 8,
+  "textos": [
+    {
+      "titulo": "Una mañana complicada con la tubería",
+      "texto": "Last Tuesday morning, Paul woke up early and walked into his kitchen to make coffee. Suddenly, he walked into cold water on the floor! The old pipe under the kitchen sink had a big leak, and water was making a huge mess. Paul knew he had to move fast to stop more damage. First, he looked under the sink and shut off the water right away. Next, he used three old shirts to clean the slippery floor before someone fell. Because a big water leak is urgent, Paul texted his landlord, Mr. Smith, as soon as possible. Mr. Smith answered in five minutes and called a good plumber for him. At ten o'clock, the plumber arrived with his tools, inspected the sink, and replaced the broken pipe. He also fixed the kitchen faucet because it was loose. Paul asked how much he had to pay, and the plumber smiled and said, \"You don't have to pay anything! Your landlord pays for pipe repairs.\" Paul felt so relieved that everything worked properly again before noon.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul shut off the water under the sink before cleaning the floor.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time did the plumber arrive at Paul's apartment?",
+          "opciones": [
+            "at ten o'clock",
+            "at eight o'clock",
+            "at twelve o'clock"
+          ],
+          "respuesta": "at ten o'clock"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who did Paul text as soon as possible about the leak?",
+          "respuesta": "his landlord",
+          "aceptadas": ["landlord", "mr smith", "mr. smith", "the landlord"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul had to pay the plumber one hundred dollars for the repair.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "After replacing the broken pipe, what else did the plumber fix?",
+          "opciones": [
+            "the broken bathroom lock",
+            "the loose kitchen faucet",
+            "the clogged shower drain"
+          ],
+          "respuesta": "the loose kitchen faucet"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul went to his office in the afternoon after the repair.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week did the kitchen pipe leak?",
+          "respuesta": "Tuesday",
+          "aceptadas": ["tuesday", "tuesday morning", "last tuesday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Paul feel when the repair finished before noon?",
+          "opciones": [
+            "very angry",
+            "really sad",
+            "so relieved"
+          ],
+          "respuesta": "so relieved"
+        }
+      ]
+    },
+    {
+      "titulo": "Aviso de mantenimiento para los inquilinos",
+      "texto": "Hello Tenants, Please read these important maintenance notes for our apartment house this month. First, every tenant must take out the garbage and put it outside behind the garage before eight o'clock on Tuesday and Friday nights. Please do not leave garbage bags in the hallway, because they make a mess and look really dirty. Second, if you find a water leak, a clogged sink drain, or a broken front door lock, you have to text the maintenance office right away so a plumber or technician can take a look as soon as possible. Third, to stay safe, you must not try to fix a broken wall outlet or a loose light switch by yourself. Always unplug lamps first and wait for our electrician to inspect and repair them properly. Good news: tenants don't have to clean the hallway stairs or the basement laundry room, because our team cleans them every Wednesday morning. Also, the elevator will be out of order this Thursday from nine to eleven for a short check, so you will need to use the stairs during those two hours. Thank you! Maintenance Team",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where must tenants put their garbage on Tuesday and Friday nights?",
+          "opciones": [
+            "outside behind the garage",
+            "next to the front elevator",
+            "in the dark basement room"
+          ],
+          "respuesta": "outside behind the garage"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Tenants must not leave garbage bags in the hallway.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which morning does the maintenance team clean the stairs and basement?",
+          "respuesta": "Wednesday",
+          "aceptadas": ["wednesday", "wednesday morning", "every wednesday"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Tenants have to repair loose light switches by themselves.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will the elevator be out of order this Thursday?",
+          "opciones": [
+            "from eight to ten",
+            "from nine to eleven",
+            "from two to four"
+          ],
+          "respuesta": "from nine to eleven"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The maintenance office is open on Sunday afternoons.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who will inspect and repair broken wall outlets?",
+          "respuesta": "an electrician",
+          "aceptadas": ["electrician", "the electrician", "our electrician"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must tenants do first if a wall outlet is broken?",
+          "opciones": [
+            "shut off the water",
+            "clean the hallway",
+            "unplug their lamps"
+          ],
+          "respuesta": "unplug their lamps"
+        }
+      ]
+    },
+    {
+      "titulo": "Sin calefacción en una noche de enero",
+      "texto": "January in Montreal can be very cold, so every apartment needs a good heater. Last Wednesday night, a strong winter snow storm hit the city, and Emma felt her bedroom was much colder than before. She walked to the living room heater and checked it: it was cold! Her heater broke down on the coldest night of winter. Emma put on a warm sweater, warm socks, and a heavy coat, and called the urgent maintenance phone number. The technician, Marc, answered and told her she must shut off the heater switch right away so it would not make more damage. He said he had to inspect it early the next morning at eight thirty. Emma did not sleep well that cold night, and she felt exhausted in the morning. Right at eight thirty, Marc arrived with his heavy tool bag. He checked out the heater, found a broken switch, and replaced it in forty minutes. Emma did not have to leave her apartment or pay for the repair. Soon warm air was in every room, and she finally felt comfortable again.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma's heater broke down during a strong winter snow storm.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of the technician who repaired Emma's heater?",
+          "respuesta": "Marc",
+          "aceptadas": ["marc"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Marc tell Emma she must do on Wednesday night?",
+          "opciones": [
+            "Shut off the heater switch.",
+            "Open the bedroom window.",
+            "Move to a downtown hotel."
+          ],
+          "respuesta": "Shut off the heater switch."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma had to wait until afternoon for Marc to arrive.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did Marc take to replace the broken switch?",
+          "opciones": [
+            "twenty minutes",
+            "forty minutes",
+            "sixty minutes"
+          ],
+          "respuesta": "forty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma's neighbor also had a broken heater that night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city does Emma live?",
+          "respuesta": "Montreal",
+          "aceptadas": ["montreal", "in montreal"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What clothes did Emma put on to stay warm that night?",
+          "opciones": [
+            "jeans, boots, and gloves",
+            "pajamas, hat, and scarf",
+            "sweater, socks, and coat"
+          ],
+          "respuesta": "sweater, socks, and coat"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo al propietario antes del verano",
+      "texto": "Hi Mr. Lee, I hope you are doing well! I am writing from apartment twelve on the second floor because three things need repairs before hot summer weather begins. First, I turned on the air conditioning yesterday afternoon, and it's not working properly. It is very noisy, and only warm air comes out of it. I think a technician needs to inspect it soon. Second, our bathroom shower drain is clogged again, so water stays on the floor for ten minutes after every shower. We tried cleaning the bathroom drain ourselves, but we need a plumber to check it out and fix it. Third, the front door lock is very loose, and sometimes my key does not turn easily. We must fix the lock as soon as possible so our apartment stays safe every night. I know these are not urgent emergencies tonight, so we don't have to repair them today. Could maintenance come this Thursday morning between nine and noon? I will stay home to open the door. Thank you for your help! Laura",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura lives in apartment twelve on the second floor.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is wrong when Laura turns on the air conditioning?",
+          "opciones": [
+            "Only warm air comes out.",
+            "The bedroom lights turn off.",
+            "Cold water leaks on the wall."
+          ],
+          "respuesta": "Only warm air comes out."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which bathroom problem needs a plumber to check it out?",
+          "respuesta": "clogged drain",
+          "aceptadas": ["shower drain", "the shower drain", "the drain", "drain", "a clogged drain", "clogged shower drain"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura asks Mr. Lee to send a technician tonight because it is an emergency.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Laura say they must fix the front door lock soon?",
+          "opciones": [
+            "to keep the rain outside",
+            "to keep the apartment safe",
+            "to stop the hallway traffic"
+          ],
+          "respuesta": "to keep the apartment safe"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mr. Lee owns three apartment houses on Laura's street.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which day does Laura ask maintenance to visit?",
+          "respuesta": "Thursday",
+          "aceptadas": ["thursday", "thursday morning", "this thursday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long does water stay on the shower floor after every shower?",
+          "opciones": [
+            "for five minutes",
+            "for twenty minutes",
+            "for ten minutes"
+          ],
+          "respuesta": "for ten minutes"
+        }
+      ]
+    },
+    {
+      "titulo": "Consejos simples para usar enchufes con cuidado",
+      "texto": "Every tenant and house family needs to know simple home ideas for staying safe with wall outlets and switches. Small mistakes with outlets and light switches can make serious damage or bad injuries. First, you must always unplug a lamp before you replace a broken light bulb. Never put your fingers in a lamp while it is plugged in! Second, do not plug a lot of heavy things, like a heater, a big TV, and a fridge, into the same wall outlet, because the outlet can get too hot and break down. Third, if a light switch is loose or an outlet is not working properly, you must not open the wall by yourself. Call your landlord or a good electrician to inspect the outlet and replace any damaged switch. Fourth, keep water far from every outlet in the kitchen and bathroom. You don't have to be an electrician to keep your apartment safe: you just have to shut off broken things, unplug old lamps when you leave for vacation, and ask a technician to take a look when something is wrong.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What must you always do before replacing a broken light bulb in a lamp?",
+          "opciones": [
+            "Unplug the lamp first.",
+            "Shut off the kitchen water.",
+            "Call a plumber right away."
+          ],
+          "respuesta": "Unplug the lamp first."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Plugging a heater, TV, and fridge into one outlet can make it get too hot.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What must you keep far from kitchen and bathroom outlets?",
+          "respuesta": "water",
+          "aceptadas": ["any water"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Tenants must open the wall themselves if a light switch is loose.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When should you unplug old lamps according to the text?",
+          "opciones": [
+            "every morning at seven",
+            "when leaving for vacation",
+            "before taking out garbage"
+          ],
+          "respuesta": "when leaving for vacation"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Replacing a light bulb usually takes less than two minutes.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who should inspect a loose switch or broken outlet?",
+          "respuesta": "an electrician",
+          "aceptadas": ["electrician", "a good electrician", "the landlord"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What can small mistakes with outlets and switches make?",
+          "opciones": [
+            "clogged basement drains",
+            "higher monthly deposits",
+            "damage or bad injuries"
+          ],
+          "respuesta": "damage or bad injuries"
+        }
+      ]
+    },
+    {
+      "titulo": "Un sábado de arreglos en casa del abuelo",
+      "texto": "Last Saturday, Diego and Maria visited Maria's grandfather Jorge to help him fix some broken things in his old house. Jorge is seventy-eight years old, so he cannot climb stairs easily or repair heavy things by himself. First, Diego opened his tool bag and fixed two loose kitchen chairs and a broken closet door in the bedroom. Next, Maria unplugged two hallway lamps and replaced three old light bulbs so the house looked much brighter. After that, they checked the bathroom because Jorge said the sink faucet had a slow leak. Diego tried to fix it carefully, but the pipe under the sink was badly damaged. Maria said they must not break it more, so they shut off the water and called a neighborhood plumber. The plumber arrived at two o'clock, replaced the old pipe, and also cleaned the clogged bathroom drain in thirty minutes. At five o'clock, everything worked properly! Jorge felt so happy and said, \"You don't have to cook dinner tonight. Let's order a huge pizza together!\"",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's grandfather Jorge is seventy-eight years old.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many old light bulbs did Maria replace?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three light bulbs", "3 light bulbs"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Diego fix first using his tool bag?",
+          "opciones": [
+            "chairs and a closet door",
+            "the heater and front lock",
+            "a wall outlet and switch"
+          ],
+          "respuesta": "chairs and a closet door"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego repaired the damaged bathroom pipe by himself.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time did the neighborhood plumber arrive?",
+          "opciones": [
+            "at twelve o'clock",
+            "at two o'clock",
+            "at five o'clock"
+          ],
+          "respuesta": "at two o'clock"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Jorge has lived in that old house for forty years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Jorge want to order for dinner at five o'clock?",
+          "respuesta": "pizza",
+          "aceptadas": ["a pizza", "a huge pizza", "huge pizza"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did the plumber take to replace the pipe and clean the drain?",
+          "opciones": [
+            "fifteen minutes",
+            "sixty minutes",
+            "thirty minutes"
+          ],
+          "respuesta": "thirty minutes"
+        }
+      ]
+    }
+  ]
+}

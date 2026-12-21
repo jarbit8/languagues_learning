@@ -1,0 +1,383 @@
+{
+  "tema": 9,
+  "textos": [
+    {
+      "titulo": "La semana difícil de Ben con la gripe",
+      "texto": "Last Monday morning, Ben woke up feeling really under the weather. He had a sore throat, a runny nose, and a bad cough, and his muscles felt weak. When he checked his temperature, he saw he had a fever. At first, Ben wanted to drink coffee and go to his office for a busy week, but his sister Laura stopped him right at the door. \"You have the flu, Ben!\" she said. \"You shouldn't go to work when you are sick, or you could make other people sick too. You should stay in bed and get some rest.\" Ben called his boss and then called his neighborhood clinic to make an appointment. The doctor checked his chest and throat and told him he did not have a serious infection, just the winter flu. She said he should drink warm tea with lemon, eat light soup, and sleep a lot. Laura brought him chicken soup and cough syrup from the pharmacy. By Friday morning, Ben's fever was gone, and he felt healthy and relieved to recover before the weekend.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben had a sore throat, a runny nose, a cough, and a fever on Monday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Laura tell Ben he shouldn't go to the office?",
+          "opciones": [
+            "He could make others sick.",
+            "His office was closed Monday.",
+            "The snow stopped the buses."
+          ],
+          "respuesta": "He could make others sick."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did the doctor say Ben had?",
+          "respuesta": "the flu",
+          "aceptadas": ["flu", "winter flu", "the winter flu"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The doctor prescribed strong pills for a serious ear infection.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura bring Ben from the pharmacy?",
+          "opciones": [
+            "cold orange juice",
+            "cough syrup",
+            "allergy pills"
+          ],
+          "respuesta": "cough syrup"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben went bowling with his friends on Saturday night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "By which day was Ben's fever gone?",
+          "respuesta": "Friday",
+          "aceptadas": ["friday", "friday morning", "by friday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What warm drink did the doctor say Ben should have?",
+          "opciones": [
+            "hot black coffee",
+            "sweet warm milk",
+            "warm tea with lemon"
+          ],
+          "respuesta": "warm tea with lemon"
+        }
+      ]
+    },
+    {
+      "titulo": "Recordatorio de la clínica del vecindario",
+      "texto": "Hello Patient, Spring is a great time to take care of your health and make an appointment for your yearly checkup at our Ottawa Clinic! Here are some important notes before your visit. First, you should call or use our website to book your time three days before you want to come. Second, you should always bring your health insurance card and a list of any medicine or pills you take every day. Third, please arrive fifteen minutes early so our nurse can check your temperature and ask about any new symptoms. If your doctor asks for a morning blood test, you shouldn't eat breakfast or drink coffee before the test; you should only drink cold water. Remember, our clinic helps patients with colds, the flu, ear infections, sore throats, and small injuries. But if you ever have sudden chest pain, feel very dizzy, or cannot breathe properly, you should not wait for a clinic appointment. You must call 911 or go straight to the hospital emergency room right away. Stay healthy! Dr. Smith",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should patients bring to their clinic appointment?",
+          "opciones": [
+            "their health insurance card",
+            "some sweet lemon cough syrup",
+            "warm green tea with hot lemon"
+          ],
+          "respuesta": "their health insurance card"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Patients should arrive fifteen minutes early so a nurse can check their temperature.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the only thing you should drink before a morning blood test?",
+          "respuesta": "water",
+          "aceptadas": ["cold water", "only water"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Patients should eat a big breakfast before a morning blood test.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where must you go if you have sudden chest pain or cannot breathe?",
+          "opciones": [
+            "to the city pharmacy",
+            "to the emergency room",
+            "to a dentist office"
+          ],
+          "respuesta": "to the emergency room"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Dr. Smith has worked at the Ottawa Clinic for twelve years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which time of year does Dr. Smith say is great for a yearly checkup?",
+          "respuesta": "spring",
+          "aceptadas": ["in spring"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How can patients make an appointment at the Ottawa Clinic?",
+          "opciones": [
+            "by sending a paper letter",
+            "by texting their neighbor",
+            "by phone or website"
+          ],
+          "respuesta": "by phone or website"
+        }
+      ]
+    },
+    {
+      "titulo": "Consejos del farmacéutico sobre las recetas",
+      "texto": "Many patients leave a doctor's clinic with a prescription and forget how to take their medicine properly at home. As a pharmacist in Toronto, I want to share four easy health tips. First, you should always ask your doctor or pharmacist when to take each pill. Some pills work best after breakfast and dinner, and taking them on an empty stomach can make you feel nauseous. Second, if a doctor prescribes medicine for an ear or throat infection, you must finish every pill, also when your symptoms stop after three days! If you stop too early, the infection could come back worse than before. Third, you shouldn't share your prescription pills with friends or family, because every patient's body and allergies are different. Fourth, for a small cold, a runny nose, or a light cough, you could talk to your pharmacist before making a clinic appointment. We can show you safe cough syrup or allergy medicine that does not need a prescription. Taking medicine carefully helps your body heal faster and keeps you safe.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Taking some pills on an empty stomach can make a patient feel nauseous.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city does the pharmacist work?",
+          "respuesta": "Toronto",
+          "aceptadas": ["toronto", "in toronto"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What could go wrong if you stop taking infection pills too early?",
+          "opciones": [
+            "The infection could come back.",
+            "The pharmacy will ask for them.",
+            "Your muscles will get stronger."
+          ],
+          "respuesta": "The infection could come back."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The pharmacist says you can share your prescription pills with your family.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When could you talk to a pharmacist first instead of visiting a clinic?",
+          "opciones": [
+            "for sudden chest pain",
+            "for a small cold or cough",
+            "for a broken arm or leg"
+          ],
+          "respuesta": "for a small cold or cough"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The pharmacist works six days a week from eight to six.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many easy health tips does the pharmacist share?",
+          "respuesta": "four",
+          "aceptadas": ["4", "four tips", "4 tips"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What medicine does the text say does not need a prescription?",
+          "opciones": [
+            "ear infection pills",
+            "strong fever pills",
+            "safe cough syrup"
+          ],
+          "respuesta": "safe cough syrup"
+        }
+      ]
+    },
+    {
+      "titulo": "Recuperándose de una lesión en la rodilla",
+      "texto": "Joel loves playing soccer with his friends every Saturday morning, and he also runs in the park three times a week. Two weeks ago, he ran very fast down a slippery park trail and fell hard on his right leg. At first, he stood up and walked home, but by evening his knee was swollen and his leg muscle felt very sore. On Sunday morning, it hurt to climb the stairs, so Joel made an appointment at the clinic for Monday. Dr. Ana inspected his injured knee carefully and gave him good news: nothing was broken, only a sore muscle and a swollen knee. But she gave him strict notes. \"You shouldn't run or play soccer for two weeks,\" she told him. \"You should put ice on your knee for fifteen minutes two times a day, and keep your leg up when you rest on the couch.\" She also said that after ten days, he could try slow swimming at the pool. Joel used every tip carefully, and now his knee is healing nicely.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel fell on a slippery park trail while running.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What good news did Dr. Ana give Joel at the clinic?",
+          "opciones": [
+            "Nothing in his leg was broken.",
+            "He could play soccer on Tuesday.",
+            "He did not need to rest at all."
+          ],
+          "respuesta": "Nothing in his leg was broken."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many weeks should Joel not run or play soccer?",
+          "respuesta": "two weeks",
+          "aceptadas": ["two", "2", "2 weeks", "for two weeks"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel hurt his left shoulder during a basketball game.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What activity could Joel try after ten days?",
+          "opciones": [
+            "fast mountain climbing",
+            "slow swimming at the pool",
+            "long morning running"
+          ],
+          "respuesta": "slow swimming at the pool"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Dr. Ana prescribed strong pain pills for Joel to take at night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which day did Joel visit Dr. Ana at the clinic?",
+          "respuesta": "Monday",
+          "aceptadas": ["monday", "on monday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should Joel put on his swollen knee for fifteen minutes?",
+          "opciones": [
+            "warm water",
+            "cough syrup",
+            "cold ice"
+          ],
+          "respuesta": "cold ice"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo cuidar tu salud cuando estás estresado",
+      "texto": "During busy weeks at work or university, many young people feel stressed, tired, and weak. Last semester, Maria studied until two o'clock every morning and drank four cups of coffee a day. Soon she began to get bad headaches, feel dizzy in class, and sleep badly at night. Her friend Kate saw she looked exhausted and told her she should take care of her body before getting really sick. Together, they made a much healthier plan. First, you shouldn't drink coffee after three in the afternoon, because it makes it hard to sleep at night. Instead, you could drink warm tea or cold water with lemon. Second, you should eat healthy food with fruit, vegetables, and eggs, and never forget breakfast. Third, you should walk outdoors for twenty minutes every afternoon to relax your head and rest your eyes from computer screens. Finally, if headaches or dizzy feelings continue for more than a week, you should make a clinic appointment for a checkup and a blood test. After two weeks of good sleep, Maria felt strong again.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Maria start getting headaches and feeling dizzy last semester?",
+          "opciones": [
+            "She slept little and drank coffee.",
+            "She ran too fast in the cold park.",
+            "She had a very bad spring allergy."
+          ],
+          "respuesta": "She slept little and drank coffee."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria drank four cups of coffee a day during that busy semester.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "After what time should you not drink coffee?",
+          "respuesta": "three",
+          "aceptadas": ["3", "3:00", "three o'clock", "3 pm", "three in the afternoon"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says you should forget breakfast to save time.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long should you walk outdoors every afternoon?",
+          "opciones": [
+            "for ten minutes",
+            "for twenty minutes",
+            "for forty minutes"
+          ],
+          "respuesta": "for twenty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kate studies medicine at the same university as Maria.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who saw that Maria looked exhausted?",
+          "respuesta": "Kate",
+          "aceptadas": ["kate", "her friend kate", "her friend"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you do if headaches continue for more than a week?",
+          "opciones": [
+            "Drink cold juice at night.",
+            "Sleep twelve hours on Sunday.",
+            "Make a clinic appointment."
+          ],
+          "respuesta": "Make a clinic appointment."
+        }
+      ]
+    },
+    {
+      "titulo": "Viviendo con alergias de primavera",
+      "texto": "Every spring, when warm sun and green flowers come back to Vancouver, Sofia's allergy symptoms start right away. In April and May, she used to sneeze all morning, get a stuffy nose at night, and wake up with red, tired eyes. At first, she thought she caught a bad cold every spring, because she felt under the weather for weeks. But she never had a fever or a sore throat, and it did not hurt to swallow. Last year, she finally visited Dr. David at her neighborhood clinic. After asking about her symptoms, he told her she was allergic to spring trees and flowers, and also to cats. Dr. David prescribed a small allergy pill for her to take every morning in spring. He also gave her good home tips: she should keep her bedroom windows closed on windy days, shouldn't walk near tall trees in the early morning, and could take a short shower before going to bed. Today, Sofia breathes easily and enjoys spring outdoors again!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia's allergy symptoms usually start in April and May.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What animal is Sofia also allergic to?",
+          "respuesta": "cats",
+          "aceptadas": ["cat"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Sofia know she did not have a winter flu or cold?",
+          "opciones": [
+            "She had no fever or sore throat.",
+            "She only felt sick in winter.",
+            "Her legs and knees were swollen."
+          ],
+          "respuesta": "She had no fever or sore throat."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Dr. David told Sofia to leave her bedroom windows open on windy days.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Dr. David say Sofia could do before going to bed?",
+          "opciones": [
+            "drink hot milk with sugar",
+            "take a short shower",
+            "run in the city park"
+          ],
+          "respuesta": "take a short shower"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia's brother also takes allergy pills every spring.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is Sofia's doctor at the neighborhood clinic?",
+          "respuesta": "Dr. David",
+          "aceptadas": ["david", "dr david", "dr. david"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does Sofia take her prescribed allergy pill in spring?",
+          "opciones": [
+            "after dinner at night",
+            "before lunch at noon",
+            "every morning"
+          ],
+          "respuesta": "every morning"
+        }
+      ]
+    }
+  ]
+}

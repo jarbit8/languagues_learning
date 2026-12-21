@@ -1,0 +1,383 @@
+{
+  "tema": 12,
+  "textos": [
+    {
+      "titulo": "Cómo evitar atrasarse en la universidad",
+      "texto": "Starting your first semester at a university is fun, but it can also feel challenging if you do not build good study habits early. Many new students fall behind in October because they forget to check each class syllabus during the first week. A syllabus shows every assignment deadline, quiz, midterm, and final exam date for the full semester. Smart students write all those dates down right away so they never miss a deadline. Next, attending every lecture and lab is much easier than trying to catch up later by yourself. During lectures, try to turn off your phone, pay attention to the professor, and take short notes in your own words. Reviewing your notes for fifteen minutes every evening helps you keep new knowledge much better than studying for six hours the night before an exam! Finally, avoid waiting until the last minute to submit an essay or project. Working little by little every week keeps you calm, motivated, and able to pass every class with high grades.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "A class syllabus shows assignment deadlines, quiz dates, and exam dates.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do many new university students fall behind in October?",
+          "opciones": [
+            "They forget to check the syllabus.",
+            "They attend too many science labs.",
+            "They turn off their own phones."
+          ],
+          "respuesta": "They forget to check the syllabus."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many minutes should you review your class notes every evening?",
+          "respuesta": "fifteen",
+          "aceptadas": ["15", "fifteen minutes", "15 minutes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Studying for six hours the night before an exam works better than reviewing every evening.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you do with your phone during university lectures?",
+          "opciones": [
+            "check your social media",
+            "turn it off to focus",
+            "text your study group"
+          ],
+          "respuesta": "turn it off to focus"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most university professors send text messages before every quiz.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is much easier than trying to catch up later by yourself?",
+          "respuesta": "attending lectures",
+          "aceptadas": ["attending every lecture", "attending class", "attending every lecture and lab"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does working little by little every week help you feel?",
+          "opciones": [
+            "tired and worried",
+            "nervous and shy",
+            "calm and motivated"
+          ],
+          "respuesta": "calm and motivated"
+        }
+      ]
+    },
+    {
+      "titulo": "El grupo de estudio de los martes",
+      "texto": "This semester, Ana, Paul, Sofia, and Lucas are taking the same challenging math class at their university in Toronto. During the first three weeks, Paul felt confused after every lecture and worried about failing the midterm. Then Ana had a great idea: she asked everyone to start a weekly study group. Every Tuesday afternoon at four o'clock, the four classmates meet at a quiet table in the university library for two hours. First, they compare the notes they took in class to see if someone missed an important idea. Next, they work together to figure out the hardest assignment questions before handing them in on Friday. Sofia is great at teaching difficult math ideas slowly, and Lucas loves making short practice quiz questions for the group. Studying with classmates makes reviewing much more fun and helps Paul keep his focus. Before last Wednesday's midterm, no one panicked or stayed up late, and all four friends passed with grades over eighty! They promise to keep meeting until the final exam.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does the four-student study group meet at the library?",
+          "opciones": [
+            "Tuesday at four o'clock",
+            "Wednesday at three o'clock",
+            "Friday at four o'clock"
+          ],
+          "respuesta": "Tuesday at four o'clock"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana asked everyone to start the weekly study group for their math class.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day do the students hand in their math assignments?",
+          "respuesta": "Friday",
+          "aceptadas": ["friday", "on friday"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Two friends in the study group failed last Wednesday's math midterm.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lucas love doing for the study group?",
+          "opciones": [
+            "bringing warm soup and bread",
+            "making practice quiz questions",
+            "writing long history essays"
+          ],
+          "respuesta": "making practice quiz questions"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia plans to become a university math professor after graduating.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many hours does the study group meet every Tuesday?",
+          "respuesta": "two hours",
+          "aceptadas": ["two", "2", "2 hours"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do the four classmates do first when they meet at the library?",
+          "opciones": [
+            "play short online games",
+            "email their math professor",
+            "compare their class notes"
+          ],
+          "respuesta": "compare their class notes"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo del profesor sobre el ensayo y la presentación",
+      "texto": "Hello Students, I hope you are enjoying our computer science class this semester! Here is a short message about two big assignments next week. First, remember to submit your research essay online before Friday at midnight. Please review your essay carefully before sending it so you avoid making simple writing mistakes. You do not need to hand in a paper essay in class; sending it online is enough. Second, next Tuesday in classroom fourteen, each student will give a five-minute presentation about their research project. I know speaking in front of classmates can make you feel nervous, so please avoid trying to learn your full speech by heart! Instead, bring three small flashcards with key words, speak slowly, and look at your classmates. Remember to pay attention during other students' presentations too, because there will be a short quiz on Thursday about the best ideas from class. If you feel confused or want help reviewing your essay, you can book a free campus tutor or visit my office on Wednesday afternoon. Professor Lee",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Students must submit their research essay online before Friday at midnight.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes long will each student's presentation be?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five minutes", "5 minutes", "five-minute"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Professor Lee tell students to avoid when practicing their presentation?",
+          "opciones": [
+            "learning the speech by heart",
+            "bringing three small flashcards",
+            "looking at their classmates"
+          ],
+          "respuesta": "learning the speech by heart"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Students have to hand in a paper essay in classroom fourteen.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should students pay attention during other students' presentations?",
+          "opciones": [
+            "There is a homework essay Friday.",
+            "There is a short quiz Thursday.",
+            "There is a science lab Monday."
+          ],
+          "respuesta": "There is a short quiz Thursday."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Professor Lee has taught computer science at this university for fifteen years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which classroom will students give their presentations next Tuesday?",
+          "respuesta": "classroom fourteen",
+          "aceptadas": ["fourteen", "14", "classroom 14", "room 14"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When can students visit Professor Lee's office for help?",
+          "opciones": [
+            "Monday afternoon",
+            "Friday afternoon",
+            "Wednesday afternoon"
+          ],
+          "respuesta": "Wednesday afternoon"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo Laura mejoró su inglés poco a poco",
+      "texto": "Two years ago, Laura planned to move from Peru to Canada to study computer science, but her English was very slow. At first, she tried to learn fifty new English words by heart every Sunday night from a big dictionary. That habit did not work at all! By Tuesday morning, she forgot most of the words and felt disappointed. Then her English tutor, Sarah, showed her a much smarter way to learn. Laura stopped studying only on Sundays and decided to practice for twenty-five minutes every single morning before breakfast. She made online flashcards with real sentences and kept practicing speaking every day in her room. She also enjoyed listening to English songs while walking to work and watching short movies with English text. At first, Laura felt embarrassed about making a mistake when talking to Canadians online, but Sarah told her that mistakes help you learn faster. After twelve months of practice every morning, Laura saw real progress, passed her university English exam, and knew every minute was worth it!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura's first habit of learning fifty words every Sunday did not work well.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Laura start practicing English after talking to her tutor Sarah?",
+          "opciones": [
+            "every morning before breakfast",
+            "every Sunday night after dinner",
+            "every Saturday afternoon at noon"
+          ],
+          "respuesta": "every morning before breakfast"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who was Laura's English tutor?",
+          "respuesta": "Sarah",
+          "aceptadas": ["sarah"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura studied English for three years before passing her university exam.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura enjoy doing while walking to work?",
+          "opciones": [
+            "reading a big dictionary",
+            "listening to English songs",
+            "calling her classmates"
+          ],
+          "respuesta": "listening to English songs"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura won a full university scholarship in Toronto.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many minutes did Laura practice English every morning?",
+          "respuesta": "twenty-five",
+          "aceptadas": ["25", "twenty-five minutes", "25 minutes", "twenty five"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sarah tell Laura about making mistakes?",
+          "opciones": [
+            "They mean you should quit.",
+            "They make exams much harder.",
+            "They help you learn faster."
+          ],
+          "respuesta": "They help you learn faster."
+        }
+      ]
+    },
+    {
+      "titulo": "Planificando la tesis con la asesora académica",
+      "texto": "Yesterday afternoon, Diego had an important appointment with his university advisor, Elena, to plan his last semester. Diego's major is history, and he hopes to graduate in June and apply for a teaching job in Ottawa. To graduate on time, he needs to finish his long research thesis and pass two challenging history classes. Diego told Elena he felt worried about paying next semester's tuition because his part-time store shift does not earn enough money. Elena checked his grades and smiled: because Diego has very high grades, he can apply for a campus scholarship that pays half of his tuition! She promised to write a letter for him if he submits his scholarship essay before April tenth. Next, they talked about his thesis. Elena told him to avoid taking extra classes this semester so he can keep his focus on library research. She also promised to meet with him every two weeks to review his progress. Diego left her office feeling calm, motivated, and excited for June.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Diego's major at the university?",
+          "opciones": [
+            "history",
+            "science",
+            "math"
+          ],
+          "respuesta": "history"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego hopes to graduate in June and apply for a teaching job in Ottawa.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Before which date must Diego submit his scholarship essay?",
+          "respuesta": "April tenth",
+          "aceptadas": ["april 10", "april 10th", "10th of april", "april ten"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena told Diego to take three extra classes during his last semester.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much of Diego's tuition can the campus scholarship pay?",
+          "opciones": [
+            "all of his tuition",
+            "half of his tuition",
+            "a quarter of tuition"
+          ],
+          "respuesta": "half of his tuition"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego is writing his history thesis about Canadian trains.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How often did Elena promise to meet Diego to review his thesis progress?",
+          "respuesta": "two weeks",
+          "aceptadas": ["every two weeks", "every 2 weeks", "2 weeks"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was Diego worried about paying next semester's tuition?",
+          "opciones": [
+            "He lost his bank debit card.",
+            "He quit his library job.",
+            "His shift does not earn enough."
+          ],
+          "respuesta": "His shift does not earn enough."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo Mia se recuperó después de un mal examen",
+      "texto": "At the start of the fall semester, Mia loved campus life, but she did not have strong study habits. She often checked social media on her phone during science lectures and tried doing her homework while watching TV in her bedroom. When she got her science midterm grade back in October, she was shocked: she failed with fifty-two! At first, Mia felt embarrassed and wanted to cry, because she never failed an exam in high school. After talking to her professor, she decided to change everything instead of feeling sad for weeks. First, she started sitting in the front part of the classroom and taking clean notes without using her phone. Second, she attended every Thursday science lab and asked questions when she could not figure out a problem. Third, she found a friendly campus tutor named Tom and reviewed her flashcards for thirty minutes every evening. Little by little, Mia began to enjoy learning science! In December, she passed the final exam with ninety-one, showing that real focus and good habits are always worth it.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia failed her October science midterm with a grade of fifty-two.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was the name of Mia's friendly campus tutor?",
+          "respuesta": "Tom",
+          "aceptadas": ["tom"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Mia fail her first science midterm in October?",
+          "opciones": [
+            "She had bad study habits.",
+            "She had the flu all month.",
+            "She worked night shifts."
+          ],
+          "respuesta": "She had bad study habits."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia had failed many science exams during high school too.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Mia start sitting in the classroom after talking to her professor?",
+          "opciones": [
+            "near the back door",
+            "in the front part",
+            "next to the window"
+          ],
+          "respuesta": "in the front part"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Tom was studying to become a doctor at the same university.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What grade did Mia get on her December final exam?",
+          "respuesta": "ninety-one",
+          "aceptadas": ["91", "ninety one"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "On which day did Mia attend her weekly science lab?",
+          "opciones": [
+            "every Monday",
+            "every Tuesday",
+            "every Thursday"
+          ],
+          "respuesta": "every Thursday"
+        }
+      ]
+    }
+  ]
+}

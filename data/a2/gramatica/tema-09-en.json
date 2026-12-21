@@ -1,0 +1,302 @@
+{
+  "tema": 9,
+  "titulo": "Consejos y sugerencias corteses: should, shouldn't y could",
+  "regla": "**Consejos claros ('should' y 'shouldn't'):**\n• **Afirmativo:** 'sujeto + should + verbo base' para recomendar qué conviene hacer ('You should go to the clinic', 'He should take this syrup'). Es igual para todas las personas y NUNCA lleva 'to' ni '-s'.\n• **Negativo:** 'sujeto + shouldn't / should not + verbo base' para aconsejar NO hacer algo ('You shouldn't go out in the cold rain with a fever').\n• **Preguntas para pedir consejo:** 'Should + sujeto + verbo base?' ('Should I get a blood test?') o 'What should I do for a sore throat?'.\n\n**Sugerencias suaves y peticiones corteses ('could'):**\n• **Sugerencias sin sonar autoritario ('You could + verbo base'):** presenta una opción útil o idea posible ('You could drink warm tea with lemon', 'We could call the clinic tomorrow morning'). Mientras 'should' dice 'deberías', 'could' dice 'podrías' (una alternativa amable).\n• **Peticiones corteses en la clínica o farmacia ('Could I…?' / 'Could you…?'):** es la forma más educada para sacar citas y pedir ayuda ('Could I make an appointment for Friday?', 'Could you check my temperature?').",
+  "pronunciacion": "En 'should' y 'could', la 'l' es totalmente muda: suenan 'SHUD' y 'KUD'. En negativo, 'shouldn't' suena 'SHU-dent' (rápido 'SHU-dnt'). Al hablar en Norteamérica, 'Could you…?' suele fusionar la 'd' y la 'y' en 'KU-yu' ('KU-yu chek mai TEM-pre-cher?').",
+  "trampa": "Ni 'should' ni 'could' llevan 'to' ni auxiliar 'do/does': di 'You should rest' (nunca 'You should to rest'), 'You shouldn't run' (nunca 'You don't should run') y 'Should I take one pill?' (nunca 'Do I should take?'). Además, en salud di 'make an appointment' (no 'do an appointment').",
+  "ejemplos": [
+    {
+      "frase": "You should make an appointment at the clinic if your fever continues.",
+      "traduccion": "Deberías sacar una cita en la clínica si tu fiebre continúa.",
+      "comoSeLee": "yu shud meik an a-POINT-ment at da KLI-nik if yur FI-ver kon-TI-nius"
+    },
+    {
+      "frase": "Ana has the flu, so she shouldn't go to work today.",
+      "traduccion": "Ana tiene gripe, así que no debería ir al trabajo hoy.",
+      "comoSeLee": "A-na jas da FLU, sou shi SHU-dent gou tu UERK tu-DEI"
+    },
+    {
+      "frase": "What should I do? My throat is sore and it hurts to swallow.",
+      "traduccion": "¿Qué debería hacer? Me duele la garganta y me duele al tragar.",
+      "comoSeLee": "uat shud ai DU? mai zrout is SOR and it jerts tu SUA-lou"
+    },
+    {
+      "frase": "You could drink hot tea with lemon or ask the pharmacist for cough syrup.",
+      "traduccion": "Podrías tomar té caliente con limón o pedirle jarabe para la tos al farmacéutico.",
+      "comoSeLee": "yu kud drink jat ti uiz LE-men or ask da FAR-ma-sist for kof SI-rap"
+    },
+    {
+      "frase": "Could I make an appointment with Dr. Lee for Thursday morning?",
+      "traduccion": "¿Podría sacar una cita con el Dr. Lee para el jueves por la mañana?",
+      "comoSeLee": "kud ai meik an a-POINT-ment uiz DAK-ter li for ZERS-dei MOR-ning"
+    },
+    {
+      "frase": "Could you bring your health insurance card to your checkup tomorrow?",
+      "traduccion": "¿Podrías traer tu tarjeta de seguro de salud a tu chequeo mañana?",
+      "comoSeLee": "KU-yu bring yur JELZ in-SHU-rans kard tu yur CHEK-ap tu-MA-rou"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "You look weak and tired; you ___ get some rest today. (consejo afirmativo)",
+      "respuesta": "should"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Paul's knee is swollen, so he ___ play soccer this week. (consejo negativo)",
+      "respuesta": "shouldn't",
+      "aceptadas": [
+        "should not"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ I take two pills after breakfast or after dinner? (pedir consejo)",
+      "respuesta": "Should"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Everyone should ___ a doctor checkup every year. (get)",
+      "respuesta": "get"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You have a fever; you ___ get some rest at home.",
+      "opciones": [
+        "should",
+        "should to",
+        "must to"
+      ],
+      "respuesta": "should"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Ana has the flu, so she ___ go to work today.",
+      "opciones": [
+        "don't should",
+        "shouldn't",
+        "not should"
+      ],
+      "respuesta": "shouldn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "What ___ I do for a bad sore throat?",
+      "opciones": [
+        "am",
+        "does",
+        "should"
+      ],
+      "respuesta": "should"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: deberías cuidar de tu salud.",
+      "opciones": [
+        "You",
+        "should",
+        "take",
+        "care",
+        "of",
+        "your",
+        "health"
+      ],
+      "respuesta": "You should take care of your health"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no deberías estudiar esta noche.",
+      "opciones": [
+        "You",
+        "shouldn't",
+        "study",
+        "this",
+        "evening"
+      ],
+      "respuesta": "You shouldn't study this evening"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You should to drink warm water when you have a cough.",
+      "respuesta": "You should drink warm water when you have a cough."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Do I should go to the clinic tomorrow?",
+      "respuesta": "Should I go to the clinic tomorrow?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Deberías ir a la clínica hoy.",
+      "respuesta": "You should go to the clinic today.",
+      "aceptadas": [
+        "you should go to the clinic today"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Él no debería caminar lejos con la rodilla hinchada.",
+      "respuesta": "He shouldn't walk far with a swollen knee.",
+      "aceptadas": [
+        "he shouldn't walk far with a swollen knee",
+        "He should not walk far with a swollen knee.",
+        "He shouldn't walk far with his swollen knee."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If you feel stressed, you ___ go for a short walk in the park. (sugerencia suave)",
+      "respuesta": "could"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ I make an appointment for Monday at nine? (petición cortés)",
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you ___ the doctor about my allergy? (ask)",
+      "respuesta": "ask"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "If your nose is stuffy, you ___ ask the pharmacist for medicine.",
+      "opciones": [
+        "could to",
+        "mustn't",
+        "could"
+      ],
+      "respuesta": "could"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ I make an appointment with Dr. Lee for Thursday?",
+      "opciones": [
+        "Could",
+        "Shouldn't",
+        "Mustn't"
+      ],
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ you check my temperature, please?",
+      "opciones": [
+        "Should",
+        "Could",
+        "Must"
+      ],
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: podrías probar té caliente con limón.",
+      "opciones": [
+        "You",
+        "could",
+        "try",
+        "hot",
+        "tea",
+        "with",
+        "lemon"
+      ],
+      "respuesta": "You could try hot tea with lemon"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podrías recetar algo para mi infección?",
+      "opciones": [
+        "Could",
+        "you",
+        "prescribe",
+        "something",
+        "for",
+        "my",
+        "infection"
+      ],
+      "respuesta": "Could you prescribe something for my infection"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You could to call the clinic before noon.",
+      "respuesta": "You could call the clinic before noon."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She doesn't should eat salty food when she feels nauseous.",
+      "respuesta": "She shouldn't eat salty food when she feels nauseous.",
+      "aceptadas": [
+        "She should not eat salty food when she feels nauseous."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Podrías preguntarle al farmacéutico por un jarabe para la tos.",
+      "respuesta": "You could ask the pharmacist for cough syrup.",
+      "aceptadas": [
+        "you could ask the pharmacist for cough syrup",
+        "You could ask the pharmacist for a cough syrup."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Podría sacar una cita para el viernes?",
+      "respuesta": "Could I make an appointment for Friday?",
+      "aceptadas": [
+        "could i make an appointment for friday"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Dar y pedir consejos: should y shouldn't",
+      "regla": "**Afirmativo:** 'should' + verbo base ('You should get some rest'). **Negativo:** 'shouldn't' + verbo base ('You shouldn't go out with a fever'). **Preguntas:** 'Should I…?' o 'What should I do?'.",
+      "trampa": "Nunca pongas 'to' después de 'should' ni uses 'don't/doesn't' para negarlo ('shouldn't', nunca 'don't should').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Sugerencias suaves y peticiones corteses: could",
+      "regla": "**Sugerencia amable:** 'You could' + verbo base ofrece una opción sin imponer ('You could try hot tea with lemon'). **Petición cortés:** 'Could I…?' y 'Could you…?' sirven para sacar citas médicas o pedir ayuda en la clínica y farmacia.",
+      "trampa": "Al igual que 'should', 'could' siempre va seguido del verbo base sin 'to' ('You could call', nunca 'You could to call').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

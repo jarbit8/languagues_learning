@@ -1,0 +1,341 @@
+{
+  "bloque": 2,
+  "consignas": [
+    {
+      "tema": 7,
+      "consigna": "Escribe un email a un amigo contándole que estás comparando dos departamentos en alquiler en Toronto: compara el alquiler, el tamaño, el vecindario y los servicios incluidos, y dile cuál te parece mejor.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Ben! I am comparing two apartments for rent in Toronto this week. The studio close to downtown is more modern, but its rent is way more expensive. The second apartment is in a quieter and safer neighborhood, and it is much bigger and brighter. Also, utilities are included, and it has a parking spot. For me, the second place is much better. What do you think?",
+      "checklist": [
+        "Comparé dos departamentos con adjetivos cortos (-er) y largos (more)",
+        "Usé vocabulario de vivienda norteamericano (apartment, studio, utilities included, parking spot)",
+        "Usé intensificadores como way more o much better",
+        "Cerré pidiendo la opinión de mi amigo",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 7,
+      "consigna": "Escribe un mensaje a tu futuro compañero de departamento describiendo el lugar que van a alquilar: menciona en qué piso está, si tiene ascensor y muebles, compáralo con tu cuarto anterior usando as…as y di qué es lo mejor del lugar.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Lucas! I signed the lease for our new apartment yesterday! It is on the second floor, and the elevator is right next to our hallway. The place is furnished, and the rooms are brighter and more comfortable than my old studio. Our bedroom is not as huge as a house, but it is cozy and quiet. A safe park right across the street is by far the best thing!",
+      "checklist": [
+        "Mencioné el piso, el ascensor (elevator) y si está amoblado (furnished)",
+        "Usé una comparación de igualdad o desigualdad (not as ... as)",
+        "Incluí un superlativo con énfasis (by far the best)",
+        "Usé vocabulario de alquiler del tema (lease, hallway, cozy, right across the street)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 7,
+      "consigna": "Examen: escribe un email a un propietario (Mr. Lee) comparando los dos departamentos que visitaste hoy: usa comparativos (-er/more/less), as…as y al menos un superlativo para explicar por qué prefieres uno y preguntar por el depósito y la mudanza.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Mr. Lee, thank you for showing me both apartments today. The studio in the basement is cheaper, but it is not as bright as the apartment on the second floor. The second apartment is more spacious, less noisy, and by far the most convenient place I saw. I want to rent it and sign the lease soon. How much is the deposit, and when can I move in?",
+      "checklist": [
+        "Usé saludo formal y agradecí la visita al propietario",
+        "Combiné comparativos (-er, more, less) con not as ... as",
+        "Usé un superlativo correctamente con the (the most convenient)",
+        "Pregunté por el depósito (deposit) y la fecha para mudarme (move in)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 7,
+      "consigna": "Examen de bloque: escribe un email a tu familia comparando tu nuevo departamento en Canadá con tu vivienda anterior: menciona la ubicación, el vecindario, los vecinos, si acepta mascotas y por qué fue la mejor decisión.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Mom and Dad! I moved into my new pet-friendly apartment in Vancouver last weekend, and I love it. The rent is more expensive than my old place, but the neighborhood is much safer and cleaner. My new neighbors are friendlier, and the supermarket is within walking distance. The kitchen is smaller than yours, but the living room is brighter. Moving here is by far the best thing I did!",
+      "checklist": [
+        "Comparé el departamento nuevo con el anterior en varios aspectos",
+        "Usé ortografía y léxico norteamericano (neighborhood, neighbors, pet-friendly, walking distance)",
+        "Combiné comparativos regulares con el superlativo irregular (the best)",
+        "Integré tiempos pasados y presentes de forma coherente",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 8,
+      "consigna": "Escribe un email formal a tu propietario (Mr. Smith) reportando dos problemas urgentes en tu departamento (una fuga bajo el lavadero y una cerradura rota): explica qué ocurrió, qué tuviste que hacer de inmediato y qué reparación necesitan.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Mr. Smith, I am writing about two urgent problems in my apartment. This morning I found a water leak under the kitchen sink, and it made a mess on the floor. I had to shut off the water right away. Also, our front door lock is broken and does not close properly. We need to call a plumber and replace the lock as soon as possible. Thank you!",
+      "checklist": [
+        "Expliqué con claridad los dos problemas urgentes (leak, sink, broken lock)",
+        "Usé had to para contar qué tuve que hacer de inmediato (shut off the water)",
+        "Usé need to para pedir el plomero y el reemplazo de la cerradura",
+        "Incluí expresiones del tema (made a mess, properly, as soon as possible)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 8,
+      "consigna": "Escribe una nota a tu compañero de departamento sobre una reparación eléctrica y las tareas de hoy: dile qué tiene que hacer (have to), qué NO hace falta que haga (don't have to) y qué está prohibido usar por peligro (mustn't).",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Paul! Maintenance called about the broken wall outlet in the living room. An electrician has to inspect it tomorrow at nine, so you don't have to wait at home today. Please remember: you mustn't plug in the lamp there because it is dangerous. This evening you only have to take out the garbage and put it outside. You don't have to clean the kitchen; I will clean it later!",
+      "checklist": [
+        "Usé has to / have to para indicar obligaciones reales",
+        "Usé don't have to para aclarar lo que no hace falta hacer",
+        "Usé mustn't para una prohibición de seguridad eléctrica (broken outlet)",
+        "Usé vocabulario norteamericano (outlet, garbage, outside)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 8,
+      "consigna": "Examen: escribe un email a mantenimiento de tu edificio porque el calentador se malogró y el desagüe del baño está atorado: usa have to, need to, don't have to y must/mustn't para explicar la urgencia y pedir una visita.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello! I need to ask for an urgent repair in my apartment. Last night the heater broke down, and it is very cold here. Also, the bathroom drain is clogged, and water goes down slowly. A technician has to take a look as soon as possible. Tenants mustn't repair pipes themselves, so I must wait for maintenance. You don't have to replace the faucet; it works fine. Thank you!",
+      "checklist": [
+        "Describí ambos problemas con vocabulario del tema (heater broke down, clogged drain)",
+        "Contrasté correctamente mustn't (prohibición) y don't have to (no hace falta)",
+        "Usé need to, has to y must sin errores con to",
+        "Pedí una visita urgente con tono formal y claro",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 8,
+      "consigna": "Examen de bloque: escribe un email a un amigo contándole un problema reciente de servicios y reparaciones en tu departamento: cuenta qué se malogró, qué tuviste que hacer, cómo lo arreglaron y compara cómo funciona ahora.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Maria! Yesterday was a really busy day at my apartment. The kitchen faucet was loose, and the air conditioning stopped working on the hottest day of summer! I had to call maintenance right away because the leak made a mess. First, a plumber replaced the old pipe. Then, a technician repaired the air conditioning. I didn't have to pay, and now everything works much better!",
+      "checklist": [
+        "Usé pasado simple y conectores de secuencia (First, Then)",
+        "Usé had to y didn't have to correctamente en pasado",
+        "Incluí un superlativo y un comparativo (the hottest day, much better)",
+        "Usé vocabulario del tema (faucet, air conditioning, plumber, technician, pipe)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 9,
+      "consigna": "Escribe un email a un amigo que tiene gripe y dolor de garganta: exprésale empatía, dale consejos claros con should y shouldn't, hazle una sugerencia suave con could y deséale que se mejore pronto.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Diego! I am sorry you feel under the weather with the flu and a sore throat. You shouldn't go to work or walk outside in the cold wind today. You should stay in bed, get some rest, and take care of yourself. You could drink hot tea with lemon or ask the pharmacist for cough syrup. If your fever continues, you should call the clinic. Get well soon!",
+      "checklist": [
+        "Mostré empatía y cerré con una despedida natural (Get well soon!)",
+        "Di consejos afirmativos y negativos usando should y shouldn't sin to",
+        "Incluí una sugerencia amable con could (You could...)",
+        "Usé vocabulario de salud del tema (under the weather, flu, sore throat, pharmacist, cough syrup)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 9,
+      "consigna": "Escribe un email a una clínica para sacar una cita médica: describe tus síntomas actuales, pide la cita cortésmente con Could I…? y pregunta qué documentos o recetas deberías llevar.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello! I am a patient at your clinic, and I feel very weak and dizzy today. Yesterday I started having a high temperature, a bad cough, and a stuffy nose, and it hurts to swallow. Could I make an appointment with Dr. Lee tomorrow morning? Also, could you tell me if I should bring my health insurance card and my old prescription? Thank you very much for your help.",
+      "checklist": [
+        "Describí al menos cuatro síntomas con precisión (weak, dizzy, temperature, cough, stuffy nose)",
+        "Usé Could I make an appointment...? y Could you tell me...?",
+        "Pregunté con should qué debo llevar (health insurance card, prescription)",
+        "Mantuve un tono educado apropiado para una clínica en Norteamérica",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 9,
+      "consigna": "Examen: escribe un email a una compañera que se lesionó la rodilla jugando fútbol: pregunta cómo está, dale consejos claros con should y shouldn't, sugiere una opción con could y recomiéndale cómo sanar bien.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Sarah! I heard you got injured playing soccer on Saturday. How is your knee today? If your leg is swollen and sore, you shouldn't walk far or run this week. You should put ice on it and get some rest at home. You could also call the clinic for a checkup. You should take care of your muscle so it heals properly. Get well soon!",
+      "checklist": [
+        "Usé vocabulario de lesiones y salud (injured, swollen, sore, checkup, muscle, heals)",
+        "Usé should y shouldn't seguidos de verbo base sin to",
+        "Añadí una sugerencia cortés con could (You could also...)",
+        "Usé soccer (forma norteamericana) y cerré deseando recuperación",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 9,
+      "consigna": "Examen de bloque: escribe un email a tu jefe explicándole que hoy debes quedarte en casa por enfermedad: describe tus síntomas, cuenta qué te recetó el médico en la clínica (pasado + should/have to) y pide con Could trabajar desde casa.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Mr. Lee, I feel very sick today, so I have to stay home. Last night I had a fever, a runny nose, and a bad headache, and I felt nauseous. This morning I visited the clinic, and the doctor prescribed pills for an infection. She said I shouldn't go to the office for two days to recover. Could I work from home on Thursday? Thank you!",
+      "checklist": [
+        "Expliqué mi obligación médica con have to y mis síntomas en pasado",
+        "Conté qué recetó el médico (prescribed pills, infection, recover)",
+        "Reporté la recomendación médica usando shouldn't",
+        "Hice una petición cortés al jefe usando Could I...?",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 10,
+      "consigna": "Escribe un email a un amigo contándole cómo organizas tu presupuesto mensual para ahorrar dinero: explica en qué gastabas demasiado antes (too much/too many), cuánto ahorras hoy y si tu presupuesto ya es suficiente.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Emma! This month I made a new budget to save money for Canada. Before, I wasted too much money on coffee and paid too many small fees on my credit card. Now I cook at home and check my account balance every week. I do not earn a lot of money yet, but I save a little cash every Friday. My budget is finally reasonable enough!",
+      "checklist": [
+        "Usé too much con incontables (money) y too many con contables (fees)",
+        "Usé a lot of y a little correctamente con sustantivos de dinero",
+        "Coloqué enough DESPUÉS del adjetivo (reasonable enough)",
+        "Incluí vocabulario financiero del tema (budget, save money, credit card, balance)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 10,
+      "consigna": "Escribe un mensaje a tus amigos después de una cena juntos: comenta el precio del lugar con enough, explica cómo dividieron la cuenta, cuánto te debe cada uno y por qué prefieres una transferencia bancaria.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi everyone! We had a great dinner downtown last night, and the prices were reasonable enough for all of us. I paid with my debit card and left a nice tip. We decided to split the bill, so each friend owes me twenty dollars. I don't have much cash, and there aren't many ATMs near my place. Could you send a bank transfer to my checking account today? Thanks!",
+      "checklist": [
+        "Usé much con cash (incontable) y many con ATMs (contable plural)",
+        "Coloqué enough después del adjetivo (reasonable enough)",
+        "Usé vocabulario bancario y de restaurante (debit card, tip, split the bill, owes, checking account)",
+        "Hice una petición cortés con Could you...?",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 10,
+      "consigna": "Examen: escribe un email a un banco en Canadá consultando sobre abrir una cuenta corriente y pedir un préstamo pequeño: usa cuantificadores (too many, enough, how much, a few, a little) para preguntar por comisiones, intereses y tipo de cambio.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello! I moved to Toronto last month and want to open a checking account at your bank. Right now I pay too many fees at my old bank, and I do not have enough savings yet. Could you tell me how much interest a small loan has? Also, I have a few questions about your currency exchange rate. I only need a little help today. Thank you!",
+      "checklist": [
+        "Usé enough ANTES del sustantivo (enough savings)",
+        "Contrasté a few (questions) con a little (help) y too many (fees) con how much (interest)",
+        "Incluí vocabulario financiero clave (checking account, fees, loan, currency, exchange rate)",
+        "Mantuve un tono formal y claro de consulta bancaria",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 10,
+      "consigna": "Examen de bloque: escribe un email a tu primo que planea mudarse a Canadá dándole consejos sobre alquiler y dinero: combina should/shouldn't, comparativos y cuantificadores (too much, too many, enough, a few, a little).",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Carlos! I am excited about your plan to move to Vancouver! Rent here is more expensive than in Peru, so you should make a budget early. You shouldn't waste too much money on restaurants or open too many credit cards. You should bring enough cash and keep a few extra dollars for taxes and tips. With a little savings and a cheaper studio, life here is much easier!",
+      "checklist": [
+        "Combiné consejos (should/shouldn't) con comparativos (more expensive, cheaper, much easier)",
+        "Usé cinco cuantificadores distintos sin errores (too much, too many, enough, a few, a little)",
+        "Usé enough antes del sustantivo (enough cash)",
+        "Integré vocabulario de vivienda y finanzas del Bloque 2",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 11,
+      "consigna": "Escribe un email de postulación para un trabajo a tiempo completo como programador: describe tus cualidades y habilidades actuales (can / be good at), cuenta un logro pasado con was able to y cierra de forma profesional.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Mr. Lee, I am writing to apply for the full-time programmer job at your company. I am punctual, reliable, and organized, and I am good at computer science. I can speak fluent Spanish and English, and I can handle client emails well. Last year, I was able to train two interns before a close deadline. Here is my resume. I look forward to hearing from you!",
+      "checklist": [
+        "Usé apply for, full-time, resume y cierre profesional (I look forward to hearing from you)",
+        "Presenté mis habilidades con can y be good at",
+        "Describí un logro laboral concreto en pasado con was able to",
+        "Usé adjetivos profesionales norteamericanos (punctual, reliable, organized, fluent)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 11,
+      "consigna": "Escribe un email cortés a una gerente (Ms. Smith) sobre tu entrevista de trabajo: agradece la invitación, explica por qué no podrás ir en el horario propuesto (won't be able to) y propón otro horario cortésmente con Could.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Ms. Smith, thank you for inviting me to a job interview this week. I really want to work with your team, and I think I am a great fit. I am sorry, but I won't be able to come on Tuesday morning because of a class exam. Could we meet on Tuesday afternoon or Wednesday morning instead? Please let me know. Thank you!",
+      "checklist": [
+        "Agradecí la invitación y expresé interés (a great fit)",
+        "Usé won't be able to para explicar mi indisponibilidad en futuro",
+        "Propuse un cambio de horario de forma educada con Could we...?",
+        "Cerré con una frase natural norteamericana (Please let me know)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 11,
+      "consigna": "Examen: escribe un email a una amiga contándole cómo te fue en tu entrevista de trabajo en Toronto: contrasta lo que no podías hacer antes (couldn't) con lo que puedes hacer hoy (can), cuenta un logro (was able to) y cuándo podrás empezar (will be able to).",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Ana! My job interview in Toronto went really well today! Two years ago, I couldn't answer interview questions in English, and I couldn't lead a meeting. Now I can speak fluently and manage client projects well. Today I was able to talk calmly about my strengths and my experience. The manager liked my resume and benefits questions! If they hire me, I will be able to start next Monday.",
+      "checklist": [
+        "Contrasté habilidad pasada (couldn't) con habilidad actual (can)",
+        "Usé was able to para un logro puntual durante la entrevista",
+        "Usé will be able to para el futuro (nunca will can)",
+        "Incluí vocabulario laboral del tema (interview, strengths, experience, resume, benefits, hire)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 11,
+      "consigna": "Examen de bloque: escribe un email profesional a tu gerente (Mr. Lee) pidiendo una reunión para hablar de un aumento de sueldo o trabajo remoto: resume tus logros del año con was able to, explica qué podrás aportar con can/will be able to y pide la reunión con Could.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Mr. Lee, I am writing to ask for a short meeting this week about a raise. This year I worked overtime and was able to lead two big projects before every deadline. I also trained a new intern and handled our busiest clients. Now I can manage more work, and with remote work I will be able to save time. Could we meet on Friday morning?",
+      "checklist": [
+        "Expliqué el propósito del correo desde la primera línea (meeting, raise)",
+        "Usé was able to, can y will be able to correctamente según el tiempo verbal",
+        "Incluí un superlativo y vocabulario laboral (worked overtime, deadline, intern, busiest, remote work)",
+        "Cerré pidiendo la reunión cortésmente con Could we...?",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 12,
+      "consigna": "Escribe un email a tu grupo de estudio proponiendo buenos hábitos para el examen parcial: usa verbos con infinitivo (need to, want to, plan to) y gerundios (avoid, enjoy, keep + -ing y gerundio como sujeto).",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi team! Our math midterm is next Thursday, so we need to review the syllabus and our notes together. I want to pass with a high grade, and I plan to study at the library every afternoon. We should avoid studying late at night when we feel exhausted. I enjoy figuring out hard questions with our study group, and using flashcards helps us remember everything. Let's keep practicing every day!",
+      "checklist": [
+        "Usé verbos seguidos de infinitivo (need to, want to, plan to)",
+        "Usé verbos seguidos de gerundio (avoid studying, enjoy figuring out, keep practicing)",
+        "Incluí un gerundio como sujeto (using flashcards helps...)",
+        "Usé vocabulario universitario del tema (midterm, syllabus, notes, study group, flashcards)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 12,
+      "consigna": "Escribe un email a tu profesor universitario (Professor Lee) explicando que te atrasaste un poco con tu ensayo por gripe: usa infinitivos (promise to, hope to) y gerundios (finished writing, avoid making) para contar cómo te pondrás al día.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Professor Lee, I am writing about my history essay for this semester. Last week I had the flu, so I missed two lectures and fell behind. Today I feel better, and I finished writing half of my assignment. I promise to work hard this weekend to catch up and avoid making mistakes. I hope to hand in my essay on Monday. Thank you for your help!",
+      "checklist": [
+        "Usé vocabulario académico y de salud (essay, lectures, fell behind, assignment, catch up, hand in)",
+        "Usé infinitivos después de promise y hope (promise to work, hope to hand in)",
+        "Usé gerundios después de finish y avoid (finished writing, avoid making)",
+        "Mantuve un tono respetuoso y claro para un profesor universitario",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 12,
+      "consigna": "Examen: escribe un email a tu asesora académica (Ms. Smith) sobre tus planes de estudio para el próximo semestre: combina verbos con infinitivo (want, decide, plan, hope) y gerundios (enjoy, avoid, gerundio como sujeto).",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hello Ms. Smith, I want to make an appointment to plan next semester for my computer science major. This year I decided to find a tutor, and practicing every day brought real progress. I enjoy doing research in the lab, and taking good notes helps me keep my focus. I plan to start my thesis early to avoid falling behind. I hope to graduate with high grades!",
+      "checklist": [
+        "Usé cuatro verbos con infinitivo correctamente (want, decided, plan, hope)",
+        "Usé gerundio tras enjoy y avoid (enjoy doing, avoid falling behind)",
+        "Usé gerundios como sujeto (practicing every day, taking good notes)",
+        "Incluí vocabulario universitario norteamericano (major, tutor, research, lab, thesis, focus)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    },
+    {
+      "tema": 12,
+      "consigna": "Examen de bloque: escribe un email a un amigo en Canadá contándole tus planes de estudio, presupuesto y trabajo para el próximo año: integra infinitivos y gerundios junto con comparativos, modales (have to, will be able to) y cuantificadores del Bloque 2.",
+      "minPalabras": 55,
+      "maxPalabras": 75,
+      "respuestaModelo": "Hi Kevin! Next semester is challenging, but I feel motivated. I decided to keep practicing English every day because I want to improve before moving to Canada. Living in Toronto is more expensive than living here, so I have to save enough money and avoid wasting too much cash. Little by little I see real progress, and soon I will be able to apply for a better job. It's worth it!",
+      "checklist": [
+        "Combiné infinitivos (decided to keep, want to improve) y gerundios (keep practicing, before moving, Living, avoid wasting)",
+        "Integré comparativos (more expensive, better) y modales del bloque (have to, will be able to)",
+        "Usé cuantificadores correctamente (enough money, too much cash)",
+        "Cerré con expresiones del tema (Little by little, real progress, It's worth it)",
+        "Escribí entre 55 y 75 palabras"
+      ]
+    }
+  ]
+}

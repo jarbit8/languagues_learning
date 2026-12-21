@@ -1,0 +1,323 @@
+{
+  "tema": 10,
+  "dialogos": [
+    {
+      "titulo": "Haciendo un presupuesto mensual",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! Do you want to go to a restaurant for lunch?" },
+        { "hablante": "Paul", "texto": "Sorry, Ana. I am broke this week, so I brought a sandwich." },
+        { "hablante": "Ana", "texto": "Again? You earn a good salary! Where does your income go?" },
+        { "hablante": "Paul", "texto": "I spend too much money on coffee, snacks, and taxis." },
+        { "hablante": "Ana", "texto": "You have too many small expenses. Do you use a budget?" },
+        { "hablante": "Paul", "texto": "No, I never made a monthly budget before." },
+        { "hablante": "Ana", "texto": "Write down your rent, food, and utilities first." },
+        { "hablante": "Paul", "texto": "How much money should I put into savings each month?" },
+        { "hablante": "Ana", "texto": "It depends on your income, maybe two hundred dollars." },
+        { "hablante": "Paul", "texto": "Good idea! Cooking at home will help me save money." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Paul not going to a restaurant for lunch?",
+          "opciones": [
+            "He is broke this week.",
+            "He is not hungry today.",
+            "He has a doctor checkup."
+          ],
+          "respuesta": "He is broke this week."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul always uses a strict monthly budget.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars does Ana say Paul should save each month?",
+          "respuesta": "two hundred",
+          "aceptadas": ["200", "$200", "200 dollars", "two hundred dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Paul waste too much money on?",
+          "opciones": [
+            "clothes, shoes, and games",
+            "coffee, snacks, and taxis",
+            "movies, concerts, and gifts"
+          ],
+          "respuesta": "coffee, snacks, and taxis"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul brought a sandwich from home for lunch.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Comisiones en el cajero automático",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, why are you stopping at that ATM next to the café?" },
+        { "hablante": "Ben", "texto": "I need to withdraw one hundred dollars for the market." },
+        { "hablante": "Laura", "texto": "Wait! That ATM is not your bank, so it has a three-dollar fee." },
+        { "hablante": "Ben", "texto": "Three dollars to withdraw my own cash? That is too much!" },
+        { "hablante": "Laura", "texto": "Yes, there are too many extra fees downtown." },
+        { "hablante": "Ben", "texto": "Where can I find my bank's free ATM?" },
+        { "hablante": "Laura", "texto": "There is one right across the street next to the supermarket." },
+        { "hablante": "Ben", "texto": "Let me check my checking account balance on my phone app." },
+        { "hablante": "Laura", "texto": "Do you have enough money in your account?" },
+        { "hablante": "Ben", "texto": "Yes, my balance is fine, and market prices are reasonable." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "The ATM next to the café is free for Ben's bank.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars does Ben want to withdraw?",
+          "respuesta": "one hundred",
+          "aceptadas": ["100", "$100", "100 dollars", "one hundred dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Ben need cash today?",
+          "opciones": [
+            "to pay his landlord's deposit",
+            "to buy coffee at the café",
+            "to spend money at the market"
+          ],
+          "respuesta": "to spend money at the market"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Ben check his checking account balance?",
+          "opciones": [
+            "on his phone app",
+            "with the cashier",
+            "at the post office"
+          ],
+          "respuesta": "on his phone app"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben has enough money in his checking account.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Dividiendo la cuenta en el restaurante",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Dinner was delicious, Lucas! And this restaurant is so affordable." },
+        { "hablante": "Lucas", "texto": "Yes! Let's ask the waiter for the check." },
+        { "hablante": "Emma", "texto": "Look, the food is fifty dollars, and with tax it is fifty-six." },
+        { "hablante": "Lucas", "texto": "In Canada, people usually leave a tip for a good waiter." },
+        { "hablante": "Emma", "texto": "Right! Let's leave a ten-dollar tip, making it sixty-six dollars." },
+        { "hablante": "Lucas", "texto": "Should we split the bill? Thirty-three dollars each." },
+        { "hablante": "Emma", "texto": "Good! Oh, I only have a few coins and twenty dollars cash." },
+        { "hablante": "Lucas", "texto": "No problem. Do you have your debit card or credit card?" },
+        { "hablante": "Emma", "texto": "Yes, my debit card! Can I pay half by card?" },
+        { "hablante": "Lucas", "texto": "Sure, restaurants here let friends split the bill with two cards." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars do Emma and Lucas leave as a tip?",
+          "respuesta": "ten",
+          "aceptadas": ["10", "$10", "10 dollars", "ten dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much does each person pay after splitting the bill with tax and tip?",
+          "opciones": [
+            "twenty-eight dollars",
+            "thirty-three dollars",
+            "fifty-six dollars"
+          ],
+          "respuesta": "thirty-three dollars"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma has enough cash in her wallet to pay her half.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The food cost fifty dollars before tax.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How is Emma going to pay her half of the bill?",
+          "opciones": [
+            "with a bank transfer",
+            "with coins and cash",
+            "with her debit card"
+          ],
+          "respuesta": "with her debit card"
+        }
+      ]
+    },
+    {
+      "titulo": "Cambiando moneda antes de viajar",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, I am flying to Spain next week! Should I change currency at the airport?" },
+        { "hablante": "Joel", "texto": "No, Maria! Airport banks have a bad exchange rate and too many fees." },
+        { "hablante": "Maria", "texto": "Good to know! Where can I get a better exchange rate?" },
+        { "hablante": "Joel", "texto": "Go to your bank downtown before your flight and buy euros there." },
+        { "hablante": "Maria", "texto": "How much cash should I bring in my wallet?" },
+        { "hablante": "Joel", "texto": "Don't bring too much cash! Two hundred euros is enough." },
+        { "hablante": "Maria", "texto": "Why only two hundred euros for a ten-day trip?" },
+        { "hablante": "Joel", "texto": "You can pay by credit card at hotels and stores." },
+        { "hablante": "Maria", "texto": "Does my credit card have an extra fee for another currency?" },
+        { "hablante": "Joel", "texto": "It depends on your bank. Call them today to check." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Joel say Maria shouldn't change currency at the airport?",
+          "opciones": [
+            "It has a bad exchange rate.",
+            "It closes very early at night.",
+            "It only gives Canadian coins."
+          ],
+          "respuesta": "It has a bad exchange rate."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria is flying to Spain for a ten-day trip.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel tells Maria to bring a lot of cash instead of a credit card.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What currency does Maria need for her trip to Spain?",
+          "respuesta": "euros",
+          "aceptadas": ["euro", "the euro"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should Maria do to check if her credit card has extra fees?",
+          "opciones": [
+            "Ask the hotel cashier.",
+            "Visit the airport bank.",
+            "Call her bank today."
+          ],
+          "respuesta": "Call her bank today."
+        }
+      ]
+    },
+    {
+      "titulo": "Prestando dinero y haciendo una transferencia",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, why do you look worried at the pharmacy checkout?" },
+        { "hablante": "Lee", "texto": "Oh, Sofia! I left my wallet at home, and I need my medicine." },
+        { "hablante": "Sofia", "texto": "How much is it? Maybe I have enough cash with me." },
+        { "hablante": "Lee", "texto": "The cashier said it is thirty-five dollars with tax." },
+        { "hablante": "Sofia", "texto": "No problem! I can lend you forty dollars right now." },
+        { "hablante": "Lee", "texto": "Thank you so much! I really hate borrowing money from friends." },
+        { "hablante": "Sofia", "texto": "Don't be embarrassed! Everyone forgets their wallet sometimes." },
+        { "hablante": "Lee", "texto": "Can I pay you back tonight by bank transfer from my phone?" },
+        { "hablante": "Sofia", "texto": "Yes, a transfer is very convenient, or give me cash tomorrow." },
+        { "hablante": "Lee", "texto": "I will send the transfer tonight. I owe you a big coffee!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee left his wallet at home.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much money does Sofia lend Lee?",
+          "opciones": [
+            "thirty-five dollars",
+            "forty dollars",
+            "fifty dollars"
+          ],
+          "respuesta": "forty dollars"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Sofia and Lee meet?",
+          "respuesta": "the pharmacy",
+          "aceptadas": ["pharmacy", "at the pharmacy", "pharmacy checkout"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee plans to pay Sofia back next month.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Lee plan to pay Sofia back tonight?",
+          "opciones": [
+            "by bank transfer",
+            "by credit card",
+            "with extra coins"
+          ],
+          "respuesta": "by bank transfer"
+        }
+      ]
+    },
+    {
+      "titulo": "Préstamo bancario o tarjeta de crédito",
+      "lineas": [
+        { "hablante": "Elena", "texto": "David, did you save enough money to buy a car?" },
+        { "hablante": "David", "texto": "I have three thousand dollars in savings, so I need two thousand more." },
+        { "hablante": "Elena", "texto": "Will you put the extra two thousand on your credit card?" },
+        { "hablante": "David", "texto": "I thought about it, because it is fast and easy." },
+        { "hablante": "Elena", "texto": "Watch out! Credit card debt has way too much interest every month." },
+        { "hablante": "David", "texto": "Really? What should I do instead?" },
+        { "hablante": "Elena", "texto": "Ask your bank for a small loan with lower interest." },
+        { "hablante": "David", "texto": "How long would I make monthly payments?" },
+        { "hablante": "Elena", "texto": "It depends on your income, maybe twelve months to pay it back." },
+        { "hablante": "David", "texto": "Smart idea! I do not want too much debt." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "David has five thousand dollars in his savings right now.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Elena tell David not to use his credit card?",
+          "opciones": [
+            "The bank closed his account.",
+            "The car store wants cash.",
+            "It has too much interest."
+          ],
+          "respuesta": "It has too much interest."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much more money does David need to buy the car?",
+          "respuesta": "two thousand",
+          "aceptadas": ["2000", "2,000", "$2000", "$2,000", "two thousand dollars", "2000 dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Elena say David should ask his bank for?",
+          "opciones": [
+            "a new debit card",
+            "a small bank loan",
+            "a full cash refund"
+          ],
+          "respuesta": "a small bank loan"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David has three thousand dollars in savings right now.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

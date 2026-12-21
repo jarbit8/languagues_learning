@@ -1,0 +1,383 @@
+{
+  "tema": 10,
+  "textos": [
+    {
+      "titulo": "Cómo Paul aprendió a ahorrar dinero",
+      "texto": "Last year, Paul earned a good salary as a programmer in Toronto, but he always felt broke during the last week of every month. He could not understand where his income went. One Sunday afternoon, he opened his bank app and checked every payment from the month before. He was shocked! He did not have one huge expense; instead, he had too many small expenses every day. He bought expensive coffee two times a day, ate lunch at downtown restaurants, and took too many taxis when he woke up late. He wasted more than four hundred dollars a month without knowing it! That night, Paul decided to build a simple monthly budget. First, he wrote down his rent, utilities, and supermarket food. Next, he moved three hundred dollars straight into his savings account on the first day of each month. He also started cooking dinner at home and bringing a sandwich to work. Now Paul always has enough cash for his bills, never runs out of money, and feels much less stressed.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul always felt broke during the last week of every month last year.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What shocked Paul when he checked his bank app?",
+          "opciones": [
+            "He had too many small expenses.",
+            "His landlord changed his rent.",
+            "His bank asked for extra taxes."
+          ],
+          "respuesta": "He had too many small expenses."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars does Paul move into savings each month now?",
+          "respuesta": "three hundred",
+          "aceptadas": ["300", "$300", "300 dollars", "three hundred dollars"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul wasted more than four hundred dollars a month on new clothes.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What food does Paul bring to work now to save money?",
+          "opciones": [
+            "pasta and soup",
+            "a sandwich",
+            "cheese pizza"
+          ],
+          "respuesta": "a sandwich"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul is saving money to buy a big house in Vancouver.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the month does Paul move money into his savings account?",
+          "respuesta": "first day",
+          "aceptadas": ["first", "the first", "the first day", "1st", "day one"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Paul take too many taxis last year?",
+          "opciones": [
+            "The subway was closed.",
+            "He lost his old bike.",
+            "He woke up too late."
+          ],
+          "respuesta": "He woke up too late."
+        }
+      ]
+    },
+    {
+      "titulo": "Consejos simples para usar bancos en Canadá",
+      "texto": "When you move to Canada or the United States, learning how banking works every day helps you save money and not pay extra fees. First, most people open a checking account for their monthly salary and payments, and a second savings account for extra money. You should always check your balance on your bank app before using your debit card so you know you have enough money. Second, watch out for ATM fees! If you withdraw cash from an ATM that is for another bank, you often pay a three-dollar or four-dollar fee. Walking two extra streets to your own bank's ATM is much smarter. Third, be very careful with credit cards. A credit card is convenient for hotels and online shopping, but credit card debt has very high interest. If you pay your full credit card balance every month, you pay zero interest. Finally, you can pay your landlord or pay back a friend quickly with a free bank transfer from your phone, without needing a lot of cash in your wallet.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do most people use a checking account for?",
+          "opciones": [
+            "salary and monthly payments",
+            "buying expensive currency",
+            "getting cheap bank loans"
+          ],
+          "respuesta": "salary and monthly payments"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paying your full credit card balance every month means you pay zero interest.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How can you pay back a friend quickly from your phone without cash?",
+          "respuesta": "bank transfer",
+          "aceptadas": ["transfer", "a transfer", "a bank transfer", "free bank transfer"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Using an ATM from another bank is always free.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should you check your balance before using your debit card?",
+          "opciones": [
+            "to earn higher bank interest",
+            "to know you have enough money",
+            "to get a full store refund"
+          ],
+          "respuesta": "to know you have enough money"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Canadian banks usually stay open until nine o'clock on Sundays.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does credit card debt have if you do not pay your full balance?",
+          "respuesta": "high interest",
+          "aceptadas": ["interest", "very high interest"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much can another bank's ATM fee cost according to the text?",
+          "opciones": [
+            "ten or twelve dollars",
+            "one or two dollars",
+            "three or four dollars"
+          ],
+          "respuesta": "three or four dollars"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de Ana sobre impuestos y propinas",
+      "texto": "Hi Sofia, How are you? Yesterday evening, I went to an affordable French restaurant in Montreal with three classmates from university, and I learned two important things about money here in Canada! First, the menu price is not the full price you pay at checkout. At the end of dinner, the waiter brought the check, and tax was on the bill! Our pasta and salads cost eighty dollars on the menu, but with tax the bill became ninety-two dollars. Second, in Canada and the United States, customers usually leave a tip for the waiter because tips are a big help for their income. We left a fourteen-dollar tip, so our full bill was one hundred and six dollars. Instead of paying with cash, we asked the waiter to split the bill four ways so each friend could pay with a debit card. It was so easy! Before you eat out in Canada or the United States, remember to keep a little extra money for tax and tip in your budget. Talk soon! Ana",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana went to a French restaurant in Montreal with three classmates.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much did the pasta and salads cost on the menu before tax?",
+          "respuesta": "eighty dollars",
+          "aceptadas": ["80", "eighty", "$80", "80 dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was the full check higher than the prices written on the menu?",
+          "opciones": [
+            "Tax and tip were on it.",
+            "The waiter made a mistake.",
+            "They ordered extra desserts."
+          ],
+          "respuesta": "Tax and tip were on it."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana and her classmates paid the restaurant bill using only cash.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do people leave a tip at restaurants in Canada and the United States?",
+          "opciones": [
+            "Food is always very cheap.",
+            "Tips help pay the waiters.",
+            "Banks ask for a small fee."
+          ],
+          "respuesta": "Tips help pay the waiters."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia is moving to Montreal next September to study engineering.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars did the friends leave as a tip?",
+          "respuesta": "fourteen",
+          "aceptadas": ["14", "$14", "14 dollars", "fourteen dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ana tell Sofia to remember when eating out in Canada?",
+          "opciones": [
+            "Always bring fifty small coins.",
+            "Never pay with a debit card.",
+            "Budget extra for tax and tip."
+          ],
+          "respuesta": "Budget extra for tax and tip."
+        }
+      ]
+    },
+    {
+      "titulo": "Cambiando moneda antes de un viaje",
+      "texto": "Planning a vacation abroad is fun, but changing currency without thinking can cost you too much money. Last summer, Maria traveled from Peru to Canada and then to Spain. Before her first trip, she waited until she arrived at the airport to change her dollars into euros. That was a big mistake! Airport banks have a very bad exchange rate and charge too many extra fees. Maria lost more than forty dollars in five minutes. For her next trip, she did things much better. One week before departure, she checked the exchange rate online and visited her bank downtown, where the rate was reasonable and the fee was very small. She did not bring too much cash, just enough for taxis, snacks, and small market souvenirs, because bringing a lot of cash in a wallet is not safe. At hotels and big stores, she paid with a credit card that did not have extra currency fees. With a little planning, Maria saved enough money for two great museum visits!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria lost more than forty dollars changing currency at the airport.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was changing currency at the airport a big mistake?",
+          "opciones": [
+            "Bad rates and too many fees.",
+            "The cashier had no small bills.",
+            "Her credit card stopped working."
+          ],
+          "respuesta": "Bad rates and too many fees."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Maria change currency one week before her next trip?",
+          "respuesta": "her bank",
+          "aceptadas": ["bank", "the bank", "at her bank", "at the bank"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "On her next trip, Maria brought a lot of cash in her wallet for hotels.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Maria use her cash for during the second trip?",
+          "opciones": [
+            "flights and train tickets",
+            "taxis, snacks, and souvenirs",
+            "expensive hotel rooms"
+          ],
+          "respuesta": "taxis, snacks, and souvenirs"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria visited three museums in Madrid with her cousin Elena.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What currency did Maria buy for her trip to Spain?",
+          "respuesta": "euros",
+          "aceptadas": ["euro", "the euro"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Maria pay at hotels and big stores on her second trip?",
+          "opciones": [
+            "with a bank transfer",
+            "with a small bank loan",
+            "with a credit card"
+          ],
+          "respuesta": "with a credit card"
+        }
+      ]
+    },
+    {
+      "titulo": "Un reembolso en la tienda de muebles",
+      "texto": "Last Saturday, Ben moved into a new studio apartment and needed a bright lamp for his living room table. He went to a big furniture store near the mall and saw a modern black lamp on sale for eighty-five dollars with tax. Ben thought the price was reasonable, so he paid the cashier with his debit card and kept the paper receipt carefully in his wallet. When he got home and plugged in the lamp, it did not work! He tried two different wall outlets and replaced the light bulb, but the switch was badly broken. On Sunday morning, Ben walked back to the store with the broken lamp and his receipt. The cashier inspected the switch, said sorry, and asked if he wanted another lamp or a full refund. Because the store did not have any more black lamps, Ben asked for a refund. The cashier put eighty-five dollars back onto his debit card in two minutes. Later that day, Ben found a much more affordable lamp at a small neighborhood store for sixty dollars and saved twenty-five dollars!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much did the black lamp cost at the big furniture store?",
+          "opciones": [
+            "eighty-five dollars",
+            "twenty-five dollars",
+            "sixty dollars"
+          ],
+          "respuesta": "eighty-five dollars"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben kept his paper receipt carefully in his wallet.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What on the black lamp was badly broken?",
+          "respuesta": "the switch",
+          "aceptadas": ["switch", "lamp switch"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The big furniture store gave Ben a new black lamp on Sunday morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did the cashier give Ben his full refund?",
+          "opciones": [
+            "in small coins and cash",
+            "back onto his debit card",
+            "by an online bank transfer"
+          ],
+          "respuesta": "back onto his debit card"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben also bought a new gray sofa at the neighborhood store.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars did Ben save by buying the lamp at the neighborhood store?",
+          "respuesta": "twenty-five",
+          "aceptadas": ["25", "$25", "25 dollars", "twenty-five dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ben try at home before going back to the furniture store?",
+          "opciones": [
+            "He called an electrician.",
+            "He asked his kind neighbor.",
+            "He changed the light bulb."
+          ],
+          "respuesta": "He changed the light bulb."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo Elena y Lucas compraron su primer auto",
+      "texto": "Elena and Lucas needed a small car to drive to work in Calgary, because winter mornings at the bus stop were way too cold. They did not come from wealthy families, so they had to be smart with their money. First, they saved for a full year until they had four thousand dollars in their savings account. The affordable car they chose cost seven thousand dollars with tax, so they still needed three thousand extra dollars. At first, Lucas thought about borrowing the money from his older brother, but Elena did not want to owe money to family. They also knew that putting three thousand dollars on a credit card was a bad idea because of the high monthly interest. Instead, they compared two neighborhood banks and chose a small twelve-month bank loan with very low interest. Their monthly payment was reasonable for their income, and they did not have to borrow from friends. Because they cooked at home and did not waste money, they paid back the full loan two months early and felt proud to be free of debt!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena and Lucas saved four thousand dollars before buying the car.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city do Elena and Lucas live?",
+          "respuesta": "Calgary",
+          "aceptadas": ["calgary", "in calgary"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Elena not want to borrow three thousand dollars from Lucas's brother?",
+          "opciones": [
+            "She hated owing money to family.",
+            "His brother was broke that year.",
+            "His brother lived far in Spain."
+          ],
+          "respuesta": "She hated owing money to family."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena and Lucas put three thousand dollars on their credit card.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long was the bank loan that Elena and Lucas chose?",
+          "opciones": [
+            "six months",
+            "twelve months",
+            "twenty-four months"
+          ],
+          "respuesta": "twelve months"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The small car they bought was dark blue.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many months early did they pay back their bank loan?",
+          "respuesta": "two",
+          "aceptadas": ["2", "two months", "2 months"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the full price of the car with tax?",
+          "opciones": [
+            "four thousand dollars",
+            "three thousand dollars",
+            "seven thousand dollars"
+          ],
+          "respuesta": "seven thousand dollars"
+        }
+      ]
+    }
+  ]
+}

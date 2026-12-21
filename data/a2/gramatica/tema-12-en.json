@@ -1,0 +1,300 @@
+{
+  "tema": 12,
+  "titulo": "Infinitivos (to + verbo) vs. gerundios (-ing)",
+  "regla": "**Cuándo usar infinitivo ('to + verbo base'):**\n• **Tras verbos de deseo, plan, decisión o compromiso:** 'want', 'need', 'decide', 'plan', 'hope', 'promise', 'learn', 'forget', 'remember' ('I want to improve my English', 'She decided to find a tutor', 'Ben promised to submit his essay'). Negativo: 'not to + verbo' ('I promised not to fall behind').\n• **Para expresar propósito ('para…') y tras adjetivos:** 'I use flashcards to review new words', 'It is hard to focus when you are tired', 'She is motivated to graduate'.\n\n**Cuándo usar gerundio ('verbo + -ing'):**\n• **Tras verbos que SIEMPRE piden '-ing':** 'enjoy', 'avoid', 'finish', 'keep', 'practice' ('Joel enjoys doing research', 'Avoid studying late at night', 'Paul finished writing his essay', 'Keep practicing every day', 'She practiced giving her presentation').\n• **Tras cualquier preposición:** 'good at taking notes', 'before taking the midterm', 'after attending the lecture', 'look forward to hearing from you'.\n• **Como sujeto de la oración:** 'Using flashcards helps me remember new words', 'Reviewing notes after class is a great habit'.\n• **Ortografía de '-ing':** quita '-e' final ('write → writing', 'make → making'); duplica consonante final en sílaba tónica corta ('sit → sitting', 'submit → submitting').",
+  "pronunciacion": "En inglés norteamericano rápido, 'want to' suele reducirse al hablar en 'UA-na' ('ai UA-na im-PRUV'), aunque al escribir siempre se pone 'want to'. En 'knowledge' la 'k' es muda ('NA-liy') y en 'assignment' la 'g' es muda ('a-SAIN-ment').",
+  "trampa": "En español usamos el infinitivo después de cualquier verbo o preposición, pero en inglés NO: di 'enjoy studying' (nunca 'enjoy to study'), 'avoid making mistakes' (nunca 'avoid to make'), 'finish writing' (nunca 'finish to write') y 'good at taking notes' (nunca 'good at to take'). Recuerda también que 'attend' no lleva 'to' ('attend class', nunca 'attend to class').",
+  "ejemplos": [
+    {
+      "frase": "I plan to review all my notes and hope to pass the midterm with a high grade.",
+      "traduccion": "Planeo repasar todos mis apuntes y espero aprobar el examen parcial con buena nota.",
+      "comoSeLee": "ai plan tu ri-VIU ol mai nouts and joup tu pas da MID-term uiz a jai GREID"
+    },
+    {
+      "frase": "Emma decided to find a tutor to improve her math skills.",
+      "traduccion": "Emma decidió buscar un tutor para mejorar sus habilidades de matemáticas.",
+      "comoSeLee": "E-ma di-SAI-ded tu faind a TU-der tu im-PRUV jer maz SKILS"
+    },
+    {
+      "frase": "Ben promised not to fall behind and to submit his assignment before Friday.",
+      "traduccion": "Ben prometió no atrasarse y entregar su trabajo antes del viernes.",
+      "comoSeLee": "ben PRA-mist nat tu fol bi-JAIND and tu sab-MIT jis a-SAIN-ment bi-FOR FRAI-dei"
+    },
+    {
+      "frase": "Joel enjoys doing research in the library and keeps practicing English every day.",
+      "traduccion": "Joel disfruta hacer investigación en la biblioteca y sigue practicando inglés todos los días.",
+      "comoSeLee": "yo-EL in-YOIS DU-ing RI-serch in da LAI-bre-ri and kips PRAK-ti-sing ING-glish E-vri DEI"
+    },
+    {
+      "frase": "Try to avoid studying late at night after finishing a long lab.",
+      "traduccion": "Intenta evitar estudiar tarde en la noche después de terminar un laboratorio largo.",
+      "comoSeLee": "trai tu a-VOID STA-di-ing leit at nait AF-ter FI-ni-shing a long LAB"
+    },
+    {
+      "frase": "Using flashcards and practicing with a study group really helps you catch up.",
+      "traduccion": "Usar tarjetas de estudio y practicar con un grupo de estudio realmente te ayuda a ponerte al día.",
+      "comoSeLee": "YU-sing FLASH-kards and PRAK-ti-sing uiz a STA-di grup RI-li jelps yu ka-CHAP"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Laura wants ___ finish her thesis before she graduates. (infinitivo)",
+      "respuesta": "to"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I hope ___ a scholarship for my computer science major. (win)",
+      "respuesta": "to win"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We need ___ the syllabus to check every exam date. (review)",
+      "respuesta": "to review"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "She met with her advisor ___ next semester. (plan)",
+      "respuesta": "to plan"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Emma decided ___ a tutor before the midterm.",
+      "opciones": [
+        "to find",
+        "finding",
+        "find"
+      ],
+      "respuesta": "to find"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Ben promised ___ his assignment before Friday.",
+      "opciones": [
+        "submitting",
+        "to submit",
+        "submit"
+      ],
+      "respuesta": "to submit"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We plan ___ all our notes with our study group.",
+      "opciones": [
+        "reviewing",
+        "review",
+        "to review"
+      ],
+      "respuesta": "to review"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: quiero mejorar mi inglés antes de graduarme.",
+      "opciones": [
+        "I",
+        "want",
+        "to",
+        "improve",
+        "my",
+        "English",
+        "before",
+        "graduating"
+      ],
+      "respuesta": "I want to improve my English before graduating"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: el profesor prometió revisar nuestros ensayos.",
+      "opciones": [
+        "The",
+        "professor",
+        "promised",
+        "to",
+        "review",
+        "our",
+        "essays"
+      ],
+      "respuesta": "The professor promised to review our essays"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Maria decided taking a harder science class this semester.",
+      "respuesta": "Maria decided to take a harder science class this semester."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Everyone hopes passing the final exam next week.",
+      "respuesta": "Everyone hopes to pass the final exam next week."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Planeo entregar mi ensayo el lunes.",
+      "respuesta": "I plan to hand in my essay on Monday.",
+      "aceptadas": [
+        "i plan to hand in my essay on monday",
+        "I plan to submit my essay on Monday.",
+        "i plan to submit my essay on monday"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Necesitamos descifrar esta pregunta de matemáticas.",
+      "respuesta": "We need to figure out this math question.",
+      "aceptadas": [
+        "we need to figure out this math question"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If you keep ___, you will see real progress soon. (practice)",
+      "respuesta": "practicing"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Avoid ___ too many lectures, or you will fall behind. (miss)",
+      "respuesta": "missing"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ flashcards every day helps me build knowledge. (use)",
+      "respuesta": "Using"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Joel enjoys ___ research in the quiet university library.",
+      "opciones": [
+        "to do",
+        "do",
+        "doing"
+      ],
+      "respuesta": "doing"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Try to avoid ___ late at night when you feel exhausted.",
+      "opciones": [
+        "studying",
+        "to study",
+        "study"
+      ],
+      "respuesta": "studying"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul finished ___ his history essay before dinner.",
+      "opciones": [
+        "to write",
+        "writing",
+        "write"
+      ],
+      "respuesta": "writing"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Lucas practicó dar su presentación ayer.",
+      "opciones": [
+        "Lucas",
+        "practiced",
+        "giving",
+        "his",
+        "presentation",
+        "yesterday"
+      ],
+      "respuesta": "Lucas practiced giving his presentation yesterday"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: repasar los apuntes después de clase es un buen hábito.",
+      "opciones": [
+        "Reviewing",
+        "notes",
+        "after",
+        "class",
+        "is",
+        "a",
+        "good",
+        "habit"
+      ],
+      "respuesta": "Reviewing notes after class is a good habit"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I enjoy to study with my classmates at the library.",
+      "respuesta": "I enjoy studying with my classmates at the library."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You should avoid to make the same mistake on the quiz.",
+      "respuesta": "You should avoid making the same mistake on the quiz."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Terminé de escribir mi trabajo anoche.",
+      "respuesta": "I finished writing my assignment last night.",
+      "aceptadas": [
+        "i finished writing my assignment last night",
+        "I finished writing my essay last night.",
+        "I finished writing my homework last night."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ana es buena tomando apuntes en clase.",
+      "respuesta": "Ana is good at taking notes in class.",
+      "aceptadas": [
+        "ana is good at taking notes in class"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Verbos + infinitivo (to + verbo) y propósito",
+      "regla": "Usa **'to + verbo base'** después de 'want, need, decide, plan, hope, promise, learn, remember, forget' ('I plan to review my notes'), para indicar propósito ('to improve my grades') y tras adjetivos ('hard to focus').",
+      "trampa": "No uses '-ing' después de 'decide, plan, hope, promise' ('decided to find', nunca 'decided finding'). Para negar un infinitivo coloca 'not' antes de 'to' ('promised not to fall behind').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Verbos + gerundio (-ing), preposiciones y sujeto",
+      "regla": "Usa **'-ing'** después de 'enjoy, avoid, finish, keep, practice' ('enjoy doing research', 'keep practicing'), después de preposiciones ('good at taking notes', 'before taking the quiz') y cuando una acción es el sujeto ('Using flashcards helps').",
+      "trampa": "Nunca pongas 'to + verbo' tras 'enjoy, avoid, finish, keep, practice' ni tras una preposición ('avoid making mistakes', nunca 'avoid to make').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

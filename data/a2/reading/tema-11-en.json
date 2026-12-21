@@ -1,0 +1,383 @@
+{
+  "tema": 11,
+  "textos": [
+    {
+      "titulo": "Cómo preparar un buen currículum en Canadá",
+      "texto": "When you apply for a job in Canada or the United States, your resume is the first thing an employer sees. Managers often read fifty resumes in one afternoon, so yours should be clean, short, and organized. First, put your name, phone number, email address, and city at the start, without a photo or your age. Second, write down your work experience, starting with your newest job. Write well about what you can do and what you handled at work: like \"managed five employees,\" \"trained new interns,\" or \"handled twenty client emails every day.\" Third, write a small list of your best skills. Employers love people who are fluent in two languages, good at using computers, and able to work in a team. Fourth, check every word carefully so there are no wrong dates or writing mistakes. A clean resume shows that you are reliable and punctual right before the interview starts. When an employer reads a strong resume, they will call you soon because you look like a great fit for their company.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "In Canada, you should not put a photo or your age on your resume.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which job should you put first in your work experience?",
+          "opciones": [
+            "your newest job",
+            "your oldest job",
+            "your first summer job"
+          ],
+          "respuesta": "your newest job"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many resumes can a manager often read in one afternoon?",
+          "respuesta": "fifty",
+          "aceptadas": ["50", "fifty resumes", "50 resumes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Employers prefer very long resumes with too many words.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does a clean resume without mistakes show about you?",
+          "opciones": [
+            "You want a huge paycheck.",
+            "You are reliable and punctual.",
+            "You prefer remote work only."
+          ],
+          "respuesta": "You are reliable and punctual."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most Canadian managers call new people on Monday mornings.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the first thing an employer sees when you apply for a job?",
+          "respuesta": "your resume",
+          "aceptadas": ["resume", "the resume", "a resume"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What skill do employers love according to the text?",
+          "opciones": [
+            "working quietly without a team",
+            "quitting old jobs very fast",
+            "being fluent in two languages"
+          ],
+          "respuesta": "being fluent in two languages"
+        }
+      ]
+    },
+    {
+      "titulo": "La primera entrevista de trabajo de Joel en Vancouver",
+      "texto": "Last Tuesday, Joel had his first full-time job interview in Vancouver for a programmer job at a modern computer company. The night before, he felt nervous, so he practiced answering many interview questions with his cousin Ana. On Tuesday morning, he put on a clean white shirt and dark pants and arrived fifteen minutes early to show he was punctual. The manager, Mr. Smith, welcomed him warmly and asked, \"Could you tell me about your biggest strength and weakness?\" Joel smiled calmly and said his biggest strength was handling difficult math and computer problems on time before a deadline. For his weakness, he said that three years ago he couldn't speak fast in English meetings, so he studied every evening and learned a lot. Mr. Smith liked his answer and asked if he would be able to work with Spanish clients too. Joel said yes, because he is fluent in both Spanish and English! On Friday morning, Mr. Smith called Joel, said he was a great fit, and hired him with great benefits.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How early did Joel arrive for his job interview on Tuesday morning?",
+          "opciones": [
+            "fifteen minutes early",
+            "thirty minutes early",
+            "five minutes early"
+          ],
+          "respuesta": "fifteen minutes early"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel practiced answering interview questions with his cousin Ana the night before.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of the manager who interviewed Joel?",
+          "respuesta": "Mr. Smith",
+          "aceptadas": ["smith", "mr smith", "mr. smith"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel applied for a part-time intern job at a small hotel.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What couldn't Joel do well three years ago?",
+          "opciones": [
+            "write computer science files",
+            "speak fast in English meetings",
+            "arrive on time for early shifts"
+          ],
+          "respuesta": "speak fast in English meetings"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel will earn four thousand dollars a month at the new company.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day did Mr. Smith call Joel to hire him?",
+          "respuesta": "Friday",
+          "aceptadas": ["friday", "friday morning", "on friday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which languages is Joel fluent in?",
+          "opciones": [
+            "English and French",
+            "Spanish and German",
+            "Spanish and English"
+          ],
+          "respuesta": "Spanish and English"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de bienvenida para una nueva empleada",
+      "texto": "Hi Maria, Welcome to our Toronto office! We are very excited that you took our full-time job, and we look forward to working with you starting next Monday, May fourth. Here are a few important things for your first week. Your full-time shift is Monday through Friday from nine in the morning to five in the afternoon, with a one-hour lunch at noon. Please arrive at eight forty-five on Monday so I can show you the office and help you meet your coworkers. During your first two weeks, our reliable and experienced coworker David will train you on our client email schedule and office work. You will get your paycheck every two weeks by fast bank transfer into your checking account. As a full-time employee, you also get great benefits, like health insurance and two weeks of paid vacation every year. After three months, you will be able to do remote work from home every Friday! Please let me know if you have any questions before Monday. Best, Kate, Office Manager",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's full-time work shift is Monday through Friday from nine to five.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which coworker will train Maria during her first two weeks?",
+          "respuesta": "David",
+          "aceptadas": ["david"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time should Maria arrive on her first Monday?",
+          "opciones": [
+            "at eight forty-five",
+            "at half past nine",
+            "at quarter to ten"
+          ],
+          "respuesta": "at eight forty-five"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria can do remote work from home every Friday starting in her first week.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How often will Maria get her paycheck?",
+          "opciones": [
+            "every Friday night",
+            "every two weeks",
+            "one time a month"
+          ],
+          "respuesta": "every two weeks"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria's apartment is within walking distance of the Toronto office.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many weeks of paid vacation does Maria get every year?",
+          "respuesta": "two weeks",
+          "aceptadas": ["two", "2", "2 weeks"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Kate's job at the Toronto company?",
+          "opciones": [
+            "new office intern",
+            "head computer engineer",
+            "office manager"
+          ],
+          "respuesta": "office manager"
+        }
+      ]
+    },
+    {
+      "titulo": "Trabajar a medio tiempo en la universidad",
+      "texto": "Many university students in Canada and the United States have a part-time job while they study. Working fifteen or twenty hours a week at a campus café, a library, or a neighborhood store can help students in many ways. First, a weekly paycheck helps pay for rent, food, books, and bus tickets, so students do not have to borrow too much money or take big loans. Second, a part-time job teaches useful office skills that you cannot learn only in a classroom. Students learn to be punctual for morning shifts, handle busy customers calmly, and work well with coworkers of different ages. Employers really like seeing part-time experience on a young graduate's resume because it shows they are organized and reliable. Of course, students must be careful with their schedule. If a student works thirty-five hours a week or takes too many night shifts, they can feel exhausted and fail their exams. Choosing a convenient part-time schedule lets you earn money, build strong skills, and still graduate with good grades.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Working fifteen or twenty hours a week can help students pay for rent and food.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do employers like seeing part-time experience on a young graduate's resume?",
+          "opciones": [
+            "It shows they are reliable.",
+            "It means they want low pay.",
+            "It shows they quit classes."
+          ],
+          "respuesta": "It shows they are reliable."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What can go wrong if a student works thirty-five hours a week?",
+          "respuesta": "fail exams",
+          "aceptadas": ["feel exhausted", "exhausted", "fail their exams", "they can fail exams"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says students should work forty hours a week during university.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where do many university students find part-time jobs?",
+          "opciones": [
+            "at airports and hospitals",
+            "at a café, library, or store",
+            "at big downtown city banks"
+          ],
+          "respuesta": "at a café, library, or store"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Campus libraries always pay more an hour than neighborhood stores.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does a part-time paycheck help students not take?",
+          "respuesta": "big loans",
+          "aceptadas": ["loans", "debt", "too much money"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What skill can students learn at a part-time job?",
+          "opciones": [
+            "how to fix broken heaters",
+            "how to build tall houses",
+            "how to handle busy customers"
+          ],
+          "respuesta": "how to handle busy customers"
+        }
+      ]
+    },
+    {
+      "titulo": "De practicante tímida a gerente de equipo",
+      "texto": "Three years ago, Emma started working at an accounting company in Ottawa as a shy university intern. Back then, she was great at math and computer numbers, but she was very nervous with clients and couldn't lead a team meeting without feeling scared. Still, Emma was punctual every single morning, finished every project before the deadline, and always asked her manager how she could learn more. After six months, the employer was so happy with her work that they hired her as a full-time employee. Over the next two years, Emma practiced speaking well with coworkers, helped train two new interns, and sometimes worked overtime during the busy tax month of April. Over time, her biggest weakness became one of her strongest skills! Last month, Emma got promoted to team manager and got a great raise on her paycheck. Today, she is in charge of eight employees, leads the Monday morning meetings calmly, and still looks forward to helping new interns grow.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Emma start working at the accounting company three years ago?",
+          "opciones": [
+            "as a shy university intern",
+            "as an experienced manager",
+            "as a part-time night driver"
+          ],
+          "respuesta": "as a shy university intern"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The company hired Emma as a full-time employee after six months.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which busy tax month did Emma sometimes work overtime?",
+          "respuesta": "April",
+          "aceptadas": ["april", "in april"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma loved leading big team meetings on her very first week.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many employees is Emma in charge of today as team manager?",
+          "opciones": [
+            "three employees",
+            "eight employees",
+            "twelve employees"
+          ],
+          "respuesta": "eight employees"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Emma plans to move to Toronto next year to open her own company.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which morning does Emma lead team meetings now?",
+          "respuesta": "Monday",
+          "aceptadas": ["monday", "monday morning", "on monday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "After her promotion, what else did Emma get last month?",
+          "opciones": [
+            "a free company car",
+            "a month of vacation",
+            "a great pay raise"
+          ],
+          "respuesta": "a great pay raise"
+        }
+      ]
+    },
+    {
+      "titulo": "Una decisión inteligente antes de renunciar",
+      "texto": "For two years, Carlos worked full-time at a busy downtown restaurant in Halifax. At first, he enjoyed the fast schedule and liked his coworkers. Over time, things changed. His employer never gave employees a raise, changed shift hours at the last minute, and made employees do overtime every Saturday night without extra pay. Carlos felt exhausted and stressed all the time, and he knew he wanted to quit. But he remembered his father's smart idea: never quit a job until you have another paycheck or enough savings. For two months, Carlos wrote a new resume on Sunday afternoons, practiced interview answers with his sister, and applied for five office jobs online. He showed that he was reliable, fluent in two languages, and able to handle difficult customers with a smile. Last Wednesday, a downtown hotel hired him as a full-time front-office employee with better hours, higher pay, and full health benefits. Only then did Carlos calmly tell his old manager he was quitting, and he starts his new career next Monday!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos worked at a downtown restaurant in Halifax for two years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many office jobs did Carlos apply for online?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five jobs", "five office jobs", "5 jobs"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Carlos want to quit his restaurant job?",
+          "opciones": [
+            "No raises and late overtime.",
+            "He hated all his coworkers.",
+            "The restaurant closed in winter."
+          ],
+          "respuesta": "No raises and late overtime."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos quit his restaurant job first and started searching two months later.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who helped Carlos practice his interview answers?",
+          "opciones": [
+            "his old manager",
+            "his sister",
+            "his father"
+          ],
+          "respuesta": "his sister"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos will train three new hotel interns during his first month.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where will Carlos start his new full-time career next Monday?",
+          "respuesta": "a hotel",
+          "aceptadas": ["hotel", "downtown hotel", "a downtown hotel"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What smart idea did Carlos remember from his father?",
+          "opciones": [
+            "Always ask for weekend shifts.",
+            "Work for five more years first.",
+            "Find a new job before quitting."
+          ],
+          "respuesta": "Find a new job before quitting."
+        }
+      ]
+    }
+  ]
+}
