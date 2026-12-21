@@ -1,0 +1,305 @@
+{
+  "tema": 20,
+  "titulo": "Predicciones, decisiones espontáneas y posibilidad: will / won't / might / probably",
+  "regla": "**`will` y `won't` — decisiones espontáneas, ofertas, promesas y predicciones:**\n• **Decisión en el momento / oferta / promesa:** úsalo cuando decides algo justo al hablar ('No worries, I'll take care of it!', 'I'll grab the phone', 'I won't forget to text you').\n• **Predicción basada en opinión o tendencia:** acompáñalo de 'I think', 'I expect', 'I bet', 'I doubt' o 'in the near future' ('I think automation will change the economy', 'Chances are it will rain tomorrow').\n• **Forma igual para todos los sujetos:** `sujeto + will ('ll) / won't + verbo base` · Pregunta: `Will + sujeto + verbo base?` ('Will you do me a favor?').\n\n**Grados de certeza (`definitely`, `probably`) y posibilidad (`might`, `might not`):**\n• **Muy seguro / probable:** `will definitely`, `will probably` en afirmativo; **`definitely won't`**, **`probably won't`** en negativo ('The population will probably grow', 'The weather probably won't improve today').\n• **Posibilidad incierta (50/50):** `sujeto + might / might not + verbo base` ('We might have a storm tomorrow', 'She might not accept the offer').",
+  "pronunciacion": "En inglés norteamericano natural, 'will' casi siempre se contrae en afirmativo: 'I'll' suena 'ail', 'we'll' suena 'uil', 'they'll' suena 'deil'. En negativo, 'won't' suena 'uount' (con diptongo 'ou', distinta de 'want' que suena 'uant'). 'Might' suena 'mait', con la 'gh' muda.",
+  "trampa": "Tres trampas clásicas: primera, después de 'will', 'won't' y 'might' el verbo va SIEMPRE en **forma base sin 'to' y sin '-s'** ('He will predict', nunca 'He will predicts' ni 'He will to predict'). Segunda, cuida el orden de 'probably' y 'definitely': van **después** de 'will' ('It will probably snow'), pero **antes** de 'won't' ('It probably won't snow', jamás 'It won't probably snow'). Tercera, en inglés norteamericano usa 'might not' (nunca 'mightn't') y no uses Present Simple para ofertas instantáneas ('I'll grab it!', no 'I grab it!').",
+  "ejemplos": [
+    {
+      "frase": "No worries! I'll take care of the reservation and let you know soon.",
+      "traduccion": "¡No te preocupes! Yo me encargo de la reserva y te aviso pronto.",
+      "comoSeLee": "nou UE-ris! ail teik ker av da re-zer-VEI-shon and let yu nou sun"
+    },
+    {
+      "frase": "I think automation will change many jobs in the near future.",
+      "traduccion": "Creo que la automatización cambiará muchos trabajos en el futuro cercano.",
+      "comoSeLee": "ai zink o-to-MEI-shon uil cheiny ME-ni yabs in da nir FYU-cher"
+    },
+    {
+      "frase": "Will you do me a favor and send the weather forecast? Yes, I will.",
+      "traduccion": "¿Me haces un favor y me envías el pronóstico del clima? Sí, claro.",
+      "comoSeLee": "uil yu du mi a FEI-ver and send da UE-der FOR-kast? yes, ai UIL"
+    },
+    {
+      "frase": "The local economy will probably grow quickly over the next five years.",
+      "traduccion": "La economía local probablemente crecerá rápidamente en los próximos cinco años.",
+      "comoSeLee": "da LOU-kal i-KA-no-mi uil PRA-ba-bli grou KUIK-li OU-ver da nekst faiv yirs"
+    },
+    {
+      "frase": "It probably won't rain this afternoon, so our weekend picnic is safe.",
+      "traduccion": "Probablemente no llueva esta tarde, así que nuestro picnic del fin de semana está a salvo.",
+      "comoSeLee": "it PRA-ba-bli uount rein dis af-ter-NUN, sou aur UIK-end PIK-nik is seif"
+    },
+    {
+      "frase": "The outcome is uncertain: we might change our plan, or we might not go.",
+      "traduccion": "El resultado es incierto: podríamos cambiar nuestro plan o tal vez no vayamos.",
+      "comoSeLee": "di AUT-kam is an-SER-ten: ui mait cheiny aur plan, or ui mait nat gou"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "The phone is ringing! Don't worry, I ___ grab it right away. (decisión espontánea)",
+      "respuesta": "will"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I promise I ___ forget your birthday; I put a reminder on my phone. (negativo con contracción)",
+      "respuesta": "won't"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you help me carry these big bags? Yes, no worries! (pregunta con will)",
+      "respuesta": "Will"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I expect our city's population will ___ fast in the near future. (grow)",
+      "respuesta": "grow"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You look tired. Sit down and I ___ make some hot tea for you.",
+      "opciones": [
+        "will",
+        "am",
+        "do"
+      ],
+      "respuesta": "will"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I bet clean energy ___ become much more affordable sooner or later.",
+      "opciones": [
+        "will to",
+        "will",
+        "is will"
+      ],
+      "respuesta": "will"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I doubt the climate trend ___ change quickly.",
+      "opciones": [
+        "changes",
+        "to change",
+        "will change"
+      ],
+      "respuesta": "will change"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: te devolveré la respuesta mañana por la mañana.",
+      "opciones": [
+        "I",
+        "will",
+        "get",
+        "back",
+        "to",
+        "you",
+        "tomorrow",
+        "morning"
+      ],
+      "respuesta": "I will get back to you tomorrow morning"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿me harás un favor rápido hoy?",
+      "opciones": [
+        "Will",
+        "you",
+        "do",
+        "me",
+        "a",
+        "quick",
+        "favor",
+        "today"
+      ],
+      "respuesta": "Will you do me a quick favor today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She will to predict the final outcome after the meeting.",
+      "respuesta": "She will predict the final outcome after the meeting."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "He will gets back to you as soon as possible.",
+      "respuesta": "He will get back to you as soon as possible."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No te preocupes, yo me encargo de eso.",
+      "respuesta": "No worries, I'll take care of it.",
+      "aceptadas": [
+        "no worries i'll take care of it",
+        "No worries, I will take care of it.",
+        "Don't worry, I'll take care of it.",
+        "Don't worry, I will take care of it."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Creo que la economía crecerá en el futuro cercano.",
+      "respuesta": "I think the economy will grow in the near future.",
+      "aceptadas": [
+        "i think the economy will grow in the near future",
+        "I think that the economy will grow in the near future."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "The forecast is uncertain, so it ___ rain during our walk. (posibilidad)",
+      "respuesta": "might"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ not have enough time to visit both museums today. (posibilidad negativa)",
+      "respuesta": "might"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Sarah ___ definitely take the job offer because the salary is great. (futuro seguro)",
+      "respuesta": "will"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "In the weather forecast, it ___ snow on Saturday.",
+      "opciones": [
+        "probably will",
+        "will probably",
+        "will to probably"
+      ],
+      "respuesta": "will probably"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul is booked solid this week, so he ___ join our get-together.",
+      "opciones": [
+        "won't probably",
+        "not probably will",
+        "probably won't"
+      ],
+      "respuesta": "probably won't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You never know! Maria ___ decide on a new apartment this weekend.",
+      "opciones": [
+        "might",
+        "mights",
+        "might to"
+      ],
+      "respuesta": "might"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: probablemente no haga calor mañana por la tarde.",
+      "opciones": [
+        "It",
+        "probably",
+        "won't",
+        "be",
+        "hot",
+        "tomorrow",
+        "afternoon"
+      ],
+      "respuesta": "It probably won't be hot tomorrow afternoon"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: tal vez no recibamos el resultado hoy.",
+      "opciones": [
+        "We",
+        "might",
+        "not",
+        "get",
+        "the",
+        "result",
+        "today"
+      ],
+      "respuesta": "We might not get the result today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "The train won't probably arrive on time during the storm.",
+      "respuesta": "The train probably won't arrive on time during the storm."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "They might to offer us a better salary tomorrow.",
+      "respuesta": "They might offer us a better salary tomorrow."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Tal vez vayamos a la playa el domingo, pero no estoy tan seguro.",
+      "respuesta": "We might go to the beach on Sunday, but I'm not so sure.",
+      "aceptadas": [
+        "we might go to the beach on sunday but i'm not so sure",
+        "We might go to the beach on Sunday, but I am not so sure.",
+        "Maybe we will go to the beach on Sunday, but I'm not so sure."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ella probablemente no vendrá a la fiesta esta noche.",
+      "respuesta": "She probably won't come to the party this evening.",
+      "aceptadas": [
+        "she probably won't come to the party this evening",
+        "She probably will not come to the party this evening.",
+        "She probably won't join the party this evening."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "will / won't: decisiones espontáneas, ofertas y predicciones",
+      "regla": "Usa **`will ('ll) / won't + verbo base`** para decisiones tomadas en el momento ('I'll grab it!'), ofertas ('I'll take care of it'), promesas ('I won't forget') y predicciones basadas en opinión ('I think', 'I bet', 'I expect', 'in the near future').",
+      "trampa": "Después de 'will' y 'won't' el verbo va SIEMPRE en forma base, sin '-s' ni 'to' ('She will predict', jamás 'She will predicts' ni 'She will to predict').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Grados de certeza: probably / definitely y might / might not",
+      "regla": "Combina **`will definitely / will probably`** en afirmativo y **`definitely won't / probably won't`** en negativo para expresar certeza. Usa **`might / might not + verbo base`** cuando el resultado es incierto ('It might rain', 'We might not have time').",
+      "trampa": "'Probably' y 'definitely' van **después** de 'will' ('will probably grow'), pero **antes** de 'won't' ('probably won't rain', jamás 'won't probably rain'). Y después de 'might' tampoco va 'to' ni '-s'.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

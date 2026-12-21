@@ -1,0 +1,309 @@
+{
+  "tema": 23,
+  "titulo": "Preguntas indirectas simples: Could you tell me where…?, Do you know what time…? / if…?",
+  "regla": "**Por qué usar preguntas indirectas (sobre todo en Canadá y EE.UU.):**\n• Suenan mucho más educadas que una pregunta directa a un desconocido, en el transporte público, en una oficina o en un supermercado.\n• Empiezan con una fórmula amable: **`Could you tell me…`**, **`Do you know…`** o **`I'm wondering…`**.\n\n**Regla de oro — orden normal (`sujeto + verbo`, SIN inversión y SIN `do / does`):**\n• **Con `be` (`where / what / how much`):** el verbo 'be' pasa al **final**, después del sujeto.\n  Directa: 'Where **is the washroom**?' → Indirecta: 'Could you tell me where **the washroom is**?'\n• **Con verbos en Present Simple:** **desaparece `do / does`** y el verbo principal recupera la **`-s`** con `he / she / it`.\n  Directa: 'What time **does** the grocery store **close**?' → Indirecta: 'Do you know what time the grocery store **closes**?'\n• **Con `can`:** el sujeto va antes de `can` ('Could you tell me where **I can** renew my health card?').\n\n**Preguntas indirectas de sí / no con `if`:**\n• Cuando la pregunta directa no tiene palabra interrogativa (`Is…?`, `Does…?`, `Can…?`), únelas con **`if`** y mantén el orden normal.\n  Directa: 'Is sales tax included?' → Indirecta: 'Do you know **if sales tax is included**?'\n• Con **`I'm wondering if…`** usas punto final (`.`), no signo de pregunta: 'I'm wondering if the community center is open to the public.'",
+  "pronunciacion": "En inglés norteamericano y canadiense, la entonación sube suave al final de 'Could you tell me…?' y 'Do you know…?', y baja suavemente en 'I'm wondering if…'. Recuerda el léxico canadiense cotidiano: 'washroom' ('UASH-rum'), 'community center' ('ka-MYU-ni-ti SEN-ter'), 'grocery store' ('GROU-se-ri stor') y 'driver's license' ('DRAI-verz LAI-sens').",
+  "trampa": "Tres errores casi universales desde el español: primero, **NO inviertas** el sujeto y el verbo en la segunda parte ('Could you tell me where the washroom is?', JAMÁS 'where is the washroom?'). Segundo, **elimina `do / does`** y pon **`-s`** en tercera persona ('Do you know what time the bank opens?', JAMÁS 'what time does the bank open?'). Tercero, en preguntas de sí/no NO olvides **`if`** ('Do you know if this bus goes downtown?'), y con `I'm wondering if…` pon punto final (`.`).",
+  "ejemplos": [
+    {
+      "frase": "Excuse me, could you tell me where the nearest washroom is?",
+      "traduccion": "Disculpe, ¿podría decirme dónde está el baño más cercano?",
+      "comoSeLee": "eks-KYUS mi, kud yu tel mi uer da NI-rest UASH-rum is?"
+    },
+    {
+      "frase": "Do you know what time the community center closes on weekdays?",
+      "traduccion": "¿Sabe a qué hora cierra el centro comunitario entre semana?",
+      "comoSeLee": "du yu nou uat taim da ka-MYU-ni-ti SEN-ter KLOU-zes an UIK-deis?"
+    },
+    {
+      "frase": "Could you tell me how much a monthly transit pass costs?",
+      "traduccion": "¿Podría decirme cuánto cuesta un pase mensual de transporte público?",
+      "comoSeLee": "kud yu tel mi jau mach a MANZ-li TRAN-zit pas kasts?"
+    },
+    {
+      "frase": "Do you know if sales tax is included in the fare?",
+      "traduccion": "¿Sabe si el impuesto sobre las ventas está incluido en la tarifa?",
+      "comoSeLee": "du yu nou if seils taks is in-KLU-ded in da fer?"
+    },
+    {
+      "frase": "Could you tell me if this bus route goes to the suburb?",
+      "traduccion": "¿Podría decirme si esta ruta de autobús va al suburbio?",
+      "comoSeLee": "kud yu tel mi if dis bas raut gous tu da SA-berb?"
+    },
+    {
+      "frase": "I'm wondering if I can renew my health card at this office.",
+      "traduccion": "Me pregunto si puedo renovar mi tarjeta de salud en esta oficina.",
+      "comoSeLee": "aim UAN-de-ring if ai kan ri-NU mai jelz kard at dis A-fis"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you tell me where the grocery store ___? (verbo be al final)",
+      "respuesta": "is"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Do you know what time the post office ___ today? (open)",
+      "respuesta": "opens"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you tell me how much the bus fare ___? (cost)",
+      "respuesta": "costs"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Do you know where I ___ pick up my new ID card? (poder)",
+      "respuesta": "can"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Excuse me, could you tell me where ___?",
+      "opciones": [
+        "the crosswalk is",
+        "is the crosswalk",
+        "does crosswalk is"
+      ],
+      "respuesta": "the crosswalk is"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Do you know what time ___ during rush hour?",
+      "opciones": [
+        "does the bus leave",
+        "the bus leaves",
+        "leaves the bus"
+      ],
+      "respuesta": "the bus leaves"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Could you tell me where ___ for a provincial health card?",
+      "opciones": [
+        "can I register",
+        "do I register",
+        "I can register"
+      ],
+      "respuesta": "I can register"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podría decirme dónde está el centro comunitario?",
+      "opciones": [
+        "Could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "the",
+        "community",
+        "center",
+        "is"
+      ],
+      "respuesta": "Could you tell me where the community center is"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿sabes a qué hora cierra el banco?",
+      "opciones": [
+        "Do",
+        "you",
+        "know",
+        "what",
+        "time",
+        "the",
+        "bank",
+        "closes"
+      ],
+      "respuesta": "Do you know what time the bank closes"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Could you tell me where is the nearest subway station?",
+      "respuesta": "Could you tell me where the nearest subway station is?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Do you know what time does the grocery store open?",
+      "respuesta": "Do you know what time the grocery store opens?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Podría decirme dónde está el baño?",
+      "respuesta": "Could you tell me where the washroom is?",
+      "aceptadas": [
+        "could you tell me where the washroom is",
+        "could you tell me where the washroom is?",
+        "Could you tell me where the bathroom is?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Sabe a qué hora llega el próximo autobús?",
+      "respuesta": "Do you know what time the next bus arrives?",
+      "aceptadas": [
+        "do you know what time the next bus arrives",
+        "do you know what time the next bus arrives?",
+        "Do you know when the next bus arrives?"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Do you know ___ sales tax is included in this price? (si)",
+      "respuesta": "if"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you tell me if the pharmacy ___ open on Sunday? (be)",
+      "respuesta": "is"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I'm ___ if I need my postal code to open a bank account. (preguntándome)",
+      "respuesta": "wondering"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Do you know ___ my transit pass on this bus?",
+      "opciones": [
+        "if can I tap",
+        "if I can tap",
+        "can I tap if"
+      ],
+      "respuesta": "if I can tap"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Could you tell me ___ around the corner?",
+      "opciones": [
+        "is there a recycling bin",
+        "if is there a recycling bin",
+        "if there is a recycling bin"
+      ],
+      "respuesta": "if there is a recycling bin"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I'm wondering ___ open to the public on the weekend.",
+      "opciones": [
+        "if the library is",
+        "if is the library",
+        "does the library is"
+      ],
+      "respuesta": "if the library is"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿sabes si el impuesto está incluido?",
+      "opciones": [
+        "Do",
+        "you",
+        "know",
+        "if",
+        "the",
+        "tax",
+        "is",
+        "included"
+      ],
+      "respuesta": "Do you know if the tax is included"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: me pregunto si puedo renovar mi licencia aquí.",
+      "opciones": [
+        "I'm",
+        "wondering",
+        "if",
+        "I",
+        "can",
+        "renew",
+        "my",
+        "license",
+        "here"
+      ],
+      "respuesta": "I'm wondering if I can renew my license here"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Do you know if does this train transfer at the next station?",
+      "respuesta": "Do you know if this train transfers at the next station?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Could you tell me if is the office open during lunch?",
+      "respuesta": "Could you tell me if the office is open during lunch?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Sabe si puedo pagar con tarjeta de débito aquí?",
+      "respuesta": "Do you know if I can pay with a debit card here?",
+      "aceptadas": [
+        "do you know if i can pay with a debit card here",
+        "do you know if i can pay with a debit card here?",
+        "Do you know if I can pay by debit card here?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Me pregunto si el centro comunitario está abierto hoy.",
+      "respuesta": "I'm wondering if the community center is open today.",
+      "aceptadas": [
+        "i'm wondering if the community center is open today",
+        "I am wondering if the community center is open today.",
+        "i am wondering if the community center is open today"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Preguntas indirectas con where / what time / how much (orden normal)",
+      "regla": "Empieza con **`Could you tell me…`** o **`Do you know…`** y mantén el orden afirmativo **`sujeto + verbo`** en la segunda parte: 'Could you tell me where **the washroom is**?', 'Do you know what time **the grocery store closes**?'.",
+      "trampa": "NUNCA inviertas el verbo 'be' ('where the bank is', jamás 'where is the bank') y NUNCA uses 'do / does' en la segunda cláusula ('what time the bus leaves', jamás 'what time does the bus leave').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Preguntas indirectas de sí / no con if y I'm wondering if…",
+      "regla": "Para preguntas de sí / no, usa **`if`** seguido de orden normal `sujeto + verbo`: 'Do you know **if sales tax is included**?', 'Could you tell me **if this bus route goes** downtown?', '**I'm wondering if** I can renew my health card here.'",
+      "trampa": "No olvides la palabra **`if`**, mantén siempre `sujeto + verbo` ('if I can tap', nunca 'if can I tap') y termina las frases con **`I'm wondering if…`** con punto final (`.`).",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

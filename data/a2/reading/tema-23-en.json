@@ -1,0 +1,383 @@
+{
+  "tema": 23,
+  "textos": [
+    {
+      "titulo": "Guía para recién llegados sobre el transporte público",
+      "texto": "Using public transit in big Canadian cities like Toronto, Vancouver, or Montreal is clean, safe, and much more affordable than owning your own car. However, almost every newcomer has several important questions during their first busy week! First, buy a monthly or daily transit pass at any subway station or neighborhood grocery store around the corner. Instead of paying with cash coins for every single ride, just tap your card when you board a bus or train. Second, remember that one transit fare usually gives you a free transfer for up to two full hours across subways and different bus routes—just tap your card again when you change buses! Third, plan ahead of time for weekday rush hour, which runs from seven to nine in the morning and from four to six in the afternoon. Subways and buses get very crowded during rush hour, so commuting fifteen minutes earlier makes your morning trip much calmer and more comfortable. Finally, Canadians really like polite habits on public transit. Always stand on the right side of station stairs, let passengers get off before boarding, and use polite questions when you need help: Excuse me, is this seat taken? or Could you tell me where bus route ten stops? Almost every local commuter will happily help you!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "You can buy a transit pass at a subway station or grocery store.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long does a free transfer usually last after you tap your card?",
+          "opciones": [
+            "up to two hours",
+            "up to one full day",
+            "up to twenty minutes"
+          ],
+          "respuesta": "up to two hours"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes earlier does the guide tell newcomers to commute during rush hour?",
+          "respuesta": "fifteen minutes",
+          "aceptadas": ["15", "fifteen", "15 minutes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Newcomers must pay with cash coins every time they transfer buses.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does morning rush hour run on weekdays according to the guide?",
+          "opciones": [
+            "from five to seven",
+            "from seven to nine",
+            "from ten to noon"
+          ],
+          "respuesta": "from seven to nine"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Monthly transit passes in Vancouver are half price for university students.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which side of station stairs should passengers stand on public transit?",
+          "respuesta": "right side",
+          "aceptadas": ["right", "the right", "the right side"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you do before boarding a crowded bus or subway train?",
+          "opciones": [
+            "show your passport card",
+            "ask the driver for coins",
+            "let passengers get off"
+          ],
+          "respuesta": "let passengers get off"
+        }
+      ]
+    },
+    {
+      "titulo": "Primeras compras en un supermercado canadiense",
+      "texto": "During his very first week as a newcomer in Vancouver, Diego walked around the corner from his cozy apartment to a big neighborhood grocery store. He had his paper shopping list ready in his hand: red apples, eggs, bread, warm chicken soup, and a cold soft drink. As he walked slowly down every bright store line, he carefully checked all the prices in his head so he would stay within his twenty-five-dollar budget. However, when he arrived at the front checkout, the screen showed a higher price than he expected! Diego felt confused and politely asked the cashier, Excuse me, I'm wondering if there is a mistake on my receipt. The friendly cashier smiled right away and explained that in Canada, provincial sales tax isn't included in store price signs! Daily food like fruit, vegetables, milk, and eggs has zero sales tax, while warm cooked soup, snacks, and soft drinks have provincial sales tax at checkout. Diego laughed with huge relief—that was a really helpful lesson for daily life in Canada! Before leaving the grocery store, he also asked, Could you tell me where the washroom is? and Do you know where the recycling bin is? The cashier showed him the clean washroom around the corner and the blue recycling bin right outside the front door.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was Diego's checkout bill higher than he expected?",
+          "opciones": [
+            "Sales tax was not included.",
+            "The cashier charged twice.",
+            "Apples cost ten dollars."
+          ],
+          "respuesta": "Sales tax was not included."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego was living in Vancouver during his first week in Canada.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars was Diego's shopping budget for that trip?",
+          "respuesta": "twenty-five dollars",
+          "aceptadas": ["25", "twenty-five", "$25", "25 dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which foods on Diego's shopping list had zero provincial sales tax?",
+          "opciones": [
+            "soft drinks and snacks",
+            "fruit, milk, and eggs",
+            "hot pizza and coffee"
+          ],
+          "respuesta": "fruit, milk, and eggs"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The cashier was rude when Diego asked about his receipt.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was the recycling bin outside the front door?",
+          "respuesta": "blue",
+          "aceptadas": ["a blue bin"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego paid for his groceries with a Canadian credit card.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where was the grocery store washroom?",
+          "opciones": [
+            "by the main door",
+            "on the second floor",
+            "around the corner"
+          ],
+          "respuesta": "around the corner"
+        }
+      ]
+    },
+    {
+      "titulo": "Trámites esenciales durante el primer mes en Canadá",
+      "texto": "Arriving in Canada as a newcomer is an exciting adventure, and getting your key documents organized during your very first month makes daily life much calmer and easier. Here are four important tasks to complete early in Ottawa, Toronto, or Montreal. First, open a Canadian bank account so you can pay monthly rent and get paychecks safely without fees. Most big Canadian banks offer free checking accounts for newcomers and university students—just bring your passport, immigration form, and home street address with your postal code. Second, visit a provincial service office during weekday business hours to register for your provincial health card. There is zero fee to register, and with your health card, clinic checkups and hospital care are completely free! Third, if you plan to drive a car, verify your provincial requirement to get or renew a Canadian driver's license, which also works as a trusted photo ID card in banks, stores, and airports. Fourth, walk over to your neighborhood public library and community center to register for a free library card with your postal code. Before visiting any provincial office, always check business hours online beforehand, because many offices close by five on weekdays. When you arrive, polite questions like Do you know if I need another form? will always get you fast, friendly help!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Registering for a provincial health card in Canada has zero fee.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "By what time do many provincial offices close on weekdays?",
+          "respuesta": "five",
+          "aceptadas": ["5", "5:00", "by five", "five o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What also works as a trusted photo ID card in banks and airports?",
+          "opciones": [
+            "a driver's license",
+            "a grocery receipt",
+            "a library notebook"
+          ],
+          "respuesta": "a driver's license"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most Canadian banks charge high monthly fees to every newcomer and student.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What documents should you bring to open a Canadian bank account?",
+          "opciones": [
+            "only a transit pass card",
+            "passport, form, and address",
+            "two local apartment leases"
+          ],
+          "respuesta": "passport, form, and address"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What do you need to bring to register for a free public library card?",
+          "respuesta": "postal code",
+          "aceptadas": ["your postal code"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Newcomers in Montreal must take a French exam before getting a health card.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should you check office business hours online before visiting?",
+          "opciones": [
+            "Offices move every month.",
+            "Buses stop at three.",
+            "Many close by five."
+          ],
+          "respuesta": "Many close by five."
+        }
+      ]
+    },
+    {
+      "titulo": "Sobreviviendo a tu primera tormenta de nieve",
+      "texto": "Claudia grew up in sunny, warm Lima, Peru, so when she moved to a quiet suburb of Calgary last fall, she had never seen a real winter snowstorm in her life! In late November, the evening weather forecast warned everyone that a huge snowstorm was arriving during the night with freezing wind and lots of snow. At first, Claudia thought her white sneakers and a light sweater would be fine for her short morning walk to the bus stop around the corner. Thank goodness her kind Canadian neighbor Mike stopped by her door to give her practical winter advice! He told her that during a Calgary snowstorm, crosswalks and sidewalks turn icy in just a few minutes, so summer sneakers become dangerously slippery and freezing cold. Right away, Claudia walked to a winter clothes store around the corner and bought warm winter boots, a long winter coat, a cozy scarf, and warm gloves. Mike also gave her a smart commuting tip: check your bus route app early in the morning and leave twenty minutes ahead of time during rush hour, because snow and ice slow every bus down. The next morning, Claudia stepped outside into white snow with a big smile—her feet stayed warm, cozy, and safe all day!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Claudia's neighbor Mike warn her not to wear summer sneakers?",
+          "opciones": [
+            "Icy crosswalks are slippery.",
+            "Buses stop white sneakers.",
+            "Stores sell cheap boots."
+          ],
+          "respuesta": "Icy crosswalks are slippery."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia had never seen a real snowstorm before moving to Calgary.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month did Claudia see her first huge Calgary snowstorm?",
+          "respuesta": "November",
+          "aceptadas": ["late november", "in november"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia bought her warm winter boots online from a store in Montreal.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What commuting tip did Mike give Claudia for winter storm mornings?",
+          "opciones": [
+            "walk all the way downtown",
+            "leave twenty minutes early",
+            "stay home every Tuesday"
+          ],
+          "respuesta": "leave twenty minutes early"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mike has lived in Calgary with his family for fifteen years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was the name of Claudia's helpful Canadian neighbor?",
+          "respuesta": "Mike",
+          "aceptadas": ["mike"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Claudia feel when she stepped outside into the snow the next morning?",
+          "opciones": [
+            "scared and freezing",
+            "angry and exhausted",
+            "warm, cozy, and safe"
+          ],
+          "respuesta": "warm, cozy, and safe"
+        }
+      ]
+    },
+    {
+      "titulo": "La vida en un centro comunitario de suburbio",
+      "texto": "In almost every quiet Canadian suburb near Toronto, Ottawa, or Vancouver, the local community center is the heart of neighborhood life. Open to the public seven days a week, a community center gives families, students, and newcomers an affordable place to stay healthy, play sports, and make close friends—mostly during freezing winter months! When you walk in the front door, you can usually find a warm swimming pool, a modern gym, quiet study tables, clean washrooms, and bright rooms for soccer, basketball, or chess games. Many community centers also host free weekly English speaking groups where newcomers practice talking calmly with friendly local volunteers. Registering is easy and affordable for everyone: just bring your local ID card and postal code during weekday or weekend business hours, and a helpful employee will show you every schedule. Many monthly passes cost between twenty-five and thirty-five dollars, and public reading rooms and weekend community gatherings are completely free! Outside the front door, you will also find big blue recycling bins and convenient public transit stops right around the corner. If you ever move to a new Canadian suburb, visiting the community center is by far the fastest way to meet neighbors and feel right at home!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Canadian community centers are usually open to the public seven days a week.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What free weekly activity do many community centers host for newcomers?",
+          "opciones": [
+            "English speaking groups",
+            "free driver's license tests",
+            "cheap grocery deliveries"
+          ],
+          "respuesta": "English speaking groups"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What card do you need to bring with your postal code to register at a community center?",
+          "respuesta": "ID card",
+          "aceptadas": ["local id card", "your id card", "id"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Community centers close during freezing winter months in Canada.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "About how much do many monthly community center passes cost?",
+          "opciones": [
+            "between ninety and one hundred dollars",
+            "between twenty-five and thirty-five",
+            "between five and ten Canadian dollars"
+          ],
+          "respuesta": "between twenty-five and thirty-five"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Every community center in Toronto has a hot café on the second floor.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who helps newcomers practice talking in the free speaking groups?",
+          "respuesta": "local volunteers",
+          "aceptadas": ["volunteers", "friendly local volunteers"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What can you find right around the corner outside the community center?",
+          "opciones": [
+            "a big Canadian airport",
+            "a provincial tax office",
+            "public transit stops"
+          ],
+          "respuesta": "public transit stops"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de consejos de Laura desde Montreal",
+      "texto": "Hi Joel, I am so thrilled that you are moving to Montreal next month! Since I moved here from Peru two years ago, I wanted to share five quick Canadian daily-life tips before your flight lands. First, buy a monthly transit pass at the subway station right away. Remember to tap your card on every bus and train—your morning commute downtown will be fast and relaxed! Second, don't feel surprised at the grocery store when the final bill is higher than the price sign: in Canada, provincial sales tax isn't included before checkout. Third, pay close attention to our apartment recycling habits! We put paper, glass, and clean cups into blue recycling bins and put kitchen garbage in the black bin outside. Fourth, during your first week, drop off your forms early in the morning to register for your provincial health card and open a free newcomer bank account before rush hour. Fifth, when cold winter arrives, buy warm winter boots before the first snowstorm hits—icy crosswalks are no joke! Any time you feel confused in a store or office, just ask politely: Could you tell me where the washroom is? or Do you know what time this closes? I can't wait to meet up for hot coffee when you arrive! Laura",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Laura move from Peru to Montreal?",
+          "opciones": [
+            "two years ago",
+            "five years ago",
+            "six months ago"
+          ],
+          "respuesta": "two years ago"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura tells Joel to buy a monthly transit pass at the subway station right away.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which color bin outside the apartment is for kitchen garbage?",
+          "respuesta": "black bin",
+          "aceptadas": ["black", "the black bin"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura tells Joel to wait after the first snowstorm to buy winter boots.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What two things should Joel do early in the morning during his first week?",
+          "opciones": [
+            "buy a car and rent a house",
+            "register health card and bank",
+            "visit Ottawa and Halifax"
+          ],
+          "respuesta": "register health card and bank"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura already found a cheap studio apartment for Joel near the subway.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Laura want to meet up for when Joel arrives in Montreal?",
+          "respuesta": "hot coffee",
+          "aceptadas": ["coffee", "for coffee", "a coffee"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many daily-life tips does Laura share in her email to Joel?",
+          "opciones": [
+            "three quick tips",
+            "ten detailed tips",
+            "five quick tips"
+          ],
+          "respuesta": "five quick tips"
+        }
+      ]
+    }
+  ]
+}

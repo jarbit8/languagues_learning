@@ -1,0 +1,335 @@
+{
+  "tema": 24,
+  "dialogos": [
+    {
+      "titulo": "Preparándose para el examen oficial de idioma",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! I just registered for my official English language test next month!" },
+        { "hablante": "Paul", "texto": "Congratulations, Ana! You studied steadily all year—you are definitely ready for it!" },
+        { "hablante": "Ana", "texto": "Thanks! When I arrived in Toronto two years ago, I was too shy to speak." },
+        { "hablante": "Paul", "texto": "I remember that! Now your speaking sounds so clear and natural." },
+        { "hablante": "Ana", "texto": "That took discipline and consistency—twenty minutes of English practice every morning!" },
+        { "hablante": "Paul", "texto": "Hard work pays off! What is your goal after the language test?" },
+        { "hablante": "Ana", "texto": "If I get a high result, I will apply for permanent residency this summer." },
+        { "hablante": "Paul", "texto": "Awesome! Are you going to keep practicing with our study group?" },
+        { "hablante": "Ana", "texto": "Yes! We are meeting twice a week before the test date so I stick to it." },
+        { "hablante": "Paul", "texto": "With your dedication and strong mindset, you are completely on the right track." },
+        { "hablante": "Ana", "texto": "Thank you, Paul! Day by day, my dream feels closer than before." },
+        { "hablante": "Paul", "texto": "I bet you'll reach your goal! Let's celebrate right after your test!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Ana apply for if she gets a high result on the test?",
+          "opciones": [
+            "permanent residency",
+            "a student scholarship",
+            "a new driver's license"
+          ],
+          "respuesta": "permanent residency"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana arrived in Toronto five years ago and already spoke fluent English.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes did Ana practice every morning?",
+          "respuesta": "twenty minutes",
+          "aceptadas": ["20", "twenty", "20 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How often is Ana meeting her study group before the test?",
+          "opciones": [
+            "once a month",
+            "twice a week",
+            "every single day"
+          ],
+          "respuesta": "twice a week"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul says Ana's speaking now sounds clear and natural.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Terminando la carrera de ciencias de la computación",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! I heard you are finishing your bachelor's degree in computer science!" },
+        { "hablante": "Ben", "texto": "Yes, Laura! My graduation ceremony is on June tenth—I still can't believe it!" },
+        { "hablante": "Laura", "texto": "You worked so hard over the years while doing your part-time tech job too." },
+        { "hablante": "Ben", "texto": "It was challenging at first, mostly while I was studying for final exams every winter." },
+        { "hablante": "Laura", "texto": "You never gave up! What is the next chapter in your career path?" },
+        { "hablante": "Ben", "texto": "First, I am going to prepare for an official cloud software certification in July." },
+        { "hablante": "Laura", "texto": "Smart move! Are you planning to apply for a Canadian work permit too?" },
+        { "hablante": "Ben", "texto": "Definitely! If I get my certification, I will apply for programmer jobs in Vancouver." },
+        { "hablante": "Laura", "texto": "I love how determined and ambitious you are, Ben!" },
+        { "hablante": "Ben", "texto": "Thanks! From now on, I want to focus on real software projects and grow steadily." },
+        { "hablante": "Laura", "texto": "Consistency pays off in the long run. You will definitely succeed in Canada!" },
+        { "hablante": "Ben", "texto": "Thank you! I'm inviting you to my graduation party next month—save the date!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben's graduation ceremony for his bachelor's degree is on June tenth.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Ben going to prepare for in July?",
+          "opciones": [
+            "a driver's license exam",
+            "a math tutor interview",
+            "a software certification"
+          ],
+          "respuesta": "a software certification"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city does Ben want to apply for programmer jobs?",
+          "respuesta": "Vancouver",
+          "aceptadas": ["vancouver"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben stopped working his part-time tech job while studying at university.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ben want to focus on from now on?",
+          "opciones": [
+            "real software projects",
+            "teaching local history",
+            "opening a small café"
+          ],
+          "respuesta": "real software projects"
+        }
+      ]
+    },
+    {
+      "titulo": "Manteniendo la disciplina día a día",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Hi, Lucas! You look tired today. How is your evening English class going?" },
+        { "hablante": "Lucas", "texto": "To be honest, work was busy all week, and my motivation felt low yesterday." },
+        { "hablante": "Emma", "texto": "I understand! Learning a language feels slow when you are exhausted." },
+        { "hablante": "Lucas", "texto": "Yes! Yesterday I was reviewing notes at midnight and thought about taking a month off." },
+        { "hablante": "Emma", "texto": "Wait—look at the huge improvement you have already made since January!" },
+        { "hablante": "Lucas", "texto": "Really? Sometimes I feel my fluency isn't growing fast enough." },
+        { "hablante": "Emma", "texto": "You passed three exams, held an interview in English, and built steady habits!" },
+        { "hablante": "Lucas", "texto": "Well, that's true! I guess I forgot how far I have come over time." },
+        { "hablante": "Emma", "texto": "Keep going at your own pace—just fifteen minutes every single day." },
+        { "hablante": "Lucas", "texto": "That feels practical! If I study earlier after dinner, I won't stay up past midnight." },
+        { "hablante": "Emma", "texto": "Right! Small, consistent steps always pay off in the long run." },
+        { "hablante": "Lucas", "texto": "Thanks for the support, Emma! I am going to stick to my plan and make progress!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Lucas's motivation feel low yesterday?",
+          "opciones": [
+            "He failed his final exam.",
+            "Work was busy all week.",
+            "His laptop screen froze."
+          ],
+          "respuesta": "Work was busy all week."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many exams has Lucas already passed since January?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three exams", "3 exams"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma tells Lucas to take a whole month off from studying English.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will Lucas study from now on to avoid staying up past midnight?",
+          "opciones": [
+            "during his lunch break",
+            "at five in the morning",
+            "earlier after dinner"
+          ],
+          "respuesta": "earlier after dinner"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma tells Lucas to keep going at his own pace.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Planeando una nueva etapa profesional",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hey, Joel! You have lived in Ottawa for two years—how is your career going?" },
+        { "hablante": "Joel", "texto": "Great, Maria! I have worked on a work permit here since last spring." },
+        { "hablante": "Maria", "texto": "Awesome! Have you set a clear goal for your next chapter?" },
+        { "hablante": "Joel", "texto": "Yes! First, I am going to finish my data certification this fall." },
+        { "hablante": "Maria", "texto": "Nice! What will you do after you earn that certification?" },
+        { "hablante": "Joel", "texto": "If I pass my official language test in November, I will apply for permanent residency!" },
+        { "hablante": "Maria", "texto": "Oh, dream big! How are you preparing for the language test?" },
+        { "hablante": "Joel", "texto": "I listen to Canadian podcasts on my commute and write one short essay every Saturday." },
+        { "hablante": "Maria", "texto": "That is amazing discipline! You must feel much more confident now." },
+        { "hablante": "Joel", "texto": "I do! Last year I felt nervous on calls, and now I lead meetings naturally." },
+        { "hablante": "Maria", "texto": "You are definitely on the right track, Joel! All your dedication is paying off." },
+        { "hablante": "Joel", "texto": "Thanks, Maria! It takes time, yet day by day every goal becomes real." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month does Joel plan to take his official language test?",
+          "respuesta": "November",
+          "aceptadas": ["november", "in november"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel has lived in Ottawa for two years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Joel practice English during his morning commute?",
+          "opciones": [
+            "by listening to podcasts",
+            "by reading history books",
+            "by calling his relatives"
+          ],
+          "respuesta": "by listening to podcasts"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel still feels too nervous to lead meetings at work.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Joel write every Saturday to prepare for his test?",
+          "opciones": [
+            "a long travel story",
+            "one short essay",
+            "ten funny jokes"
+          ],
+          "respuesta": "one short essay"
+        }
+      ]
+    },
+    {
+      "titulo": "Una entrevista de práctica para el futuro",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hey, Lee! Ready for our practice interview? Your real interview is on Tuesday!" },
+        { "hablante": "Lee", "texto": "Yes, Sofia! Thanks for helping me prepare—I really want to succeed in this job." },
+        { "hablante": "Sofia", "texto": "First question: what has been your biggest achievement in your career path?" },
+        { "hablante": "Lee", "texto": "Last year, while we were facing a huge software bug, I fixed it in two days!" },
+        { "hablante": "Sofia", "texto": "Great answer! Your English sounded really clear, calm, and natural just now." },
+        { "hablante": "Lee", "texto": "Really? Two years ago I used to freeze when someone asked a hard question!" },
+        { "hablante": "Sofia", "texto": "That shows real improvement! What is your biggest strength as an employee?" },
+        { "hablante": "Lee", "texto": "Consistency and focus! When I set a goal, I stick to my schedule." },
+        { "hablante": "Sofia", "texto": "Awesome! If you answer like that on Tuesday, the manager will be very happy." },
+        { "hablante": "Lee", "texto": "Thanks! Should I also ask polite questions about team goals at the end?" },
+        { "hablante": "Sofia", "texto": "Yes! Polite questions show a determined and smart career mindset." },
+        { "hablante": "Lee", "texto": "From now on I feel much more confident—let's practice two more questions!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee's real job interview is scheduled for next Friday.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What achievement from last year does Lee share in the practice interview?",
+          "opciones": [
+            "He wrote a comedy movie.",
+            "He opened a grocery store.",
+            "He fixed a huge software bug."
+          ],
+          "respuesta": "He fixed a huge software bug."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Two years ago, Lee used to freeze when someone asked a hard question.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days did Lee take to fix the software bug last year?",
+          "respuesta": "two days",
+          "aceptadas": ["2", "two", "2 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lee say are his biggest strengths as an employee?",
+          "opciones": [
+            "consistency and focus",
+            "cooking and painting",
+            "singing and traveling"
+          ],
+          "respuesta": "consistency and focus"
+        }
+      ]
+    },
+    {
+      "titulo": "Reflexionando sobre todo lo logrado",
+      "lineas": [
+        { "hablante": "Chloe", "texto": "Cheers, Sam! Can you believe we finished our English classes together?" },
+        { "hablante": "Sam", "texto": "Cheers, Chloe! Do you remember our first class in Montreal?" },
+        { "hablante": "Chloe", "texto": "Yes! We felt nervous ordering coffee when the phone rang!" },
+        { "hablante": "Sam", "texto": "Look at us now! Over time, our fluency grew steadily because we never gave up." },
+        { "hablante": "Chloe", "texto": "Hard work pays off! So what are you going to do next month?" },
+        { "hablante": "Sam", "texto": "I am starting a full-time engineering job downtown and saving for my own apartment." },
+        { "hablante": "Chloe", "texto": "Awesome! I am going to finish my bachelor's degree while preparing for my language test." },
+        { "hablante": "Sam", "texto": "If we keep practicing English every week, we'll sound more natural next year!" },
+        { "hablante": "Chloe", "texto": "True! It is never too late to set a new goal and dream big." },
+        { "hablante": "Sam", "texto": "My aunt started learning English at fifty, and now she travels abroad confidently." },
+        { "hablante": "Chloe", "texto": "That is great motivation! From now on, let's meet here once a month in English." },
+        { "hablante": "Sam", "texto": "Count me in! Here's to our next chapter and steady progress day by day!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Sam starting next month?",
+          "opciones": [
+            "a part-time café work shift",
+            "a full-time engineering job",
+            "a summer mountain road trip"
+          ],
+          "respuesta": "a full-time engineering job"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Chloe and Sam took their first English class in Montreal.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How often do Chloe and Sam plan to meet at the café from now on?",
+          "opciones": [
+            "every weekday morning",
+            "twice every single week",
+            "once a month"
+          ],
+          "respuesta": "once a month"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "At what age did Sam's aunt start learning English?",
+          "respuesta": "fifty",
+          "aceptadas": ["50", "at fifty", "at 50"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Chloe has already finished her bachelor's degree.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}

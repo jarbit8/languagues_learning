@@ -1,0 +1,313 @@
+{
+  "tema": 24,
+  "titulo": "Integración de tiempos A2: pasado, presente, Present Perfect, futuro y First Conditional",
+  "regla": "**Mapa completo de tiempos verbales de A2 (elige según el sentido y la señal temporal):**\n• **Past Simple** (`started`, `decided`, `didn't give up`): hechos terminados en un momento cerrado del pasado ('two years ago', 'last semester', 'in 2024').\n• **Past Continuous** (`was / were + -ing`): acción en progreso en el pasado, muchas veces interrumpida por un Past Simple ('While I was studying at university, I discovered my career path').\n• **Present Simple** (`practice`, `pays off`): rutinas, disciplina diaria y hechos generales ('I study English every day at my own pace').\n• **Present Continuous** (`am preparing`, `am taking`): lo que ocurre ahora mismo o una **cita futura ya confirmada** ('Right now I am preparing for the official language test', 'I am taking the exam on Friday').\n• **Present Perfect** (`have made`, `has improved`): logros y progreso acumulado desde el pasado hasta hoy ('so far', 'since', 'already', 'for two years').\n• **Futuro (`be going to` / `will` / `might`) y First Conditional:** planes e intenciones ('I am going to finish my bachelor's degree'), predicciones y promesas ('Consistency will pay off in the long run'), posibilidad ('I might move to Toronto') y metas condicionales ('If I stick to my routine, I will reach fluency').",
+  "pronunciacion": "Al cambiar de tiempo verbal en inglés norteamericano, las marcas cortas marcan toda la diferencia: distingue bien 'I've' ('aiv', Present Perfect) de 'I'll' ('ail', futuro), y pronuncia claro el final de los pasados regulares ('worked' = 'uerkt', 'reached' = 'richt', 'decided' = 'di-SAI-ded'). 'Fluency' suena 'FLU-en-si' y 'determined' suena 'di-TER-mind'.",
+  "trampa": "Tres errores al integrar tiempos en un texto o entrevista real: primero, **NO mezcles `Present Perfect` con fechas cerradas** ('I started two years ago', jamás 'I have started two years ago'). Segundo, diferencia hábito diario (**Present Simple**: 'I practice every day') de proceso en curso ahora (**Present Continuous**: 'I am preparing this month'). Tercero, en metas con **First Conditional**, nunca pongas 'will' después de 'if' ('If I keep going, I will succeed', jamás 'If I will keep going...').",
+  "ejemplos": [
+    {
+      "frase": "Two years ago, I set a clear goal while I was studying computer science in Arequipa.",
+      "traduccion": "Hace dos años, me fijé una meta clara mientras estudiaba ciencia de la computación en Arequipa.",
+      "comoSeLee": "tu yirs a-GOU, ai set a klir goul uail ai uaz STA-di-ing kam-PYU-der SAI-ens in a-re-KI-pa"
+    },
+    {
+      "frase": "Since then, I have made steady progress because I practice English day by day.",
+      "traduccion": "Desde entonces, he hecho un progreso constante porque practico inglés día a día.",
+      "comoSeLee": "sins den, ai jav meid STE-di PRA-gres bi-KOZ ai PRAK-tis ING-glish dei bai dei"
+    },
+    {
+      "frase": "Right now, I am preparing for an official language test with strong discipline.",
+      "traduccion": "Ahora mismo, me estoy preparando para un examen oficial de idioma con fuerte disciplina.",
+      "comoSeLee": "rait nau, ai am pri-PE-ring for an o-FI-shal LANG-guey test uiz strong DI-si-plin"
+    },
+    {
+      "frase": "Next year, I am going to finish my bachelor's degree and apply for a work permit.",
+      "traduccion": "El próximo año, voy a terminar mi licenciatura y postular a un permiso de trabajo.",
+      "comoSeLee": "nekst yir, ai am GOU-ing tu FI-nish mai BA-che-lerz di-GRI and a-PLAI for a uerk PER-mit"
+    },
+    {
+      "frase": "I'm taking my certification exam on Saturday morning, and I feel ready for it.",
+      "traduccion": "Rindo mi examen de certificación el sábado por la mañana y me siento listo para ello.",
+      "comoSeLee": "aim TEI-king mai ser-ti-fi-KEI-shon eg-ZAM an SA-ter-dei MOR-ning, and ai fil RE-di for it"
+    },
+    {
+      "frase": "If I stick to my mindset and keep going, hard work will definitely pay off in the long run.",
+      "traduccion": "Si mantengo mi mentalidad y sigo adelante, el trabajo duro definitivamente dará frutos a largo plazo.",
+      "comoSeLee": "if ai stik tu mai MAIND-set and kip GOU-ing, jard uerk uil DE-fi-nit-li pei of in da long ran"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Last semester, Joel ___ his first major research presentation in English. (finish — Past Simple)",
+      "respuesta": "finished"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "While Ana ___ preparing for her interview, her advisor called with great news. (be — Past Continuous)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "So far, we ___ made real improvement in our fluency and consistency. (Present Perfect)",
+      "respuesta": "have"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Every morning, Carlos ___ on his computer science notes for one hour. (focus — Present Simple)",
+      "respuesta": "focuses"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I ___ my English study habit three years ago in Arequipa.",
+      "opciones": [
+        "started",
+        "have started",
+        "was starting"
+      ],
+      "respuesta": "started"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Since January, Elena ___ huge dedication and steady progress.",
+      "opciones": [
+        "showed",
+        "has shown",
+        "is showing"
+      ],
+      "respuesta": "has shown"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Look! Right now, the students ___ for their official language test.",
+      "opciones": [
+        "have prepared",
+        "were preparing",
+        "are preparing"
+      ],
+      "respuesta": "are preparing"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: hemos hecho un progreso constante desde el año pasado.",
+      "opciones": [
+        "We",
+        "have",
+        "made",
+        "steady",
+        "progress",
+        "since",
+        "last",
+        "year"
+      ],
+      "respuesta": "We have made steady progress since last year"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: mientras estudiaba, decidí mi camino profesional.",
+      "opciones": [
+        "While",
+        "I",
+        "was",
+        "studying",
+        "I",
+        "decided",
+        "on",
+        "my",
+        "career",
+        "path"
+      ],
+      "respuesta": "While I was studying I decided on my career path"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I have graduated from high school four years ago.",
+      "respuesta": "I graduated from high school four years ago."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Right now, Maria focuses on her final thesis in the library.",
+      "respuesta": "Right now, Maria is focusing on her final thesis in the library."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Hasta ahora he mejorado mi inglés día a día.",
+      "respuesta": "So far, I have improved my English day by day.",
+      "aceptadas": [
+        "so far i have improved my english day by day",
+        "I have improved my English day by day so far.",
+        "So far I've improved my English day by day."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "El año pasado estudié mucho para obtener mi certificación.",
+      "respuesta": "Last year, I studied hard to get my certification.",
+      "aceptadas": [
+        "last year i studied hard to get my certification",
+        "I studied hard last year to get my certification.",
+        "Last year I studied a lot to get my certification."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Next year, I am ___ to apply for permanent residency in Canada. (plan futuro)",
+      "respuesta": "going"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If Diego ___ to his study plan, he will reach fluency soon. (stick — First Conditional)",
+      "respuesta": "sticks"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I believe your consistency and discipline ___ definitely pay off in the long run. (predicción)",
+      "respuesta": "will"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Everything is scheduled: I ___ my official language test at nine tomorrow.",
+      "opciones": [
+        "was taking",
+        "am taking",
+        "have taken"
+      ],
+      "respuesta": "am taking"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "If you ___ going at your own pace, you will succeed in this career path.",
+      "opciones": [
+        "will keep",
+        "kept",
+        "keep"
+      ],
+      "respuesta": "keep"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "From now on, Sarah ___ save money every month for her next chapter abroad.",
+      "opciones": [
+        "is going to",
+        "went to",
+        "has gone to"
+      ],
+      "respuesta": "is going to"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: si sigo adelante, alcanzaré mis metas pronto.",
+      "opciones": [
+        "If",
+        "I",
+        "keep",
+        "going",
+        "I",
+        "will",
+        "reach",
+        "my",
+        "goals",
+        "soon"
+      ],
+      "respuesta": "If I keep going I will reach my goals soon"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: el trabajo duro definitivamente dará frutos a largo plazo.",
+      "opciones": [
+        "Hard",
+        "work",
+        "will",
+        "definitely",
+        "pay",
+        "off",
+        "in",
+        "the",
+        "long",
+        "run"
+      ],
+      "respuesta": "Hard work will definitely pay off in the long run"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "If I will pass the language test, I will apply for a work permit.",
+      "respuesta": "If I pass the language test, I will apply for a work permit."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Next month, I am going apply for my bachelor's degree certification.",
+      "respuesta": "Next month, I am going to apply for my bachelor's degree certification."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Si mantengo mi disciplina, tendré éxito en mi nuevo capítulo en Canadá.",
+      "respuesta": "If I stick to my discipline, I will succeed in my next chapter in Canada.",
+      "aceptadas": [
+        "if i stick to my discipline i will succeed in my next chapter in canada",
+        "If I keep my discipline, I will succeed in my next chapter in Canada.",
+        "If I stick to my discipline, I'll succeed in my new chapter in Canada."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "De ahora en adelante, voy a enfocarme en mis metas y soñar en grande.",
+      "respuesta": "From now on, I am going to focus on my goals and dream big.",
+      "aceptadas": [
+        "from now on i am going to focus on my goals and dream big",
+        "From now on, I'm going to focus on my goals and dream big.",
+        "From now on I am going to focus on my goals and dream big."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Pasado y presente integrados: Past Simple, Past Continuous, Present y Present Perfect",
+      "regla": "Elige por la señal de tiempo: **Past Simple** para momentos cerrados ('two years ago', 'last semester'), **Past Continuous** para acciones en progreso en el pasado ('while I was studying'), **Present Simple** para hábitos ('every day'), **Present Continuous** para ahora mismo ('right now') y **Present Perfect** para progreso acumulado ('since then', 'so far').",
+      "trampa": "Nunca uses Present Perfect con fechas cerradas ('I graduated four years ago', jamás 'I have graduated four years ago'), y no uses Present Simple para una acción que ocurre justo ahora ('Right now she is focusing', no 'focuses').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Futuro y metas integradas: going to, Present Continuous, will / might y First Conditional",
+      "regla": "Combina **`be going to`** (planes personales: 'I am going to finish my degree'), **Present Continuous** (citas confirmadas: 'I'm taking the exam on Saturday'), **`will / might`** (predicciones y posibilidad: 'hard work will definitely pay off') y **First Conditional** (`If + Present Simple, will + verbo`: 'If I stick to my routine, I will reach fluency').",
+      "trampa": "En tus metas con 'if', jamás pongas 'will' en la condición ('If I pass the test, I will apply...', nunca 'If I will pass...'). Y no olvides 'to' en 'going to' ('I am going to apply', nunca 'I am going apply').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

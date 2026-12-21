@@ -1,0 +1,383 @@
+{
+  "tema": 19,
+  "textos": [
+    {
+      "titulo": "La agenda ocupada de Ana en Toronto",
+      "texto": "Ana is a university student in Toronto, and this upcoming week her schedule is completely booked solid from Monday morning to Saturday evening. Every Sunday night, she opens her paper planner and checks her phone calendar carefully so she never forgets an important commitment or arrives late. On Monday morning at ten, she is meeting her university advisor on campus to talk about her fall classes, her grades, and her upcoming research project. On Tuesday afternoon at three, she is joining her math study group on the second floor of the campus library to review flashcards together. Wednesday is her busiest weekday of all because she is working a six-hour morning shift at the downtown café and attending a long computer science lecture in the evening. On Thursday at noon, she has a confirmed dentist appointment near the subway station, so she is completely unavailable before two in the afternoon. Although her weekdays are full, Ana still plans time to rest and enjoy life. On Friday evening, she is going to clean her cozy apartment and cook warm chicken soup for her roommate Sofia. On Saturday, she is going to visit the downtown mall to buy a birthday gift for her mom ahead of time. She is also putting calendar reminders on her phone beforehand so every arrangement stays organized all week.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana checks her paper planner and phone calendar every Sunday night.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is Ana meeting on Monday morning at ten?",
+          "opciones": [
+            "her university advisor",
+            "her downtown manager",
+            "her dentist Dr. Lee"
+          ],
+          "respuesta": "her university advisor"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time is Ana's dentist appointment on Thursday?",
+          "respuesta": "noon",
+          "aceptadas": ["12", "12:00", "at noon", "twelve"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana is working a full-time shift at the downtown café on Thursday evening.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Ana going to cook for her roommate Sofia on Friday?",
+          "opciones": [
+            "hot tomato pasta",
+            "warm chicken soup",
+            "tasty green salad"
+          ],
+          "respuesta": "warm chicken soup"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana's roommate Sofia studies history at the same Toronto university.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is Ana going to buy a birthday gift for on Saturday?",
+          "respuesta": "her mom",
+          "aceptadas": ["mom", "her mother", "mother"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is Ana's math study group meeting on Tuesday afternoon?",
+          "opciones": [
+            "at the downtown café",
+            "at Sofia's apartment",
+            "at the campus library"
+          ],
+          "respuesta": "at the campus library"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de invitación para una reunión de sábado",
+      "texto": "Hi Ben, Laura, and Emma, I hope your weekdays are going really well! I am writing to invite you all over for a small get-together at my new studio apartment in Vancouver this Saturday evening. Now that I have finally unpacked all my travel bags, cleaned the kitchen, and organized my modern furniture, I am really looking forward to hosting our first cozy gathering here. My sister Claudia is visiting me from Calgary this weekend, and she is joining us for the evening too. Here is our tentative schedule so you can check your calendars in advance and plan your evening easily. Everyone is arriving around six in the evening. At seven, we are ordering two huge pizzas and eating together in the bright living room, and Claudia is going to make sweet apple dessert beforehand. After dinner, around eight thirty, we are going to play funny board games, drink hot tea, and listen to great music. Are you free on Saturday night? Please send me a quick confirmation by Thursday afternoon so I know how much food and juice to buy at the supermarket. Let me know if something comes up on short notice, because my Sunday schedule is flexible too. I am going to text you my apartment address on Friday morning. Count on a fun night! Best, Paul",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is Paul hosting the Saturday evening get-together?",
+          "opciones": [
+            "at his new studio",
+            "at a downtown café",
+            "at Claudia's house"
+          ],
+          "respuesta": "at his new studio"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul's sister Claudia is visiting him from Calgary this weekend.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "By which day does Paul ask his friends to send a confirmation?",
+          "respuesta": "Thursday afternoon",
+          "aceptadas": ["thursday", "by thursday", "by thursday afternoon"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What are the friends going to do around eight thirty after dinner?",
+          "opciones": [
+            "walk near the beach",
+            "play board games",
+            "watch a thriller"
+          ],
+          "respuesta": "play board games"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul is going to cook chicken pasta himself at seven o'clock.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Claudia going to make beforehand for the gathering?",
+          "respuesta": "apple dessert",
+          "aceptadas": ["dessert", "sweet apple dessert"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben and Laura are bringing two board games from their apartment.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When is Paul going to text his apartment address to everyone?",
+          "opciones": [
+            "on Thursday evening",
+            "on Saturday morning",
+            "on Friday morning"
+          ],
+          "respuesta": "on Friday morning"
+        }
+      ]
+    },
+    {
+      "titulo": "Reprogramando el lugar de una boda",
+      "texto": "Maria and Diego started planning their summer wedding ceremony in Montreal almost a full year in advance. They sent save-the-date cards to sixty relatives and close friends, and everyone sent back a happy confirmation ahead of time. Their first venue was a historic garden near the river, where Maria arranged white flowers, long tables, live music, and a huge cake for all the guests. However, just five days before the wedding, something came up on short notice! The park organizer called Maria with bad news: a broken water pipe made a huge mess and brought a sudden cancellation at the garden venue. At first, Maria felt shocked and worried because her family and companions were already flying to Montreal from Peru and Ottawa. Still, she stayed calm and started calling every hotel near the river right away. By that afternoon, Maria found an available, spacious, bright room at a modern hotel right across the street from the park! Because the hotel manager was kind and flexible, Maria confirmed the new arrangement without changing the wedding date or the afternoon time slot. Right away, she sent a calendar update and text reminder to all sixty guests. On Saturday afternoon, everyone showed up on time, clapped happily, and celebrated an unforgettable wedding!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria and Diego invited sixty relatives and close friends to their wedding.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days before the wedding did the garden venue cancel?",
+          "respuesta": "five days",
+          "aceptadas": ["5", "five", "5 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was the historic garden venue canceled on short notice?",
+          "opciones": [
+            "a broken water pipe",
+            "a bad summer storm",
+            "a double reservation"
+          ],
+          "respuesta": "a broken water pipe"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria had to change the wedding date to the next weekend.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Maria find a new available venue for the wedding?",
+          "opciones": [
+            "at a downtown museum",
+            "at a hotel across the street",
+            "at her uncle's big backyard"
+          ],
+          "respuesta": "at a hotel across the street"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city did Maria and Diego celebrate their wedding?",
+          "respuesta": "Montreal",
+          "aceptadas": ["montreal"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego's grandfather gave a funny speech during the wedding dinner.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Maria let all sixty guests know about the new venue?",
+          "opciones": [
+            "by sending paper letters",
+            "by calling every guest",
+            "by update and text reminder"
+          ],
+          "respuesta": "by update and text reminder"
+        }
+      ]
+    },
+    {
+      "titulo": "Un fin de semana confirmado en Quebec",
+      "texto": "Hey Kevin, I am so excited about our upcoming weekend outing to Quebec! I just finished reviewing all our confirmed travel arrangements in my planner so neither of us runs late on Friday afternoon. First, we are taking the five fifteen train from Montreal station. I already booked our round-trip tickets online two weeks in advance and saved the ticket confirmation on my cell phone. We are arriving in Quebec at eight fifteen in the evening and checking in at our cozy downtown hotel right away. On Saturday morning, we have a confirmed guided walking tour of the historic district at nine thirty, so let's wake up early and have a quick breakfast! Right after the tour, at noon, we are meeting my cousin Alex for lunch at a popular local restaurant right near the harbor. For Saturday afternoon, our agenda is completely flexible so we can take it easy. I am going to walk slowly along the river, explore small book stores, and take a lot of scenic pictures of the old streets. On Sunday morning, we are going to sleep in, enjoy hot coffee at a quiet café, and buy a few small souvenirs for our families. Our train back to Montreal is leaving at four on Sunday afternoon. Let me know if that time slot still works for you! See you Friday! Lucas",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time are Lucas and Kevin taking the Friday train from Montreal?",
+          "opciones": [
+            "at five fifteen",
+            "at eight fifteen",
+            "at four o'clock"
+          ],
+          "respuesta": "at five fifteen"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas and Kevin have a guided walking tour on Saturday morning at nine thirty.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who are Lucas and Kevin meeting for lunch on Saturday at noon?",
+          "respuesta": "cousin Alex",
+          "aceptadas": ["alex", "lucas's cousin", "his cousin alex"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Saturday afternoon is booked solid with museum tours and meetings.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What are they going to do on Sunday morning?",
+          "opciones": [
+            "visit a tall cold mountain",
+            "sleep in and drink coffee",
+            "attend a big noisy concert"
+          ],
+          "respuesta": "sleep in and drink coffee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin is bringing his big camera to take pictures near the harbor.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does their Sunday train back to Montreal leave?",
+          "respuesta": "four",
+          "aceptadas": ["4", "4:00", "four o'clock", "at four"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Lucas save their round-trip ticket confirmation?",
+          "opciones": [
+            "in his desk folder",
+            "in his hotel wallet",
+            "on his cell phone"
+          ],
+          "respuesta": "on his cell phone"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo organizar mejor tus compromisos semanales",
+      "texto": "Many busy students and full-time employees in Canada feel exhausted because their calendars are booked solid from Monday morning to Sunday evening. Without a good scheduling habit, it is very easy to forget an important appointment, confirm two meetings in the same time slot, or show up twenty minutes late. However, a few smart habits can make every weekday much calmer and better organized. First, keep all your confirmed commitments in one paper planner or one phone calendar instead of writing quick notes on different papers. When you make an arrangement with a friend or coworker, write the date, time, and venue right away and turn on a phone reminder one hour beforehand. Second, avoid scheduling meetings back to back all day without a break. Always leave at least one flexible weekday evening open every week because sometimes something comes up on short notice, or you just feel tired and need to stay in and rest. Third, confirm important outings and gatherings one day in advance so everyone knows the plan. If you get sick or become unavailable because of work, tell the organizer ahead of time instead of canceling at the last minute. Friends always understand when you reschedule kindly in advance. Little by little, good planning gives you more free time and helps you feel much less stressed.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Keeping all confirmed commitments in one planner helps avoid scheduling mistakes.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When should you turn on a calendar reminder according to the guide?",
+          "opciones": [
+            "one hour beforehand",
+            "one week beforehand",
+            "five minutes beforehand"
+          ],
+          "respuesta": "one hour beforehand"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many flexible weekday evenings should you leave open each week?",
+          "respuesta": "one",
+          "aceptadas": ["1", "at least one", "one evening"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The guide says you should schedule all meetings back to back every day.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you do if you become unavailable for a planned outing?",
+          "opciones": [
+            "say nothing to your friends",
+            "tell the organizer early",
+            "arrive one full hour late"
+          ],
+          "respuesta": "tell the organizer early"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paper planners are much more expensive than phone calendar apps.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How far in advance should you confirm important outings?",
+          "respuesta": "one day",
+          "aceptadas": ["1 day", "a day"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the main result of good scheduling habits over time?",
+          "opciones": [
+            "higher monthly rent",
+            "longer weekday shifts",
+            "more free time"
+          ],
+          "respuesta": "more free time"
+        }
+      ]
+    },
+    {
+      "titulo": "La semana ocupada de Joel en Ottawa",
+      "texto": "Joel is a hardworking computer science student in Ottawa who balances university lectures, a part-time job, and fun outings with his friends. This upcoming week is one of his busiest of the semester, so he organized every day carefully in his planner on Sunday night. On Monday morning, he is attending two campus lectures and reviewing his computer science notes in the quiet library. On Tuesday afternoon at three, he is handing in his big software lab report to his professor before the deadline. Wednesday is also busy: at two o'clock, Joel is meeting his math tutor to practice difficult midterm problems before Friday's quiz. On Thursday and Friday mornings, he is working six-hour shifts at a cozy neighborhood book store near his apartment so he can afford his monthly rent and put extra money into savings. Because his weekdays are completely booked solid, Joel is going to take it easy on the weekend! On Saturday morning, he is going to sleep in, cook eggs and bread for breakfast, and call his parents in Arequipa. Then, on Sunday afternoon at one, he is hosting a small backyard barbecue for five classmates. He already bought chicken, salad, and cold juice in advance, and everyone is looking forward to celebrating the end of a busy week together!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Joel handing in to his professor on Tuesday afternoon?",
+          "opciones": [
+            "his software lab report",
+            "his history midterm essay",
+            "his final thesis draft"
+          ],
+          "respuesta": "his software lab report"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel is meeting his math tutor on Wednesday at two o'clock.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours is each of Joel's shifts on Thursday and Friday?",
+          "respuesta": "six hours",
+          "aceptadas": ["6", "six", "6 hours", "six-hour"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel works full-time at a big downtown bank in Ottawa.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is Joel going to call on Saturday morning?",
+          "opciones": [
+            "his university math tutor",
+            "his parents in Arequipa",
+            "his book store manager"
+          ],
+          "respuesta": "his parents in Arequipa"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel's classmates are bringing a guitar to Sunday's backyard barbecue.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many classmates is Joel hosting for Sunday's barbecue?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five classmates", "5 classmates"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Joel work part-time near his apartment?",
+          "opciones": [
+            "to buy a fast new car",
+            "to fly back to Europe",
+            "to pay rent and save"
+          ],
+          "respuesta": "to pay rent and save"
+        }
+      ]
+    }
+  ]
+}

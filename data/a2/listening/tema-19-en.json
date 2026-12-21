@@ -1,0 +1,335 @@
+{
+  "tema": 19,
+  "dialogos": [
+    {
+      "titulo": "Organizando una reunión del viernes",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! Are you free on Friday evening for a small get-together?" },
+        { "hablante": "Paul", "texto": "Hey, Ana! Let me check my calendar because my weekdays are booked solid." },
+        { "hablante": "Ana", "texto": "No problem! I am going to invite Laura and Ben too." },
+        { "hablante": "Paul", "texto": "Wait—on Friday at five, I am meeting my sister at the train station." },
+        { "hablante": "Ana", "texto": "Got it! What time works for you after that?" },
+        { "hablante": "Paul", "texto": "I am available around seven thirty. Does that time slot work?" },
+        { "hablante": "Ana", "texto": "Yes, that works for me! We are meeting at the cozy café downtown." },
+        { "hablante": "Paul", "texto": "Awesome, count me in! I'm looking forward to it already." },
+        { "hablante": "Ana", "texto": "Great! I am going to send a calendar reminder to everyone beforehand." },
+        { "hablante": "Paul", "texto": "Thanks, Ana! You are always the best organizer in our group." },
+        { "hablante": "Ana", "texto": "Well, I just love my planner! I'll text you the table confirmation tomorrow." },
+        { "hablante": "Paul", "texto": "Awesome! See you on Friday evening!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is Paul unavailable at five on Friday?",
+          "opciones": [
+            "He is meeting his sister.",
+            "He is visiting his dentist.",
+            "He is working an extra shift."
+          ],
+          "respuesta": "He is meeting his sister."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana and Paul are meeting at Laura's apartment on Friday evening.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time is Paul available on Friday evening?",
+          "respuesta": "seven thirty",
+          "aceptadas": ["7:30", "around seven thirty", "around 7:30"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Ana going to send everyone beforehand?",
+          "opciones": [
+            "a restaurant menu",
+            "a calendar reminder",
+            "a downtown bus map"
+          ],
+          "respuesta": "a calendar reminder"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana plans to invite Laura and Ben to the get-together.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Reprogramando una cena por un imprevisto",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hi, Ben! Are we still having dinner at your apartment on Wednesday night?" },
+        { "hablante": "Ben", "texto": "Oh, Laura, I am really sorry! Something came up on short notice at work." },
+        { "hablante": "Laura", "texto": "No problem at all! What happened?" },
+        { "hablante": "Ben", "texto": "My manager arranged an upcoming client meeting for Wednesday at six." },
+        { "hablante": "Laura", "texto": "Oh, I understand! Should we reschedule our dinner for another weekday?" },
+        { "hablante": "Ben", "texto": "Yes, please! My schedule is flexible on Thursday evening. Are you free then?" },
+        { "hablante": "Laura", "texto": "Let me look at my planner. Yes, I have no commitment on Thursday night!" },
+        { "hablante": "Ben", "texto": "Awesome! Let's pencil it in for seven on Thursday." },
+        { "hablante": "Laura", "texto": "That works for me! What are you going to cook?" },
+        { "hablante": "Ben", "texto": "I am going to make chicken pasta, and I am inviting over my roommate Lucas too." },
+        { "hablante": "Laura", "texto": "That sounds delicious! I am going to bring salad and apple dessert." },
+        { "hablante": "Ben", "texto": "Thank you for being so flexible! I'm looking forward to Thursday!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben had to reschedule dinner because of a Wednesday work meeting.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When are Laura and Ben having dinner now?",
+          "opciones": [
+            "Friday evening at six",
+            "Wednesday night at six",
+            "Thursday evening at seven"
+          ],
+          "respuesta": "Thursday evening at seven"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which other person is Ben inviting over to dinner?",
+          "respuesta": "Lucas",
+          "aceptadas": ["his roommate", "his roommate lucas", "roommate lucas"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura has another commitment on Thursday night.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Laura going to bring to Ben's apartment?",
+          "opciones": [
+            "salad and apple dessert",
+            "chicken pasta and soup",
+            "coffee and sweet bread"
+          ],
+          "respuesta": "salad and apple dessert"
+        }
+      ]
+    },
+    {
+      "titulo": "Reservando el lugar para un cumpleaños",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Hey, Lucas! I just got the confirmation for Maria's birthday gathering next Saturday!" },
+        { "hablante": "Lucas", "texto": "Nice! Which venue did you choose for the party?" },
+        { "hablante": "Emma", "texto": "We are using the bright room at the restaurant near the city park." },
+        { "hablante": "Lucas", "texto": "How many guests are showing up?" },
+        { "hablante": "Emma", "texto": "Eighteen friends confirmed ahead of time, so we have a great group." },
+        { "hablante": "Lucas", "texto": "What time are we starting the celebration?" },
+        { "hablante": "Emma", "texto": "The gathering starts at four in the afternoon, but I am arriving at three to decorate." },
+        { "hablante": "Lucas", "texto": "I am going to join you at three! I can bring the balloons and candles." },
+        { "hablante": "Emma", "texto": "Thank you! Remember we sent a save-the-date message two weeks in advance." },
+        { "hablante": "Lucas", "texto": "Yes, and I am going to buy Maria's birthday cake on Saturday morning." },
+        { "hablante": "Emma", "texto": "Awesome! Just tell everyone to arrive before four so Maria gets a big surprise." },
+        { "hablante": "Lucas", "texto": "Count me in! No one is going to run late for Maria's birthday." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is Maria's birthday gathering taking place?",
+          "opciones": [
+            "at Maria's cozy apartment",
+            "at a restaurant near the park",
+            "at a hotel near the airport"
+          ],
+          "respuesta": "at a restaurant near the park"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many friends confirmed ahead of time?",
+          "respuesta": "eighteen",
+          "aceptadas": ["18", "eighteen friends", "18 friends"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma is arriving at four in the afternoon to decorate the venue.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When is Lucas going to buy Maria's birthday cake?",
+          "opciones": [
+            "on Friday afternoon",
+            "on Friday evening",
+            "on Saturday morning"
+          ],
+          "respuesta": "on Saturday morning"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma sent a save-the-date message two weeks in advance.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Buscando un horario libre para estudiar",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hi, Joel! We need to schedule our study group before next week's math midterm." },
+        { "hablante": "Joel", "texto": "Good idea, Maria! Let's check our calendars and find an open time slot." },
+        { "hablante": "Maria", "texto": "Are you free on Tuesday morning after our computer science lecture?" },
+        { "hablante": "Joel", "texto": "Sorry, I am unavailable on Tuesday morning. I am working a shift at the café." },
+        { "hablante": "Maria", "texto": "Okay, what about Wednesday afternoon? I am going to review my flashcards at the library." },
+        { "hablante": "Joel", "texto": "Wednesday afternoon works for me! I finish class at one thirty." },
+        { "hablante": "Maria", "texto": "Great! Then we are meeting on the second floor of the campus library at two." },
+        { "hablante": "Joel", "texto": "Are Sofia and Diego joining our study group too?" },
+        { "hablante": "Maria", "texto": "Sofia confirmed already, and Diego gave a tentative yes because of a dentist appointment." },
+        { "hablante": "Joel", "texto": "Okay! I am going to bring my laptop and our practice quiz notes." },
+        { "hablante": "Maria", "texto": "Awesome! Let's finish at four so we both have time for homework." },
+        { "hablante": "Joel", "texto": "Great arrangement! I'm putting it in my planner right now." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which subject is next week's midterm exam for?",
+          "respuesta": "math",
+          "aceptadas": ["math midterm", "the math midterm"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel is working a shift at the café on Tuesday morning.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where are Maria and Joel meeting on Wednesday afternoon?",
+          "opciones": [
+            "at the campus library",
+            "at the downtown café",
+            "at Diego's apartment"
+          ],
+          "respuesta": "at the campus library"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Diego already gave a full confirmation for the study group.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time are Maria and Joel finishing their study group?",
+          "opciones": [
+            "at two thirty",
+            "at four o'clock",
+            "at one thirty"
+          ],
+          "respuesta": "at four o'clock"
+        }
+      ]
+    },
+    {
+      "titulo": "Una cancelación de último minuto",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hey, Lee! Did you read the cancellation email from our hiking organizer?" },
+        { "hablante": "Lee", "texto": "No! What happened? Are they canceling our Sunday morning outing?" },
+        { "hablante": "Sofia", "texto": "Yes, the guide got the flu on short notice, so the hiking trip is canceled." },
+        { "hablante": "Lee", "texto": "Oh, I am so disappointed! I was really looking forward to the mountain trail." },
+        { "hablante": "Sofia", "texto": "Me too! However, I already made a tentative backup arrangement for Sunday." },
+        { "hablante": "Lee", "texto": "Oh, nice! What are you going to do instead?" },
+        { "hablante": "Sofia", "texto": "My companion Diego and I are visiting the history museum downtown at noon." },
+        { "hablante": "Lee", "texto": "That actually sounds awesome! Can I join you two?" },
+        { "hablante": "Sofia", "texto": "Sure! And right after the museum, we are grabbing a bite at the pizza restaurant." },
+        { "hablante": "Lee", "texto": "Count me in! Do we need to book museum tickets in advance?" },
+        { "hablante": "Sofia", "texto": "Yes, I am going to buy all three tickets online this evening so we don't wait." },
+        { "hablante": "Lee", "texto": "Thanks, Sofia! Just don't run late—I'll meet you at the main door at eleven forty-five!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "The Sunday hiking outing was canceled because of a bad storm.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where are Sofia and Diego going at noon on Sunday?",
+          "opciones": [
+            "to the city stadium",
+            "to the movie theater",
+            "to the history museum"
+          ],
+          "respuesta": "to the history museum"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee wants to join Sofia and Diego for their new Sunday plan.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When is Sofia going to buy the three museum tickets online?",
+          "respuesta": "this evening",
+          "aceptadas": ["evening", "in the evening"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time is Lee meeting Sofia at the main door?",
+          "opciones": [
+            "at eleven forty-five",
+            "at twelve thirty-five",
+            "at ten forty-five"
+          ],
+          "respuesta": "at eleven forty-five"
+        }
+      ]
+    },
+    {
+      "titulo": "Confirmando la agenda del fin de semana",
+      "lineas": [
+        { "hablante": "Elena", "texto": "Hi, David! Let's review our weekend agenda so neither of us runs late." },
+        { "hablante": "David", "texto": "Smart idea! What is first on our Saturday schedule?" },
+        { "hablante": "Elena", "texto": "We are taking the nine o'clock morning train from Montreal to Ottawa." },
+        { "hablante": "David", "texto": "Right! I already printed our round-trip ticket confirmation yesterday." },
+        { "hablante": "Elena", "texto": "Awesome! Are your parents meeting us at the Ottawa train station?" },
+        { "hablante": "David", "texto": "Yes, my dad is driving there at eleven, and then we are having lunch together." },
+        { "hablante": "Elena", "texto": "And on Saturday evening, we are joining your uncle's backyard barbecue, right?" },
+        { "hablante": "David", "texto": "Yes! It starts at six, and I am going to bring my guitar for some music." },
+        { "hablante": "Elena", "texto": "What is our plan for Sunday morning before we leave?" },
+        { "hablante": "David", "texto": "We are going to sleep in, relax, and take a quiet walk near the river." },
+        { "hablante": "Elena", "texto": "Sounds amazing! And our train back to Montreal leaves at four thirty on Sunday." },
+        { "hablante": "David", "texto": "Everything is in my phone calendar with reminders. I'm really looking forward to this trip!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How are Elena and David traveling from Montreal to Ottawa?",
+          "opciones": [
+            "by highway bus",
+            "by morning train",
+            "by rented car"
+          ],
+          "respuesta": "by morning train"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David's dad is meeting them at the Ottawa station at eleven.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is David going to bring to his uncle's barbecue?",
+          "opciones": [
+            "a board game",
+            "a birthday cake",
+            "his own guitar"
+          ],
+          "respuesta": "his own guitar"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does their Sunday train back to Montreal leave?",
+          "respuesta": "four thirty",
+          "aceptadas": ["4:30", "at four thirty", "at 4:30"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Elena and David plan to wake up very early on Sunday morning.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}

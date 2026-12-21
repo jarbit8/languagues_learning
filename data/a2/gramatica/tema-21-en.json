@@ -1,0 +1,312 @@
+{
+  "tema": 21,
+  "titulo": "First Conditional (If + Present Simple, will / won't / can) y bases del Zero Conditional",
+  "regla": "**First Conditional — situaciones reales y posibles en el futuro:**\n• Estructura: **`If + Present Simple, sujeto + will / won't / can + verbo base`**.\n• Se usa para hablar de problemas reales, consecuencias y soluciones prácticas ('If we take that detour, we won't be late', 'If you verify the address, you can avoid trouble').\n• **Orden intercambiable:** si la cláusula con 'If' va primero, lleva **coma** ('If it rains, we will stay in'). Si va después, **no lleva coma** ('We will stay in if it rains').\n• **Preguntas:** 'What will happen if we miss the bus?' · 'Will you call me if there is an issue?'\n\n**Zero Conditional y variantes prácticas (`imperativo`, `as long as`, `in case`):**\n• **Zero Conditional (`If + Present Simple, Present Simple`):** hechos generales y relaciones fijas de causa y efecto ('If you don't back up your laptop, you lose your files').\n• **Instrucción o advertencia (`If + Present Simple, imperativo`):** 'If you see a warning, stop the car right away.'\n• **`as long as`** ('siempre que') también va seguido de **Present Simple** ('We will solve the issue as long as we stay calm'). **`in case`** sirve para prevenir ('Bring a backup plan just in case').",
+  "pronunciacion": "En el First Conditional hablado en Norteamérica, el sujeto y 'will' casi siempre se contraen en la segunda parte: 'If we leave now, we'll make it' suena 'if ui liv nau, uil meik it'. 'Won't' suena 'uount' y 'otherwise' suena 'A-der-uaiz'.",
+  "trampa": "Tres errores clave: primero, **NUNCA pongas 'will' después de 'if' ni de 'as long as'** ('If it rains tomorrow, we will stay in', jamás 'If it will rain tomorrow...'). Segundo, en tercera persona singular no olvides la **'-s'** en Present Simple dentro de la cláusula 'if' ('If he misses the train...', 'If the system crashes...'). Tercero, pon coma solo cuando 'If...' abre la oración.",
+  "ejemplos": [
+    {
+      "frase": "If we take a shortcut near the park, we will save fifteen minutes.",
+      "traduccion": "Si tomamos un atajo cerca del parque, ahorraremos quince minutos.",
+      "comoSeLee": "if ui teik a SHORT-kat nir da park, ui uil seiv fif-TIN MI-nits"
+    },
+    {
+      "frase": "If Joel doesn't verify the schedule, he will miss out on the lecture.",
+      "traduccion": "Si Joel no verifica el horario, se perderá la clase magistral.",
+      "comoSeLee": "if yo-EL DA-zent VE-ri-fai da SKE-yul, ji uil mis aut an da LEK-cher"
+    },
+    {
+      "frase": "We can prevent big trouble if we make a practical backup plan today.",
+      "traduccion": "Podemos prevenir un gran problema si hacemos un plan de respaldo práctico hoy.",
+      "comoSeLee": "ui kan pri-VENT big TRA-bol if ui meik a PRAK-ti-kal BA-kap plan tu-DEI"
+    },
+    {
+      "frase": "If you click a risky link, your computer freezes or crashes.",
+      "traduccion": "Si haces clic en un enlace riesgoso, tu computadora se congela o se bloquea.",
+      "comoSeLee": "if yu klik a RIS-ki link, yor kam-PYU-der FRI-zes or KRA-shes"
+    },
+    {
+      "frase": "If there is a power outage, call tech support and unplug your laptop.",
+      "traduccion": "Si hay un corte de luz, llama a soporte técnico y desenchufa tu laptop.",
+      "comoSeLee": "if der is a PAU-er AU-tey, kol tek sa-PORT and an-PLAG yor LAP-tap"
+    },
+    {
+      "frase": "Everything will stay under control as long as we check the safety warnings.",
+      "traduccion": "Todo se mantendrá bajo control siempre que revisemos las advertencias de seguridad.",
+      "comoSeLee": "E-vri-zing uil stei AN-der kan-TROUL as long as ui chek da SEIF-ti UOR-nings"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "If we ___ the traffic jam, we will arrive on time. (avoid)",
+      "respuesta": "avoid"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If Ana ___ the bus, she will take a taxi instead. (miss)",
+      "respuesta": "misses"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If we don't find a practical solution soon, the whole project ___ be delayed. (futuro)",
+      "respuesta": "will"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ solve this tricky issue quickly if everyone works together. (habilidad / posibilidad)",
+      "respuesta": "can"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "If it ___ tomorrow, we will cancel the park picnic.",
+      "opciones": [
+        "rains",
+        "will rain",
+        "rained"
+      ],
+      "respuesta": "rains"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "You ___ face serious consequences if you forget that safety warning.",
+      "opciones": [
+        "faces",
+        "will face",
+        "facing"
+      ],
+      "respuesta": "will face"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "What will we do if the company ___ our flight at the last minute?",
+      "opciones": [
+        "will delay",
+        "delayed",
+        "delays"
+      ],
+      "respuesta": "delays"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: si verificas la ruta, evitarás el desvío.",
+      "opciones": [
+        "If",
+        "you",
+        "verify",
+        "the",
+        "route",
+        "you",
+        "will",
+        "avoid",
+        "the",
+        "detour"
+      ],
+      "respuesta": "If you verify the route you will avoid the detour"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no nos perderemos el evento si salimos temprano.",
+      "opciones": [
+        "We",
+        "won't",
+        "miss",
+        "out",
+        "on",
+        "the",
+        "event",
+        "if",
+        "we",
+        "leave",
+        "early"
+      ],
+      "respuesta": "We won't miss out on the event if we leave early"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "If it will snow this evening, we will stay in and watch a movie.",
+      "respuesta": "If it snows this evening, we will stay in and watch a movie."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "If Carlos don't leave now, he will be late for his shift.",
+      "respuesta": "If Carlos doesn't leave now, he will be late for his shift."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Si salimos temprano, llegaremos a tiempo.",
+      "respuesta": "If we leave early, we will arrive on time.",
+      "aceptadas": [
+        "if we leave early we will arrive on time",
+        "If we leave early, we'll arrive on time.",
+        "We will arrive on time if we leave early."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Si no verificas el archivo, podrías perder tus datos.",
+      "respuesta": "If you don't verify the file, you might lose your data.",
+      "aceptadas": [
+        "if you don't verify the file you might lose your data",
+        "If you do not verify the file, you might lose your data.",
+        "If you don't verify the file, you can lose your data."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If you don't charge your cell phone, the battery ___ out quickly. (run — Zero Conditional)",
+      "respuesta": "runs"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If you notice a gas leak in the kitchen, ___ the apartment right away! (leave — imperativo)",
+      "respuesta": "leave"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We will finish the whole report on time as ___ as we focus today. (siempre que)",
+      "respuesta": "long"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "In general, if you ___ your files to cloud storage, your data stays safe.",
+      "opciones": [
+        "will upload",
+        "upload",
+        "uploaded"
+      ],
+      "respuesta": "upload"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Make sure you bring a flashlight just ___ there is a power outage.",
+      "opciones": [
+        "as long as",
+        "otherwise",
+        "in case"
+      ],
+      "respuesta": "in case"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We should leave by seven; ___, we will hit bad traffic.",
+      "opciones": [
+        "otherwise",
+        "as long as",
+        "in case of"
+      ],
+      "respuesta": "otherwise"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: si hay un problema, llama a soporte técnico.",
+      "opciones": [
+        "If",
+        "there",
+        "is",
+        "an",
+        "issue",
+        "call",
+        "tech",
+        "support"
+      ],
+      "respuesta": "If there is an issue call tech support"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: trae un paraguas por si acaso llueve.",
+      "opciones": [
+        "Bring",
+        "an",
+        "umbrella",
+        "just",
+        "in",
+        "case",
+        "it",
+        "rains"
+      ],
+      "respuesta": "Bring an umbrella just in case it rains"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "If you will click that button, the screen always turns off.",
+      "respuesta": "If you click that button, the screen always turns off."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "You can borrow my laptop as long as you will take care of it.",
+      "respuesta": "You can borrow my laptop as long as you take care of it."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Si no haces respaldo de tus archivos, pierdes tu trabajo.",
+      "respuesta": "If you don't back up your files, you lose your work.",
+      "aceptadas": [
+        "if you don't back up your files you lose your work",
+        "If you do not back up your files, you lose your work.",
+        "If you don't back up your files, you will lose your work."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Todo saldrá bien siempre que tengamos un plan de respaldo.",
+      "respuesta": "Everything will go well as long as we have a backup plan.",
+      "aceptadas": [
+        "everything will go well as long as we have a backup plan",
+        "If all goes well, we have a backup plan.",
+        "Everything will be fine as long as we have a backup plan."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "First Conditional: If + Present Simple, will / won't / can",
+      "regla": "Usa **`If + Present Simple, sujeto + will / won't / can + verbo base`** para consecuencias y soluciones posibles en el futuro ('If we take a shortcut, we will save time'). Si 'If...' va al principio, usa coma; si va al medio, no pongas coma.",
+      "trampa": "NUNCA uses 'will' en la parte de 'if' ('If it rains', jamás 'If it will rain'). Y no olvides la '-s' o 'doesn't' en tercera persona singular ('If Ana misses...', 'If Carlos doesn't leave...').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Zero Conditional, imperativos, as long as, in case y otherwise",
+      "regla": "Para causas y efectos generales usa **Zero Conditional** (`If + Present Simple, Present Simple`: 'If you click a risky link, the computer freezes'). Para consejos o emergencias usa **imperativo** ('If there is a leak, call the plumber'). Combina también **`as long as`** (+ Present Simple), **`in case`** y **`otherwise`**.",
+      "trampa": "Igual que con 'if', después de 'as long as' y 'in case' usa **Present Simple**, nunca 'will' ('as long as you take care of it', 'in case it rains').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

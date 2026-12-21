@@ -1,0 +1,383 @@
+{
+  "tema": 24,
+  "textos": [
+    {
+      "titulo": "El camino de Joel hacia Canadá y la computación",
+      "texto": "Five years ago in Arequipa, Joel set an ambitious goal for his future: finish his bachelor's degree in computer science, reach natural fluency in English, and build a strong software career in Canada. At first, that dream felt huge and far away. When he started university, he used to check every difficult computer science word slowly in a dictionary, and speaking English in class made him really nervous. However, Joel was determined and never gave up! While he was studying challenging math and software classes at university, he built a steady daily habit: twenty minutes of English listening every morning and writing short study notes every evening. Consistency changed everything over time. Since last year, Joel has passed two official software certifications, graduated with high grades in his class, and completed three remote software projects for Canadian clients. Now his speaking sounds clear, confident, and natural! Next month, he is flying to Toronto on a Canadian work permit to begin his next chapter as a full-time programmer. He is also going to take his official English language test in October. If he gets a strong result on the test, he will apply for permanent residency next spring. Joel's journey shows everyone that discipline and dedication always pay off in the long run!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel practiced English listening for twenty minutes every morning during university.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many official software certifications has Joel passed since last year?",
+          "opciones": [
+            "two certifications",
+            "four certifications",
+            "five certifications"
+          ],
+          "respuesta": "two certifications"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month is Joel going to take his official English language test?",
+          "respuesta": "October",
+          "aceptadas": ["october", "in october"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel already spoke fluent English before starting university in Arequipa.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Joel apply for next spring if he gets a strong test result?",
+          "opciones": [
+            "a student scholarship",
+            "permanent residency",
+            "a part-time café job"
+          ],
+          "respuesta": "permanent residency"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel's younger sister is also moving to Toronto next month.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "To which Canadian city is Joel flying next month on a work permit?",
+          "respuesta": "Toronto",
+          "aceptadas": ["toronto"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Joel's journey show according to the passage?",
+          "opciones": [
+            "Talent wins without work.",
+            "Studying abroad is easy.",
+            "Discipline pays off."
+          ],
+          "respuesta": "Discipline pays off."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué la constancia vence al talento",
+      "texto": "Every January, thousands of determined people set big life goals: reach fluent English, earn a career certification, or finish a bachelor's degree. During the first week, motivation feels very high! Many students study for three full hours on Monday night and feel really proud of themselves. However, by Friday evening, work gets busy, energy drops fast, and they stop studying for two whole weeks. Why does that issue come up so often? Because waiting for huge motivation is a mistake—real improvement comes from steady consistency, not from one long, tiring day! Think about building English fluency like running a long marathon: if you run too fast at the start, you will feel exhausted and give up early. Instead, when you stick to a small, clear routine at your own pace—like fifteen minutes of listening on your morning bus commute and ten new flashcards after dinner—you make steady progress day by day. At first, you might not notice big improvement in a single week. Yet if you keep going for six months without stopping, your speaking will sound clearer, you will feel much more confident, and hard tasks will feel easy. In the long run, small daily discipline always wins over short bursts of effort!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do many students stop studying by Friday evening according to the passage?",
+          "opciones": [
+            "Work gets busy and tiring.",
+            "Flashcards cost too much.",
+            "English classes close early."
+          ],
+          "respuesta": "Work gets busy and tiring."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage compares building language fluency to running a marathon.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many new flashcards does the passage mention reviewing after dinner?",
+          "respuesta": "ten",
+          "aceptadas": ["10", "ten flashcards", "10 flashcards"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does real improvement come from according to the passage?",
+          "opciones": [
+            "one long, tiring study day",
+            "steady daily consistency",
+            "waiting for high motivation"
+          ],
+          "respuesta": "steady daily consistency"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "You will always notice huge improvement in fluency after just one single week.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "After how many months of steady practice will your speaking sound clearer?",
+          "respuesta": "six months",
+          "aceptadas": ["6", "six", "6 months"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Morning students learn English twice as fast as evening students.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long should you listen to English on your morning commute in this routine?",
+          "opciones": [
+            "for two full hours",
+            "for one whole hour",
+            "for fifteen minutes"
+          ],
+          "respuesta": "for fifteen minutes"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre un nuevo capítulo profesional",
+      "texto": "Hi Maria, I have huge news to share with you from Vancouver! Yesterday afternoon, I signed an official full-time job offer as a software programmer at a clean-energy company downtown! I am still smiling and can hardly believe how far I have come since leaving Lima two years ago. Do you remember that rainy day when I landed at the Vancouver airport with two huge suitcases and felt too shy to order hot coffee? Back then, every job interview made me feel scared, and I worried I would never reach natural fluency. However, I kept going step by step with steady discipline and a determined mindset! While I was working part-time at a busy grocery store during my first year, I studied English every evening and earned my cloud software certification last spring. That certification opened every single door in my career path! From now on, I am starting my exciting next chapter: I am starting my new full-time job on Monday morning, saving steadily for a brighter apartment near the park, and preparing for my official language test in December so I can apply for permanent residency. Thank you for always trusting me and staying in touch from Peru! Remember our favorite saying: dream big, keep going at your own pace, and hard work always pays off! Ana",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana just signed a full-time programmer job offer at a clean-energy company.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month is Ana going to take her official language test?",
+          "respuesta": "December",
+          "aceptadas": ["december", "in december"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ana work part-time during her first year in Vancouver?",
+          "opciones": [
+            "at a grocery store",
+            "at a campus library",
+            "at a downtown hotel"
+          ],
+          "respuesta": "at a grocery store"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana felt completely confident ordering coffee on her first day in Vancouver.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What opened every door for Ana's new career path?",
+          "opciones": [
+            "her Canadian driver's license",
+            "her cloud software certification",
+            "her new downtown studio lease"
+          ],
+          "respuesta": "her cloud software certification"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When is Ana starting her new full-time job downtown?",
+          "respuesta": "Monday morning",
+          "aceptadas": ["monday", "on monday", "on monday morning"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria is planning to visit Ana in Vancouver next summer.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Ana saving steadily for in her next chapter?",
+          "opciones": [
+            "a used winter car",
+            "a trip to Europe",
+            "a brighter apartment"
+          ],
+          "respuesta": "a brighter apartment"
+        }
+      ]
+    },
+    {
+      "titulo": "Superando el miedo a hablar en otro idioma",
+      "texto": "When Kevin moved from Colombia to Ottawa three years ago to work as an engineer, he already read difficult English work documents very well. However, speaking naturally in real talks with coworkers was a completely different challenge! During his first year, while his Canadian coworkers were telling funny jokes at lunch or sharing new ideas in team meetings, Kevin sat quietly and felt embarrassed. He was really scared of making mistakes or forgetting an easy word right in front of his manager. After six quiet months, Kevin realized that staying quiet all day would never build real fluency. He decided to change his mindset and set a clear, determined goal: speak English every single day, no matter what! First, he registered for a free weekly English speaking group at his local community center, where kind neighbors practiced talking about daily life. Second, he started listening to Canadian podcasts during his morning bus commute and repeating natural sentences calmly at home. Third, he promised himself he would ask at least one question in every work meeting. Month by month, he stopped feeling scared and grew much more confident! Today, Kevin leads team meetings calmly, trains new interns, and tells every newcomer the same important lesson: mistakes are not failure—they are how real fluency grows!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Kevin stay quiet during lunch and meetings during his first year?",
+          "opciones": [
+            "He felt scared of mistakes.",
+            "He hated his new coworkers.",
+            "He worked completely alone."
+          ],
+          "respuesta": "He felt scared of mistakes."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin moved from Colombia to Ottawa three years ago.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Kevin register for a free weekly speaking group?",
+          "respuesta": "community center",
+          "aceptadas": ["the community center", "local community center"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin still does not speak in front of his manager during meetings.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Kevin promise himself to do in every work meeting?",
+          "opciones": [
+            "bring coffee for everyone",
+            "ask at least one question",
+            "write twenty long reports"
+          ],
+          "respuesta": "ask at least one question"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin's manager gave him a big raise last December.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Kevin listen to during his morning bus commute?",
+          "respuesta": "Canadian podcasts",
+          "aceptadas": ["podcasts"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Kevin tell every newcomer about making mistakes today?",
+          "opciones": [
+            "Avoid speaking before fluent.",
+            "Write everything on paper.",
+            "Mistakes help fluency grow."
+          ],
+          "respuesta": "Mistakes help fluency grow."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo prepararse para un examen oficial de idioma",
+      "texto": "Taking an official English language test is a major milestone for every newcomer applying for a Canadian university bachelor's degree, a work permit, or permanent residency. Although many people feel nervous before test day, smart planning puts everything completely under control! First, register early and set a clear test date at least three months in advance. Knowing your real deadline gives you strong focus and helps you stick to a weekly study planner without falling behind. Second, practice all four skills—listening, reading, writing, and speaking—steadily every weekday instead of only reading long word lists by heart. Listen to natural Canadian and American talks, read short news stories on daily life, write clear emails, and practice answering daily questions clearly on your own every evening. Third, take at least two full practice tests with a clock two weeks beforehand. Real tests have strict time schedules, so practicing with a clock prevents last-minute panic and teaches you how to work at a steady pace. Finally, the night before your official test, stop studying early! Verify your photo ID card and test venue address, eat a healthy dinner, and sleep eight full hours. If you prepare with consistency and calm dedication, you will walk into the test room completely ready for success!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The guide recommends setting a clear test date at least three months in advance.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should you take practice tests with a clock two weeks beforehand?",
+          "opciones": [
+            "to prevent time panic",
+            "to learn long word lists",
+            "to save test fee costs"
+          ],
+          "respuesta": "to prevent time panic"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many full practice tests should you take two weeks beforehand?",
+          "respuesta": "two",
+          "aceptadas": ["2", "at least two", "two tests"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "You should stay up studying all night right before your official language test.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you verify the night before your official test?",
+          "opciones": [
+            "your favorite podcast app",
+            "your ID card and venue",
+            "your monthly rent receipt"
+          ],
+          "respuesta": "your ID card and venue"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Official language test results in Canada stay good for two full years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours should you sleep the night before your official test?",
+          "respuesta": "eight hours",
+          "aceptadas": ["8", "eight", "eight full hours", "8 hours"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many language skills should you practice steadily every weekday?",
+          "opciones": [
+            "only two skills",
+            "only three skills",
+            "all four skills"
+          ],
+          "respuesta": "all four skills"
+        }
+      ]
+    },
+    {
+      "titulo": "Mirando atrás y soñando en grande",
+      "texto": "Reaching the end of a full English study goal is a special milestone worth celebrating! Take a quiet minute today to look back at how far you have come since your very first English class. Not long ago, saying your name, ordering a cup of hot coffee, or talking about your daily routine felt like a huge challenge. Yet step by step, day by day, you kept going and never gave up! Over the past months, you have practiced sharing childhood memories, planning trips, renting apartments, solving tricky issues, handling customer service politely, and managing daily life in Canada. That huge improvement did not come by accident—it came because of your strong discipline, calm dedication, and steady consistency! From now on, a bright next chapter is waiting for you. If your dream is finishing a bachelor's degree, passing an official language test, earning a Canadian work permit, or building a great career path abroad, you are already on the right track! Keep your ambitious mindset, stay curious, and continue practicing at your own pace every week. If you stick to your study habits and keep learning, your fluency will grow naturally over time. Remember: it is never too late to set a bigger goal, dream big, and watch all your hard work pay off!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did your English improvement come according to the passage?",
+          "opciones": [
+            "from steady consistency",
+            "by sudden good accident",
+            "from one long weekend"
+          ],
+          "respuesta": "from steady consistency"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage tells students to celebrate reaching the end of an English goal.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "At what pace should you continue practicing from now on?",
+          "respuesta": "own pace",
+          "aceptadas": ["your own pace", "at your own pace", "my own pace"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage says it is too late to set bigger goals once you finish this goal.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will grow naturally if you stick to your habits and keep learning?",
+          "opciones": [
+            "your old test mistakes",
+            "your English fluency",
+            "your monthly rent bills"
+          ],
+          "respuesta": "your English fluency"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most students finish two full English goals in a single summer.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which country's daily life does the passage mention managing?",
+          "respuesta": "Canada",
+          "aceptadas": ["canada"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which future dream is mentioned in the passage?",
+          "opciones": [
+            "winning a soccer game",
+            "opening a pizza store",
+            "earning a work permit"
+          ],
+          "respuesta": "earning a work permit"
+        }
+      ]
+    }
+  ]
+}

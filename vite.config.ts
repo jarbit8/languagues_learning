@@ -24,9 +24,9 @@ export default defineConfig({
             if (/[\\/]node_modules[\\/](@firebase|firebase)[\\/]/.test(id)) return 'firebase'
             return
           }
-          // Los data packs de /data. src/data queda fuera solo, porque ahí todo es .ts.
-          // Ojo: nada de importar 'node:path' aquí para separar rutas — el repo no tiene
-          // @types/node y tsc lo rechaza (el build local no lo cazó, el de Actions sí).
+          // Los data packs de /data (A1) y /data/a2 (A2) en sus propios chunks para mejor caché.
+          // Ojo: nada de importar 'node:path' aquí — el repo no tiene @types/node.
+          if (/[\\/]data[\\/]a2[\\/][^\\/]+[\\/][^\\/]+\.json$/.test(id)) return 'datos-a2'
           if (/[\\/]data[\\/][^\\/]+[\\/][^\\/]+\.json$/.test(id)) return 'datos'
         }
       }
@@ -41,7 +41,7 @@ export default defineConfig({
       manifest: {
         name: 'English',
         short_name: 'English',
-        description: 'Aprende inglés, nivel A1, a tu ritmo',
+        description: 'Aprende inglés norteamericano (A1 y A2) a tu ritmo',
         lang: 'es',
         theme_color: '#0c0f1e',
         background_color: '#0c0f1e',

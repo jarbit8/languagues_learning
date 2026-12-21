@@ -1,0 +1,309 @@
+{
+  "tema": 19,
+  "titulo": "Futuro con be going to (planes e intenciones) vs. Present Continuous (citas confirmadas)",
+  "regla": "**`be going to + verbo base` — planes e intenciones futuras:**\n• Úsalo cuando ya decidiste hacer algo antes de hablar, aunque todavía no haya una cita cerrada con fecha o lugar fijos ('I'm going to organize my agenda this week', 'She's going to reschedule the outing').\n• **Afirmativo:** `sujeto + am / is / are + going to + verbo base` ('We are going to plan the gathering ahead of time').\n• **Negativo:** `am not / isn't / aren't + going to + verbo base` ('He isn't going to cancel the meeting').\n• **Preguntas:** `Am / Is / Are + sujeto + going to + verbo base?` ('Are you going to join the get-together?').\n\n**`Present Continuous` (`am / is / are + verbo-ing`) — compromisos y citas confirmadas:**\n• Úsalo para planes futuros **ya acordados** con otra persona, hora, día o lugar confirmados ('I'm meeting Ana at the café at six', 'We're having a get-together on Saturday evening').\n• Lleva casi siempre una referencia temporal futura ('tomorrow', 'on Friday', 'at seven', 'next week', 'this weekend').\n\n**Cómo elegir entre los dos:**\n• **Intención o plan general:** 'I'm going to buy a new planner soon.' (decisión personal, sin hora fija).\n• **Cita o compromiso confirmado:** 'I'm meeting my organizer tomorrow at nine.' (ya está en el calendario y confirmado).",
+  "pronunciacion": "En inglés norteamericano hablado, 'going to' se suaviza a menudo como 'GA-na' ('aim GA-na') en conversación informal, pero en escritura estándar se escribe siempre 'going to'. En Present Continuous, 'schedule' suena 'SKE-yul' (no 'SHE-dyul') y 'canceled' se escribe y pronuncia con una sola 'l' ('KAN-sold').",
+  "trampa": "Tres errores frecuentes desde el español: primero, NO omitas el verbo 'be' ni 'to' en 'be going to' ('I am going to reschedule', jamás 'I going to reschedule' ni 'I am going reschedule'). Segundo, para citas futuras ya confirmadas NO uses Present Simple como en español ('Mañana ceno con Paul' → 'I'm having dinner with Paul tomorrow', jamás 'I have dinner with Paul tomorrow'). Tercero, usa siempre 'on the weekend' y 'canceled' (inglés norteamericano).",
+  "ejemplos": [
+    {
+      "frase": "I'm going to organize my calendar ahead of time this week.",
+      "traduccion": "Voy a organizar mi calendario con anticipación esta semana.",
+      "comoSeLee": "aim GOU-ing tu OR-ga-naiz mai KA-len-der a-JED av taim dis uik"
+    },
+    {
+      "frase": "Laura isn't going to cancel the gathering on short notice.",
+      "traduccion": "Laura no va a cancelar la reunión con poca anticipación.",
+      "comoSeLee": "LO-ra I-zent GOU-ing tu KAN-sol da GA-de-ring an short NOU-tis"
+    },
+    {
+      "frase": "Are you going to invite Joel over for the weekend get-together?",
+      "traduccion": "¿Vas a invitar a Joel a casa para la reunión del fin de semana?",
+      "comoSeLee": "ar yu GOU-ing tu in-VAIT yo-EL OU-ver for da UIK-end guet-tu-GUE-der?"
+    },
+    {
+      "frase": "We are meeting our companions at the venue at seven tomorrow.",
+      "traduccion": "Nos reunimos con nuestros acompañantes en el local mañana a las siete.",
+      "comoSeLee": "ui ar MI-ting aur kam-PAN-yons at da VEN-yu at SE-ven tu-MA-rou"
+    },
+    {
+      "frase": "Carlos is flying to Toronto on Friday morning, so he is booked solid.",
+      "traduccion": "Carlos vuela a Toronto el viernes por la mañana, así que tiene la agenda llena.",
+      "comoSeLee": "KAR-los is FLAI-ing tu to-RAN-tou an FRAI-dei MOR-ning, sou ji is bukt SA-lid"
+    },
+    {
+      "frase": "What are you doing on Thursday evening? Are you joining our dinner?",
+      "traduccion": "¿Qué vas a hacer el jueves por la noche? ¿Te unes a nuestra cena?",
+      "comoSeLee": "uat ar yu DU-ing an ZERS-dei IV-ning? ar yu YOI-ning aur DI-ner?"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ going to buy a new planner before the upcoming semester. (am / is / are)",
+      "respuesta": "am"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Elena is going ___ arrange a flexible time slot for our meeting. (partícula de going ...)",
+      "respuesta": "to"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We ___ going to cancel our weekend outing because the plan is flexible. (negativo con contracción)",
+      "respuesta": "aren't"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ Ben going to put a reminder on his cell phone beforehand? (pregunta)",
+      "respuesta": "Is"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My sister ___ invite our cousins over for dinner next month.",
+      "opciones": [
+        "is going to",
+        "are going to",
+        "is go to"
+      ],
+      "respuesta": "is going to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Diego ___ reschedule the appointment because something came up.",
+      "opciones": [
+        "going to",
+        "is going to",
+        "are going"
+      ],
+      "respuesta": "is going to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ you going to confirm the venue in advance?",
+      "opciones": [
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "respuesta": "Are"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: vamos a revisar nuestra agenda con anticipación.",
+      "opciones": [
+        "We",
+        "are",
+        "going",
+        "to",
+        "review",
+        "our",
+        "agenda",
+        "ahead",
+        "of",
+        "time"
+      ],
+      "respuesta": "We are going to review our agenda ahead of time"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: él no va a cancelar el compromiso hoy.",
+      "opciones": [
+        "He",
+        "isn't",
+        "going",
+        "to",
+        "cancel",
+        "the",
+        "commitment",
+        "today"
+      ],
+      "respuesta": "He isn't going to cancel the commitment today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I going to send a confirmation to the organizer this afternoon.",
+      "respuesta": "I am going to send a confirmation to the organizer this afternoon."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Are Maria going to join our get-together on Saturday?",
+      "respuesta": "Is Maria going to join our get-together on Saturday?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Voy a organizar mi calendario esta semana.",
+      "respuesta": "I am going to organize my calendar this week.",
+      "aceptadas": [
+        "i am going to organize my calendar this week",
+        "I'm going to organize my calendar this week.",
+        "i'm going to organize my calendar this week"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Vas a reprogramar la reunión para el viernes?",
+      "respuesta": "Are you going to reschedule the meeting for Friday?",
+      "aceptadas": [
+        "are you going to reschedule the meeting for friday",
+        "are you going to reschedule the meeting for friday?",
+        "Are you going to reschedule the meeting to Friday?"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I am ___ Ana at the café at five o'clock tomorrow. (meet)",
+      "respuesta": "meeting"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We are ___ a barbecue in our backyard on Saturday afternoon. (have)",
+      "respuesta": "having"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Paul ___ coming to the gathering on Tuesday because he is unavailable. (negativo con contracción)",
+      "respuesta": "isn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Everything is confirmed: we ___ to Vancouver at eight tomorrow morning.",
+      "opciones": [
+        "were flying",
+        "are flying",
+        "did fly"
+      ],
+      "respuesta": "are flying"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "What time works for you? I ___ my dentist at ten on Wednesday.",
+      "opciones": [
+        "was seeing",
+        "used to see",
+        "am seeing"
+      ],
+      "respuesta": "am seeing"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Emma ___ our friends over at seven on Friday; the food is ready.",
+      "opciones": [
+        "is inviting",
+        "was inviting",
+        "has invited"
+      ],
+      "respuesta": "is inviting"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: me reúno con Sarah mañana a las tres.",
+      "opciones": [
+        "I",
+        "am",
+        "meeting",
+        "Sarah",
+        "at",
+        "three",
+        "tomorrow"
+      ],
+      "respuesta": "I am meeting Sarah at three tomorrow"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿qué vas a hacer este fin de semana?",
+      "opciones": [
+        "What",
+        "are",
+        "you",
+        "doing",
+        "on",
+        "the",
+        "weekend"
+      ],
+      "respuesta": "What are you doing on the weekend"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Tomorrow evening I have dinner with my boss at seven.",
+      "respuesta": "Tomorrow evening I am having dinner with my boss at seven."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "They is showing up at the venue at six o'clock.",
+      "respuesta": "They are showing up at the venue at six o'clock."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Nos reunimos con Carlos el viernes a las seis.",
+      "respuesta": "We are meeting Carlos on Friday at six.",
+      "aceptadas": [
+        "we are meeting carlos on friday at six",
+        "We're meeting Carlos on Friday at six.",
+        "we're meeting carlos on friday at six",
+        "We are meeting Carlos at six on Friday."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ana no viene a la cena mañana porque está ocupada.",
+      "respuesta": "Ana isn't coming to dinner tomorrow because she is busy.",
+      "aceptadas": [
+        "ana isn't coming to dinner tomorrow because she is busy",
+        "Ana is not coming to dinner tomorrow because she is busy.",
+        "Ana isn't coming to the dinner tomorrow because she is busy.",
+        "Ana isn't coming to dinner tomorrow because she's busy."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Planes e intenciones con be going to",
+      "regla": "Usa **`am / is / are + going to + verbo base`** para hablar de planes e intenciones futuras que ya decidiste, aunque todavía sean flexibles ('I'm going to organize my calendar', 'Laura isn't going to cancel', 'Are you going to invite Joel over?').",
+      "trampa": "Nunca olvides el verbo 'be' ('I am going to...', no 'I going to...') ni 'to' antes del verbo base ('going to arrange', no 'going arrange'). Recuerda escribir 'canceled' con una sola 'l'.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Citas confirmadas con Present Continuous",
+      "regla": "Usa **`am / is / are + verbo-ing` + tiempo futuro** ('tomorrow', 'on Friday', 'at seven', 'on the weekend') para compromisos ya acordados y confirmados en tu agenda ('We are meeting at seven tomorrow', 'Carlos is flying to Toronto on Friday').",
+      "trampa": "No traduzcas citas futuras con Present Simple como en español ('Tomorrow I am having dinner', nunca 'Tomorrow I have dinner'). Si ya tiene hora, día y persona confirmados, el Present Continuous suena mucho más natural.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

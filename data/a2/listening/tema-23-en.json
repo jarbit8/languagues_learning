@@ -1,0 +1,335 @@
+{
+  "tema": 23,
+  "dialogos": [
+    {
+      "titulo": "Usando el transporte público en Toronto",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Excuse me, is this seat taken? The bus is crowded during rush hour!" },
+        { "hablante": "Paul", "texto": "Not at all! Please sit down. Are you commuting downtown?" },
+        { "hablante": "Ana", "texto": "Yes, I am a newcomer! Could you tell me where I transfer for route twelve?" },
+        { "hablante": "Paul", "texto": "Get off at the subway station in three stops—route twelve is around the corner." },
+        { "hablante": "Ana", "texto": "Great! Do you know if I pay another fare when I transfer?" },
+        { "hablante": "Paul", "texto": "No worries! Tap your transit pass again—your transfer is free for two hours." },
+        { "hablante": "Ana", "texto": "So convenient! Could you tell me how much a monthly transit pass costs?" },
+        { "hablante": "Paul", "texto": "About one hundred fifty dollars. It saves money if you commute every weekday." },
+        { "hablante": "Ana", "texto": "Good to know! Do you know what time the subway closes on weekday nights?" },
+        { "hablante": "Paul", "texto": "It closes around one thirty at night, although night buses still run downtown." },
+        { "hablante": "Ana", "texto": "Thank you so much! People in Toronto are really kind and helpful." },
+        { "hablante": "Paul", "texto": "Welcome to Canada! Remember to tap your card on the next bus!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long is a free public transit transfer when Ana taps her pass?",
+          "opciones": [
+            "for two full hours",
+            "for one full week",
+            "for ten short minutes"
+          ],
+          "respuesta": "for two full hours"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana has lived in Toronto for more than ten years.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which bus route does Ana need to transfer to?",
+          "respuesta": "route twelve",
+          "aceptadas": ["12", "twelve", "route 12", "bus 12"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "About how much does a monthly transit pass cost in Toronto?",
+          "opciones": [
+            "fifty Canadian dollars",
+            "one hundred fifty dollars",
+            "three hundred fifty dollars"
+          ],
+          "respuesta": "one hundred fifty dollars"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The subway closes around one thirty on weekday nights.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "El impuesto en el supermercado de Vancouver",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hi! I'm wondering if there is a mistake on my grocery store receipt." },
+        { "hablante": "Ben", "texto": "Good afternoon! Let me take a look. What looks wrong to you?" },
+        { "hablante": "Laura", "texto": "The warm soup and soft drink said twelve dollars, but the bill is higher." },
+        { "hablante": "Ben", "texto": "Oh, I see! In Canada, provincial sales tax isn't included in store prices." },
+        { "hablante": "Laura", "texto": "Oh! I'm a newcomer in Vancouver, so I forgot sales tax comes at checkout!" },
+        { "hablante": "Ben", "texto": "No big deal—almost every newcomer gets surprised by sales tax at first!" },
+        { "hablante": "Laura", "texto": "Good to know! Could you tell me where the washroom is here?" },
+        { "hablante": "Ben", "texto": "Sure! Walk straight past the fruit, and the washroom is around the corner." },
+        { "hablante": "Laura", "texto": "Thanks! Do you know if there is a recycling bin near the front door?" },
+        { "hablante": "Ben", "texto": "Yes, there is a blue recycling bin right next to the main door outside." },
+        { "hablante": "Laura", "texto": "Awesome! And do you know what time this grocery store closes on Sundays?" },
+        { "hablante": "Ben", "texto": "Our Sunday business hours are eight in the morning to nine in the evening." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "In Canada, sales tax is paid at checkout instead of included in store prices.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the blue recycling bin?",
+          "opciones": [
+            "near the store washroom",
+            "behind the store fruit",
+            "outside the main door"
+          ],
+          "respuesta": "outside the main door"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does the grocery store close on Sundays?",
+          "respuesta": "nine",
+          "aceptadas": ["9", "9:00", "nine in the evening"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "There was a real price mistake on Laura's grocery store receipt.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What things did Laura buy at the grocery store?",
+          "opciones": [
+            "warm soup and a soft drink",
+            "sweet bread and cold milk",
+            "red apples and green tea"
+          ],
+          "respuesta": "warm soup and a soft drink"
+        }
+      ]
+    },
+    {
+      "titulo": "Tramitando la tarjeta de salud provincial",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Good morning! I am a newcomer in Ottawa. I want to register for my health card." },
+        { "hablante": "Lucas", "texto": "Welcome to Ottawa! I'd be happy to assist you today." },
+        { "hablante": "Emma", "texto": "Do you know if my passport and lease are enough for the requirement?" },
+        { "hablante": "Lucas", "texto": "Yes! We need your passport, immigration form, and address with your postal code." },
+        { "hablante": "Emma", "texto": "Great, I brought all three here! Could you tell me how much the fee is?" },
+        { "hablante": "Lucas", "texto": "Good news—there is no fee! A provincial health card is completely free." },
+        { "hablante": "Emma", "texto": "Awesome! I'm wondering if I will get my photo health card today." },
+        { "hablante": "Lucas", "texto": "We will take your photo now and give you a paper form today." },
+        { "hablante": "Emma", "texto": "And when will the new health card arrive at my apartment?" },
+        { "hablante": "Lucas", "texto": "We will send it to your postal code in about three weeks." },
+        { "hablante": "Emma", "texto": "Do you know what time this office opens if I drop off another form?" },
+        { "hablante": "Lucas", "texto": "Our business hours are eight thirty to five on weekdays. Let's take your photo!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much does it cost to register for a provincial health card?",
+          "opciones": [
+            "fifty dollars",
+            "completely free",
+            "fifteen dollars"
+          ],
+          "respuesta": "completely free"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In about how many weeks will Emma's new health card arrive?",
+          "respuesta": "three weeks",
+          "aceptadas": ["3", "three", "3 weeks"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma forgot her apartment lease at home today.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What are the office's weekday business hours?",
+          "opciones": [
+            "from nine to six daily",
+            "from ten to four daily",
+            "eight thirty to five"
+          ],
+          "respuesta": "eight thirty to five"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma will get a paper form today after her photo.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Abriendo una cuenta bancaria en Montreal",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hello! I'm wondering if I can open a Canadian bank account today." },
+        { "hablante": "Joel", "texto": "Sure! Welcome to Montreal. Would you like a checking account or savings account?" },
+        { "hablante": "Maria", "texto": "A checking account! Do you know if there is a monthly fee for students?" },
+        { "hablante": "Joel", "texto": "No, student checking accounts are free as long as you show your student ID card." },
+        { "hablante": "Maria", "texto": "Awesome! Could you tell me what other documents are a requirement today?" },
+        { "hablante": "Joel", "texto": "Your passport, student ID card, and Montreal address with postal code." },
+        { "hablante": "Maria", "texto": "I have all three here! Do you know if I can pick up my debit card today?" },
+        { "hablante": "Joel", "texto": "Yes! You will get your debit card right away and tap it at stores." },
+        { "hablante": "Maria", "texto": "So convenient! Could you tell me where the nearest ATM is?" },
+        { "hablante": "Joel", "texto": "Two ATMs are around the corner by our door, open all day." },
+        { "hablante": "Maria", "texto": "Great! I'm wondering if I can use the app to transfer rent." },
+        { "hablante": "Joel", "texto": "Definitely! I'll help you register on the app right after you sign this form." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city is Maria opening her bank account?",
+          "respuesta": "Montreal",
+          "aceptadas": ["montreal"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Student checking accounts have no monthly fee if you show a student ID card.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will Maria get her new debit card?",
+          "opciones": [
+            "right away today",
+            "next Monday morning",
+            "in three full weeks"
+          ],
+          "respuesta": "right away today"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The two bank ATMs by the front door close at five in the afternoon.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Maria ask about using the bank app?",
+          "opciones": [
+            "to book cheap flights",
+            "to transfer her rent",
+            "to buy winter boots"
+          ],
+          "respuesta": "to transfer her rent"
+        }
+      ]
+    },
+    {
+      "titulo": "Preparándose para una tormenta de nieve",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hey, Lee! A huge snowstorm is hitting Calgary this night!" },
+        { "hablante": "Lee", "texto": "Yes! The air is freezing, and crosswalks will be icy tomorrow." },
+        { "hablante": "Sofia", "texto": "Oh! Do you know if public transit runs during a snowstorm?" },
+        { "hablante": "Lee", "texto": "Buses run, although rush hour is slower, so leave twenty minutes early." },
+        { "hablante": "Sofia", "texto": "Good advice! Could you tell me where to buy winter boots near here?" },
+        { "hablante": "Lee", "texto": "There is a winter store across the crosswalk from the community center!" },
+        { "hablante": "Sofia", "texto": "Do you know what time that store closes this evening?" },
+        { "hablante": "Lee", "texto": "Their business hours go to eight in the evening, so you have time." },
+        { "hablante": "Sofia", "texto": "Awesome! Could you tell me how much good winter boots usually cost in Canada?" },
+        { "hablante": "Lee", "texto": "About ninety to one hundred twenty dollars and sales tax—worth it for warm feet!" },
+        { "hablante": "Sofia", "texto": "I'll walk over right now with my scarf and gloves! Thanks, Lee!" },
+        { "hablante": "Lee", "texto": "Stay warm, Sofia, and watch out for icy sidewalks on your way back!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee says buses completely stop running during every snowstorm in Calgary.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the store Lee recommends for winter boots?",
+          "opciones": [
+            "next to the main train station",
+            "near the downtown grocery store",
+            "across from the community center"
+          ],
+          "respuesta": "across from the community center"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee tells Sofia to leave twenty minutes early for her commute tomorrow.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does the winter store close this evening?",
+          "respuesta": "eight",
+          "aceptadas": ["8", "8:00", "eight in the evening"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "About how much do good winter boots cost according to Lee?",
+          "opciones": [
+            "ninety to one twenty",
+            "from twenty to forty",
+            "three hundred dollars"
+          ],
+          "respuesta": "ninety to one twenty"
+        }
+      ]
+    },
+    {
+      "titulo": "El centro comunitario y la licencia de conducir",
+      "lineas": [
+        { "hablante": "Mia", "texto": "Hi, Noah! I just moved to this suburb. Do you use the community center?" },
+        { "hablante": "Noah", "texto": "Welcome, Mia! Yes, I swim there three mornings a week." },
+        { "hablante": "Mia", "texto": "Nice! I'm wondering if the pool and gym are open on weekends." },
+        { "hablante": "Noah", "texto": "Yes! Both are open to the public from seven to nine." },
+        { "hablante": "Mia", "texto": "Could you tell me how much it costs to register?" },
+        { "hablante": "Noah", "texto": "Just thirty dollars a month! You only need your ID card and postal code." },
+        { "hablante": "Mia", "texto": "Awesome! Also, do you know where I can renew my provincial driver's license near here?" },
+        { "hablante": "Noah", "texto": "Yes! There is a provincial office right around the corner from the library." },
+        { "hablante": "Mia", "texto": "Do you know if I need an appointment, or can I drop off my form?" },
+        { "hablante": "Noah", "texto": "No appointment needed, although mornings are much less crowded than lunch." },
+        { "hablante": "Mia", "texto": "Great tip! I'll renew my driver's license Friday morning and then visit the pool." },
+        { "hablante": "Noah", "texto": "Sounds good! Maybe I'll see you at the community center on Saturday!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How often does Noah swim at the community center?",
+          "opciones": [
+            "every single evening",
+            "three mornings a week",
+            "only on Sunday nights"
+          ],
+          "respuesta": "three mornings a week"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The community center pool and gym are open to the public on weekends.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the provincial office for renewing a driver's license?",
+          "opciones": [
+            "next to the crowded subway station",
+            "right across from the grocery store",
+            "around the corner from the library"
+          ],
+          "respuesta": "around the corner from the library"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much does a monthly swimming pass cost at the community center?",
+          "respuesta": "thirty dollars",
+          "aceptadas": ["30", "thirty", "$30", "30 dollars"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Mia must book an appointment before renewing her driver's license.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}

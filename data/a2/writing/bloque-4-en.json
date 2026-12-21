@@ -1,0 +1,341 @@
+{
+  "bloque": 4,
+  "consignas": [
+    {
+      "tema": 19,
+      "consigna": "Escribe un email a tu amigo (Ben) para coordinar una reunión este fin de semana: menciona dos planes flexibles que vas a hacer usando be going to, dos citas ya confirmadas con Present Continuous y pregúntale qué horario le funciona mejor.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Ben! I hope you are having a great week. I'm going to organize my calendar ahead of time, and I'm going to invite a few close friends over for a fun get-together on the weekend. I'm booked solid on Friday because I'm meeting my advisor at four and having dinner with my parents at seven. On Saturday morning, I'm playing soccer with Paul at nine, so I'm unavailable before noon. After lunch, my schedule is really flexible! Are you free on Saturday afternoon? What time works for you? Let me know!",
+      "checklist": [
+        "Usé be going to para planes o intenciones flexibles (I'm going to organize / I'm going to invite over)",
+        "Usé Present Continuous para citas ya confirmadas con hora fija (I'm meeting / having dinner / I'm playing)",
+        "Incluí vocabulario del tema 19 (calendar, ahead of time, get-together, booked solid, unavailable, flexible)",
+        "Cerré preguntando disponibilidad natural en inglés (Are you free on...? / What time works for you?)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 19,
+      "consigna": "Escribe un mensaje a la organizadora de tu grupo de estudio (Laura) porque surgió un imprevisto y necesitas reprogramar una reunión: explica tus compromisos ya confirmados (Present Continuous), qué vas a hacer con anticipación (be going to) y propón un nuevo horario.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Laura! Sorry to message you on short notice, but something came up at work today. My manager is holding an urgent meeting tomorrow at three, and I'm picking up my sister at the airport at six, so I can't show up at our first time slot. I'm not going to cancel our study meeting, because I really want to review the notes together. I'm going to finish my draft beforehand and send you my agenda in advance. Are you available on Thursday at five? Let's pencil it in if that works for you!",
+      "checklist": [
+        "Expliqué el imprevisto usando expresiones del tema (on short notice, something came up, show up, time slot)",
+        "Usé Present Continuous para compromisos ya confirmados (is holding, I'm picking up)",
+        "Usé be going to afirmativo y negativo para mis intenciones (I'm not going to cancel, I'm going to finish)",
+        "Propuse reprogramar con cortesía (Are you available on...? / Let's pencil it in / that works for you)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 19,
+      "consigna": "Examen: escribe un email a tus compañeros de equipo (Sarah y Carlos) organizando el encuentro final del semestre en un local del centro: usa be going to para los preparativos, Present Continuous para la fecha y hora confirmadas, aclara quién no podrá asistir y pide confirmación con anticipación.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Sarah and Carlos! Save the date for our upcoming team gathering! Everything is confirmed now: we are meeting at the café downtown next Friday at six o'clock, and our companion Elena is joining us right after her shift. However, Diego isn't coming because he is flying to Montreal that evening. Ahead of time, I'm going to confirm the venue reservation and bring a printed agenda for everyone. I'm also going to set a reminder on my cell phone so we aren't running late. Please send your confirmation in advance. Count me in!",
+      "checklist": [
+        "Usé Present Continuous para planes confirmados con hora y lugar (we are meeting, Elena is joining, Diego isn't coming, is flying)",
+        "Usé be going to para intenciones y preparativos (I'm going to confirm, I'm also going to set a reminder)",
+        "Incluí vocabulario del tema (Save the date, upcoming gathering, venue, agenda, reminder, running late, confirmation, in advance)",
+        "Mantuve un tono organizado y natural para un email de equipo",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 19,
+      "consigna": "Examen de bloque: escribe un email a tu prima en Canadá (Emma) planeando su próxima visita a tu ciudad: combina be going to y Present Continuous futuro (Tema 19) con Present Perfect de experiencias previas (Bloque 3) y una preferencia con prefer…to y although/however (Tema 18).",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Emma! I'm looking forward to your upcoming visit! We haven't seen each other in person since last summer, and I have already arranged a fun outing for your first weekend. On Saturday at ten, we are taking a guided tour downtown, and we are having lunch with our cousins at two. I'm also going to invite our old friends over for a barbecue in the backyard. Although the mall is popular, I prefer exploring local parks to shopping; however, we can stay flexible. Let me know what time works for you!",
+      "checklist": [
+        "Integré Present Continuous futuro (we are taking, we are having) y be going to (I'm going to invite over)",
+        "Usé Present Perfect del bloque anterior (haven't seen ... since, have already arranged)",
+        "Incluí prefer -ing to -ing y conectores de contraste (Although, however)",
+        "Usé léxico norteamericano (outing, backyard, mall, downtown, on the weekend / flexible)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 20,
+      "consigna": "Escribe un email a tu compañero de trabajo (Paul) ofreciendo ayuda con la presentación de mañana: incluye dos decisiones espontáneas o promesas con will / won't, una predicción con will probably y una posibilidad incierta con might.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Paul! I just read your message about tomorrow's client presentation. No worries, I'll take care of printing the final report, and I'll grab some coffee before our morning meeting! I promise I won't forget to double-check all the numbers this evening. In my opinion, the client will probably love our practical plan, and chances are our manager will definitely be happy with the outcome. However, our boss might ask a few tricky questions about the budget, so we might need an extra backup file. I'll get back to you after lunch!",
+      "checklist": [
+        "Usé will y won't para decisiones espontáneas, ofertas y promesas (I'll take care of, I'll grab, I won't forget, I'll get back to you)",
+        "Usé will probably y will definitely en el orden correcto",
+        "Incluí might + verbo base para posibilidad incierta (might ask, might need)",
+        "Usé vocabulario del tema 20 (No worries, chances are, outcome, tricky, backup)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 20,
+      "consigna": "Escribe un comentario para el foro de tu universidad sobre cómo la automatización y la energía limpia cambiarán la economía y el trabajo en el futuro cercano: usa will definitely, will probably, probably won't y might / might not con el orden correcto.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello everyone! I want to share my prediction about jobs and software in the near future. I expect automation will definitely change many office routines, and clean energy will probably bring strong growth to Canada and Peru. However, computers probably won't replace caring teachers, nurses, or smart engineers very soon. To be honest, some outcomes are still uncertain: remote work might become much more common, and some traditional companies might not grow as fast as before. Sooner or later, we will all need to learn new computer skills!",
+      "checklist": [
+        "Usé will definitely y will probably en afirmativo (adverbio después de will)",
+        "Usé probably won't en negativo (adverbio antes de won't)",
+        "Usé might y might not + verbo base para posibilidades inciertas",
+        "Incluí vocabulario del tema 20 (prediction, in the near future, automation, energy, growth, uncertain, outcome, sooner or later)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 20,
+      "consigna": "Examen: escribe un email a tu amiga (Mia) organizando una excursión de sábado pese a un pronóstico incierto del clima: haz predicciones con will probably, probably won't y might / might not, ofrece encargarte de un favor en el momento y prométele avisarle pronto.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Mia! I just checked the weather forecast for Saturday's hike, and the outcome is still uncertain. It will probably be cool and cloudy in the morning, and it might rain near the lake in the afternoon. On the bright side, it probably won't storm, so we might not need to cancel our whole adventure. You never know! No worries about the snacks: I'll grab tasty fruit and sandwiches, and I'll bring an extra flashlight for both of us. I won't be late, and I'll let you know Friday evening!",
+      "checklist": [
+        "Combiné will probably, probably won't, might y might not con orden correcto",
+        "Incluí ofertas y promesas espontáneas con will / won't (I'll grab, I'll bring, I won't be late, I'll let you know)",
+        "Usé vocabulario del tema 20 (weather forecast, outcome, uncertain, You never know, No worries)",
+        "Mantuve coherencia con el contexto de excursión y tono amistoso",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 20,
+      "consigna": "Examen final: escribe un email integrador a tu amigo en Canadá (Noah) resumiendo tu camino en inglés y tus próximos pasos: integra pasado (Past Simple / Past Continuous), Present Perfect (logros hasta hoy), planes futuros (be going to / Present Continuous), predicciones (will / probably / might), First Conditional y una pregunta indirecta.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Noah! Two years ago, while I was studying computer science in Arequipa, I decided to learn English seriously. Since then, I have practiced every day and made steady progress! Next Saturday, I'm taking an official language test, and next year I'm going to apply for a work permit in Toronto. It probably won't be easy, and I might feel nervous at first, but I bet hard work will definitely pay off. If I stick to my routine, I will reach fluency soon! Could you tell me how much rent costs in your suburb?",
+      "checklist": [
+        "Integré Past Simple y Past Continuous (while I was studying ... I decided)",
+        "Usé Present Perfect (Since then, I have practiced ... and made steady progress)",
+        "Combiné Present Continuous futuro, be going to y will / probably won't / might",
+        "Incluí First Conditional (If I stick to my routine, I will reach fluency) y una pregunta indirecta con orden normal (Could you tell me how much rent costs...?)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 21,
+      "consigna": "Escribe un email a tu compañero de clase (Lucas) para coordinar la entrega de un proyecto grupal: propón soluciones prácticas y un plan de respaldo usando First Conditional (If + Present Simple, will / won't / can), as long as y just in case.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Lucas! Let's make sure our computer science presentation goes well on Monday. If we finish the final draft tomorrow afternoon, we will have a lot of time to practice together. If you double-check the code, I can organize the notes and verify all the data. Everything will stay under control as long as we avoid last-minute changes. Let's also prepare a practical backup plan just in case the classroom wifi crashes! If we upload our files to cloud storage this evening, we won't face any serious trouble. Better safe than sorry!",
+      "checklist": [
+        "Usé First Conditional sin poner will dentro de la cláusula if (If we finish..., we will have / If you double-check..., I can)",
+        "Incluí as long as + Present Simple y just in case correctamente",
+        "Usé vocabulario de problemas y soluciones del tema 21 (make sure, verify, under control, practical, backup plan, face trouble, Better safe than sorry)",
+        "Mantuve un tono colaborativo y organizado para un compañero de clase",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 21,
+      "consigna": "Escribe un mensaje con consejos prácticos de seguridad y tecnología para tu hermano (Diego) antes de su primer viaje solo: usa Zero Conditional (If + Present Simple, Present Simple), imperativos con If y otherwise para evitar problemas.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Diego! Here are some wise safety tips before your road trip tomorrow. First, if you don't back up your phone before leaving, you lose your maps and tickets when the device freezes. Also, if the battery gets low in freezing weather, it runs out much faster. Make sure you bring a wireless charger and a flashlight; otherwise, you might get stuck in the dark! If you notice a flat tire or an icy detour, stop the car and call for help right away. Always stay on the safe side!",
+      "checklist": [
+        "Usé Zero Conditional para hechos generales de causa y efecto (if you don't back up..., you lose / if the battery gets low..., it runs out)",
+        "Usé imperativo después de una cláusula con If (If you notice..., call for help)",
+        "Incluí otherwise y vocabulario de seguridad del tema 21 (wise, safety, make sure, detour, on the safe side)",
+        "Usé vocabulario norteamericano (road trip, flashlight, flat tire, freezing)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 21,
+      "consigna": "Examen: escribe un email a tu compañera de viaje (Elena) antes de una excursión en auto: advierte sobre posibles obstáculos (tráfico, clima, retraso) con First Conditional (will / won't / can), incluye una regla general en Zero Conditional, as long as, otherwise y un plan de respaldo.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Elena! I'm excited for our day trip to the waterfall on Sunday, so let's prevent any tricky obstacles ahead of time. We should leave by seven; otherwise, we will hit a huge traffic jam on the highway. If we take that risky shortcut, we might get lost, because in this valley, if you lose signal, your map stops working. However, if all goes well, we can arrive before the crowd! Everything will be fine as long as we bring a paper map as a backup plan. Just in case, check the weather!",
+      "checklist": [
+        "Usé First Conditional con will, might y can sin poner will después de if",
+        "Incluí Zero Conditional para causa y efecto general (if you lose signal, your map stops working)",
+        "Integré otherwise, as long as, if all goes well, backup plan y just in case",
+        "Usé léxico norteamericano (day trip, traffic jam, highway, shortcut, signal)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 21,
+      "consigna": "Examen de bloque: escribe un email a tu asesora académica (Ms. Smith) proponiendo soluciones a un retraso en tu proyecto: combina First Conditional y as long as / otherwise (Tema 21) con predicciones y promesas (will probably / might, Tema 20) y una cita ya confirmada (Present Continuous, Tema 19).",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello Ms. Smith, I'm writing with a quick update on our research project, because a software bug delayed our progress yesterday. Tomorrow at ten, I am meeting my classmate Carlos in the lab to solve the whole issue. If we fix the error before noon, we will definitely submit the final report on Friday. Our data will probably stay safe as long as we upload a new backup every hour; otherwise, we might fall behind schedule again. I promise I'll send you a confirmation email tomorrow afternoon. Thank you!",
+      "checklist": [
+        "Integré First Conditional (If we fix..., we will definitely submit) con as long as y otherwise",
+        "Combiné predicciones y promesas del Tema 20 (will probably stay, might fall behind, I'll send)",
+        "Usé Present Continuous para una reunión ya confirmada del Tema 19 (I am meeting Carlos tomorrow at ten)",
+        "Mantuve un tono respetuoso y orientado a soluciones para una asesora",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 22,
+      "consigna": "Escribe un email educado de reclamo a servicio al cliente porque tu pedido en línea llegó dañado y no es lo que pediste: suaviza el reclamo, pide devolver el paquete o recibir un reembolso completo (I'd like to… / I'd like…) y haz una pregunta con Could you…?",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello customer service team, I am writing about my online delivery, order number 4821, which arrived yesterday afternoon. Sorry, there seems to be a mistake with this package. First, this isn't what I ordered: I bought a black wireless keyboard, but you sent a gray mouse instead. Second, the package arrived damaged and the cable is missing. I'd like to return this defective delivery, and I'd like a full refund instead of store credit, please. Could you explain your return shipping policy and send me a free return form? Thank you!",
+      "checklist": [
+        "Suavicé el reclamo con cortesía (there seems to be a mistake, this isn't what I ordered)",
+        "Usé I'd like to + verbo y I'd like + sustantivo correctamente (I'd like to return / I'd like a full refund)",
+        "Usé Could you + verbo base sin to (Could you explain...?)",
+        "Incluí vocabulario del tema 22 (order number, delivery, package, damaged, missing, defective, store credit, return shipping policy)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 22,
+      "consigna": "Escribe un email a un representante de tienda en línea sobre un cargador defectuoso y un cobro extra de envío: usa Would you…?, Could you…?, I'd like to… y dos peticiones muy corteses con Would you mind + -ing…?, mencionando tu comprobante de compra.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello Mr. Smith, I spoke with a helpful representative earlier today about order number 9034, and I'd like to check on my complaint. The laptop charger stopped working after two days, so it is clearly defective under the warranty. There also seems to be an extra shipping fee on my credit card bill. Could you check my proof of purchase and confirm my warranty policy? Would you send a replacement as soon as possible? Would you mind replying to this email today and checking the refund for that fee? Thanks!",
+      "checklist": [
+        "Combiné I'd like to, Could you y Would you sin errores de to",
+        "Usé Would you mind + verbo en -ing (Would you mind replying ... and checking)",
+        "Incluí vocabulario de reclamos del tema 22 (representative, order number, complaint, defective, warranty, shipping fee, proof of purchase, replacement, refund)",
+        "Mantuve un tono firme, claro y educado",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 22,
+      "consigna": "Examen: escribe un email formal de reclamo al gerente de una tienda (Mr. Lee) por un paquete faltante y una mala atención telefónica: usa I'd like to…, Could you…?, Would you…? y Would you mind + -ing…?, cita tu número de pedido y solicita una solución justa.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello Mr. Lee, I'd like to make a polite complaint about order number 7512. I paid for fast delivery two weeks ago, yet my package is still missing. When I called customer service yesterday, the representative put me on hold for forty minutes and spoke in a very rude voice, which felt unacceptable. I'd like to speak with you directly about a fair solution. Could you verify where my delivery is today? Would you cancel an order this late, or would you mind sending a free replacement right away? I look forward to your reply!",
+      "checklist": [
+        "Usé I'd like to + verbo dos veces con estructura correcta",
+        "Usé Could you + verbo base, Would you + verbo base y Would you mind + -ing",
+        "Describí el problema y la mala atención con vocabulario del tema 22 (order number, delivery, missing, customer service, put me on hold, rude, unacceptable, fair, replacement, reply)",
+        "Mantuve un tono formal y respetuoso en todo el correo",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 22,
+      "consigna": "Examen de bloque: escribe un email a soporte al cliente combinando un reclamo cortés (Could you…?, I'd like to…, Would you mind + -ing…?, Tema 22) con First Conditional (Tema 21) y tus planes confirmados de viaje (Present Continuous / be going to, Tema 19).",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello customer service team, I'm writing about order number 6140 for new winter boots. There seems to be a mistake, because the boots arrived damaged and the right size is missing. I'm flying to Toronto on Friday morning, and I'm going to need warm boots right away! Could you check if a replacement is available today? If the new package arrives before Thursday evening, I will be completely satisfied. Otherwise, I'd like to cancel my order and get a full refund. Would you mind replying as soon as possible? Thank you!",
+      "checklist": [
+        "Integré reclamos corteses del Tema 22 (There seems to be a mistake, Could you check, I'd like to cancel, Would you mind replying)",
+        "Combiné First Conditional y Otherwise del Tema 21 (If the new package arrives..., I will be satisfied / Otherwise)",
+        "Usé Present Continuous futuro y be going to del Tema 19 (I'm flying on Friday, I'm going to need)",
+        "Usé léxico norteamericano (winter boots, order number, damaged, replacement, full refund)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 23,
+      "consigna": "Escribe un email a un centro comunitario en Toronto como recién llegado (newcomer) pidiendo información práctica: incluye al menos tres preguntas indirectas con orden normal (Could you tell me where…?, Do you know what time…?, Do you know if…?) y una frase con I'm wondering if…",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello community center team, I'm a newcomer in Toronto, and I'd like to register for your free English study group and local events. Could you tell me where the main office is in the building? Also, do you know what time the center opens on weekdays and what your weekend business hours are? I'm wondering if the library and sports gym are open to the public with just a local ID card. Finally, do you know if I can drop off my application form after work during rush hour? Thank you for your helpful advice!",
+      "checklist": [
+        "Usé orden normal sujeto + verbo sin inversión en todas las preguntas indirectas (where the main office is / what time the center opens / what your weekend business hours are)",
+        "Eliminé do/does en las preguntas indirectas y agregué -s donde corresponde (opens)",
+        "Usé if en preguntas de sí/no (do you know if I can...) y punto final con I'm wondering if...",
+        "Usé vocabulario canadiense del tema 23 (newcomer, community center, register, weekdays, business hours, open to the public, ID card, drop off, rush hour)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 23,
+      "consigna": "Escribe un mensaje a tu nueva vecina en Vancouver (Kate) pidiéndole consejos sobre transporte público, compras en el supermercado e impuestos en Canadá: incluye cuatro preguntas indirectas variadas (where, what time, how much, if) usando léxico canadiense.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Kate! Thanks for welcoming me to the neighborhood! Since I just moved into this suburb, I have a few quick questions about daily life here. Could you tell me where the nearest grocery store is? I also need to commute downtown tomorrow, so do you know what time the first bus leaves from around the corner? Could you tell me how much a monthly transit pass costs and if sales tax is included in the fare? Finally, I'm wondering if I can tap my debit card on public transit. Thanks so much!",
+      "checklist": [
+        "Formulé preguntas indirectas con where, what time, how much e if respetando el orden normal",
+        "No usé inversión ni do/does (where the nearest grocery store is, what time the first bus leaves, how much a monthly transit pass costs)",
+        "Terminé I'm wondering if... con punto final",
+        "Incluí léxico canadiense/norteamericano (neighborhood, suburb, grocery store, commute, transit pass, sales tax, fare, tap my debit card, public transit)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 23,
+      "consigna": "Examen: escribe un email formal a una oficina provincial en Ottawa consultando requisitos para tramitar tu tarjeta de salud y licencia de conducir: usa cuatro preguntas indirectas variadas (where, what time, how much, I'm wondering if…) con orden normal sujeto + verbo.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello provincial office team, I recently arrived in Ottawa as a newcomer, and I need to register for my provincial health card and renew my driver's license. Could you tell me where I can pick up the official requirement forms? Also, do you know what time your office closes on Friday afternoons? Could you tell me how much the license fee costs and if sales tax is included in the final payment? Finally, I'm wondering if I need my postal code and bank account details when I visit in person. Thank you very much!",
+      "checklist": [
+        "Usé cuatro estructuras indirectas variadas (Could you tell me where I can..., do you know what time your office closes, Could you tell me how much the license fee costs, I'm wondering if I need...)",
+        "Respeté siempre el orden normal sujeto + verbo sin do/does",
+        "Usé vocabulario oficial canadiense del tema 23 (provincial, newcomer, register, health card, renew, driver's license, requirement, postal code, bank account)",
+        "Usé ortografía norteamericana (license, program/center si aplica) y tono formal",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 23,
+      "consigna": "Examen de bloque: escribe un email a tu amiga en Montreal (Chloe) antes de mudarte a Canadá el próximo mes: integra preguntas indirectas sobre la vida diaria en Canadá (Tema 23), una petición con Would you mind + -ing…? (Tema 22), planes confirmados (Tema 19) y First Conditional sobre el invierno (Tema 21).",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Chloe! I'm so excited because I'm flying to Montreal on May tenth, and I'm going to look for a cozy apartment near public transit. Could you tell me where the best bus route to downtown is? Also, do you know if utilities are usually included in local rent? Since winter can be freezing and icy, if I buy good winter boots in advance, I will stay warm during a snowstorm! Would you mind picking me up at the airport or showing me around the neighborhood? I'm looking forward to seeing you soon!",
+      "checklist": [
+        "Integré preguntas indirectas del Tema 23 con orden normal (Could you tell me where... is? / do you know if utilities are...?)",
+        "Usé Would you mind + verbo-ing del Tema 22 (Would you mind picking me up ... or showing me)",
+        "Combiné Present Continuous futuro y be going to del Tema 19 (I'm flying, I'm going to look for)",
+        "Incluí First Conditional del Tema 21 (if I buy..., I will stay warm) y léxico canadiense (public transit, winter boots, freezing, snowstorm, neighborhood)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 24,
+      "consigna": "Escribe un email a tu mentor profesional (Mr. Smith) resumiendo tu trayectoria en ciencia de la computación y tus metas en Canadá: integra Past Simple, Past Continuous, Present Simple, Present Perfect, be going to y First Conditional con vocabulario de metas y disciplina.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello Mr. Smith, I want to share a quick update on my career path! Three years ago, while I was studying computer science in Arequipa, I set an ambitious goal: working as a software engineer in Canada. Since then, I have worked with strong consistency and made steady improvement in English. Every morning, I practice speaking and writing at my own pace. Next year, I'm going to finish my bachelor's degree and apply for a work permit. If I stick to my discipline and keep going, I know hard work will pay off!",
+      "checklist": [
+        "Integré Past Simple y Past Continuous (while I was studying ... I set)",
+        "Integré Present Perfect (Since then, I have worked ... and made) y Present Simple para rutina (Every morning, I practice)",
+        "Integré be going to (I'm going to finish) y First Conditional (If I stick to..., hard work will pay off)",
+        "Usé vocabulario del tema 24 (career path, ambitious, consistency, steady improvement, at my own pace, bachelor's degree, work permit, discipline, keep going)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 24,
+      "consigna": "Escribe un mensaje motivador para tu grupo de estudio de inglés resumiendo cómo empezaste, qué has logrado hasta ahora, cómo te preparas hoy para el examen oficial de idioma y qué predicciones tienes para los próximos meses.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi everyone! I still remember when I started this English journey last year. At first, speaking felt tricky, and I made many mistakes during class presentations. However, I didn't give up! So far, I have built a natural mindset and learned hundreds of important words day by day. Right now, I am preparing for my official language test with real dedication, and I am taking a practice exam on Saturday. In the long run, consistency will definitely bring great results, and we might all celebrate our new certifications together soon!",
+      "checklist": [
+        "Usé Past Simple para el inicio (started, felt, made, didn't give up) y Present Perfect para el progreso acumulado (So far, I have built ... and learned)",
+        "Combiné Present Continuous actual (Right now, I am preparing) y futuro confirmado (I am taking ... on Saturday)",
+        "Incluí predicciones y posibilidad (will definitely bring, might celebrate)",
+        "Usé vocabulario del tema 24 (mindset, day by day, preparing, official language test, dedication, in the long run, consistency, certifications)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 24,
+      "consigna": "Examen: escribe un email a tu amigo en el extranjero (Liam) contándole tu historia académica, tu rutina actual de estudio y tu próximo capítulo profesional entre Perú y Canadá: integra Past Simple, Past Continuous, Present Simple/Continuous, Present Perfect, going to/will y First Conditional.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hi Liam! How is everything in Vancouver? While I was finishing my university midterm last semester, I realized I was ready for my next chapter. Since January, I have studied steadily and made clear progress toward real fluency. Every weekday, I focus on my thesis and my English study habit, and right now I'm preparing my resume for remote software jobs. Next year, I'm going to graduate with my bachelor's degree and apply for Canadian residency. If I stay determined and never stop learning, my dedication will definitely pay off over time!",
+      "checklist": [
+        "Integré todos los tiempos clave de A2 (Past Continuous, Past Simple, Present Perfect, Present Simple, Present Continuous, be going to, will y First Conditional)",
+        "Elegí cada tiempo según su señal temporal (last semester, Since January, Every weekday, right now, Next year, If...)",
+        "Usé vocabulario del tema 24 (ready for, next chapter, steadily, clear, fluency, focus, preparing, bachelor's degree, residency, determined, dedication, pay off, over time)",
+        "Mantuve un cierre motivador y fluido en inglés norteamericano",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    },
+    {
+      "tema": 24,
+      "consigna": "Examen de bloque: escribe un email integrador de fin de nivel A2 a tu profesora (Ms. Lee) agradeciendo el curso y detallando tu plan personal y profesional (tu carrera en Arequipa y futura residencia en Canadá): combina todos los tiempos de A2, First Conditional, una petición con Would you mind + -ing…? y una pregunta indirecta.",
+      "minPalabras": 80,
+      "maxPalabras": 100,
+      "respuestaModelo": "Hello Ms. Lee, thank you for an unforgettable semester! When I began A2, I felt shy, yet I have grown more confident day by day. Now I study steadily, and right now I'm preparing for my bachelor's degree presentation in Arequipa. From now on, I'm going to keep going at my own pace and apply for permanent residency in Canada. If I stick to this mindset, I will reach fluency and succeed in my career path! Would you mind reviewing my final writing draft? Also, do you know if the next class starts in January?",
+      "checklist": [
+        "Integré tiempos de todo A2 (Past Simple, Present Perfect, Present Simple, Present Continuous, be going to, will y First Conditional)",
+        "Incluí una petición muy cortés del Tema 22 (Would you mind reviewing...?)",
+        "Incluí una pregunta indirecta del Tema 23 con orden normal (do you know if the next level starts in January?)",
+        "Usé vocabulario del Tema 24 (day by day, steadily, preparing, bachelor's degree, from now on, keep going, at my own pace, residency, stick to, mindset, reach fluency, succeed in, career path)",
+        "Escribí entre 80 y 100 palabras"
+      ]
+    }
+  ]
+}

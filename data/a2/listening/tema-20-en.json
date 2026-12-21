@@ -1,0 +1,335 @@
+{
+  "tema": 20,
+  "dialogos": [
+    {
+      "titulo": "El pronóstico del tiempo para el picnic",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hey, Paul! Did you check the weather forecast for tomorrow's park picnic?" },
+        { "hablante": "Paul", "texto": "Yes, I just checked it. The forecast predicts big clouds and strong wind." },
+        { "hablante": "Ana", "texto": "Oh no! Do you think it will rain in the afternoon?" },
+        { "hablante": "Paul", "texto": "Chances are it will probably rain around two, so sitting outdoors is unlikely." },
+        { "hablante": "Ana", "texto": "Well, I doubt we will enjoy a rainy picnic in the park!" },
+        { "hablante": "Paul", "texto": "True! Maybe we might host lunch in my living room instead." },
+        { "hablante": "Ana", "texto": "That is a great possibility! Should we ask Laura and Ben what they think?" },
+        { "hablante": "Paul", "texto": "No worries, I'll text them right now and let you know this evening." },
+        { "hablante": "Ana", "texto": "Awesome! Since it will be cool tomorrow, I'll make hot tomato soup too." },
+        { "hablante": "Paul", "texto": "You are the best! I'll grab tasty bread and apples at the market." },
+        { "hablante": "Ana", "texto": "And who knows? You never know—perhaps the sun will come out later!" },
+        { "hablante": "Paul", "texto": "Well, I'm not so sure, but either way we will definitely have fun!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does the weather forecast predict for tomorrow?",
+          "opciones": [
+            "big clouds and wind",
+            "warm sun and blue sky",
+            "cold snow and bad fog"
+          ],
+          "respuesta": "big clouds and wind"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul thinks sitting outdoors at the park tomorrow is very likely.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What kind of hot soup does Ana offer to make?",
+          "respuesta": "tomato soup",
+          "aceptadas": ["tomato", "hot tomato soup"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Paul offer to grab at the market?",
+          "opciones": [
+            "cold juice and snacks",
+            "tasty bread and apples",
+            "green salad and cheese"
+          ],
+          "respuesta": "tasty bread and apples"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul will text Laura and Ben and let Ana know this evening.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Decisiones espontáneas antes de la fiesta",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, Sarah's graduation party starts in one hour, and I just noticed something!" },
+        { "hablante": "Ben", "texto": "Don't worry, Laura! What did we forget?" },
+        { "hablante": "Laura", "texto": "We don't have any napkins, and we ran out of ice cream for the cake!" },
+        { "hablante": "Ben", "texto": "No worries! I'll grab both at the supermarket right across the street." },
+        { "hablante": "Laura", "texto": "Thank you! That is a huge favor. Do you need my debit card?" },
+        { "hablante": "Ben", "texto": "No, I have cash in my wallet. I'll take care of it right away!" },
+        { "hablante": "Laura", "texto": "Awesome! While you go out, I'll clean the kitchen table and bring out plates." },
+        { "hablante": "Ben", "texto": "Do you expect everyone will arrive on time at seven?" },
+        { "hablante": "Laura", "texto": "Most guests definitely will, although I bet Kevin will probably be ten minutes late." },
+        { "hablante": "Ben", "texto": "Well, possibly! Or perhaps he will surprise us and show up early this evening." },
+        { "hablante": "Laura", "texto": "I doubt it, but you never know! Come back quickly before seven!" },
+        { "hablante": "Ben", "texto": "I won't take more than fifteen minutes. See you soon!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Laura and Ben ran out of napkins and ice cream before the party.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How is Ben going to pay at the supermarket?",
+          "opciones": [
+            "with Laura's debit card",
+            "with his credit card",
+            "with cash in his wallet"
+          ],
+          "respuesta": "with cash in his wallet"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does Sarah's graduation party start?",
+          "respuesta": "seven",
+          "aceptadas": ["7", "7:00", "at seven", "seven o'clock"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura expects Kevin to arrive early for the party.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Laura do while Ben goes to the supermarket?",
+          "opciones": [
+            "clean the table and get plates",
+            "cook hot soup and make salad",
+            "call Sarah and decorate walls"
+          ],
+          "respuesta": "clean the table and get plates"
+        }
+      ]
+    },
+    {
+      "titulo": "El futuro del trabajo y la automatización",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, I just watched an interesting documentary about automation and the future economy." },
+        { "hablante": "Lucas", "texto": "Oh, cool! What is their main prediction for the next ten years?" },
+        { "hablante": "Emma", "texto": "They predict automation will definitely change a lot of boring office tasks." },
+        { "hablante": "Lucas", "texto": "I bet that trend is already growing! Will people lose their jobs?" },
+        { "hablante": "Emma", "texto": "Some easy jobs might end; however, new software careers will see huge growth." },
+        { "hablante": "Lucas", "texto": "That makes a lot of room for programmers and engineers in the near future!" },
+        { "hablante": "Emma", "texto": "Yes! The documentary also talked about clean energy and our changing climate." },
+        { "hablante": "Lucas", "texto": "Do they expect big cities to use cleaner energy soon?" },
+        { "hablante": "Emma", "texto": "Definitely! Because city populations keep growing, cities will probably buy modern green buses." },
+        { "hablante": "Lucas", "texto": "What about teachers and doctors? Will software replace them sooner or later?" },
+        { "hablante": "Emma", "texto": "Probably not! Caring people and smart doctors are unlikely to be replaced." },
+        { "hablante": "Lucas", "texto": "I'm happy to hear that! I'll definitely stream that documentary this evening." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will automation definitely change according to the documentary?",
+          "opciones": [
+            "all hospital doctor jobs",
+            "many boring office tasks",
+            "small city coffee stores"
+          ],
+          "respuesta": "many boring office tasks"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What kind of modern buses will big cities probably buy?",
+          "respuesta": "green buses",
+          "aceptadas": ["green", "modern green buses"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma thinks software will probably replace teachers and doctors soon.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which careers does Lucas mention for the near future?",
+          "opciones": [
+            "waiters and store cashiers",
+            "actors and movie directors",
+            "programmers and engineers"
+          ],
+          "respuesta": "programmers and engineers"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas decides to stream the documentary this evening.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Una oferta de trabajo incierta",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hi, Joel! How did your job interview with the Vancouver software company go?" },
+        { "hablante": "Joel", "texto": "Honestly, Maria, I feel kind of uncertain about the outcome." },
+        { "hablante": "Maria", "texto": "Why do you say that? Did they ask difficult questions?" },
+        { "hablante": "Joel", "texto": "Not really, I answered everything well, but six other programmers applied too." },
+        { "hablante": "Maria", "texto": "Don't worry! You are organized, fluent in two languages, and great at computer science." },
+        { "hablante": "Joel", "texto": "Thanks, Maria! Still, I'm not so sure I will get the offer." },
+        { "hablante": "Maria", "texto": "When will the manager let you know their final decision?" },
+        { "hablante": "Joel", "texto": "She said she will get back to me by Friday afternoon at the latest." },
+        { "hablante": "Maria", "texto": "I bet you will definitely hear good news! Chances are they loved your resume." },
+        { "hablante": "Joel", "texto": "Perhaps! If they hire me, I will probably move to Vancouver in September." },
+        { "hablante": "Maria", "texto": "And what if they choose another person? Will you give up?" },
+        { "hablante": "Joel", "texto": "Definitely not! Sooner or later, I will find a great job in Canada." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many other programmers applied for the job?",
+          "respuesta": "six",
+          "aceptadas": ["6", "six programmers", "6 programmers"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The manager will get back to Joel by Friday afternoon at the latest.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Joel feel about the interview outcome right now?",
+          "opciones": [
+            "kind of uncertain",
+            "angry and tired",
+            "completely sure"
+          ],
+          "respuesta": "kind of uncertain"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel will give up looking for work in Canada if he does not get this job.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will Joel probably move to Vancouver if he gets the offer?",
+          "opciones": [
+            "in January",
+            "in September",
+            "in December"
+          ],
+          "respuesta": "in September"
+        }
+      ]
+    },
+    {
+      "titulo": "Pidiendo un favor a último momento",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hey, Lee! Can I ask you a huge favor? My printer just broke down!" },
+        { "hablante": "Lee", "texto": "Oh no! What do you need to print?" },
+        { "hablante": "Sofia", "texto": "My history essay! I have to hand it in to Professor Smith tomorrow at nine." },
+        { "hablante": "Lee", "texto": "No worries! Email me the final version, and I'll print it at home this evening." },
+        { "hablante": "Sofia", "texto": "Really? You are the best friend—thank you! I'll send the file right now." },
+        { "hablante": "Lee", "texto": "I'll take care of it right after dinner and put it in a clean folder." },
+        { "hablante": "Sofia", "texto": "Wait—the forecast says it might rain a lot tomorrow morning. Will your bus be late?" },
+        { "hablante": "Lee", "texto": "Good thought! Chances are the street traffic will be slow in the rain." },
+        { "hablante": "Sofia", "texto": "Then I might feel nervous waiting outside the classroom!" },
+        { "hablante": "Lee", "texto": "Don't worry! I'll take the subway instead, so I definitely won't be late." },
+        { "hablante": "Sofia", "texto": "Awesome! I'll buy you hot coffee at the campus café at eight thirty!" },
+        { "hablante": "Lee", "texto": "Sounds great! I'll let you know as soon as the essay is printed this evening." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia needs to hand in her math homework tomorrow at nine.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How will Lee travel to campus tomorrow morning?",
+          "opciones": [
+            "by campus bus",
+            "by yellow taxi",
+            "by fast subway"
+          ],
+          "respuesta": "by fast subway"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia offers to buy Lee coffee at the campus café at eight thirty.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is Sofia's history professor?",
+          "respuesta": "Professor Smith",
+          "aceptadas": ["smith", "mr smith", "mr. smith"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will Lee print Sofia's history essay?",
+          "opciones": [
+            "right after dinner",
+            "early on Monday",
+            "during lunch break"
+          ],
+          "respuesta": "right after dinner"
+        }
+      ]
+    },
+    {
+      "titulo": "Planes inciertos para el próximo verano",
+      "lineas": [
+        { "hablante": "Sarah", "texto": "Hey, Kevin! Have you decided on your vacation destination for next summer yet?" },
+        { "hablante": "Kevin", "texto": "Not yet! I might take a spontaneous road trip along the coast near Halifax." },
+        { "hablante": "Sarah", "texto": "Nice! I am still uncertain about my own decision too." },
+        { "hablante": "Kevin", "texto": "What are your two favorite possibilities?" },
+        { "hablante": "Sarah", "texto": "Perhaps I'll fly to Peru to visit my grandparents, or I might stay in Canada and hike." },
+        { "hablante": "Kevin", "texto": "Wait—travel trends show flight prices will probably grow higher next month." },
+        { "hablante": "Sarah", "texto": "Really? Do you think waiting will make tickets much more expensive?" },
+        { "hablante": "Kevin", "texto": "Definitely! Cheap summer seats are unlikely to stay available after April." },
+        { "hablante": "Sarah", "texto": "Good thought! Then I won't wait after April to book my flight." },
+        { "hablante": "Kevin", "texto": "I'll send you a website link that compares cheap direct flights to Lima." },
+        { "hablante": "Sarah", "texto": "Thanks, Kevin! I'll check the prices this evening and get back to you tomorrow." },
+        { "hablante": "Kevin", "texto": "Sounds good! No matter where you go, I bet you'll have an unforgettable summer!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where might Kevin take a spontaneous road trip next summer?",
+          "opciones": [
+            "near downtown Toronto",
+            "along the Halifax coast",
+            "around sunny Mexico"
+          ],
+          "respuesta": "along the Halifax coast"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Kevin predicts that flight prices will probably grow higher next month.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Kevin send Sarah to help with her trip?",
+          "opciones": [
+            "a printed travel guidebook",
+            "a list of cheap hotels",
+            "a direct flight link"
+          ],
+          "respuesta": "a direct flight link"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who does Sarah want to visit if she flies to Peru?",
+          "respuesta": "her grandparents",
+          "aceptadas": ["grandparents"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sarah decides to wait after April before buying her summer flight.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}

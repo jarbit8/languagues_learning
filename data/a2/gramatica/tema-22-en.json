@@ -1,0 +1,306 @@
+{
+  "tema": 22,
+  "titulo": "Peticiones educadas y reclamos: Could you…?, Would you…?, I'd like to… y Would you mind + -ing?",
+  "regla": "**Peticiones y reclamos educados con `Could you…?`, `Would you…?` e `I'd like (to)…`:**\n• **`Could you + verbo base…?`** y **`Would you + verbo base…?`** suenan mucho más amables que 'Can you…?' o un imperativo, sobre todo con atención al cliente ('Could you help me with my order number?', 'Would you check the warranty policy, please?').\n• **`I'd like to + verbo base`** expresa lo que quieres hacer de forma cortés ('I'd like to return this damaged package', 'I'd like to speak with the manager').\n• **`I'd like + sustantivo`** pide algo directamente con educación ('I'd like a full refund, please', 'I'd like a replacement').\n• **Suavizar un reclamo:** usa 'Excuse me, there seems to be a mistake', 'Sorry, this isn't what I ordered' o 'Could you please explain the shipping policy?'.\n\n**Peticiones muy corteses con `Would you mind + verbo-ing…?`:**\n• Significa **'¿Te importaría / Le importaría…?'** y va SIEMPRE seguido de **verbo en `-ing`** ('Would you mind checking my receipt?', 'Would you mind holding on for a minute?').\n• **Cómo responder con naturalidad:** si **aceptas** ayudar, responde **'No, not at all!'**, **'Not at all!'** o **'Sure, no problem!'** (porque responder 'No' significa 'No me importa hacerlo').",
+  "pronunciacion": "En inglés norteamericano, 'Could you' suele enlazarse y sonar 'KU-yu' o 'KUD-yu', y 'Would you' suena 'U-yu' o 'UUD-yu'. En 'Would you mind…?', el énfasis cae en 'MIND' ('uud-yu MAIND CHE-king mai ri-SIT?'). 'I'd like' suena 'aid laik', con la 'd' suave.",
+  "trampa": "Tres errores típicos al reclamar en inglés: primero, después de 'Could you' y 'Would you' el verbo va en **forma base sin 'to'** ('Could you explain this fee?', jamás 'Could you to explain?'), mientras que 'I'd like' SÍ lleva 'to' antes de un verbo ('I'd like to exchange this', jamás 'I'd like exchange this'). Segundo, después de 'Would you mind' usa SIEMPRE **verbo en `-ing`** ('Would you mind waiting?', jamás 'Would you mind to wait?' ni 'Would you mind wait?'). Tercero, para aceptar una petición con 'Would you mind…?', di **'No, not at all!'** o **'Sure, no problem!'** (si dices solo 'Yes', suena a que sí te molesta).",
+  "ejemplos": [
+    {
+      "frase": "Excuse me, could you help me with my order number? There seems to be a mistake.",
+      "traduccion": "Disculpe, ¿podría ayudarme con mi número de pedido? Parece haber un error.",
+      "comoSeLee": "eks-KYUS mi, kud yu jelp mi uiz mai OR-der NAM-ber? der sims tu bi a mis-TEIK"
+    },
+    {
+      "frase": "I'd like to return this defective charger and get a full refund, please.",
+      "traduccion": "Me gustaría devolver este cargador defectuoso y obtener un reembolso completo, por favor.",
+      "comoSeLee": "aid laik tu ri-TERN dis di-FEK-tiv CHAR-yer and guet a ful RI-fand, plis"
+    },
+    {
+      "frase": "Would you check our warranty policy and send a replacement as soon as possible?",
+      "traduccion": "¿Podría revisar nuestra política de garantía y enviar un reemplazo lo antes posible?",
+      "comoSeLee": "uud yu chek aur UO-ran-ti PA-li-si and send a ri-PLEIS-ment as sun as PA-si-bol?"
+    },
+    {
+      "frase": "Would you mind holding on for two minutes while I check your delivery?",
+      "traduccion": "¿Le importaría esperar en línea dos minutos mientras reviso su entrega?",
+      "comoSeLee": "uud yu maind JOUL-ding an for tu MI-nits uail ai chek yor di-LI-ve-ri?"
+    },
+    {
+      "frase": "Would you mind showing me your proof of purchase? No, not at all!",
+      "traduccion": "¿Le importaría mostrarme su comprobante de compra? ¡No, para nada!",
+      "comoSeLee": "uud yu maind SHOU-ing mi yor pruf av PER-ches? nou, nat at ol!"
+    },
+    {
+      "frase": "I'd like to speak with a helpful representative about this missing package.",
+      "traduccion": "Me gustaría hablar con un representante atento sobre este paquete faltante.",
+      "comoSeLee": "aid laik tu spik uiz a JELP-ful re-pri-ZEN-ta-tiv a-BAUT dis MI-sing PA-key"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you help me with this damaged package, please? (petición educada: Could)",
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I'd like ___ exchange these boots for a bigger size. (partícula antes del verbo)",
+      "respuesta": "to"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you explain the return policy for online orders? (petición educada: Would)",
+      "respuesta": "Would"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Sorry, there ___ to be a mistake on my bill. (parece)",
+      "respuesta": "seems"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Excuse me, ___ speak with the store manager about my complaint.",
+      "opciones": [
+        "I'd like to",
+        "I'd like",
+        "I like to"
+      ],
+      "respuesta": "I'd like to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ say that again more slowly, please? The line is bad.",
+      "opciones": [
+        "Could you to",
+        "Could you",
+        "You could"
+      ],
+      "respuesta": "Could you"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "This isn't what I ordered, so I'd like ___ instead of store credit.",
+      "opciones": [
+        "to a refund",
+        "for refund",
+        "a full refund"
+      ],
+      "respuesta": "a full refund"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podrías cancelar mi pedido hoy, por favor?",
+      "opciones": [
+        "Could",
+        "you",
+        "cancel",
+        "my",
+        "order",
+        "today",
+        "please"
+      ],
+      "respuesta": "Could you cancel my order today please"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: me gustaría devolver este paquete dañado.",
+      "opciones": [
+        "I'd",
+        "like",
+        "to",
+        "return",
+        "this",
+        "damaged",
+        "package"
+      ],
+      "respuesta": "I'd like to return this damaged package"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Could you to check my shipping confirmation right away?",
+      "respuesta": "Could you check my shipping confirmation right away?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I'd like exchange this defective laptop for a new one.",
+      "respuesta": "I'd like to exchange this defective laptop for a new one."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Podría ayudarme con mi número de pedido?",
+      "respuesta": "Could you help me with my order number?",
+      "aceptadas": [
+        "could you help me with my order number",
+        "could you help me with my order number?",
+        "Would you help me with my order number?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Me gustaría un reembolso completo, por favor.",
+      "respuesta": "I'd like a full refund, please.",
+      "aceptadas": [
+        "i'd like a full refund please",
+        "I would like a full refund, please.",
+        "i would like a full refund please"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Would you mind ___ your order number again, please? (repeat)",
+      "respuesta": "repeating"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Would you ___ emailing me the warranty policy file? (importar)",
+      "respuesta": "mind"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Would you mind ___ on hold for a minute while I check? (wait)",
+      "respuesta": "waiting"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Would you mind ___ me a quick update on my delivery?",
+      "opciones": [
+        "to send",
+        "sending",
+        "send"
+      ],
+      "respuesta": "sending"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Would you mind signing this return form? — ___, here you go!",
+      "opciones": [
+        "Yes, I mind",
+        "Yes, I do",
+        "No, not at all"
+      ],
+      "respuesta": "No, not at all"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Would you mind ___ why the shipping fee is so high?",
+      "opciones": [
+        "explaining",
+        "to explain",
+        "explain"
+      ],
+      "respuesta": "explaining"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿le importaría revisar mi comprobante de compra?",
+      "opciones": [
+        "Would",
+        "you",
+        "mind",
+        "checking",
+        "my",
+        "proof",
+        "of",
+        "purchase"
+      ],
+      "respuesta": "Would you mind checking my proof of purchase"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿te importaría responder mi correo hoy?",
+      "opciones": [
+        "Would",
+        "you",
+        "mind",
+        "replying",
+        "to",
+        "my",
+        "email",
+        "today"
+      ],
+      "respuesta": "Would you mind replying to my email today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Would you mind to check if the replacement is ready?",
+      "respuesta": "Would you mind checking if the replacement is ready?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Would you mind hold on for one minute, please?",
+      "respuesta": "Would you mind holding on for one minute, please?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Le importaría esperar un minuto, por favor?",
+      "respuesta": "Would you mind waiting a minute, please?",
+      "aceptadas": [
+        "would you mind waiting a minute please",
+        "Would you mind waiting one minute, please?",
+        "Would you mind waiting for a minute, please?",
+        "Would you mind holding on for a minute, please?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Le importaría enviarme un reemplazo esta semana?",
+      "respuesta": "Would you mind sending me a replacement this week?",
+      "aceptadas": [
+        "would you mind sending me a replacement this week",
+        "would you mind sending me a replacement this week?",
+        "Would you mind sending a replacement this week?"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Peticiones y reclamos educados: Could you…?, Would you…? e I'd like to…",
+      "regla": "Usa **`Could you / Would you + verbo base…?`** para pedir ayuda o soluciones con amabilidad ('Could you help me with my order?'). Usa **`I'd like to + verbo`** ('I'd like to return this') o **`I'd like + sustantivo`** ('I'd like a full refund') para decir lo que necesitas sin sonar brusco.",
+      "trampa": "Después de 'Could you' y 'Would you' NO va 'to' ('Could you check?', no 'Could you to check?'). En cambio, 'I'd like' SÍ lleva 'to' antes de un verbo ('I'd like to exchange'), pero NO antes de un sustantivo ('I'd like a refund').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Cortesía avanzada con Would you mind + verbo-ing…?",
+      "regla": "Usa **`Would you mind + verbo-ing…?`** ('¿Te/Le importaría…?') para peticiones muy educadas en atención al cliente o en el trabajo ('Would you mind holding on?', 'Would you mind sending an update?'). Para aceptar con cortesía responde **'No, not at all!'** o **'Sure, no problem!'**.",
+      "trampa": "Después de 'Would you mind' SIEMPRE va **verbo en `-ing`** ('Would you mind checking?', jamás 'to check' ni 'check'). Y recuerda: para decir 'sí, claro' a 'Would you mind…?', responde **'No, not at all!'**.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

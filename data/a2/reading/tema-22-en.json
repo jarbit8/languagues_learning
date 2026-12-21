@@ -1,0 +1,383 @@
+{
+  "tema": 22,
+  "textos": [
+    {
+      "titulo": "Correo de reclamo por un pedido dañado",
+      "texto": "Hello Customer Service, I am writing to make a polite complaint about an online order I placed at your Toronto store ten days ago. My order number is five one nine four, and I bought a warm black winter coat with my credit card. First, the shipping took three days longer than your website promised, which was a big inconvenience because winter weather here is already very cold. Second, when the delivery finally arrived at my apartment door this morning, the package was open and badly damaged. When I took the black coat out of the package, it had a huge brown stain on the front, and the paper receipt was completely missing. I know shipping mistakes can come up during busy winter weeks, so I am writing to you calmly to find a fair solution. Since I cannot wear a damaged coat, I do not want store credit or an exchange. Instead, I'd like to return the coat and get a full refund to my credit card. I saved my online order email as proof of purchase and can send good photos right away. Could you help me with this return under your thirty-day policy? Also, would you mind emailing me a free return shipping form so I can send the package back tomorrow? Thank you for your helpful reply! Best, Carlos",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos ordered a warm black winter coat from a Toronto store ten days ago.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was missing from Carlos's damaged package?",
+          "opciones": [
+            "the paper receipt",
+            "the coat buttons",
+            "the winter scarf"
+          ],
+          "respuesta": "the paper receipt"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days late did Carlos's shipping arrive?",
+          "respuesta": "three days",
+          "aceptadas": ["3", "three", "3 days"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos asks customer service for store credit instead of a refund.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Carlos have as proof of purchase?",
+          "opciones": [
+            "his debit card bill",
+            "his online order email",
+            "his store gift card"
+          ],
+          "respuesta": "his online order email"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos paid two hundred fifty dollars for the black winter coat.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When does Carlos plan to send the damaged package back?",
+          "respuesta": "tomorrow",
+          "aceptadas": ["the next day"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Carlos ask the store to email him?",
+          "opciones": [
+            "a winter coat discount",
+            "a new tracking link",
+            "a free shipping form"
+          ],
+          "respuesta": "a free shipping form"
+        }
+      ]
+    },
+    {
+      "titulo": "Política de devoluciones y garantías de la tienda",
+      "texto": "Welcome to Canada Tech and Home in Vancouver! We want every customer to feel completely satisfied with every single purchase from our store or website. Please read our easy return and warranty policy carefully before shopping online or in person. First, most normal purchases can be returned within thirty days of delivery for a quick exchange or a full refund. To make a return, please bring your paper receipt or email confirmation as proof of purchase. Every refund always goes back to the same credit card, debit card, or cash payment you used at checkout. Second, if a delivery package arrives damaged, defective, or missing a part, we really apologize for the inconvenience! Call our customer service line with your order number right away, and a helpful representative will arrange free return shipping and send a fast replacement to your address. Third, laptops, cell phones, and home devices are all included under a one-year warranty. If your device stops working properly during the first year, our trained technicians will repair it or give you a fair replacement at zero cost. Please remember that clothes bought on final sale cannot get a cash refund, although we are always happy to offer store credit within fourteen days. Thank you for shopping with us!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Within how many days can most purchases be returned?",
+          "opciones": [
+            "within thirty days",
+            "within sixty days",
+            "within seven days"
+          ],
+          "respuesta": "within thirty days"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laptops, cell phones, and home devices have a one-year warranty at this store.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city is Canada Tech and Home?",
+          "respuesta": "Vancouver",
+          "aceptadas": ["vancouver"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What can customers get for clothes bought on final sale?",
+          "opciones": [
+            "a cash refund",
+            "store credit",
+            "free shipping"
+          ],
+          "respuesta": "store credit"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Customers must pay shipping fees when a package arrives defective.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Within how many days can customers get store credit for final-sale clothes?",
+          "respuesta": "fourteen days",
+          "aceptadas": ["14", "fourteen", "14 days"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The Vancouver store closes at six every Sunday evening.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you give customer service if your package arrives damaged?",
+          "opciones": [
+            "your apartment lease",
+            "your birthday date",
+            "your order number"
+          ],
+          "respuesta": "your order number"
+        }
+      ]
+    },
+    {
+      "titulo": "Una excelente experiencia de atención al cliente",
+      "texto": "Last month, Anna moved into a bright new apartment in Montreal and ordered a modern desk lamp and a big bedroom mirror online. The delivery arrived right on time on Wednesday afternoon, and the bedroom mirror looked amazing on her living room wall. However, when she plugged in the desk lamp and turned on the switch, nothing worked! She tested two different wall outlets and put in a new light bulb, yet the lamp was definitely defective. At first, Anna felt disappointed because she expected a long, tiring wait on the phone line. To her great surprise, when she called customer service, she only waited three short minutes on the line! A friendly representative named Sam answered right away and asked politely, How can I assist you today? Anna explained the issue calmly and shared her order number and email confirmation as proof of purchase. Sam apologized warmly for the inconvenience and did not put her on hold for long at all. Within five minutes, he arranged a free replacement lamp with fast shipping and told Anna she did not have to pay any extra fee. The new lamp arrived two days later and worked properly right away. Anna felt so satisfied with Sam's helpful service that she wrote a five-star online review that very evening!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The bedroom mirror arrived safely and looked amazing on Anna's wall.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes did Anna wait on the customer service phone line?",
+          "respuesta": "three minutes",
+          "aceptadas": ["3", "three", "3 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was wrong with the desk lamp Anna ordered?",
+          "opciones": [
+            "It would not turn on.",
+            "It was the wrong color.",
+            "It arrived three weeks late."
+          ],
+          "respuesta": "It would not turn on."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna had to wait three full weeks for the replacement lamp to arrive.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Anna try before calling customer service?",
+          "opciones": [
+            "buying a new desk cable",
+            "two outlets and a bulb",
+            "buying a second mirror"
+          ],
+          "respuesta": "two outlets and a bulb"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What was the helpful customer service representative's name?",
+          "respuesta": "Sam",
+          "aceptadas": ["sam"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna's roommate helped her carry the bedroom mirror up the stairs.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Anna do the evening her replacement lamp arrived?",
+          "opciones": [
+            "called the store manager",
+            "ordered two more chairs",
+            "wrote a five-star review"
+          ],
+          "respuesta": "wrote a five-star review"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo hacer un reclamo educado y efectivo",
+      "texto": "Every customer faces a delivery mistake or a defective purchase sooner or later. Maybe your online package arrived damaged, or maybe a restaurant check showed a wrong price at dinner. When a problem like that comes up in Canada or the United States, how you complain often decides your outcome! Being angry or rude to a customer service representative rarely solves an issue quickly, because employees are always much more helpful when customers speak to them kindly. First, get organized before you call the line or write an email. Keep your order number, paper receipt, or email confirmation right in front of you as proof of purchase, and take good photos of any damage beforehand. Second, start with polite questions instead of angry words. Say, Could you help me with my order? or There seems to be a mistake on my bill. Third, explain every detail calmly and ask for what feels fair: Would you mind sending a free replacement? or I'd like a full refund, please. If the first representative cannot solve a tricky complaint, stay calm and ask, I'd like to speak with your manager, please. Polite, calm words save time on the line, prevent awkward arguments, and almost always get you a fast, fair solution!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does the guide say being rude to a representative rarely works?",
+          "opciones": [
+            "Kind words get faster help.",
+            "Stores close lines right away.",
+            "Managers cancel all refunds."
+          ],
+          "respuesta": "Kind words get faster help."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The guide recommends keeping your order number and proof of purchase ready beforehand.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should you take good photos of beforehand if a package arrives broken?",
+          "respuesta": "any damage",
+          "aceptadas": ["damage", "the damage"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "You should never ask to speak with a manager if the first employee cannot help.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which polite sentence does the guide give for starting a complaint?",
+          "opciones": [
+            "Fix this broken thing now!",
+            "There seems to be a mistake.",
+            "Give me free store credit!"
+          ],
+          "respuesta": "There seems to be a mistake."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Phone complaints usually get solved faster than email complaints in Canada.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who can you politely ask to speak with if the first representative cannot solve a tricky complaint?",
+          "respuesta": "the manager",
+          "aceptadas": ["manager", "your manager", "a manager"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do polite, calm words almost always get you?",
+          "opciones": [
+            "a free restaurant lunch",
+            "a longer store warranty",
+            "a fast, fair solution"
+          ],
+          "respuesta": "a fast, fair solution"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolviendo un error de envío antes de un viaje",
+      "texto": "Two weeks before his summer vacation flight to Halifax, Eric ordered a strong black carry-on suitcase from an online travel store. The website promised fast delivery within five weekdays, so Eric felt relaxed and well ahead of schedule. On Monday morning, a big package arrived right at his apartment door, and Eric opened it right away. He was completely shocked when he saw a small pink backpack in the package instead of his black suitcase! Right away, Eric called the store's customer service line with his receipt ready. When representative Lisa answered, Eric stayed polite and said, Hello! There seems to be a mistake with order number seven three zero eight—this isn't what I ordered. Lisa put him on hold for two minutes to check the shipping details on her computer, then came back and apologized warmly for the inconvenience. Another customer had ordered the small pink backpack, and the shipping team switched the two addresses by accident! Eric calmly explained, I am flying to Halifax on Saturday morning. Would you mind sending my black suitcase with fast delivery before Friday? Lisa said yes right away! She emailed a free return form for the pink backpack and sent the right black suitcase that very afternoon. It arrived on Thursday at noon, and Eric packed calmly for Halifax!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric ordered a black carry-on suitcase two weeks before his flight to Halifax.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Eric find when he opened the package on Monday morning?",
+          "opciones": [
+            "a small pink backpack",
+            "a big blue winter coat",
+            "a broken desk lamp"
+          ],
+          "respuesta": "a small pink backpack"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes did Lisa put Eric on hold to check the shipping details?",
+          "respuesta": "two minutes",
+          "aceptadas": ["2", "two", "2 minutes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric missed his Saturday flight because the right suitcase arrived too late.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Eric get the wrong package on Monday?",
+          "opciones": [
+            "Eric clicked the wrong color.",
+            "The team switched addresses.",
+            "The store ran out of bags."
+          ],
+          "respuesta": "The team switched addresses."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric was flying to Halifax to visit his aunt and uncle for a week.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day at noon did Eric's black suitcase finally arrive?",
+          "respuesta": "Thursday",
+          "aceptadas": ["on thursday", "thursday noon"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the name of the helpful customer service representative?",
+          "opciones": [
+            "Maria",
+            "Laura",
+            "Lisa"
+          ],
+          "respuesta": "Lisa"
+        }
+      ]
+    },
+    {
+      "titulo": "Dos experiencias distintas en dos hoteles",
+      "texto": "Last winter, Rosa traveled for work to both Ottawa and Calgary and stayed at two different downtown hotels during the same cold month. Her two hotel stays showed her how much polite customer service really matters! At the first hotel in Ottawa, Rosa arrived exhausted after a delayed evening flight and realized the bedroom heater was completely broken. When she called the front desk politely to explain the issue and ask for help, the employee sounded rude and cold. He told her no technician was available before Monday morning and did not offer another room or apologize for the big inconvenience. Rosa felt very cold all night in her winter coat and thought that bad service was completely unacceptable, so she decided she would never stay at that hotel again. Two weeks later, Rosa checked in at a modern hotel in Calgary and noticed a small water leak under the bathroom sink. She walked down to the front desk and explained the problem calmly to the manager. Right away, the polite manager apologized warmly, moved Rosa to a brighter, more spacious room on the fourth floor, and offered her free breakfast the next morning as a fair solution. Rosa left Calgary completely satisfied and happily recommended that hotel to all her coworkers!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was broken in Rosa's hotel room in Ottawa?",
+          "opciones": [
+            "the bedroom heater",
+            "the bathroom sink",
+            "the kitchen faucet"
+          ],
+          "respuesta": "the bedroom heater"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Rosa traveled to Ottawa and Calgary for work last winter.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which floor was Rosa's new spacious room in Calgary on?",
+          "respuesta": "fourth floor",
+          "aceptadas": ["fourth", "the fourth floor", "4th", "4th floor"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The front desk employee in Ottawa quickly moved Rosa to a warm room.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What problem did Rosa find in her first room in Calgary?",
+          "opciones": [
+            "a noisy street outside",
+            "a leaking bathroom sink",
+            "a broken window lock"
+          ],
+          "respuesta": "a leaking bathroom sink"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Rosa stayed four nights at the hotel in Calgary.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What free food did the Calgary hotel manager offer Rosa the next morning?",
+          "respuesta": "breakfast",
+          "aceptadas": ["free breakfast"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who did Rosa recommend the Calgary hotel to after her trip?",
+          "opciones": [
+            "her university friends",
+            "her Canadian neighbors",
+            "all her coworkers"
+          ],
+          "respuesta": "all her coworkers"
+        }
+      ]
+    }
+  ]
+}

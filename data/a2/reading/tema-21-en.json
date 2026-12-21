@@ -1,0 +1,383 @@
+{
+  "tema": 21,
+  "textos": [
+    {
+      "titulo": "Guía de seguridad para viajes por carretera",
+      "texto": "Taking a summer road trip across Canada is an unforgettable adventure, as long as you plan for safety beforehand. Many excited drivers only think about scenic views, fun stops, and nice pictures, yet forgetting easy safety checks can cause serious trouble on long highways. First, verify your tires, car lights, and gas before you leave home early in the morning. If you inspect your car early, you will prevent a flat tire or sudden car trouble far away from any gas station or mechanic. Second, always pack a practical emergency bag in the back of your car just in case. Put in a bright flashlight, extra batteries, clean water, tasty snacks, a phone charger, and a warm sweater. What if you face a sudden storm or a long highway detour at night? If you have clean water and a flashlight on the safe side, you will stay calm and under control while waiting for help. Third, pay close attention to traffic apps and road warnings along your whole route. Taking a small forest shortcut might look faster on a map, but it is often risky and a waste of time. Remember the wise old saying: better safe than sorry! If all goes well, smart planning will make your whole road trip peaceful and fun.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Inspecting tires and car lights before leaving helps prevent sudden car trouble.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does the guide warn about taking small forest shortcuts?",
+          "opciones": [
+            "They are risky and slow.",
+            "They always charge high fees.",
+            "They have no scenic views."
+          ],
+          "respuesta": "They are risky and slow."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where in the car should drivers keep their practical emergency bag?",
+          "respuesta": "the back",
+          "aceptadas": ["in the back", "back"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Packing a flashlight and extra water is only practical during winter trips.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you put in an emergency car bag along with water and snacks?",
+          "opciones": [
+            "board games and bright balloons",
+            "a flashlight and warm sweater",
+            "new summer shoes and a guitar"
+          ],
+          "respuesta": "a flashlight and warm sweater"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Canadian mechanics tell drivers to check car tires every second Monday.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What wise old saying does the guide tell drivers to remember?",
+          "respuesta": "better safe",
+          "aceptadas": ["better safe than sorry"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the result if you have water and a flashlight during a night delay?",
+          "opciones": [
+            "Your car will fix itself.",
+            "Traffic jams will end fast.",
+            "You will stay calm."
+          ],
+          "respuesta": "You will stay calm."
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre problemas técnicos antes del examen",
+      "texto": "Hello Students, Our final online history exam is this Friday morning at nine, so I am sending you a few practical reminders to prevent computer trouble. Last semester, several students lost their whole essay because their laptop froze ten minutes before the deadline! Please make sure you have a strong backup plan so you do not face that worst-case scenario. First, if you write your answers in a document that backs up automatically to cloud storage, you will never lose your work if your screen suddenly goes black. Second, verify your wifi connection and restart your laptop on Thursday night; otherwise, a sudden software update might start right during the exam! Third, keep your laptop charger plugged in the whole time so your battery cannot run out in the middle of an important question. What if your home wifi suddenly goes offline on Friday morning? As long as you email me from your cell phone right away and send a photo of the error message, we can arrange a good alternative time slot later that day. Do not wait to log in at nine o'clock—log in at eight forty-five on the safe side so everything is under control. If all goes well, everyone will finish calmly and on time! Professor Smith",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should students restart their laptops on Thursday night?",
+          "opciones": [
+            "to prevent sudden updates",
+            "to lose old flashcards",
+            "to save energy bills"
+          ],
+          "respuesta": "to prevent sudden updates"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Professor Smith's final online history exam starts at nine on Friday morning.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time should students log in on Friday morning on the safe side?",
+          "respuesta": "eight forty-five",
+          "aceptadas": ["8:45", "at eight forty-five", "at 8:45"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How can students prevent losing work if their screen goes black?",
+          "opciones": [
+            "by printing every single minute",
+            "by backing up on cloud storage",
+            "by turning off their home wifi"
+          ],
+          "respuesta": "by backing up on cloud storage"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Students who lose home wifi will automatically fail the final exam.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should a student send a photo of if home wifi goes offline?",
+          "respuesta": "error message",
+          "aceptadas": ["the error message"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Professor Smith will grade all final exams by Sunday evening.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What happened to several students ten minutes before last semester's deadline?",
+          "opciones": [
+            "Their bus was delayed.",
+            "Their power went out.",
+            "Their laptop froze."
+          ],
+          "respuesta": "Their laptop froze."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo evitar problemas al alquilar un departamento",
+      "texto": "Renting your first apartment in a busy city like Vancouver can feel very exciting, yet signing a lease too fast is risky! If you sign a one-year lease without inspecting the apartment carefully beforehand, you might face expensive maintenance issues and daily headaches later! Here are four wise steps to keep everything under control. First, inspect every room in person during the day when it is bright. Turn on the kitchen and bathroom faucets to verify there are no leaks or clogged drains, check the door locks, and test the heater and wall outlets. If you find any broken part before moving in, ask the landlord by email to fix it first. Second, take good photos of the walls, floor, kitchen, and furniture on your very first day—just in case there is an argument about your deposit when you move out later. Third, read the whole lease slowly and verify if utilities, basement laundry, and a parking spot are included in the monthly rent; otherwise, your real expenses could be much higher than your budget. Finally, walk around the neighborhood in the evening to check safety and quiet streets. As long as you take your time and verify every detail, you will find a comfortable home without any big trouble.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Checking faucets, locks, and heaters before moving in prevents maintenance issues.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When should you take photos of the walls and floor when moving in?",
+          "respuesta": "first day",
+          "aceptadas": ["the first day", "your first day", "very first day"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why should tenants take photos of the apartment on day one?",
+          "opciones": [
+            "to save their deposit",
+            "to post on social media",
+            "to compare rent prices"
+          ],
+          "respuesta": "to save their deposit"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Utilities and parking spots are always included in every Vancouver lease.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does the passage say to walk around the neighborhood in the evening?",
+          "opciones": [
+            "to meet the new landlord",
+            "to check safety and quiet",
+            "to find a cheap cozy café"
+          ],
+          "respuesta": "to check safety and quiet"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How should you ask the landlord to fix a broken part before moving in?",
+          "respuesta": "by email",
+          "aceptadas": ["email"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Landlords in Vancouver must paint apartments every two years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What could be the consequence if you do not verify if utilities are included?",
+          "opciones": [
+            "Your lease ends early.",
+            "Your roommates leave fast.",
+            "Your expenses run higher."
+          ],
+          "respuesta": "Your expenses run higher."
+        }
+      ]
+    },
+    {
+      "titulo": "Un desvío inesperado durante una excursión",
+      "texto": "Last Saturday, Mia and Noah took the early morning ferry to a quiet forested island in Quebec for a full-day hiking adventure. The weather was sunny and cool, and they started walking along the popular waterfall trail at nine in the morning. However, after walking for an hour, they came to a big red warning sign across the path: strong wind from Friday night had broken two huge trees right across the trail! Noah looked at a small slippery shortcut going straight down toward the river, yet Mia warned him right away. She told him that if they took that risky shortcut, one of them could fall and break an ankle far away from any clinic or road. Instead, Mia opened the offline map she had downloaded on her cell phone on Friday evening just in case—a very wise backup plan because there was zero cell phone signal in the forest! On the map, they found an effective alternative: a safe lake detour that took only thirty extra minutes. Because they had packed extra water, sandwiches, and a bright flashlight on the safe side, everything stayed under control. They enjoyed a breathtaking view of the calm lake and caught the five o'clock ferry back right on time!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why could Mia and Noah not continue on the waterfall trail?",
+          "opciones": [
+            "Two huge trees fell down.",
+            "A cold river was too high.",
+            "A big dog sat on the path."
+          ],
+          "respuesta": "Two huge trees fell down."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There was no cell phone signal in the forest during Mia and Noah's hike.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many extra minutes did the safe lake detour take?",
+          "respuesta": "thirty minutes",
+          "aceptadas": ["30", "thirty", "30 minutes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia and Noah missed the five o'clock ferry back from the island.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Mia warn Noah not to take the slippery shortcut?",
+          "opciones": [
+            "It was much longer.",
+            "Someone could break an ankle.",
+            "The ferry did not stop there."
+          ],
+          "respuesta": "Someone could break an ankle."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah forgot to bring his camera on the Quebec island trip.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Mia and Noah start walking on the waterfall trail?",
+          "respuesta": "nine",
+          "aceptadas": ["9", "9:00", "nine in the morning"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Mia find the safe lake detour with no signal?",
+          "opciones": [
+            "She asked a local guide.",
+            "She called park safety.",
+            "She used an offline map."
+          ],
+          "respuesta": "She used an offline map."
+        }
+      ]
+    },
+    {
+      "titulo": "Soluciones prácticas para el estrés estudiantil",
+      "texto": "Every semester, thousands of university students face the same hard obstacle: falling behind before final exams. When deadlines arrive all at once, many stressed students panic and try a risky quick fix—staying up all night drinking hot coffee and reading the whole class book at once. Sadly, university professors warn that studying all night is a waste of time! If you sleep only two hours before a difficult exam, you will feel dizzy, forget easy answers, and make careless mistakes on every question. There is a much more effective solution. First, break every big assignment into small daily tasks on a tidy checklist. If you review your lecture notes and flashcards for thirty minutes every weekday, you will catch up little by little without feeling tired or scared. Second, join a small study group with two or three reliable classmates. Talking about a tricky math or science idea together helps everyone remember it much better. Third, turn off cell phone notifications while studying; otherwise, a one-hour study plan turns into three wasted hours! Finally, make sure you sleep eight hours, eat healthy food, and go for short walks outdoors. As long as you care for your energy and study every day, you will pass your exams calmly.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Studying all night before an exam often causes tired students to make careless mistakes.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long should students review notes every weekday according to the guide?",
+          "opciones": [
+            "for thirty minutes",
+            "for five full hours",
+            "for five short minutes"
+          ],
+          "respuesta": "for thirty minutes"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours of sleep should students make sure to get?",
+          "respuesta": "eight hours",
+          "aceptadas": ["8", "eight", "8 hours"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The guide says studying alone is always better than joining a study group.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should students turn off while studying to avoid wasting time?",
+          "opciones": [
+            "their desk lamp",
+            "phone notifications",
+            "their laptop charger"
+          ],
+          "respuesta": "phone notifications"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Drinking green tea during lectures helps students get higher grades.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many reliable classmates are good for a small study group?",
+          "respuesta": "two three",
+          "aceptadas": ["two or three", "2 or 3", "2-3"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the result if you break a big assignment into small daily tasks?",
+          "opciones": [
+            "Your professor cancels it.",
+            "Your deadlines end early.",
+            "You catch up calmly."
+          ],
+          "respuesta": "You catch up calmly."
+        }
+      ]
+    },
+    {
+      "titulo": "Manejando un corte de energía en invierno",
+      "texto": "Living in a cold winter city like Winnipeg teaches people why a home backup plan is never a waste of time. Last January, a strong ice storm hit the city in the evening and caused a six-hour power outage across Lisa's whole neighborhood. Suddenly, every lamp, heater, and wifi device in her apartment shut off, and outside temperatures fell far under zero degrees! Some neighbors panicked because their cell phone batteries were almost empty and they had no flashlights at home. Good thing Lisa had made a smart backup plan back in the fall—better safe than sorry! She knew that if she opened her apartment door or fridge too often, all the warm air would leave quickly and her cold food could go bad. Right away, she put on warm socks, two cozy sweaters, and her long winter scarf. Next, she turned on a bright battery flashlight from her kitchen closet and plugged her cell phone into a charged backup battery. Because she kept easy soup, cheese, and bread in her kitchen, she ate a calm dinner by flashlight and read a favorite book before the lights came back on at midnight. When you plan for the worst-case scenario, a winter emergency stays completely under control!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did the winter power outage last in Lisa's neighborhood?",
+          "opciones": [
+            "six full hours",
+            "two full days",
+            "thirty minutes"
+          ],
+          "respuesta": "six full hours"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lisa had already made her emergency backup plan ahead of time in the fall.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city was the January ice storm?",
+          "respuesta": "Winnipeg",
+          "aceptadas": ["winnipeg"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lisa opened her fridge often during the outage to check her food.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Lisa do after eating dinner during the power outage?",
+          "opciones": [
+            "drove to a hotel",
+            "read a favorite book",
+            "streamed a new series"
+          ],
+          "respuesta": "read a favorite book"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lisa's landlord called every tenant in the building during the storm.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "At what time did the lights finally come back on?",
+          "respuesta": "midnight",
+          "aceptadas": ["at midnight", "12:00"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did some of Lisa's neighbors panic during the storm?",
+          "opciones": [
+            "Their water pipes broke.",
+            "Their car tires went flat.",
+            "Their phones had low battery."
+          ],
+          "respuesta": "Their phones had low battery."
+        }
+      ]
+    }
+  ]
+}

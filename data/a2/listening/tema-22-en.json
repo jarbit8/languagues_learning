@@ -1,0 +1,335 @@
+{
+  "tema": 22,
+  "dialogos": [
+    {
+      "titulo": "Devolviendo unos zapatos dañados",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hello! Could you help me with an online order that arrived damaged today?" },
+        { "hablante": "Paul", "texto": "Sure! How can I assist you? Could you give me your order number?" },
+        { "hablante": "Ana", "texto": "Yes, my order number is four eight two zero. I ordered black shoes." },
+        { "hablante": "Paul", "texto": "Hold on, please. Let me check our system. What is wrong with them?" },
+        { "hablante": "Ana", "texto": "The package was open, the shoes are damaged, and the receipt was missing." },
+        { "hablante": "Paul", "texto": "Sorry for the inconvenience! Would you like a free replacement or store credit?" },
+        { "hablante": "Ana", "texto": "Actually, I'd like a full refund instead, please. Is that fair under your policy?" },
+        { "hablante": "Paul", "texto": "Yes, our thirty-day return policy gives a full refund for damaged orders." },
+        { "hablante": "Ana", "texto": "Great! Do I need proof of purchase since the paper receipt was missing?" },
+        { "hablante": "Paul", "texto": "Your email confirmation is proof of purchase, and return shipping is free." },
+        { "hablante": "Ana", "texto": "Thank you! You have been very polite and helpful today." },
+        { "hablante": "Paul", "texto": "You're welcome! I'll email your shipping form right away so you feel satisfied." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ana ask for instead of a replacement?",
+          "opciones": [
+            "a full refund",
+            "store credit",
+            "a big discount"
+          ],
+          "respuesta": "a full refund"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana has to pay for return shipping under the store policy.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days is the store's return policy?",
+          "respuesta": "thirty days",
+          "aceptadas": ["30", "thirty", "30 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What can Ana use as proof of purchase?",
+          "opciones": [
+            "her paper receipt",
+            "her email confirmation",
+            "her checking account"
+          ],
+          "respuesta": "her email confirmation"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana says Paul has been very polite and helpful.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Un paquete equivocado",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hi! I'd like to explain a delivery problem. There seems to be a mistake with my package." },
+        { "hablante": "Ben", "texto": "Good afternoon! I am a customer service representative. What happened with your delivery?" },
+        { "hablante": "Laura", "texto": "This isn't what I ordered! I bought a blue coat, but I got a red sweater." },
+        { "hablante": "Ben", "texto": "Oh, I'm sorry for the inconvenience! I'll put you on hold for one minute to check." },
+        { "hablante": "Laura", "texto": "Okay, no problem. Take your time." },
+        { "hablante": "Ben", "texto": "Thank you for waiting! I found the mistake—our shipping team sent the wrong package." },
+        { "hablante": "Laura", "texto": "Could you exchange it for the blue coat I first ordered?" },
+        { "hablante": "Ben", "texto": "Definitely! Would you mind returning the red sweater using our free shipping form?" },
+        { "hablante": "Laura", "texto": "Not at all! When will you deliver the blue coat to my address?" },
+        { "hablante": "Ben", "texto": "We will send it today, so it will arrive at your apartment by Friday afternoon." },
+        { "hablante": "Laura", "texto": "That works for me! Thank you for being so helpful." },
+        { "hablante": "Ben", "texto": "You're welcome! We want every customer to feel satisfied with our service." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Laura got a red sweater instead of the blue coat she ordered.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will the blue coat arrive at Laura's apartment?",
+          "opciones": [
+            "by Monday morning",
+            "by Wednesday noon",
+            "by Friday afternoon"
+          ],
+          "respuesta": "by Friday afternoon"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who made the mistake with Laura's package?",
+          "respuesta": "shipping team",
+          "aceptadas": ["the shipping team"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura does not want to return the red sweater to the store.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ben do for one minute during the call?",
+          "opciones": [
+            "puts Laura on hold",
+            "cancels Laura's order",
+            "calls Laura's landlord"
+          ],
+          "respuesta": "puts Laura on hold"
+        }
+      ]
+    },
+    {
+      "titulo": "Una laptop defectuosa bajo garantía",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Excuse me! Could you help me with this laptop I bought here two months ago?" },
+        { "hablante": "Lucas", "texto": "Sure! How can I assist you today?" },
+        { "hablante": "Emma", "texto": "The screen is defective. It turns black and freezes every single hour." },
+        { "hablante": "Lucas", "texto": "Sorry for the inconvenience! Would you mind showing me your proof of purchase?" },
+        { "hablante": "Emma", "texto": "Here is my paper receipt. I remember it came with a one-year warranty." },
+        { "hablante": "Lucas", "texto": "Let me verify the date. Yes! Defective laptops are included in your warranty." },
+        { "hablante": "Emma", "texto": "Could you give me a replacement today, or do I have to wait for a repair?" },
+        { "hablante": "Lucas", "texto": "Since the laptop is defective, our policy gives you a new replacement right away!" },
+        { "hablante": "Emma", "texto": "Awesome! I don't want store credit—I really need a working laptop for classes." },
+        { "hablante": "Lucas", "texto": "No problem—we have the same laptop right here in the back room." },
+        { "hablante": "Emma", "texto": "Thank you so much! That is a really fair warranty policy." },
+        { "hablante": "Lucas", "texto": "I'm happy you're satisfied! Let's test the new screen together before you leave." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Emma buy the defective laptop?",
+          "opciones": [
+            "two weeks ago",
+            "two months ago",
+            "two years ago"
+          ],
+          "respuesta": "two months ago"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long is the warranty on Emma's laptop?",
+          "respuesta": "one year",
+          "aceptadas": ["1 year", "a year", "one-year"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma prefers store credit instead of a replacement laptop.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lucas offer to do before Emma leaves?",
+          "opciones": [
+            "install a free game",
+            "return her old cable",
+            "test the new screen"
+          ],
+          "respuesta": "test the new screen"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma brought her paper receipt as proof of purchase.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Un error en la cuenta del restaurante",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Excuse me! I'd like to speak with the restaurant manager, please." },
+        { "hablante": "Joel", "texto": "Good evening! I am the manager, Joel. How can I assist you?" },
+        { "hablante": "Maria", "texto": "Thank you for coming over. There seems to be a mistake on our check." },
+        { "hablante": "Joel", "texto": "Oh, I'm sorry to hear that! Would you mind explaining what looks wrong?" },
+        { "hablante": "Maria", "texto": "We only ordered two soups and two glasses of juice, but the check shows four coffees." },
+        { "hablante": "Joel", "texto": "Let me take a look. Oh! You are right—those coffees were for the next table!" },
+        { "hablante": "Maria", "texto": "Could you fix the check before we pay by credit card?" },
+        { "hablante": "Joel", "texto": "Sure! Hold on, please. I will print the right check right away." },
+        { "hablante": "Maria", "texto": "Thanks! The soup was delicious, and I just wanted to be polite about the mistake." },
+        { "hablante": "Joel", "texto": "Thank you for being kind! Sorry for the inconvenience—your dessert this evening is free." },
+        { "hablante": "Maria", "texto": "Oh, how kind and fair! That makes us very happy." },
+        { "hablante": "Joel", "texto": "Thank you for visiting us, and I hope you enjoy the rest of your evening!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many extra coffees were wrongly put on Maria's check?",
+          "respuesta": "four",
+          "aceptadas": ["4", "four coffees", "4 coffees"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria plans to pay the right check by credit card.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why were the extra coffees on Maria's check?",
+          "opciones": [
+            "They were for another table.",
+            "Maria ordered them by mistake.",
+            "The waiter forgot their juice."
+          ],
+          "respuesta": "They were for another table."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria was rude to the manager when explaining the mistake.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Joel offer Maria for the inconvenience?",
+          "opciones": [
+            "a free coffee",
+            "a free dessert",
+            "a free salad"
+          ],
+          "respuesta": "a free dessert"
+        }
+      ]
+    },
+    {
+      "titulo": "Cancelando un pedido retrasado",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hello! I've been waiting on this customer service line for twenty minutes!" },
+        { "hablante": "Lee", "texto": "Good morning! Sorry for the wait and the inconvenience. How can I assist you?" },
+        { "hablante": "Sofia", "texto": "I ordered a desk lamp ten days ago, and I still haven't gotten a delivery or reply." },
+        { "hablante": "Lee", "texto": "Could you say your order number so I can check the shipping update?" },
+        { "hablante": "Sofia", "texto": "Yes, it is nine one five three. Ten days with no reply is unacceptable!" },
+        { "hablante": "Lee", "texto": "Could you say that again, please? The phone line sounded a little quiet." },
+        { "hablante": "Sofia", "texto": "Sure—nine, one, five, three. I'd like to cancel the order completely." },
+        { "hablante": "Lee", "texto": "Got it! I see the package is still delayed at our Toronto store. I can cancel it now." },
+        { "hablante": "Sofia", "texto": "Thank you! Would you mind sending an email confirmation of my full refund?" },
+        { "hablante": "Lee", "texto": "Not at all! Your refund will return to your debit card within three weekdays." },
+        { "hablante": "Sofia", "texto": "Okay, thank you for your quick help. That sounds fair to me." },
+        { "hablante": "Lee", "texto": "Sorry again for the delay! Have a nice day." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia already got an email reply about her desk lamp yesterday.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sofia order ten days ago?",
+          "opciones": [
+            "a wall mirror",
+            "a kitchen chair",
+            "a desk lamp"
+          ],
+          "respuesta": "a desk lamp"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia waited twenty minutes on the customer service line.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city is Sofia's delayed package still sitting?",
+          "respuesta": "Toronto",
+          "aceptadas": ["toronto"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When will the refund return to Sofia's debit card?",
+          "opciones": [
+            "within three weekdays",
+            "within ten weekdays",
+            "within two full weeks"
+          ],
+          "respuesta": "within three weekdays"
+        }
+      ]
+    },
+    {
+      "titulo": "Queja sobre una habitación de hotel",
+      "lineas": [
+        { "hablante": "Kate", "texto": "Excuse me! Could I make a polite complaint about room three zero four?" },
+        { "hablante": "Mark", "texto": "Sure! I am Mark, the hotel manager. What is the problem with your room?" },
+        { "hablante": "Kate", "texto": "The air conditioning is broken, and the bathroom sink has a slow leak." },
+        { "hablante": "Mark", "texto": "Oh, that is unacceptable! I am really sorry for the inconvenience." },
+        { "hablante": "Kate", "texto": "Also, I called the front desk earlier, and the employee sounded kind of rude." },
+        { "hablante": "Mark", "texto": "I apologize! Every guest should get polite and helpful service here." },
+        { "hablante": "Kate", "texto": "Would you mind moving me to a quiet room with working air conditioning?" },
+        { "hablante": "Mark", "texto": "I'll take care of that right away! We have a spacious room on the fifth floor." },
+        { "hablante": "Kate", "texto": "Thank you! Could someone also help bring my big suitcase up?" },
+        { "hablante": "Mark", "texto": "Definitely! To make things fair, we won't charge you for breakfast tomorrow morning." },
+        { "hablante": "Kate", "texto": "That is very kind of you, Mark. Now I feel much more satisfied!" },
+        { "hablante": "Mark", "texto": "Here is your new key. Please let me know if you need anything!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which floor is Kate's new hotel room on?",
+          "opciones": [
+            "the third floor",
+            "the fifth floor",
+            "the first floor"
+          ],
+          "respuesta": "the fifth floor"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Both the air conditioning and the bathroom sink had problems in Kate's first room.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Mark give Kate free of charge to make things fair?",
+          "opciones": [
+            "a taxi ride to downtown",
+            "an extra night at the hotel",
+            "breakfast tomorrow morning"
+          ],
+          "respuesta": "breakfast tomorrow morning"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Kate want someone to help bring up to her new room?",
+          "respuesta": "big suitcase",
+          "aceptadas": ["suitcase", "her suitcase", "her big suitcase"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The employee Kate spoke with earlier on the phone was very polite.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "tema": 20,
+  "textos": [
+    {
+      "titulo": "El futuro de las ciudades y la energía limpia",
+      "texto": "In the near future, big cities in Canada and the United States will probably look very different from today. Because city populations are growing every single year, city planners expect more people will live in modern apartments close to downtown instead of huge houses far away. Daily traffic jams are already a big headache for drivers, so big cities will definitely build faster subways, better train stations, and safe bike roads across downtown neighborhoods. Clean energy is another huge trend right now. As our climate gets warmer, towns and cities will likely stop using old gas buses and buy quiet buses powered by clean wind and sun energy. Some professors predict that driving your own car downtown every day might become very expensive or unlikely when running errands. However, not every prediction is sure! Perhaps remote work will grow so fast that smaller coastal towns and quiet mountain villages will also see strong population growth. People who work online from home won't need to rent an apartment right next to an expensive city center anymore. One thing is definitely likely: clean energy, better trains, and smarter apartments will change how families live and travel. Sooner or later, greener cities will bring healthier air, quieter streets, and a stronger economy for everyone.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "City planners expect more people will live in apartments close to downtown.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What kind of energy will future city buses likely use?",
+          "opciones": [
+            "clean wind and sun",
+            "old gas and rain",
+            "hot water and ice"
+          ],
+          "respuesta": "clean wind and sun"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What daily problem makes cities want to build faster subways?",
+          "respuesta": "traffic jams",
+          "aceptadas": ["traffic", "jams", "a traffic jam"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage says every future prediction about cities is completely sure.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why might smaller towns and villages also see population growth?",
+          "opciones": [
+            "because subways will close",
+            "because remote work may grow",
+            "because winters will stop"
+          ],
+          "respuesta": "because remote work may grow"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Vancouver will build three new subway bridges before next summer.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What will greener cities bring along with quieter streets and a stronger economy?",
+          "respuesta": "healthier air",
+          "aceptadas": ["clean air", "air"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What might become very expensive when running errands in big cities?",
+          "opciones": [
+            "riding a bike downtown",
+            "taking a fast train",
+            "driving your own car"
+          ],
+          "respuesta": "driving your own car"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo sobre el pronóstico del fin de semana",
+      "texto": "Hi Sarah, I just checked the weekend weather forecast for our coastal road trip near Halifax, and I wanted to send you a quick update before Friday! Sadly, the latest forecast predicts strong wind and dark clouds on Saturday morning, and chances are it will probably rain all afternoon. Because of the rain, hiking the high mountain trail will likely be slippery and dangerous, so I doubt we will want to spend Saturday outdoors in the cold wind. Don't worry, however—we still have several fun possibilities for the day! Perhaps we can visit the historic harbor museum in the morning and eat hot fish soup and bread at a cozy downtown restaurant for lunch. After lunch, we might walk around the big downtown market or watch an afternoon comedy at the movie theater. What do you think about that plan? Let me know which idea sounds best to you! No worries about packing extra things—I'll bring two big umbrellas, warm sweaters, and tasty snacks in the car this evening. I'll also check museum ticket prices online and get back to you tomorrow before noon. Great news too: the Sunday weather forecast looks much sunnier and brighter! Chances are the sun will definitely come out on Sunday morning, so we'll still enjoy a breathtaking coastal walk before driving home! Best, Elena",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does the weather forecast predict for Saturday afternoon near Halifax?",
+          "opciones": [
+            "likely afternoon rain",
+            "warm sunny beaches",
+            "cold winter snow"
+          ],
+          "respuesta": "likely afternoon rain"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena thinks hiking the mountain trail on Saturday will probably be slippery.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What kind of soup does Elena talk about eating for lunch downtown?",
+          "respuesta": "fish soup",
+          "aceptadas": ["hot fish soup", "fish"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Elena offer to bring in the car?",
+          "opciones": [
+            "tents and flashlights",
+            "umbrellas and sweaters",
+            "boots and sunscreen"
+          ],
+          "respuesta": "umbrellas and sweaters"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The Sunday weather forecast predicts another dark, rainy morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When will Elena get back to Sarah about museum ticket prices?",
+          "respuesta": "before noon",
+          "aceptadas": ["tomorrow", "tomorrow before noon"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah is driving her parents' car to Halifax on Friday night.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What kind of movie might Elena and Sarah watch on Saturday afternoon?",
+          "opciones": [
+            "a dark thriller",
+            "a history documentary",
+            "a fun comedy"
+          ],
+          "respuesta": "a fun comedy"
+        }
+      ]
+    },
+    {
+      "titulo": "Automatización y carreras del futuro",
+      "texto": "Every year, new software tools and smart automation change how companies work around the world. Many university students ask themselves what the future economy will look like and which careers will see the biggest growth. Most university professors and company managers predict that automation will definitely take over boring office tasks, like checking long lists of numbers or organizing old paper forms. Because of this strong trend, some easy routine jobs might end or get much smaller in the near future. On the other hand, automation will probably bring thousands of exciting new opportunities! Programmers, engineers, and software technicians will be very likely to earn high salaries and build strong careers, because companies always need smart people to build, test, and repair difficult computer systems. Careers full of caring, listening, and real friendship with people are also unlikely to end any time soon. Doctors, nurses, teachers, and restaurant cooks bring warm care, heart, and smart new ideas that computers cannot easily do. No one knows every future outcome for sure—you never know what amazing new software or devices will arrive in ten years! However, students who keep learning new skills, stay flexible, and speak two languages will definitely succeed sooner or later in any future economy.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Professors and managers predict automation will take over boring office tasks.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many languages should students speak to help them succeed in the future economy?",
+          "respuesta": "two languages",
+          "aceptadas": ["two", "2", "2 languages"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why will programmers and engineers likely earn strong salaries?",
+          "opciones": [
+            "Companies need system repairs.",
+            "Offices will stop using screens.",
+            "Universities will become free."
+          ],
+          "respuesta": "Companies need system repairs."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage predicts that computers will quickly replace all nurses and teachers.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which careers are unlikely to end because people need real care?",
+          "opciones": [
+            "cashiers and office drivers",
+            "doctors, nurses, and teachers",
+            "waiters and store salespersons"
+          ],
+          "respuesta": "doctors, nurses, and teachers"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Within how many years does the passage say we never know what new software will arrive?",
+          "respuesta": "ten years",
+          "aceptadas": ["10", "ten", "10 years"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Canada will offer free computer science tuition to every teenager next year.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the main message of the passage about the future economy?",
+          "opciones": [
+            "All office jobs will end.",
+            "Automation will stop growing.",
+            "Flexible students will succeed."
+          ],
+          "respuesta": "Flexible students will succeed."
+        }
+      ]
+    },
+    {
+      "titulo": "Una decisión espontánea en el aeropuerto",
+      "texto": "Last Friday, Mark arrived at the Calgary airport early in the morning to fly to Toronto for his parents' thirtieth wedding anniversary dinner. Everything looked calm at first, so he checked in quickly and drank a cup of hot coffee near his departure gate. Suddenly, a voice came over the airport speaker with bad news: because of a strong winter storm in Winnipeg, Mark's plane had a four-hour delay! Mark felt worried and very uncertain about the outcome right away. If he waited for that delayed flight, he would probably land in Toronto at eight in the evening and miss the big family toast, speech, and anniversary cake. Instead of sitting in his chair and worrying for four hours, Mark made a spontaneous decision. He walked calmly over to the gate desk and kindly asked the airport employee if there was any possibility of getting an earlier seat. The kind employee checked her computer screen, clicked a few buttons, and smiled! She told Mark that one passenger had just canceled a reservation on a direct Toronto flight leaving in thirty minutes! She offered Mark that open seat at zero extra fee. Mark felt hugely relieved, thanked her warmly, and texted his mom right away: No worries, Mom! I'll grab the earlier flight and definitely make it in time for dinner!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was Mark flying from Calgary to Toronto on Friday?",
+          "opciones": [
+            "for his parents' party",
+            "for a university midterm",
+            "for a software interview"
+          ],
+          "respuesta": "for his parents' party"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark's first flight had a four-hour delay because of a storm in Winnipeg.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which wedding anniversary were Mark's parents celebrating?",
+          "respuesta": "thirtieth",
+          "aceptadas": ["30th", "30", "thirty"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark had to pay a two-hundred-dollar extra fee for the earlier direct flight.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How soon was the earlier direct flight to Toronto leaving?",
+          "opciones": [
+            "in ten minutes",
+            "in thirty minutes",
+            "in four hours"
+          ],
+          "respuesta": "in thirty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark's older brother drove him to the Calgary airport at six in the morning.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who did Mark text right away after getting the new seat?",
+          "respuesta": "his mom",
+          "aceptadas": ["mom", "his mother", "mother"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was an open seat available on the earlier direct flight?",
+          "opciones": [
+            "The plane had extra chairs.",
+            "The storm stopped early.",
+            "One passenger canceled."
+          ],
+          "respuesta": "One passenger canceled."
+        }
+      ]
+    },
+    {
+      "titulo": "Ahorrando dinero para el futuro",
+      "texto": "Planning a monthly budget can feel hard when you are young, mostly in expensive Canadian cities like Toronto or Vancouver. Economy trends show that monthly rent, supermarket food, and bus ticket prices will probably keep growing over the next few years. Because you cannot predict every surprise expense—like a broken laptop, a car repair, or an urgent dentist bill—saving money early is one of the smartest decisions you can make. Many young people think they will only start saving when they earn a very high salary, yet waiting is unlikely to help at all. Chances are your daily expenses will grow right with your bigger paycheck! Instead, try putting a reasonable part of your paycheck into another savings account every single month, perhaps one dollar out of every ten you earn. At first, fifty or eighty dollars a month might look small, and you may feel uncertain if it really matters. However, monthly savings grow much faster than you expect! In a few years, that extra money will definitely give you a calmer life, help you avoid expensive credit card debt, and open exciting possibilities like traveling abroad or renting a brighter apartment. Start small today, and sooner or later you will definitely feel proud!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Economy trends show that rent and food prices will probably keep growing.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is waiting for a higher salary before saving unlikely to help?",
+          "opciones": [
+            "Expenses will grow too.",
+            "Banks will close accounts.",
+            "Salaries will fall fast."
+          ],
+          "respuesta": "Expenses will grow too."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What two expensive Canadian cities does the passage mention at the start?",
+          "respuesta": "Toronto Vancouver",
+          "aceptadas": ["toronto and vancouver", "toronto", "vancouver"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The passage says saving fifty or eighty dollars a month does not matter at all.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What kind of debt can monthly savings help you avoid?",
+          "opciones": [
+            "old library late fees",
+            "expensive credit card debt",
+            "high airport luggage fees"
+          ],
+          "respuesta": "expensive credit card debt"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most Canadian students save half of their summer paychecks every year.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What kind of account should you put your monthly savings into?",
+          "respuesta": "savings account",
+          "aceptadas": ["a savings account", "another savings account"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What surprise expenses does the passage mention?",
+          "opciones": [
+            "a lost evening train ticket",
+            "a small bad birthday cake",
+            "a broken laptop or bill"
+          ],
+          "respuesta": "a broken laptop or bill"
+        }
+      ]
+    },
+    {
+      "titulo": "Dos amigos debaten sobre el trabajo remoto",
+      "texto": "Over hot coffee at a cozy café in downtown Montreal, Chloe and David talked about how office work will probably change over the next five years. Chloe works as a software programmer from her bright home desk, and she really loves remote work. She bets most modern companies will definitely keep remote schedules because employees save hours in morning traffic and spend much less money on gas, train tickets, and expensive restaurant lunches. She also predicts companies will hire talented employees from different cities and countries, which brings great growth to the Canadian economy. David, who works as a project manager at a big engineering company, is not so sure! He doubts that full-time remote work will stay the main trend for every career or team. In his view, when coworkers never meet in person, training new interns and sharing spontaneous ideas over lunch becomes much harder. He expects many managers will probably ask teams to come into the office two or three weekdays while still keeping flexible days at home. Chloe smiled and said perhaps that flexible schedule is the most likely outcome after all! You never know what offices will look like in five years, yet both friends know flexible work is definitely here to stay.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Chloe's job in Montreal?",
+          "opciones": [
+            "a software programmer",
+            "a project manager",
+            "a university tutor"
+          ],
+          "respuesta": "a software programmer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe thinks remote work helps employees save time in traffic and money on lunch.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many years into the future are Chloe and David talking about?",
+          "respuesta": "five years",
+          "aceptadas": ["5", "five", "5 years"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David believes full-time remote work makes training new interns much easier.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What schedule does David expect many managers will probably choose?",
+          "opciones": [
+            "seven full days at home",
+            "two or three office days",
+            "six full office weekdays"
+          ],
+          "respuesta": "two or three office days"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe moved to Montreal from Toronto two years ago.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where are Chloe and David talking over hot coffee?",
+          "respuesta": "downtown Montreal",
+          "aceptadas": ["montreal", "in montreal", "in downtown montreal"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do both friends expect will definitely stay in the future?",
+          "opciones": [
+            "free downtown parking",
+            "longer office meetings",
+            "flexible work schedules"
+          ],
+          "respuesta": "flexible work schedules"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "tema": 21,
+  "dialogos": [
+    {
+      "titulo": "Un desvío camino al aeropuerto",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul, look at the traffic warning on my phone! There is a huge jam on Highway Seven." },
+        { "hablante": "Paul", "texto": "Oh no! If we stay on this road, we will definitely miss my flight to Calgary!" },
+        { "hablante": "Ana", "texto": "Don't panic! Let's check the map for a practical alternative." },
+        { "hablante": "Paul", "texto": "What if we take that small shortcut across the old river bridge?" },
+        { "hablante": "Ana", "texto": "That shortcut is risky because of road repair—it could be a waste of time." },
+        { "hablante": "Paul", "texto": "Good catch! What is our wisest option then?" },
+        { "hablante": "Ana", "texto": "If we take the side detour right now, we will avoid the whole traffic obstacle." },
+        { "hablante": "Paul", "texto": "How long will the detour take?" },
+        { "hablante": "Ana", "texto": "Only twenty-five minutes! As long as we turn at the next corner, we'll make it." },
+        { "hablante": "Paul", "texto": "Awesome! If all goes well, I'll arrive at the departure gate an hour early." },
+        { "hablante": "Ana", "texto": "See? Everything is under control! Make sure you verify your boarding pass in your bag." },
+        { "hablante": "Paul", "texto": "Just checked—it is right here! Better safe than sorry!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Ana think the small shortcut is risky?",
+          "opciones": [
+            "There is road repair there.",
+            "There is a bad snow storm.",
+            "There is no bridge open."
+          ],
+          "respuesta": "There is road repair there."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul is flying to Montreal today.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes will the side detour take?",
+          "respuesta": "twenty-five",
+          "aceptadas": ["25", "twenty-five minutes", "25 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ana tell Paul to verify in his bag?",
+          "opciones": [
+            "his hotel receipt",
+            "his boarding pass",
+            "his laptop charger"
+          ],
+          "respuesta": "his boarding pass"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "If all goes well, Paul will arrive at the gate an hour early.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Plan de respaldo para la presentación",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Are you ready for your computer science presentation tomorrow morning?" },
+        { "hablante": "Ben", "texto": "Almost! I finished the whole project, and I practiced my speech twice." },
+        { "hablante": "Laura", "texto": "Nice! Do you have a backup plan in case the classroom laptop freezes?" },
+        { "hablante": "Ben", "texto": "Hmm, I didn't think of that! What if the wifi goes offline too?" },
+        { "hablante": "Laura", "texto": "If you only save your file online, you will face big trouble during class!" },
+        { "hablante": "Ben", "texto": "True! That is my worst-case scenario. What is an effective solution?" },
+        { "hablante": "Laura", "texto": "Save a second file on your laptop, and email it to yourself just in case." },
+        { "hablante": "Ben", "texto": "Smart! If I bring my cable and charger, I won't rely on room cables." },
+        { "hablante": "Laura", "texto": "Right! Verify your battery this evening—otherwise your laptop might shut off early." },
+        { "hablante": "Ben", "texto": "Better safe than sorry! As long as I double-check everything now, I'll stay calm." },
+        { "hablante": "Laura", "texto": "If you arrive ten minutes early tomorrow, you can test the screen beforehand." },
+        { "hablante": "Ben", "texto": "Great advice, Laura! Now I feel completely under control." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben has already practiced his computer science speech twice.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What issue might come up if Ben only saves his file online?",
+          "opciones": [
+            "The professor will cancel class.",
+            "His classmates will forget it.",
+            "The wifi might go offline."
+          ],
+          "respuesta": "The wifi might go offline."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes early should Ben arrive tomorrow to test the screen?",
+          "respuesta": "ten",
+          "aceptadas": ["10", "ten minutes", "10 minutes"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura tells Ben to leave his own laptop charger at home.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What backup steps will Ben take before class?",
+          "opciones": [
+            "save a file and email himself",
+            "write a new paper by hand",
+            "borrow a friend's old phone"
+          ],
+          "respuesta": "save a file and email himself"
+        }
+      ]
+    },
+    {
+      "titulo": "Una fuga en la cocina antes de viajar",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, look under the kitchen sink! There is a water leak from the pipe!" },
+        { "hablante": "Lucas", "texto": "Oh no! We leave for our Quebec trip tomorrow at eight!" },
+        { "hablante": "Emma", "texto": "We must solve this issue now, otherwise water will damage the whole floor." },
+        { "hablante": "Lucas", "texto": "What if I put a huge cup under the pipe as a quick fix?" },
+        { "hablante": "Emma", "texto": "No way! If water spills while we are away, the consequence will be bad damage!" },
+        { "hablante": "Lucas", "texto": "You're right—that is too risky. Let's shut off the water under the sink." },
+        { "hablante": "Emma", "texto": "Good! If we shut off the water now, we will prevent a huge mess." },
+        { "hablante": "Lucas", "texto": "Should I call our landlord Mr. Lee now so a plumber can inspect it?" },
+        { "hablante": "Emma", "texto": "Yes! If you warn him now, he can send a plumber tomorrow morning." },
+        { "hablante": "Lucas", "texto": "What if the plumber arrives at eight? Will we miss out on our train?" },
+        { "hablante": "Emma", "texto": "No big deal! Mr. Lee has an extra key, so he can open the door." },
+        { "hablante": "Lucas", "texto": "What a wise solution! I'll call Mr. Lee right away." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Emma not like Lucas's quick fix with a cup?",
+          "opciones": [
+            "They do not have a cup.",
+            "It could cause water damage.",
+            "The plumber broke the sink."
+          ],
+          "respuesta": "It could cause water damage."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is Emma and Lucas's landlord?",
+          "respuesta": "Mr. Lee",
+          "aceptadas": ["mr lee", "lee"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma and Lucas have to cancel their weekend trip to Quebec.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How can the plumber get in if they are already on the train?",
+          "opciones": [
+            "They will leave the door open.",
+            "Their neighbor will break the lock.",
+            "Mr. Lee has an extra key."
+          ],
+          "respuesta": "Mr. Lee has an extra key."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Shutting off the water under the sink will prevent a huge mess.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Preparando la mochila para la montaña",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, let's check our backpacks before our mountain hike near Vancouver tomorrow." },
+        { "hablante": "Joel", "texto": "Sure! The forecast says sunny and warm, so I only packed a t-shirt and snacks." },
+        { "hablante": "Maria", "texto": "Wait—mountain weather is tricky! If strong wind blows, you will feel cold!" },
+        { "hablante": "Joel", "texto": "Really? I thought bringing a warm sweater would be a waste of time." },
+        { "hablante": "Maria", "texto": "Never! Safety comes first. Pack a warm coat on the safe side, just in case." },
+        { "hablante": "Joel", "texto": "Okay, I'll pack my sweater too. What other things should I bring?" },
+        { "hablante": "Maria", "texto": "Bring a flashlight and extra water! If we face a delay, it gets dark fast." },
+        { "hablante": "Joel", "texto": "Good idea! And what if we lose cell phone signal in the forest?" },
+        { "hablante": "Maria", "texto": "If we download an offline trail map now, we won't get lost with no signal." },
+        { "hablante": "Joel", "texto": "That is a very practical backup plan! Should we tell my brother our route?" },
+        { "hablante": "Maria", "texto": "Yes! Make sure someone knows your route—better safe than sorry." },
+        { "hablante": "Joel", "texto": "Thanks, Maria! With you in charge of safety, our hike will go well." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Near which Canadian city are Maria and Joel hiking tomorrow?",
+          "respuesta": "Vancouver",
+          "aceptadas": ["vancouver"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "At first, Joel only packed a t-shirt and snacks in his backpack.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How will they prevent getting lost if there is no cell phone signal?",
+          "opciones": [
+            "by downloading an offline map",
+            "by hiring a local mountain guide",
+            "by staying near the campsite"
+          ],
+          "respuesta": "by downloading an offline map"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Maria thinks bringing a flashlight and extra water is a waste of time.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who will they tell about their hiking route?",
+          "opciones": [
+            "Maria's uncle",
+            "Joel's brother",
+            "their professor"
+          ],
+          "respuesta": "Joel's brother"
+        }
+      ]
+    },
+    {
+      "titulo": "Resolviendo un problema de presupuesto",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Hey, Lee! You look worried today. Is everything okay?" },
+        { "hablante": "Lee", "texto": "Not really, Sofia. My car mechanic bill caused a huge budget issue this month." },
+        { "hablante": "Sofia", "texto": "I'm sorry to hear that! Let's look at practical options to solve it." },
+        { "hablante": "Lee", "texto": "If I don't cut my expenses soon, I won't have enough savings for next month's rent!" },
+        { "hablante": "Sofia", "texto": "Okay, first: how often do you buy restaurant lunch during weekdays?" },
+        { "hablante": "Lee", "texto": "Almost every day! It costs about fifteen dollars each time." },
+        { "hablante": "Sofia", "texto": "Oh! If you cook at home and bring sandwiches, you will save over two hundred dollars!" },
+        { "hablante": "Lee", "texto": "That is a huge effect! What is another effective alternative?" },
+        { "hablante": "Sofia", "texto": "If you take the subway instead of driving downtown, you'll save a lot on gas and parking." },
+        { "hablante": "Lee", "texto": "True! Also, I won't face morning traffic jams anymore." },
+        { "hablante": "Sofia", "texto": "As long as you write every expense in a notebook, you will prevent debt easily." },
+        { "hablante": "Lee", "texto": "Thanks, Sofia! Now my budget feels completely under control again." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee's budget issue this month was caused by expensive vacation flights.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much can Lee save by cooking at home on weekdays?",
+          "opciones": [
+            "about fifteen dollars",
+            "only fifty dollars",
+            "over two hundred dollars"
+          ],
+          "respuesta": "over two hundred dollars"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Taking the subway will help Lee save money on gas and parking.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where should Lee write every expense according to Sofia?",
+          "respuesta": "a notebook",
+          "aceptadas": ["notebook", "in a notebook"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Lee worried about if he does not cut expenses?",
+          "opciones": [
+            "missing next month's rent",
+            "losing his part-time shift",
+            "selling his old laptop"
+          ],
+          "respuesta": "missing next month's rent"
+        }
+      ]
+    },
+    {
+      "titulo": "Verificando los documentos antes del viaje",
+      "lineas": [
+        { "hablante": "Olivia", "texto": "Liam, our flight to Mexico leaves at seven tomorrow! Did you verify your documents?" },
+        { "hablante": "Liam", "texto": "My passport is on my desk—no big deal, I'll pack it in the morning." },
+        { "hablante": "Olivia", "texto": "Wait! If you wait, you might forget something at the last minute!" },
+        { "hablante": "Liam", "texto": "Good idea! What if customs asks for printed hotel reservations?" },
+        { "hablante": "Olivia", "texto": "If we print our address and tickets now, we'll have zero trouble there." },
+        { "hablante": "Liam", "texto": "Smart! Let's check my carry-on too. Is there any danger my suitcase is big?" },
+        { "hablante": "Olivia", "texto": "If it is too big, the airport charges an extra fee—otherwise it's free." },
+        { "hablante": "Liam", "texto": "Better safe than sorry! I'll take out my winter sweater since Mexico is warm." },
+        { "hablante": "Olivia", "texto": "Wise decision! Also, make sure your cell phone battery is charged this evening." },
+        { "hablante": "Liam", "texto": "I'll plug it in right now and pack my charger in my carry-on just in case." },
+        { "hablante": "Olivia", "texto": "As long as we check in online before bed, tomorrow morning will go well." },
+        { "hablante": "Liam", "texto": "Awesome! If all goes well, we'll be on the beach tomorrow afternoon!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time does Olivia and Liam's flight to Mexico leave?",
+          "opciones": [
+            "at six in the morning",
+            "at seven in the morning",
+            "at eight in the morning"
+          ],
+          "respuesta": "at seven in the morning"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Olivia says they should print their hotel address and tickets now.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the consequence if Liam's suitcase is too big?",
+          "opciones": [
+            "He will miss his flight.",
+            "He will stay at customs.",
+            "He will pay an extra fee."
+          ],
+          "respuesta": "He will pay an extra fee."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What will Liam take out of his suitcase?",
+          "respuesta": "winter sweater",
+          "aceptadas": ["sweater", "his sweater", "his winter sweater", "big sweater"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Liam already checked in online this morning.",
+          "respuesta": "false"
+        }
+      ]
+    }
+  ]
+}
