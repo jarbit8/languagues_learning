@@ -1,7 +1,7 @@
 import { db } from '../db'
 import { sincronizarPronto } from './autosync'
-import { getListening, getReading, getWriting, getGramatica } from '../data/packs'
-import { bloqueDeTema, claveTema } from './curriculum'
+import { getListening, getReading, getWritingDeTema, getGramatica } from '../data/packs'
+import { claveTema } from './curriculum'
 import { nivelEnCurso } from './progreso'
 import { itemsDisponibles } from './deletreo'
 import { porDia } from './porDia'
@@ -62,7 +62,7 @@ export async function estaHecho(tema: number, clave: string, nivel?: NivelCurso)
 }
 
 function piezas(tema: number, nivel: NivelCurso) {
-  const consignas = getWriting(bloqueDeTema(tema), nivel)?.consignas.filter((c) => c.tema === tema) ?? []
+  const consignas = getWritingDeTema(tema, nivel)?.consignas.filter((c) => c.tema === tema) ?? []
   // El dictado de deletreo es transversal de A1; en A2 el módulo de escuchar son los diálogos del tema.
   const incluyeDeletreo = nivel === 'A1' && itemsDisponibles(tema).length > 0 ? 1 : 0
   return {

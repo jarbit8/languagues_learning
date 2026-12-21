@@ -175,6 +175,13 @@ export function getWriting(bloque: number, nivel: NivelCurso = 'A1'): WritingPac
   return POR_NIVEL[nivel].writing.find((p) => p.bloque === bloque)
 }
 
+export function getWritingDeTema(tema: number, nivel: NivelCurso = 'A1'): WritingPack | undefined {
+  return (
+    POR_NIVEL[nivel].writing.find((p) => p.consignas.some((c) => c.tema === tema)) ??
+    getWriting(Math.ceil(tema / 6), nivel)
+  )
+}
+
 export function temasDisponiblesPorNivel(nivel: NivelCurso = 'A1'): number[] {
   return POR_NIVEL[nivel].vocab.map((p) => p.tema)
 }

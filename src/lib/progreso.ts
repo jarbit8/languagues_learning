@@ -2,7 +2,7 @@ import { db } from '../db'
 import { sincronizarPronto } from './autosync'
 import { vocabPacksPorNivel, getVocabPack, nivelTieneContenido } from '../data/packs'
 import { esHoy, inicioDeHoy, UN_DIA } from './fechas'
-import { temasDeBloque, claveTema, claveBloque } from './curriculum'
+import { bloquesDeNivel, temasDeBloque, claveTema, claveBloque } from './curriculum'
 import type {
   ProgresoTema,
   ProgresoBloque,
@@ -219,9 +219,9 @@ export async function estadoExamenBloque(
 ): Promise<EstadoExamenBloque> {
   const n = nivel ?? (await nivelEnCurso())
   if (!(await nivelDesbloqueado(n))) {
-    return { disponible: false, temasFaltantes: temasDeBloque(bloque) }
+    return { disponible: false, temasFaltantes: temasDeBloque(bloque, n) }
   }
-  const temas = temasDeBloque(bloque)
+  const temas = temasDeBloque(bloque, n)
   const progresos = await db.progresoTema.bulkGet(temas.map((t) => claveTema(n, t)))
   const temasFaltantes = temas.filter((_, i) => progresos[i]?.estado !== 'aprobado')
   return { disponible: temasFaltantes.length === 0, temasFaltantes }
@@ -241,13 +241,14 @@ export async function getProgresoBloque(
 
 export async function bloqueEnCurso(nivel?: NivelCurso): Promise<number> {
   const n = nivel ?? (await nivelEnCurso())
-  const claves = [1, 2, 3, 4].map((b) => claveBloque(n, b))
+  const bloques = bloquesDeNivel(n)
+  const claves = bloques.map((b) => claveBloque(n, b))
   const progresos = await db.progresoBloque.bulkGet(claves)
-  for (let b = 1; b <= 4; b++) {
-    const pr = progresos[b - 1]
-    if (!pr || pr.estado !== 'aprobado') return b
+  for (let i = 0; i < bloques.length; i++) {
+    const pr = progresos[i]
+    if (!pr || pr.estado !== 'aprobado') return bloques[i]
   }
-  return 4
+  return bloques.at(-1) ?? 1
 }
 
 export async function registrarNotaBloque(
@@ -287,8 +288,8 @@ export async function estadoExamenFinal(
   nivel?: NivelCurso
 ): Promise<{ disponible: boolean; bloquesFaltantes: number[] }> {
   const n = nivel ?? (await nivelEnCurso())
-  if (!(await nivelDesbloqueado(n))) return { disponible: false, bloquesFaltantes: [1, 2, 3, 4] }
-  const bloques = [1, 2, 3, 4]
+  const bloques = bloquesDeNivel(n)
+  if (!(await nivelDesbloqueado(n))) return { disponible: false, bloquesFaltantes: bloques }
   const progresos = await db.progresoBloque.bulkGet(bloques.map((b) => claveBloque(n, b)))
   const bloquesFaltantes = bloques.filter((_, i) => progresos[i]?.estado !== 'aprobado')
   return { disponible: bloquesFaltantes.length === 0, bloquesFaltantes }

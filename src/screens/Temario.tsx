@@ -9,38 +9,34 @@ import {
   getProgresoBloque,
   getProgresoNivel
 } from '../lib/progreso'
-import { temasDeBloque, bloqueDeTema, NIVELES } from '../lib/curriculum'
+import { bloquesDeNivel, temasDeBloque, NIVELES } from '../lib/curriculum'
 import {
   getVocabPack,
   getGramatica,
   getListening,
   getReading,
-  getWriting,
+  getWritingDeTema,
   vocabPacksPorNivel,
   nivelTieneContenido
 } from '../data/packs'
 import { funcionDe, nombresBloquePorNivel, gramaticaBloquePorNivel } from '../data/funciones'
 import {
-  diasDeTema,
+  calendarioNivel,
   fechaCorta,
-  fechaExamenDeBloque,
+  fechaConDia,
   estadoDelPlan,
   anadirPausa,
   quitarPausa,
-  enPausa,
-  esDiaSoloVocab,
   getPlan,
   fijarInicio,
   aplicarModoPlan,
-  fechaDeDia,
-  PLAN_POR_DEFECTO,
-  diaDeExamenFinal,
-  diasDeTemasYBloques
+  esModoSemanal,
+  PLAN_POR_DEFECTO
 } from '../lib/plan'
 import type { NivelCurso } from '../types'
 
 const consignasDe = (tema: number, nivel: NivelCurso) =>
-  getWriting(bloqueDeTema(tema), nivel)?.consignas.filter((c) => c.tema === tema).length ?? 0
+  getWritingDeTema(tema, nivel)?.consignas.filter((c) => c.tema === tema).length ?? 0
 
 const ESTADO_BADGE: Record<string, string> = {
   aprobado: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-200',
@@ -58,13 +54,15 @@ export default function Temario() {
   const nivelActual = useLiveQuery(() => nivelEnCurso(), [], 'A1' as NivelCurso)
   const [nivelVista, setNivelVista] = useState<NivelCurso | null>(null)
   const nivel: NivelCurso = nivelVista ?? nivelActual
+  const bloques = bloquesDeNivel(nivel)
 
   const datos = useLiveQuery(async () => {
     const mapa = await mapaTemas(nivel)
     const desbloqueado = await nivelDesbloqueado(nivel)
     const progresoNivel = await getProgresoNivel(nivel)
+    const listaBloques = bloquesDeNivel(nivel)
     const estadosBloque = await Promise.all(
-      [1, 2, 3, 4].map(async (b) => {
+      listaBloques.map(async (b) => {
         if ((await getProgresoBloque(b, nivel))?.estado === 'aprobado') return 'aprobado'
         return (await estadoExamenBloque(b, nivel)).disponible ? 'disponible' : 'bloqueado'
       })
@@ -78,6 +76,7 @@ export default function Temario() {
   const estadosBloque = datos?.estadosBloque
   const temaActual = mapa?.find((t) => t.estado === 'en_curso')?.tema ?? 1
   const estado = estadoDelPlan(plan, temaActual, Date.now(), nivel)
+  const cal = calendarioNivel(plan, nivel)
   const empezado = inicioDeHoy() >= plan.fechaInicio
   const [desde, setDesde] = useState('')
   const [hasta, setHasta] = useState('')
@@ -96,10 +95,13 @@ export default function Temario() {
 
   const packsNivel = vocabPacksPorNivel(nivel)
   const totalPalabras = packsNivel.reduce((n, p) => n + p.conceptos.length, 0)
-  const esIntensivo = plan.diasPorTema === 1 && !!plan.findesSoloVocab
+  const esSemanal = esModoSemanal(plan)
   const nombresBloque = nombresBloquePorNivel[nivel]
   const gramaticaBloque = gramaticaBloquePorNivel[nivel]
-  const diasTemas = diasDeTemasYBloques(plan, nivel)
+  const finalEtiqueta =
+    cal.final.desde === cal.final.hasta
+      ? fechaConDia(cal.final.desde)
+      : `${fechaConDia(cal.final.desde)} – ${fechaConDia(cal.final.hasta)}`
 
   return (
     <div className="flex flex-col gap-5">
@@ -124,7 +126,11 @@ export default function Temario() {
       )}
 
       {/* Resumen del nivel */}
-      <div className="tarjeta grid grid-cols-2 text-center">
+      <div className="tarjeta grid grid-cols-3 text-center">
+        <div className="px-1">
+          <p className="text-xl font-black">{bloques.length}</p>
+          <p className="text-[11px] uppercase tracking-wide text-slate-400">bloques</p>
+        </div>
         <div className="px-1">
           <p className="text-xl font-black">{packsNivel.length || 24}</p>
           <p className="text-[11px] uppercase tracking-wide text-slate-400">temas {nivel}</p>
@@ -142,49 +148,59 @@ export default function Temario() {
             {estado.terminado
               ? `Cronograma ${nivel} terminado`
               : empezado
-                ? `Día ${Math.min(estado.dia, diasTemas)} de ${diasTemas}`
-                : `Empieza el ${fechaCorta(plan.fechaInicio)}`}
+                ? `Día ${Math.min(estado.dia, estado.totalDias)} de ${estado.totalDias}`
+                : `Empieza el ${fechaConDia(plan.fechaInicio)}`}
           </span>
           <span className="text-xs font-semibold text-sky-600 dark:text-sky-400">
-            final {nivel}: {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel)))}–
-            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel) + 1))}
+            final {nivel}: {finalEtiqueta}
           </span>
         </div>
 
-        {/* Selector de ritmo (Intensivo 5+2 vs Normal 2 días/tema) */}
+        {/* Selector de ritmo (Semanal 11 sem vs Normal 2 días/tema) */}
         <div className="grid grid-cols-2 gap-1.5 text-xs">
           <button
             onClick={() => void aplicarModoPlan('intensivo', nivel)}
             className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
-              esIntensivo
+              esSemanal
                 ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
                 : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
             }`}
           >
-            ⚡ Intensivo 5+2
-            <span className="block text-[10px] font-normal opacity-80">1 día/tema · Sáb–Dom vocab</span>
+            ⚡ Semanal (11 sem)
+            <span className="block text-[10px] font-normal opacity-80">1 tema/día · Sáb repaso · Dom examen</span>
           </button>
           <button
             onClick={() => void aplicarModoPlan('normal', nivel)}
             className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
-              !esIntensivo
+              !esSemanal
                 ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
                 : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
             }`}
           >
             📘 Normal
-            <span className="block text-[10px] font-normal opacity-80">2 días/tema · bloque aparte</span>
+            <span className="block text-[10px] font-normal opacity-80">2 días/tema · ritmo pausado</span>
           </button>
         </div>
 
-        {empezado && enPausa(plan, Date.now()) && (
+        {esSemanal && (
+          <p className="rounded-xl bg-slate-100 px-2.5 py-1.5 text-[11px] text-slate-600 dark:bg-slate-800/80 dark:text-slate-300">
+            ⏱️ <b>L–V (2 h 30 min + vocab):</b> 1 h gramática + 1 h práctica + 30 min con tu mamá · examen al despertar al día siguiente.
+          </p>
+        )}
+
+        {empezado && estado.modoHoy === 'pausa' && (
           <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">
             ⏸ Hoy estás en descanso programado.
           </p>
         )}
-        {empezado && esDiaSoloVocab(plan, Date.now()) && (
+        {empezado && estado.modoHoy === 'repaso_bloque' && (
           <p className="text-xs font-semibold text-sky-600 dark:text-sky-400">
-            📚 Fin de semana: hoy es solo vocabulario, SRS y cuaderno de errores.
+            📚 Sábado: hoy toca repaso total del bloque {estado.bloqueHoy} + vocabulario.
+          </p>
+        )}
+        {empezado && estado.modoHoy === 'examen_bloque' && (
+          <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">
+            🧩 Domingo: hoy toca Examen del Bloque {estado.bloqueHoy} + vocabulario.
           </p>
         )}
 
@@ -203,8 +219,8 @@ export default function Temario() {
         {(plan.pausas ?? []).map((p) => (
           <div key={p.desde} className="flex items-center gap-2 text-xs">
             <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-700 dark:bg-amber-900/40 dark:text-amber-200">
-              ⏸ {fechaCorta(p.desde)}
-              {fechaCorta(p.hasta) !== fechaCorta(p.desde) && ` – ${fechaCorta(p.hasta)}`}
+              ⏸ {fechaConDia(p.desde)}
+              {fechaCorta(p.hasta) !== fechaCorta(p.desde) && ` – ${fechaConDia(p.hasta)}`}
               {p.motivo ? ` · ${p.motivo}` : ''}
             </span>
             <button onClick={() => void quitarPausa(p.desde, nivel)} className="text-slate-400 underline">
@@ -252,102 +268,122 @@ export default function Temario() {
         </details>
       </div>
 
-      {[1, 2, 3, 4].map((bloque) => (
-        <div key={bloque} className="flex flex-col gap-2">
-          <div className="flex flex-col gap-0.5">
-            <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">
-              {nivel} · Bloque {bloque} — {nombresBloque[bloque]}
-            </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400">📘 {gramaticaBloque[bloque]}</p>
-          </div>
-          {temasDeBloque(bloque).map((tema) => {
-            const pack = getVocabPack(tema, nivel)
-            const estTema = estadoDe(tema)
-            const rango = diasDeTema(plan, tema)
-            const fechaEtiqueta =
-              rango.desde === rango.hasta
-                ? fechaCorta(rango.desde)
-                : `${fechaCorta(rango.desde)}–${fechaCorta(rango.hasta)}`
-            return (
-              <div key={tema} className="tarjeta flex flex-col gap-2">
-                <div className="flex items-start gap-3">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-sm font-bold dark:bg-slate-800">
-                    {tema}
-                  </span>
-                  <div className="flex-1">
-                    <p className="font-semibold leading-snug">{pack?.titulo ?? `Tema ${tema}`}</p>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">{funcionDe(tema, nivel)}</p>
-                  </div>
-                  <div className="flex shrink-0 flex-col items-end gap-0.5">
-                    <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${ESTADO_BADGE[estTema]}`}>
-                      {ESTADO_TEXTO[estTema]}
+      {bloques.map((bloque, idxBloque) => {
+        const temas = temasDeBloque(bloque, nivel)
+        const fb = cal.bloques[bloque]
+        const est = estadosBloque?.[idxBloque] ?? 'bloqueado'
+        const repasoYSolo = fb?.repaso && fb.repaso !== fb.examen
+        const repasoConExamen = fb?.repaso && fb.repaso === fb.examen
+        return (
+          <div key={bloque} className="flex flex-col gap-2">
+            <div className="flex flex-col gap-0.5">
+              <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">
+                {nivel} · Bloque {bloque} — {nombresBloque[bloque]}
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400">📘 {gramaticaBloque[bloque]}</p>
+            </div>
+            {temas.map((tema) => {
+              const pack = getVocabPack(tema, nivel)
+              const estTema = estadoDe(tema)
+              const rango = cal.temas[tema]
+              const fechaEtiqueta = !rango
+                ? ''
+                : rango.desde === rango.hasta
+                  ? fechaConDia(rango.desde)
+                  : `${fechaCorta(rango.desde)}–${fechaCorta(rango.hasta)}`
+              return (
+                <div key={tema} className="tarjeta flex flex-col gap-2">
+                  <div className="flex items-start gap-3">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-sm font-bold dark:bg-slate-800">
+                      {tema}
                     </span>
-                    <span className="text-[10px] text-sky-600 dark:text-sky-400">{fechaEtiqueta}</span>
+                    <div className="flex-1">
+                      <p className="font-semibold leading-snug">{pack?.titulo ?? `Tema ${tema}`}</p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">{funcionDe(tema, nivel)}</p>
+                    </div>
+                    <div className="flex shrink-0 flex-col items-end gap-0.5">
+                      <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${ESTADO_BADGE[estTema]}`}>
+                        {ESTADO_TEXTO[estTema]}
+                      </span>
+                      <span className="text-[10px] text-sky-600 dark:text-sky-400">{fechaEtiqueta}</span>
+                    </div>
+                  </div>
+
+                  {(() => {
+                    const gram = getGramatica(tema, nivel)
+                    if (!gram) return null
+                    return (
+                      <div className="flex items-start gap-2 rounded-lg bg-indigo-50 px-2.5 py-1.5 dark:bg-indigo-950/40">
+                        <span className="text-sm leading-none">📘</span>
+                        <p className="flex-1 text-xs font-medium text-indigo-900 dark:text-indigo-100">{gram.titulo}</p>
+                      </div>
+                    )
+                  })()}
+
+                  <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+                    {[
+                      { n: pack?.conceptos.length ?? 0, uno: 'palabra', varias: 'palabras' },
+                      { n: getGramatica(tema, nivel)?.ejercicios.length ?? 0, uno: 'ejercicio', varias: 'ejercicios' },
+                      { n: getListening(tema, nivel)?.dialogos.length ?? 0, uno: 'diálogo', varias: 'diálogos' },
+                      { n: getReading(tema, nivel)?.textos.length ?? 0, uno: 'lectura', varias: 'lecturas' },
+                      { n: consignasDe(tema, nivel), uno: 'consigna', varias: 'consignas' }
+                    ]
+                      .filter((c) => c.n > 0)
+                      .map((c) => (
+                        <span key={c.varias} className="rounded-full bg-slate-100 px-2 py-0.5 dark:bg-slate-800">
+                          {c.n} {c.n === 1 ? c.uno : c.varias}
+                        </span>
+                      ))}
                   </div>
                 </div>
+              )
+            })}
 
-                {(() => {
-                  const gram = getGramatica(tema, nivel)
-                  if (!gram) return null
-                  return (
-                    <div className="flex items-start gap-2 rounded-lg bg-indigo-50 px-2.5 py-1.5 dark:bg-indigo-950/40">
-                      <span className="text-sm leading-none">📘</span>
-                      <p className="flex-1 text-xs font-medium text-indigo-900 dark:text-indigo-100">{gram.titulo}</p>
-                    </div>
-                  )
-                })()}
-
-                <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
-                  {[
-                    { n: pack?.conceptos.length ?? 0, uno: 'palabra', varias: 'palabras' },
-                    { n: getGramatica(tema, nivel)?.ejercicios.length ?? 0, uno: 'ejercicio', varias: 'ejercicios' },
-                    { n: getListening(tema, nivel)?.dialogos.length ?? 0, uno: 'diálogo', varias: 'diálogos' },
-                    { n: getReading(tema, nivel)?.textos.length ?? 0, uno: 'lectura', varias: 'lecturas' },
-                    { n: consignasDe(tema, nivel), uno: 'consigna', varias: 'consignas' }
-                  ]
-                    .filter((c) => c.n > 0)
-                    .map((c) => (
-                      <span key={c.varias} className="rounded-full bg-slate-100 px-2 py-0.5 dark:bg-slate-800">
-                        {c.n} {c.n === 1 ? c.uno : c.varias}
-                      </span>
-                    ))}
-                </div>
-              </div>
-            )
-          })}
-
-          {(() => {
-            const est = estadosBloque?.[bloque - 1] ?? 'bloqueado'
-            const temas = temasDeBloque(bloque)
-            return (
-              <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
-                <span className="icono-tile">🧩</span>
+            {repasoYSolo && fb.repaso && (
+              <div className="tarjeta flex items-center gap-3 ring-1 ring-sky-300/60 dark:ring-sky-500/30">
+                <span className="icono-tile">📚</span>
                 <div className="flex-1">
-                  <p className="font-semibold leading-snug">
-                    Examen del bloque {bloque} ({nivel})
-                  </p>
+                  <p className="font-semibold leading-snug">Repaso total bloque {bloque} + vocabulario</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    {plan.bloqueEnDiaTema ? 'Integrado con tema ' + temas.at(-1) : '1 día'} · temas {temas[0]} a{' '}
-                    {temas.at(-1)}
+                    Temas {temas[0]}–{temas.at(-1)} · SRS, ES → EN y cuaderno de errores
                   </p>
                 </div>
-                <div className="flex shrink-0 flex-col items-end gap-0.5">
-                  <span
-                    className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
-                      ESTADO_BADGE[est === 'disponible' ? 'en_curso' : est]
-                    }`}
-                  >
-                    {est === 'aprobado' ? 'Aprobado ✓' : est === 'disponible' ? 'Disponible' : 'Bloqueado 🔒'}
-                  </span>
-                  <span className="text-[10px] text-sky-600 dark:text-sky-400">
-                    {fechaCorta(fechaExamenDeBloque(plan, bloque))}
-                  </span>
-                </div>
+                <span className="text-[11px] font-semibold text-sky-600 dark:text-sky-400">
+                  {fechaConDia(fb.repaso)}
+                </span>
               </div>
-            )
-          })()}
-        </div>
-      ))}
+            )}
+
+            <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
+              <span className="icono-tile">🧩</span>
+              <div className="flex-1">
+                <p className="font-semibold leading-snug">
+                  {repasoConExamen
+                    ? `Repaso + Examen bloque ${bloque} (${nivel})`
+                    : `Examen del bloque ${bloque} (${nivel})`}
+                </p>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  Temas {temas[0]} a {temas.at(-1)} · incluye vocabulario del bloque
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-col items-end gap-0.5">
+                <span
+                  className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
+                    ESTADO_BADGE[est === 'disponible' ? 'en_curso' : est]
+                  }`}
+                >
+                  {est === 'aprobado' ? 'Aprobado ✓' : est === 'disponible' ? 'Disponible' : 'Bloqueado 🔒'}
+                </span>
+                {fb && (
+                  <span className="text-[10px] font-semibold text-sky-600 dark:text-sky-400">
+                    {fechaConDia(fb.examen)}
+                  </span>
+                )}
+              </div>
+            </div>
+          </div>
+        )
+      })}
 
       <div className="flex flex-col gap-2">
         <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Examen final {nivel}</h2>
@@ -363,10 +399,7 @@ export default function Temario() {
                   : 'Certifica nivel A2 completo'}
             </p>
           </div>
-          <span className="text-sm font-semibold text-sky-600 dark:text-sky-400">
-            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel)))}–
-            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel) + 1))}
-          </span>
+          <span className="text-xs font-semibold text-sky-600 dark:text-sky-400">{finalEtiqueta}</span>
         </div>
       </div>
     </div>

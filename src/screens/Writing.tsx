@@ -2,8 +2,7 @@ import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
 import type { NivelCurso } from '../types'
-import { getWriting, getVocabPack } from '../data/packs'
-import { bloqueDeTema } from '../lib/curriculum'
+import { getWritingDeTema, getVocabPack } from '../data/packs'
 import { EscribirConsigna } from '../components/PasoWriting'
 import { marcarHecho, claveEscribir } from '../lib/avance'
 
@@ -21,7 +20,7 @@ export default function Writing() {
   const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
-  const pack = getWriting(bloqueDeTema(temaSel), nivel)
+  const pack = getWritingDeTema(temaSel, nivel)
 
   function reset() {
     setConsignaIdx(null)
@@ -116,7 +115,7 @@ export default function Writing() {
       )}
 
       {pack &&
-        (nivel === 'A2' || ![6, 12, 18, 20, 24].includes(temaSel)) &&
+        (nivel === 'A2' || ![3, 7, 12, 17, 20, 22, 24].includes(temaSel)) &&
         pack.consignas.filter((c) => c.tema === temaSel).length >= 3 && (
           <div className="flex flex-col gap-3">
             <button

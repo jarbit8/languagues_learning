@@ -8,8 +8,8 @@ import type { ErrorPropio, NivelCurso } from '../types'
 // en curso hasta el tema actual, más el nivel base ya dominado.
 export function vocabularioDesbloqueado(tema: number, nivel: NivelCurso = 'A1'): string {
   const packs = vocabPacksPorNivel(nivel)
-  const bloque = bloqueDeTema(tema)
-  const delBloque = new Set(temasDeBloque(bloque).filter((t) => t <= tema))
+  const bloque = bloqueDeTema(tema, nivel)
+  const delBloque = new Set(temasDeBloque(bloque, nivel).filter((t) => t <= tema))
   const palabrasBloque = packs
     .filter((p) => delBloque.has(p.tema))
     .flatMap((p) => p.conceptos.map((c) => c.texto))

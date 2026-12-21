@@ -59,16 +59,19 @@ export const funciones = funcionesA1
 
 export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Yo y mi gente',
-    2: 'Mi día a día',
-    3: 'Fuera de casa',
-    4: 'Tu historia'
+    1: 'Primeros pasos (Sem 1 · 3 días)',
+    2: 'Mi gente y fechas (Sem 2 · 4 días)',
+    3: 'Rutina, casa y ahora (Sem 3 · 5 días)',
+    4: 'Comida, compras y ciudad (Sem 4 · 5 días)',
+    5: 'Clima, salud y primer pasado (Sem 5 · 5 días)',
+    6: 'Viajes, futuro y cierre A1 (Sem 6)'
   },
   A2: {
-    1: 'Contar experiencias',
-    2: 'Desenvolverse independientemente',
-    3: 'Experiencias y comunicación',
-    4: 'Preparación para situaciones reales'
+    1: 'Pasado y recuerdos (Sem 7 · 4 días)',
+    2: 'Anécdotas, vivienda y salud (Sem 8 · 5 días)',
+    3: 'Dinero, trabajo y Present Perfect (Sem 9 · 5 días)',
+    4: 'Experiencias, cultura y planes (Sem 10 · 5 días)',
+    5: 'Futuro, condicional y Canadá (Sem 11 · 5 días)'
   }
 }
 
@@ -76,16 +79,19 @@ export const nombresBloque = nombresBloquePorNivel.A1
 
 export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'El verbo to be: describirte y describir a otros',
-    2: 'El presente: lo que haces siempre y lo que pasa ahora',
-    3: 'Pedir y cuantificar: some/any, would like, how much y can',
-    4: 'Salir del presente: el pasado y el futuro'
+    1: 'Verbo to be, números, edad, países e idiomas (T1–T3)',
+    2: 'Familia, descripciones, trabajos, fechas y años (T4–T7)',
+    3: 'Hora, rutina en Present Simple, there is/are y Present Continuous (T8–T12)',
+    4: 'Some/any, would like, precios, can y direcciones (T13–T17)',
+    5: 'Clima, síntomas con have, like + -ing, pronombres y Past Simple base (T18–T22)',
+    6: 'Past Simple irregular, going to e integración final A1 (T23–T24)'
   },
   A2: {
-    1: 'Narrar el pasado: Past Simple, Past Continuous, when/while y conectores',
-    2: 'Comparar, obligar y aconsejar: comparativos, modales, cuantificadores e infinitivo/gerundio',
-    3: 'Conectar pasado y presente: Present Perfect (ever/never/just/already/yet/for/since) vs Past Simple',
-    4: 'Futuro, hipótesis y cortesía: going to/will/might, First Conditional y preguntas indirectas'
+    1: 'Past Simple consolidado, was/were, ago, irregulares y Past Continuous (T1–T4)',
+    2: 'When/while, conectores, comparativos, obligaciones y consejos (T5–T9)',
+    3: 'Cuantificadores, habilidades, infinitivo/gerundio y Present Perfect (T10–T14)',
+    4: 'Just/already/yet, for/since, Present Perfect vs Past y planes futuros (T15–T19)',
+    5: 'Will/might, First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T20–T24)'
   }
 }
 

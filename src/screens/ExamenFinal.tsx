@@ -14,7 +14,6 @@ import { evaluarFinal, registrarExamenFinal } from '../lib/progreso'
 import { reproducirDialogo, detener } from '../lib/listening'
 import ExamRunner, { type EstadoRunner } from '../components/ExamRunner'
 import PasoWriting from '../components/PasoWriting'
-import { temasDeBloque } from '../lib/curriculum'
 import PasoSpeakingExamen from '../components/PasoSpeakingExamen'
 import { tareaFinal } from '../data/tareasSpeaking'
 import TextoLeible from '../components/TextoLeible'
@@ -205,7 +204,7 @@ export default function ExamenFinal({
     setEnPreguntas(false)
     const preguntas =
       modo === 'representativo'
-        ? await construirVocabFinalRepresentativo(nivel, 50)
+        ? await construirVocabFinalRepresentativo(nivel, 200)
         : construirVocabFinal(nivel)
     setVocabPreguntas(preguntas)
     setSemilla((s) => s + 1)
@@ -289,7 +288,7 @@ export default function ExamenFinal({
               }`}
             >
               <p className="font-bold">⚡ Representativo · 200 palabras (Recomendado)</p>
-              <p className="mt-0.5 opacity-80">50 por bloque priorizando tus palabras más débiles (~65 min).</p>
+              <p className="mt-0.5 opacity-80">Balanceadas por bloque priorizando tus palabras más débiles (~65 min).</p>
             </button>
             <button
               onClick={() => setModoVocab('completo')}
@@ -439,14 +438,13 @@ export default function ExamenFinal({
   }
 
   if (paso === 'writing') {
-    const temasB4 = temasDeBloque(4)
     return (
       <div className="flex flex-col gap-4">
         <BarraPausa onPausar={pausar} />
         <h1 className="text-2xl font-extrabold tracking-tight">Writing final {nivel}</h1>
         <PasoWriting
           temaConsigna={20}
-          tema={temasB4[temasB4.length - 1] ?? 24}
+          tema={24}
           nivel={nivel}
           meta={`si aprueba el examen final del nivel ${nivel}`}
           onDone={(promedio) => {

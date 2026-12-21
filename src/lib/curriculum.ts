@@ -17,7 +17,7 @@ export function nivelSiguiente(nivel: NivelCurso): NivelCurso | undefined {
 }
 
 // Claves compuestas sin romper las filas legadas de A1 en Dexie ni en Firestore:
-// en A1 se conservan los números 1..24 y 1..4; en A2+ van prefijadas ('A2:1'..'A2:24').
+// en A1 se conservan los números 1..24 y 1..6; en A2+ van prefijadas ('A2:1'..'A2:24').
 export function claveTema(nivel: NivelCurso, tema: number): number | string {
   return nivel === 'A1' ? tema : `${nivel}:${tema}`
 }
@@ -40,12 +40,48 @@ export function enunciadoListeningEnIngles(nivel: NivelCurso): boolean {
   return nivel !== 'A1'
 }
 
-// 1 nivel = 4 bloques de 6 temas (skill curriculum).
-export function bloqueDeTema(tema: number): number {
-  return Math.ceil(tema / 6)
+// Bloques semanales del plan verano 2026–2027 (11 semanas: 22 dic → 7 mar):
+//   - A1 (6 bloques = 24 temas, Semanas 1–6): 3 + 4 + 5 + 5 + 5 + 2
+//     (Sem 1: 22–24 dic [25 dic libre], Sem 2: 28–31 dic [1 ene libre], Sem 3–5: 5 días, Sem 6: T23–T24 + Final A1)
+//   - A2 (5 bloques = 24 temas, Semanas 7–11): 4 + 5 + 5 + 5 + 5
+//     (Sem 7: 1–5 feb [2 feb cumpleaños libre], Sem 8–11: 5 días, cierre Final A2 el 7 mar)
+export const BLOQUES_POR_NIVEL: Record<NivelCurso, number[][]> = {
+  A1: [
+    [1, 2, 3],
+    [4, 5, 6, 7],
+    [8, 9, 10, 11, 12],
+    [13, 14, 15, 16, 17],
+    [18, 19, 20, 21, 22],
+    [23, 24]
+  ],
+  A2: [
+    [1, 2, 3, 4],
+    [5, 6, 7, 8, 9],
+    [10, 11, 12, 13, 14],
+    [15, 16, 17, 18, 19],
+    [20, 21, 22, 23, 24]
+  ]
 }
 
-export function temasDeBloque(bloque: number): number[] {
-  const inicio = (bloque - 1) * 6 + 1
-  return Array.from({ length: 6 }, (_, i) => inicio + i)
+export function bloquesDeNivel(nivel: NivelCurso = 'A1'): number[] {
+  return BLOQUES_POR_NIVEL[nivel].map((_, i) => i + 1)
+}
+
+export function totalBloquesDeNivel(nivel: NivelCurso = 'A1'): number {
+  return BLOQUES_POR_NIVEL[nivel].length
+}
+
+export function temasDeBloque(bloque: number, nivel: NivelCurso = 'A1'): number[] {
+  return BLOQUES_POR_NIVEL[nivel][bloque - 1] ?? []
+}
+
+export function bloqueDeTema(tema: number, nivel: NivelCurso = 'A1'): number {
+  const lista = BLOQUES_POR_NIVEL[nivel]
+  const idx = lista.findIndex((temas) => temas.includes(tema))
+  return idx >= 0 ? idx + 1 : lista.length
+}
+
+// Los archivos físicos /data/writing/bloque-1..4-en.json siguen organizados de 6 en 6.
+export function bloqueArchivoWriting(tema: number): number {
+  return Math.ceil(tema / 6)
 }

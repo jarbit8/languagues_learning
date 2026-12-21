@@ -1,5 +1,5 @@
-import { getListening, getReading, getWriting, dialogosDe, piezaDeExamen } from '../data/packs'
-import { bloqueDeTema, enunciadoListeningEnIngles, enunciadoReadingEnIngles } from './curriculum'
+import { getListening, getReading, getWritingDeTema, dialogosDe, piezaDeExamen } from '../data/packs'
+import { enunciadoListeningEnIngles, enunciadoReadingEnIngles } from './curriculum'
 import { preguntaDeListening } from './preguntas'
 import { escenarioDe } from '../data/escenarios'
 import { construirPromptHablarExamen, vocabularioDesbloqueado, repasoDelTema } from './speaking'
@@ -43,7 +43,7 @@ export function readingDeTema(tema: number, nivel: NivelCurso = 'A1'): ExamenRea
 }
 
 export function consignaDeTema(tema: number, nivel: NivelCurso = 'A1'): ConsignaWriting | undefined {
-  const pack = getWriting(bloqueDeTema(tema), nivel)
+  const pack = getWritingDeTema(tema, nivel)
   const delTema = pack?.consignas.filter((c) => c.tema === tema) ?? []
   // En A2 (4 consignas/tema): 0 práctica, 1 práctica extra, 2 examen de tema, 3 examen de bloque/final.
   // En A1 (3 consignas/tema): 0 práctica, 1 bloque/final (o extra), 2 examen de tema.
@@ -52,7 +52,7 @@ export function consignaDeTema(tema: number, nivel: NivelCurso = 'A1'): Consigna
 }
 
 export function consignaSinUsar(tema: number, nivel: NivelCurso = 'A1'): ConsignaWriting | undefined {
-  const delTema = getWriting(bloqueDeTema(tema), nivel)?.consignas.filter((c) => c.tema === tema) ?? []
+  const delTema = getWritingDeTema(tema, nivel)?.consignas.filter((c) => c.tema === tema) ?? []
   if (delTema.length >= 4) return delTema[3]
   return delTema.length >= 3 ? delTema[1] : consignaDeTema(tema, nivel)
 }

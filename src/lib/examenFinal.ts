@@ -1,6 +1,6 @@
 import type { Pregunta, ListeningPack, ReadingPack, DialogoConTema, TextoReading, NivelCurso } from '../types'
 import { vocabPacksPorNivel, getListening, getReading, getGramatica, dialogosDe, piezaDeExamen } from '../data/packs'
-import { enunciadoListeningEnIngles, enunciadoReadingEnIngles, temasDeBloque } from './curriculum'
+import { enunciadoListeningEnIngles, enunciadoReadingEnIngles, bloquesDeNivel, temasDeBloque } from './curriculum'
 import { baraja, preguntaSignificadoEscrito, preguntaDeListening, preguntaDeEjercicio } from './preguntas'
 import { db } from '../db'
 
@@ -13,15 +13,25 @@ export function construirVocabFinal(nivel: NivelCurso = 'A1'): Pregunta[] {
 
 export async function construirVocabFinalRepresentativo(
   nivel: NivelCurso = 'A1',
-  porBloque = 50
+  totalObjetivo = 200
 ): Promise<Pregunta[]> {
   const packs = vocabPacksPorNivel(nivel)
+  const totalTemasNivel = packs.length || 24
   const todosEstados = await db.palabras.toArray()
   const porId = new Map(todosEstados.map((p) => [p.id, p]))
   const elegidos = []
-  for (const b of [1, 2, 3, 4]) {
-    const temas = new Set(temasDeBloque(b))
+  const bloques = bloquesDeNivel(nivel)
+  let restantes = totalObjetivo
+  for (let i = 0; i < bloques.length; i++) {
+    const b = bloques[i]
+    const temasLista = temasDeBloque(b, nivel)
+    const temas = new Set(temasLista)
     const delBloque = packs.filter((p) => temas.has(p.tema)).flatMap((p) => p.conceptos)
+    const cuota =
+      i === bloques.length - 1
+        ? Math.min(delBloque.length, Math.max(1, restantes))
+        : Math.min(delBloque.length, Math.round((temasLista.length / totalTemasNivel) * totalObjetivo))
+    restantes -= cuota
     // Prioriza palabras débiles/falladas y completa con muestra aleatoria balanceada del bloque.
     const ordenadas = [...delBloque].sort((a, b2) => {
       const ea = porId.get(a.id)
@@ -31,8 +41,8 @@ export async function construirVocabFinalRepresentativo(
       if (pb !== pa) return pb - pa
       return Math.random() - 0.5
     })
-    const debiles = ordenadas.slice(0, Math.min(20, Math.floor(porBloque / 2)))
-    const resto = baraja(ordenadas.slice(debiles.length)).slice(0, Math.max(0, porBloque - debiles.length))
+    const debiles = ordenadas.slice(0, Math.min(Math.floor(cuota / 2), delBloque.length))
+    const resto = baraja(ordenadas.slice(debiles.length)).slice(0, Math.max(0, cuota - debiles.length))
     elegidos.push(...debiles, ...resto)
   }
   return baraja(elegidos).map(preguntaSignificadoEscrito)

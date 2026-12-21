@@ -1,7 +1,7 @@
 import { db } from '../db'
 import { vocabPacksPorNivel } from '../data/packs'
 import { UN_DIA, inicioDeHoy } from './fechas'
-import { idPlanDe } from './curriculum'
+import { idPlanDe, bloquesDeNivel, totalBloquesDeNivel, temasDeBloque } from './curriculum'
 import { sincronizarPronto } from './autosync'
 import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 
@@ -9,19 +9,22 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 // Sigue siendo una GUÍA: nunca bloquea ni desbloquea temas ni exámenes (regla 1: avance por dominio).
 //
 // Soporta dos ritmos editables desde Progreso → Temario:
-//   - Intensivo 5+2 (por defecto, 2026-12-21): 1 día/tema de lunes a viernes, sábado y domingo
-//     solo vocabulario/SRS, examen de bloque integrado al día del 6.º tema y 3 descansos
-//     (25 dic Navidad, 1 ene Año Nuevo, 2 feb cumpleaños) → A1 (22 dic–28 ene) + A2 (29 ene–8 mar).
-//   - Normal (ideal para semestre UCSP o para estudiar a ritmo más pausado): 2 días/tema,
-//     examen de bloque en día aparte y todos los días activos (54 días por nivel).
+//   - Semanal 11 sem (por defecto, 2026-12-21): arranca martes 22 dic 2026 con bloques exactos por semana:
+//       * A1 (Sem 1–6 · 22 dic → 31 ene): 6 bloques (3+4+5+5+5+2 = 24 temas), Sáb = Repaso total del bloque + Vocab,
+//         Dom = Examen del bloque + Vocab, y Semana 6 cierra con Examen Final A1 (28–29 ene).
+//       * A2 (Sem 7–11 · 1 feb → 7 mar): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab, Dom = Examen + Vocab,
+//         cerrando B5 el sáb 6 mar y Examen Final A2 el dom 7 mar (justo antes de clases UCSP).
+//       * 3 únicos descansos: 25 dic (Navidad), 1 ene (Año Nuevo) y 2 feb (Cumpleaños 🎂).
+//       * Rutina diaria L–V: 1 h gramática + 1 h práctica (L/R/W/S) + 30 min con tu mamá + vocabulario a lo largo del día;
+//         examen del tema al despertar al día siguiente.
+//   - Normal (para tu mamá o semestre UCSP): 2 días/tema, examen de bloque en día aparte y todos los días activos.
 
 export const ID_PLAN = 'a1'
 
-// Arranque por defecto del plan intensivo de verano: martes 22 de diciembre de 2026.
+// Arranque por defecto del plan verano de 11 semanas: martes 22 de diciembre de 2026.
 export const INICIO_A1 = new Date(2026, 11, 22).getTime()
 
 export const DIAS_POR_TEMA = 1
-export const TEMAS_POR_BLOQUE = 6
 export const DIAS_FINAL = 2
 
 export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
@@ -31,85 +34,30 @@ export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
 ]
 
 export const totalTemas = (nivel: NivelCurso = 'A1') => vocabPacksPorNivel(nivel).length || 24
-export const totalBloques = (nivel: NivelCurso = 'A1') => Math.ceil(totalTemas(nivel) / TEMAS_POR_BLOQUE)
+export const totalBloques = (nivel: NivelCurso = 'A1') => totalBloquesDeNivel(nivel)
 
 export function diasPorTemaDe(plan: Pick<PlanEstudio, 'diasPorTema'>): number {
   return Math.max(1, Math.round(plan.diasPorTema || 1))
 }
 
-export function diasPorBloqueDe(plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'>): number {
-  const dpt = diasPorTemaDe(plan)
-  return TEMAS_POR_BLOQUE * dpt + (plan.bloqueEnDiaTema ? 0 : 1)
+export function esModoSemanal(plan: Pick<PlanEstudio, 'diasPorTema' | 'findesSoloVocab'>): boolean {
+  return Boolean(plan.findesSoloVocab && diasPorTemaDe(plan) === 1)
 }
 
 export function diasDeTemasYBloques(
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
+  plan: Pick<PlanEstudio, 'diasPorTema' | 'findesSoloVocab' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
   nivel: NivelCurso = 'A1'
 ): number {
-  return totalBloques(nivel) * diasPorBloqueDe(plan)
+  const dpt = diasPorTemaDe(plan)
+  if (esModoSemanal(plan)) return totalTemas(nivel)
+  return totalTemas(nivel) * dpt + (plan.bloqueEnDiaTema ? 0 : totalBloques(nivel))
 }
 
 export function diasDelPlan(
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
+  plan: Pick<PlanEstudio, 'diasPorTema' | 'findesSoloVocab' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
   nivel: NivelCurso = 'A1'
 ): number {
   return diasDeTemasYBloques(plan, nivel) + DIAS_FINAL
-}
-
-export const SEMANA_FINAL: string[] = [
-  'Examen final · vocabulario, gramática, listening y reading',
-  'Examen final · writing y speaking, y resultado del nivel'
-]
-
-export type Jornada =
-  | { tipo: 'tema'; tema: number; diaDelTema: number; conExamenBloque?: number }
-  | { tipo: 'bloque'; bloque: number }
-  | { tipo: 'final'; diaDelFinal: number }
-
-export function jornadaDelDia(
-  dia: number,
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
-  nivel: NivelCurso = 'A1'
-): Jornada {
-  const dpt = diasPorTemaDe(plan)
-  const dpb = diasPorBloqueDe(plan)
-  const diasDeTemas = totalBloques(nivel) * dpb
-  if (dia > diasDeTemas) return { tipo: 'final', diaDelFinal: Math.min(DIAS_FINAL, dia - diasDeTemas) }
-  const bloquesCerrados = Math.floor((dia - 1) / dpb)
-  const dentro = (dia - 1) % dpb
-  if (!plan.bloqueEnDiaTema && dentro === dpb - 1) {
-    return { tipo: 'bloque', bloque: bloquesCerrados + 1 }
-  }
-  const tema = bloquesCerrados * TEMAS_POR_BLOQUE + Math.floor(dentro / dpt) + 1
-  if (tema > totalTemas(nivel)) return { tipo: 'final', diaDelFinal: 1 }
-  const diaDelTema = (dentro % dpt) + 1
-  const cierra = plan.bloqueEnDiaTema && tema % TEMAS_POR_BLOQUE === 0 && diaDelTema === dpt
-  return { tipo: 'tema', tema, diaDelTema, conExamenBloque: cierra ? bloquesCerrados + 1 : undefined }
-}
-
-export function primerDiaDeTema(
-  tema: number,
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO
-): number {
-  const dpt = diasPorTemaDe(plan)
-  const dpb = diasPorBloqueDe(plan)
-  const bloque = Math.floor((tema - 1) / TEMAS_POR_BLOQUE)
-  const dentro = (tema - 1) % TEMAS_POR_BLOQUE
-  return bloque * dpb + dentro * dpt + 1
-}
-
-export function diaDeExamenDeBloque(
-  bloque: number,
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO
-): number {
-  return bloque * diasPorBloqueDe(plan)
-}
-
-export function diaDeExamenFinal(
-  plan: Pick<PlanEstudio, 'diasPorTema' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
-  nivel: NivelCurso = 'A1'
-): number {
-  return diasDelPlan(plan, nivel) - DIAS_FINAL + 1
 }
 
 // Pausas legadas que generaban dos sistemas automáticos viejos (sep 2026). Se filtran al leer.
@@ -127,13 +75,21 @@ export const PLAN_POR_DEFECTO: PlanEstudio = {
   fechaInicio: INICIO_A1,
   diasPorTema: 1,
   findesSoloVocab: true,
-  bloqueEnDiaTema: true,
+  bloqueEnDiaTema: false,
   pausas: PAUSAS_VERANO_POR_DEFECTO
 }
 
 export function esFinDeSemana(t: number): boolean {
   const dow = new Date(t).getDay()
   return dow === 0 || dow === 6
+}
+
+export function esSabado(t: number): boolean {
+  return new Date(t).getDay() === 6
+}
+
+export function esDomingo(t: number): boolean {
+  return new Date(t).getDay() === 0
 }
 
 type PlanCalendario = Pick<PlanEstudio, 'fechaInicio' | 'pausas' | 'findesSoloVocab' | 'diasPorTema' | 'bloqueEnDiaTema'>
@@ -151,10 +107,21 @@ export function esDiaHabil(plan: Pick<PlanEstudio, 'pausas' | 'findesSoloVocab'>
   return !enPausa(plan, t) && (!plan.findesSoloVocab || !esFinDeSemana(t))
 }
 
-// Fecha real del día N (1-based) del plan, saltando pausas y fines de semana (si findesSoloVocab).
+function siguienteNoPausa(plan: Pick<PlanEstudio, 'pausas'>, t: number): number {
+  let f = inicioDeHoy(t) + UN_DIA
+  for (let i = 0; i < 60 && enPausa(plan, f); i++) f += UN_DIA
+  return f
+}
+
+function siguienteHabil(plan: Pick<PlanEstudio, 'pausas' | 'findesSoloVocab'>, t: number): number {
+  let f = inicioDeHoy(t) + UN_DIA
+  for (let i = 0; i < 60 && !esDiaHabil(plan, f); i++) f += UN_DIA
+  return f
+}
+
+// Fecha real del día N (1-based) hábil del plan, saltando pausas y fines de semana (si findesSoloVocab).
 export function fechaDeDia(plan: PlanCalendario, dia: number): number {
   let fecha = inicioDeHoy(plan.fechaInicio)
-  // Si el inicio cae en pausa o en fin de semana (en modo 5+2), avanza al primer día hábil.
   for (let i = 0; i < 60 && !esDiaHabil(plan, fecha); i++) fecha += UN_DIA
   let contados = 1
   for (let i = 0; i < 2000 && contados < dia; i++) {
@@ -164,7 +131,7 @@ export function fechaDeDia(plan: PlanCalendario, dia: number): number {
   return fecha
 }
 
-// Cuántos días hábiles del plan van hasta hoy (descontando pausas y fines de semana solo vocab).
+// Cuántos días hábiles del plan van hasta hoy (descontando pausas y fines de semana).
 export function diaActual(plan: PlanCalendario, ahora = Date.now()): number {
   const hoy = inicioDeHoy(ahora)
   const primerHabil = fechaDeDia(plan, 1)
@@ -176,6 +143,111 @@ export function diaActual(plan: PlanCalendario, ahora = Date.now()): number {
   return dia
 }
 
+export interface FechasBloque {
+  repaso?: number
+  examen: number
+}
+
+export interface MapaCalendarioNivel {
+  temas: Record<number, { desde: number; hasta: number }>
+  bloques: Record<number, FechasBloque>
+  final: { desde: number; hasta: number }
+}
+
+// Calcula el calendario completo de un nivel respetando los bloques semanales variables (A1: 6, A2: 5).
+export function calendarioNivel(plan: PlanCalendario, nivel: NivelCurso = 'A1'): MapaCalendarioNivel {
+  const temasMap: Record<number, { desde: number; hasta: number }> = {}
+  const bloquesMap: Record<number, FechasBloque> = {}
+  const bloques = bloquesDeNivel(nivel)
+  const dpt = diasPorTemaDe(plan)
+  const semanal = esModoSemanal(plan)
+
+  let cursor = inicioDeHoy(plan.fechaInicio)
+  for (let i = 0; i < 60 && !esDiaHabil(plan, cursor); i++) cursor += UN_DIA
+  let primero = true
+
+  const avanzarHabil = () => {
+    if (primero) {
+      primero = false
+      return cursor
+    }
+    cursor = siguienteHabil(plan, cursor)
+    return cursor
+  }
+
+  for (let idx = 0; idx < bloques.length; idx++) {
+    const b = bloques[idx]
+    const esUltimo = idx === bloques.length - 1
+    const lista = temasDeBloque(b, nivel)
+    let ultimoHasta = cursor
+
+    for (const t of lista) {
+      const desde = avanzarHabil()
+      let hasta = desde
+      for (let d = 1; d < dpt; d++) hasta = avanzarHabil()
+      temasMap[t] = { desde, hasta }
+      ultimoHasta = hasta
+    }
+
+    if (semanal) {
+      // Sábado = Repaso total del bloque + Vocabulario · Domingo = Examen del bloque + Vocabulario.
+      // Si el bloque termina antes del jueves (ej. A1 B6 el mar 26 ene), su examen cae el siguiente
+      // día hábil (mié 27 ene) para dejar jue–vie al Examen Final A1.
+      // Si el ÚLTIMO bloque del nivel cae en fin de semana (ej. A2 B5 vie 5 mar), Sáb = Repaso + Ex. B5
+      // y Dom = Examen Final A2 (cerrando exacto el 7 mar).
+      const sig = siguienteNoPausa(plan, ultimoHasta)
+      if (esSabado(sig)) {
+        if (esUltimo) {
+          bloquesMap[b] = { repaso: sig, examen: sig }
+        } else {
+          const dom = siguienteNoPausa(plan, sig)
+          bloquesMap[b] = { repaso: sig, examen: dom }
+        }
+      } else {
+        const diaEx = avanzarHabil()
+        bloquesMap[b] = { examen: diaEx }
+      }
+    } else if (plan.bloqueEnDiaTema) {
+      bloquesMap[b] = { examen: ultimoHasta }
+    } else {
+      const diaEx = avanzarHabil()
+      bloquesMap[b] = { examen: diaEx }
+    }
+  }
+
+  const ultimoBloque = bloquesMap[bloques[bloques.length - 1]]
+  let final: { desde: number; hasta: number }
+  if (semanal && ultimoBloque && esSabado(ultimoBloque.examen)) {
+    const dom = siguienteNoPausa(plan, ultimoBloque.examen)
+    final = { desde: dom, hasta: dom }
+  } else {
+    const base = ultimoBloque?.examen ?? cursor
+    const d1 = siguienteHabil(plan, base)
+    const d2 = siguienteHabil(plan, d1)
+    final = { desde: d1, hasta: d2 }
+  }
+
+  return { temas: temasMap, bloques: bloquesMap, final }
+}
+
+export function diasDeTema(plan: PlanCalendario, tema: number, nivel: NivelCurso = 'A1'): { desde: number; hasta: number } {
+  const cal = calendarioNivel(plan, nivel)
+  return cal.temas[tema] ?? { desde: plan.fechaInicio, hasta: plan.fechaInicio }
+}
+
+export function fechasBloque(plan: PlanCalendario, bloque: number, nivel: NivelCurso = 'A1'): FechasBloque {
+  const cal = calendarioNivel(plan, nivel)
+  return cal.bloques[bloque] ?? { examen: plan.fechaInicio }
+}
+
+export function fechaExamenDeBloque(plan: PlanCalendario, bloque: number, nivel: NivelCurso = 'A1'): number {
+  return fechasBloque(plan, bloque, nivel).examen
+}
+
+export function fechasExamenFinal(plan: PlanCalendario, nivel: NivelCurso = 'A1'): { desde: number; hasta: number } {
+  return calendarioNivel(plan, nivel).final
+}
+
 export async function getPlan(nivel: NivelCurso = 'A1'): Promise<PlanEstudio> {
   const idA1 = idPlanDe('A1')
   const guardadoA1 = await db.plan.get(idA1)
@@ -185,14 +257,15 @@ export async function getPlan(nivel: NivelCurso = 'A1'): Promise<PlanEstudio> {
 
   if (nivel === 'A1') return planA1
 
-  // Para A2: si el usuario fijó un plan propio, se usa; si no, se encadena automáticamente
-  // al día hábil siguiente de terminar el Examen Final de A1, heredando ritmo y pausas.
+  // Para A2: si el usuario fijó un plan propio, se usa; si no, arranca automáticamente
+  // el siguiente día hábil tras terminar el Examen Final de A1 (lunes 1 de febrero de 2027).
   const idA2 = idPlanDe(nivel)
   const guardadoA2 = await db.plan.get(idA2)
   if (guardadoA2) {
     return { ...guardadoA2, pausas: (guardadoA2.pausas ?? []).filter(laPusoElUsuario) }
   }
-  const inicioA2 = fechaDeDia(planA1, diasDelPlan(planA1, 'A1') + 1)
+  const finA1 = fechasExamenFinal(planA1, 'A1').hasta
+  const inicioA2 = siguienteHabil(planA1, finA1)
   return {
     id: idA2,
     fechaInicio: inicioA2,
@@ -228,7 +301,7 @@ export async function aplicarModoPlan(
           id: idPlanDe(nivel),
           diasPorTema: 1,
           findesSoloVocab: true,
-          bloqueEnDiaTema: true,
+          bloqueEnDiaTema: false,
           actualizado: Date.now()
         }
       : {
@@ -263,58 +336,99 @@ export async function quitarPausa(desde: number, nivel: NivelCurso = 'A1') {
   sincronizarPronto()
 }
 
+export type ModoHoyPlan =
+  | 'antes_de_empezar'
+  | 'pausa'
+  | 'tema'
+  | 'repaso_bloque'
+  | 'examen_bloque'
+  | 'repaso_y_examen_bloque'
+  | 'solo_vocab'
+  | 'final'
+
 export interface EstadoPlan {
   dia: number
   totalDias: number
-  jornada: Jornada
   fechaFin: number
-  desfase: number
   terminado: boolean
+  modoHoy: ModoHoyPlan
+  bloqueHoy?: number
   soloVocabHoy: boolean
   enPausaHoy: boolean
 }
 
 export function estadoDelPlan(
   plan: PlanEstudio,
-  temaReal: number,
+  _temaReal: number,
   ahora = Date.now(),
   nivel: NivelCurso = 'A1'
 ): EstadoPlan {
-  const totalDias = diasDelPlan(plan, nivel)
+  const hoy = inicioDeHoy(ahora)
+  const cal = calendarioNivel(plan, nivel)
+  const totalDias = diasDeTemasYBloques(plan, nivel)
   const dia = diaActual(plan, ahora)
-  const jornada = jornadaDelDia(Math.min(dia, totalDias), plan, nivel)
-  const temaPlanificado = jornada.tipo === 'tema' ? jornada.tema : totalTemas(nivel)
+  const fechaFin = cal.final.hasta
+  const enPausaHoy = enPausa(plan, hoy)
+  const soloVocabHoy = esDiaSoloVocab(plan, hoy)
+
+  let modoHoy: ModoHoyPlan = 'tema'
+  let bloqueHoy: number | undefined
+
+  if (hoy < inicioDeHoy(plan.fechaInicio)) {
+    modoHoy = 'antes_de_empezar'
+  } else if (enPausaHoy) {
+    modoHoy = 'pausa'
+  } else if (hoy >= cal.final.desde && hoy <= cal.final.hasta) {
+    modoHoy = 'final'
+  } else {
+    for (const [bStr, fb] of Object.entries(cal.bloques)) {
+      const b = Number(bStr)
+      if (fb.repaso && fb.examen === fb.repaso && hoy === fb.examen) {
+        modoHoy = 'repaso_y_examen_bloque'
+        bloqueHoy = b
+        break
+      }
+      if (hoy === fb.examen) {
+        modoHoy = 'examen_bloque'
+        bloqueHoy = b
+        break
+      }
+      if (fb.repaso && hoy === fb.repaso) {
+        modoHoy = 'repaso_bloque'
+        bloqueHoy = b
+        break
+      }
+    }
+    if (modoHoy === 'tema' && soloVocabHoy) {
+      modoHoy = 'solo_vocab'
+    }
+  }
+
   return {
     dia,
     totalDias,
-    jornada,
-    fechaFin: fechaDeDia(plan, totalDias),
-    desfase: temaReal - temaPlanificado,
-    terminado: dia > totalDias,
-    soloVocabHoy: esDiaSoloVocab(plan, ahora),
-    enPausaHoy: enPausa(plan, ahora)
+    fechaFin,
+    terminado: hoy > fechaFin,
+    modoHoy,
+    bloqueHoy,
+    soloVocabHoy,
+    enPausaHoy
   }
 }
 
-export function diasDeTema(plan: PlanEstudio, tema: number): { desde: number; hasta: number } {
-  const primero = primerDiaDeTema(tema, plan)
-  const dpt = diasPorTemaDe(plan)
-  return { desde: fechaDeDia(plan, primero), hasta: fechaDeDia(plan, primero + dpt - 1) }
-}
-
-export function fechaExamenDeBloque(plan: PlanEstudio, bloque: number): number {
-  return fechaDeDia(plan, diaDeExamenDeBloque(bloque, plan))
-}
-
-export function fechaFinPrevista(nivel: NivelCurso = 'A1'): number {
-  return fechaDeDia(PLAN_POR_DEFECTO, diasDelPlan(PLAN_POR_DEFECTO, nivel))
-}
-
 const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
+const DIAS_SEM = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb']
 
 export function fechaCorta(t: number): string {
   const d = new Date(t)
   return `${d.getDate()} ${MESES[d.getMonth()]}`
 }
 
-export const cierraBloque = (tema: number) => tema % TEMAS_POR_BLOQUE === 0
+export function fechaConDia(t: number): string {
+  const d = new Date(t)
+  return `${DIAS_SEM[d.getDay()]} ${d.getDate()} ${MESES[d.getMonth()]}`
+}
+
+export function cierraBloque(tema: number, nivel: NivelCurso = 'A1'): boolean {
+  return bloquesDeNivel(nivel).some((b) => temasDeBloque(b, nivel).at(-1) === tema)
+}

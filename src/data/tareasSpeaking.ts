@@ -1,4 +1,6 @@
-// Las 8 tareas de speaking del examen CELPIP (y su espíritu en IELTS/TOEFL), adaptadas a nivel A1.
+import type { NivelCurso } from '../types'
+
+// Las 8 tareas de speaking del examen CELPIP (y su espíritu en IELTS/TOEFL), adaptadas por nivel.
 // La IA presenta la tarea y da feedback SIEMPRE en el idioma; `instruccion` es la descripción
 // (para el prompt) de qué debe pedirle al estudiante.
 
@@ -72,20 +74,28 @@ export function tareaPorId(id: string): TareaSpeaking | undefined {
   return tareasSpeaking.find((t) => t.id === id)
 }
 
-// Qué tarea toca en el examen de cada bloque: la que encaja con el contenido de ese bloque
-// (1 yo y mi gente → describir; 2 día a día → describir algo en detalle; 3 comida y ciudad →
-// resolver una situación; 4 pasado y planes → contar una experiencia). El bloque 2 pedía
-// contar una experiencia, que necesita el pasado, y el pasado se enseña en los temas 22-23.
-// El examen final usa una más exigente.
-const TAREA_POR_BLOQUE: Record<number, string> = {
-  1: 'describir',
-  2: 'detalle',
-  3: 'problema',
-  4: 'experiencia'
+// Qué tarea toca en el examen de cada bloque semanal según la gramática ya dominada:
+// nunca pide pasado antes de los temas 22-23 de A1.
+const TAREA_POR_BLOQUE: Record<NivelCurso, Record<number, string>> = {
+  A1: {
+    1: 'describir',
+    2: 'describir',
+    3: 'detalle',
+    4: 'problema',
+    5: 'consejo',
+    6: 'experiencia'
+  },
+  A2: {
+    1: 'experiencia',
+    2: 'consejo',
+    3: 'comparar',
+    4: 'planes',
+    5: 'problema'
+  }
 }
 
-export function tareaDeBloque(bloque: number): TareaSpeaking {
-  return tareaPorId(TAREA_POR_BLOQUE[bloque] ?? 'describir') ?? tareasSpeaking[0]
+export function tareaDeBloque(bloque: number, nivel: NivelCurso = 'A1'): TareaSpeaking {
+  return tareaPorId(TAREA_POR_BLOQUE[nivel][bloque] ?? 'describir') ?? tareasSpeaking[0]
 }
 
 export function tareaFinal(): TareaSpeaking {

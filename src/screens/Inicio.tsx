@@ -5,7 +5,7 @@ import { avanceTema } from '../lib/avance'
 import { getVocabPack } from '../data/packs'
 import { repasosVencidos } from '../lib/srs'
 import { hojaPendiente, nombreDeHoja } from '../lib/hojaVocab'
-import { getPlan, enPausa, esDiaSoloVocab } from '../lib/plan'
+import { getPlan, estadoDelPlan, esModoSemanal, fechaConDia } from '../lib/plan'
 
 function saludo(): string {
   const h = new Date().getHours()
@@ -55,9 +55,9 @@ export default function Inicio() {
     const repasos = (await repasosVencidos()).length
     const hoja = await hojaPendiente()
     const plan = await getPlan(nivel)
-    const soloVocabHoy = esDiaSoloVocab(plan, Date.now())
-    const pausaHoy = enPausa(plan, Date.now())
-    return { nivel, tema, titulo: pack?.titulo ?? '', ...resumen, avance, repasos, hoja, soloVocabHoy, pausaHoy }
+    const estadoPlan = estadoDelPlan(plan, tema, Date.now(), nivel)
+    const semanal = esModoSemanal(plan)
+    return { nivel, tema, titulo: pack?.titulo ?? '', ...resumen, avance, repasos, hoja, plan, estadoPlan, semanal }
   }, [])
 
   if (!data) return <p className="tarjeta">Cargando…</p>
@@ -76,18 +76,69 @@ export default function Inicio() {
         </span>
       </header>
 
-      {data.pausaHoy && (
+      {data.estadoPlan.modoHoy === 'antes_de_empezar' && (
+        <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
+          <p className="font-bold">🚀 Tu plan arranca el {fechaConDia(data.plan.fechaInicio)}</p>
+          <p className="mt-0.5 opacity-90">
+            Rutina diaria (máx. 2 h 30 min + vocab): 1 h gramática · 1 h práctica · 30 min con tu mamá · examen al despertar al día siguiente.
+          </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'pausa' && (
         <div className="tarjeta border border-amber-300/70 bg-amber-50 text-xs font-semibold text-amber-800 dark:border-amber-500/30 dark:bg-amber-950/30 dark:text-amber-200">
           ⏸ Hoy es día de descanso en tu plan. Descansa sin culpa (si quieres, la app sigue 100% abierta).
         </div>
       )}
 
-      {data.soloVocabHoy && (
+      {data.estadoPlan.modoHoy === 'repaso_bloque' && (
         <div className="tarjeta border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200">
-          <p className="font-bold">📚 Fin de semana de vocabulario</p>
+          <p className="font-bold">📚 Sábado · Repaso total Bloque {data.estadoPlan.bloqueHoy} + Vocabulario</p>
           <p className="mt-0.5 opacity-90">
-            Hoy toca barrer repasos SRS, practicar ES → EN en Aprendido y revisar tu cuaderno de errores (sin avanzar tema nuevo).
+            Repasa los temas de esta semana, barre tus repasos SRS, practica ES → EN en Aprendido y revisa tu cuaderno de errores.
           </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'examen_bloque' && (
+        <div className="tarjeta border border-amber-300/70 bg-amber-50 text-xs text-amber-900 dark:border-amber-500/30 dark:bg-amber-950/30 dark:text-amber-200">
+          <p className="font-bold">🧩 Domingo · Examen del Bloque {data.estadoPlan.bloqueHoy} + Vocabulario</p>
+          <p className="mt-0.5 opacity-90">
+            Rinde el Examen del Bloque {data.estadoPlan.bloqueHoy} ({data.nivel}) y completa tu repaso de vocabulario de la semana.
+          </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'repaso_y_examen_bloque' && (
+        <div className="tarjeta border border-amber-300/70 bg-amber-50 text-xs text-amber-900 dark:border-amber-500/30 dark:bg-amber-950/30 dark:text-amber-200">
+          <p className="font-bold">🧩 Sábado · Repaso + Examen Bloque {data.estadoPlan.bloqueHoy}</p>
+          <p className="mt-0.5 opacity-90">
+            Cierre del último bloque de {data.nivel} para rendir mañana el Examen Final {data.nivel}.
+          </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'final' && (
+        <div className="tarjeta border border-emerald-300/70 bg-emerald-50 text-xs text-emerald-900 dark:border-emerald-500/30 dark:bg-emerald-950/30 dark:text-emerald-200">
+          <p className="font-bold">🏆 Hoy toca Examen Final {data.nivel}</p>
+          <p className="mt-0.5 opacity-90">
+            Usa el modo Representativo (200 palabras) o el Completo con pausa automática en Exámenes.
+          </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'solo_vocab' && (
+        <div className="tarjeta border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200">
+          <p className="font-bold">📚 Fin de semana · Vocabulario y respiro</p>
+          <p className="mt-0.5 opacity-90">
+            Barre repasos SRS, practica ES → EN en Aprendido y repasa tu cuaderno de errores antes del siguiente bloque.
+          </p>
+        </div>
+      )}
+
+      {data.estadoPlan.modoHoy === 'tema' && data.semanal && (
+        <div className="rounded-2xl bg-slate-100/90 px-3 py-2 text-[11px] text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
+          ⏱️ <b>Hoy (2 h 30 min + vocab):</b> examen de ayer al despertar · 1 h gramática · 1 h práctica · 30 min con tu mamá.
         </div>
       )}
 

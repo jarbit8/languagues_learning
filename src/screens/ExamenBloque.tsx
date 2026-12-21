@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { NivelCurso, NotasBloque, Pregunta } from '../types'
-import { temasDeBloque } from '../lib/curriculum'
+import { temasDeBloque, totalBloquesDeNivel } from '../lib/curriculum'
 import TextoLeible from '../components/TextoLeible'
 import {
   construirListeningBloque,
@@ -45,10 +45,11 @@ export default function ExamenBloque({
   }, [bloque, nivel])
 
   const vocab = useMemo(() => construirVocabBloque(bloque, nivel), [bloque, nivel])
-  const gramatica = useMemo(() => construirGramaticaBloque(bloque, 30, nivel), [bloque, nivel])
+  const gramatica = useMemo(() => construirGramaticaBloque(bloque, undefined, nivel), [bloque, nivel])
   const listening = useMemo(() => construirListeningBloque(bloque, nivel), [bloque, nivel])
   const reading = useMemo(() => construirReadingBloque(bloque, nivel), [bloque, nivel])
-  const temaFinalBloque = temasDeBloque(bloque).at(-1) ?? bloque * 6
+  const temaFinalBloque = temasDeBloque(bloque, nivel).at(-1) ?? 24
+  const esUltimoBloque = bloque >= totalBloquesDeNivel(nivel)
 
   async function guardarNota(habilidad: keyof NotasBloque, nota: number) {
     setNotas((n) => ({ ...n, [habilidad]: nota }))
@@ -146,11 +147,11 @@ export default function ExamenBloque({
           {nivel} · Bloque {bloque} · Speaking
         </h1>
         <PasoSpeakingExamen
-          tarea={tareaDeBloque(bloque)}
+          tarea={tareaDeBloque(bloque, nivel)}
           tema={temaFinalBloque}
           nivel={nivel}
           meta={
-            bloque >= 4
+            esUltimoBloque
               ? `si ya domina el último bloque del nivel ${nivel} y puede presentarse al examen final`
               : `si ya domina el bloque ${bloque} del nivel ${nivel} y puede avanzar al bloque ${bloque + 1}`
           }
@@ -216,7 +217,7 @@ export default function ExamenBloque({
       {listening.dialogos.map((d, i) => (
         <div key={`${d.tema}-${i}`} className="tarjeta flex flex-col gap-3">
           <h3 className="font-bold">{d.titulo}</h3>
-          <button onClick={() => reproducirDialogo(d.lineas, bloque * 6, {})} className="btn-primary self-start">
+          <button onClick={() => reproducirDialogo(d.lineas, d.tema, {})} className="btn-primary self-start">
             🔊 Escuchar
           </button>
         </div>

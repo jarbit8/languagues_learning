@@ -1,5 +1,4 @@
 import type { LineaDialogo } from '../types'
-import { bloqueDeTema } from './curriculum'
 import { puntuarVoz, generoVoz } from './audio'
 
 function vocesPara(): SpeechSynthesisVoice[] {
@@ -30,10 +29,10 @@ export function vocesDialogo(): SpeechSynthesisVoice[] {
   return resto.length ? [...cabeza, resto[0]] : cabeza
 }
 
-// Rate progresivo: A1 bloques 1-2 = 0.85, A1 bloques 3-4 = 0.95; A2 = 0.95 → 1.02.
+// Rate progresivo: primera mitad del nivel más pausada, segunda mitad más natural.
 export function rateListening(tema: number, nivel: 'A1' | 'A2' = 'A1'): number {
-  if (nivel === 'A2') return bloqueDeTema(tema) <= 2 ? 0.95 : 1.02
-  return bloqueDeTema(tema) <= 2 ? 0.85 : 0.95
+  if (nivel === 'A2') return tema <= 12 ? 0.95 : 1.02
+  return tema <= 12 ? 0.85 : 0.95
 }
 
 // PERFIL DE VOZ POR HABLANTE (2026-09-08, él: "si hablan personas diferentes que sean
