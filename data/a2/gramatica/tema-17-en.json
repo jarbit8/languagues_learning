@@ -1,0 +1,307 @@
+{
+  "tema": 17,
+  "titulo": "Present Perfect vs. Past Simple: experiencia y resultado vs. pasado cerrado",
+  "regla": "**Cuándo usar Present Perfect (`have/has + participio`):**\n• Para hablar de **experiencias sin fecha exacta**, **resultados visibles hoy** o **períodos no terminados** ('today', 'this week', 'so far', 'lately', 'already', 'yet', 'just', 'ever', 'never', 'for', 'since'):\n  'My laptop has frozen twice today', 'I have already backed up all my data', 'My wireless connection has been offline since noon'.\n\n**Cuándo usar Past Simple (`verbo en pasado / did + base`):**\n• Para acciones en un **momento pasado cerrado y específico** ('yesterday', 'last night', 'last week', 'ten minutes ago', 'a few minutes ago', 'on Monday', 'in 2022', o preguntas con **'When did…?'**):\n  'My cell phone crashed ten minutes ago', 'I installed the software update yesterday', 'When did the signal stop working?'.\n\n**Cómo se combinan en una conversación real:**\n• Primero abres el tema o reportas el estado actual con **Present Perfect** ('Have you restarted the device yet?'), y enseguida das o pides los detalles del momento exacto con **Past Simple** ('Yes, I rebooted it five minutes ago').",
+  "pronunciacion": "Fíjate en la terminación '-ed' en Past Simple y participio: suena '/t/' tras sonidos sordos ('crashed' → 'krasht', 'backed up' → 'bakt ap'), '/d/' tras sonoros ('called' → 'kold', 'installed' → 'in-STOLD') y '/id/' tras 't/d' ('restarted' → 'ri-STAR-ted', 'uploaded' → 'ap-LOU-ded'). En Norteamérica decimos 'cell phone' ('SEL foun').",
+  "trampa": "La trampa #1 de todo el nivel A2 es mezclar Present Perfect con una fecha cerrada del pasado: **nunca** digas 'I have rebooted it yesterday' ni 'When have you installed it?'. En cuanto aparece 'yesterday', 'last night', 'ago' o 'When…?', cambia automáticamente a **Past Simple** ('I rebooted it yesterday', 'When did you install it?'). Y recuerda el irregular 'freeze → froze → frozen'.",
+  "ejemplos": [
+    {
+      "frase": "My laptop has frozen twice today, so I haven't uploaded the files yet.",
+      "traduccion": "Mi computadora portátil se ha congelado dos veces hoy, así que todavía no he subido los archivos.",
+      "comoSeLee": "mai LAP-tap jas FROU-sen tuais tu-DEI, sou ai JA-vent ap-LOU-ded da fails YET"
+    },
+    {
+      "frase": "My cell phone crashed ten minutes ago, and the screen went black.",
+      "traduccion": "Mi teléfono celular falló hace diez minutos y la pantalla se puso negra.",
+      "comoSeLee": "mai SEL foun krasht ten MI-nets a-GOU, and da skrin uent BLAK"
+    },
+    {
+      "frase": "I have backed up all my data on cloud storage, and I installed the software update yesterday.",
+      "traduccion": "He respaldado todos mis datos en el almacenamiento en la nube, e instalé la actualización de software ayer.",
+      "comoSeLee": "ai jav bakt ap ol mai DEI-ta an klaud STO-riy, and ai in-STOLD da SOFT-uer AP-deit YES-ter-dei"
+    },
+    {
+      "frase": "Have you restarted the device yet? Yes, I rebooted it five minutes ago.",
+      "traduccion": "¿Ya has reiniciado el dispositivo? Sí, lo reinicié hace cinco minutos.",
+      "comoSeLee": "jav yu ri-STAR-ted da di-VAIS yet? yes, ai ri-BU-ted it faiv MI-nets a-GOU"
+    },
+    {
+      "frase": "My wireless connection has been offline since noon. When did the signal stop working?",
+      "traduccion": "Mi conexión inalámbrica ha estado sin conexión desde el mediodía. ¿Cuándo dejó de funcionar la señal?",
+      "comoSeLee": "mai UAI-er-les ko-NEK-shon jas bin of-LAIN sins NUN. uen did da SIG-nal stap UER-king?"
+    },
+    {
+      "frase": "I have never lost important data because I bought a backup charger and cloud storage last year.",
+      "traduccion": "Nunca he perdido datos importantes porque compré un cargador de respaldo y almacenamiento en la nube el año pasado.",
+      "comoSeLee": "ai jav NE-ver lost im-POR-tant DEI-ta bi-KOZ ai bot a BA-kap CHAR-yer and klaud STO-riy last YIR"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "My cell phone ___ out of battery twenty minutes ago. (run)",
+      "respuesta": "ran"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I have ___ backed up all the important data on cloud storage. (ya)",
+      "respuesta": "already"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Our office internet connection ___ working last night. (stop)",
+      "respuesta": "stopped"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Ben hasn't ___ into his new username yet. (log)",
+      "respuesta": "logged"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My laptop ___ a new error message five minutes ago.",
+      "opciones": [
+        "has shown",
+        "is showing",
+        "showed"
+      ],
+      "respuesta": "showed"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Sarah ___ tech support three times so far this week.",
+      "opciones": [
+        "has called",
+        "called",
+        "was calling"
+      ],
+      "respuesta": "has called"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I ___ a new wireless charger at the store yesterday.",
+      "opciones": [
+        "have bought",
+        "bought",
+        "am buying"
+      ],
+      "respuesta": "bought"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: mi computadora portátil se congeló hace unos minutos.",
+      "opciones": [
+        "My",
+        "laptop",
+        "froze",
+        "a",
+        "few",
+        "minutes",
+        "ago"
+      ],
+      "respuesta": "My laptop froze a few minutes ago"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ya hemos subido todos los archivos al almacenamiento en la nube.",
+      "opciones": [
+        "We",
+        "have",
+        "already",
+        "uploaded",
+        "all",
+        "the",
+        "files",
+        "to",
+        "cloud",
+        "storage"
+      ],
+      "respuesta": "We have already uploaded all the files to cloud storage"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I have rebooted my cell phone yesterday morning.",
+      "respuesta": "I rebooted my cell phone yesterday morning."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My device crashed twice since Monday, and it is still slow.",
+      "respuesta": "My device has crashed twice since Monday, and it is still slow."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Llamé al soporte técnico ayer por la tarde.",
+      "respuesta": "I called tech support yesterday afternoon.",
+      "aceptadas": [
+        "i called tech support yesterday afternoon"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Mi teléfono celular se ha congelado dos veces hoy.",
+      "respuesta": "My cell phone has frozen twice today.",
+      "aceptadas": [
+        "my cell phone has frozen twice today",
+        "My cell phone's frozen twice today.",
+        "my cell phone's frozen twice today"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "When ___ your laptop show that black screen? (auxiliar en pasado)",
+      "respuesta": "did"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you checked your notification settings yet? (auxiliar)",
+      "respuesta": "Have"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Yes, I clicked the link and ___ my device an hour ago. (restart)",
+      "respuesta": "restarted"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ did the software update crash your system?",
+      "opciones": [
+        "How long",
+        "When",
+        "Have"
+      ],
+      "respuesta": "When"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Have you ever had a frozen laptop during a meeting? Yes, it ___ last Friday.",
+      "opciones": [
+        "crashed",
+        "has crashed",
+        "crashes"
+      ],
+      "respuesta": "crashed"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My laptop is back to normal because tech support ___ the bug yesterday.",
+      "opciones": [
+        "has fixed",
+        "fixes",
+        "fixed"
+      ],
+      "respuesta": "fixed"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿cuándo te quedaste sin almacenamiento en tu celular?",
+      "opciones": [
+        "When",
+        "did",
+        "you",
+        "run",
+        "out",
+        "of",
+        "storage",
+        "on",
+        "your",
+        "cell",
+        "phone"
+      ],
+      "respuesta": "When did you run out of storage on your cell phone"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿ya has hecho una copia de seguridad de tus datos?",
+      "opciones": [
+        "Have",
+        "you",
+        "backed",
+        "up",
+        "your",
+        "data",
+        "yet"
+      ],
+      "respuesta": "Have you backed up your data yet"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "When have you installed the new software update?",
+      "respuesta": "When did you install the new software update?"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did you ever lost your files on a frozen computer?",
+      "respuesta": "Have you ever lost your files on a frozen computer?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Cuándo se congeló tu computadora portátil?",
+      "respuesta": "When did your laptop freeze?",
+      "aceptadas": [
+        "when did your laptop freeze",
+        "when did your laptop freeze?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Ya has reiniciado el sistema? Sí, lo reinicié hace cinco minutos.",
+      "respuesta": "Have you restarted the system yet? Yes, I restarted it five minutes ago.",
+      "aceptadas": [
+        "have you restarted the system yet? yes, i restarted it five minutes ago",
+        "Have you rebooted the system yet? Yes, I rebooted it five minutes ago.",
+        "have you rebooted the system yet? yes, i rebooted it five minutes ago"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Present Perfect (tiempo abierto) vs. Past Simple (pasado cerrado)",
+      "regla": "Usa **Present Perfect** con 'already, yet, just, ever, never, since, so far, today' (resultado actual o período abierto) y **Past Simple** con 'yesterday, last night, ... ago' (momento cerrado).",
+      "trampa": "Nunca combines Present Perfect con un marcador cerrado del pasado ('I rebooted my cell phone yesterday', jamás 'I have rebooted my cell phone yesterday').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Preguntas y diálogo real: Have you…? → When did…?",
+      "regla": "Abre el tema o pregunta por el estado actual con **Present Perfect** ('Have you restarted the device yet?'), y pasa a **Past Simple** al preguntar o contar el momento exacto ('When did it crash?', 'I rebooted it five minutes ago').",
+      "trampa": "Las preguntas con **'When…?'** sobre un hecho pasado casi siempre llevan **Past Simple** ('When did you install…?', nunca 'When have you installed…?').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

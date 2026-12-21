@@ -1,0 +1,306 @@
+{
+  "tema": 15,
+  "titulo": "Present Perfect con just, already y yet",
+  "regla": "**'just' (recién / acabar de) y 'already' (ya) en afirmativas:**\n• **'just'** indica que algo terminó hace un instante: va **entre have/has y el participio** ('I have just finished the final version', 'Lucas has just organized the folders').\n• **'already'** indica que algo ocurrió antes de lo esperado: también va **entre have/has y el participio** ('Ana has already organized every folder', 'We have already completed the checklist').\n\n**'yet' (todavía / ya) en negativas y preguntas:**\n• En **negativas**, 'yet' significa **'todavía'** y va **al final de la oración**: 'Ben hasn't printed the form yet', 'I haven't double-checked this draft yet'.\n• En **preguntas**, 'yet' significa **'ya'** (esperando confirmación) y también va **al final**: 'Have you double-checked every detail yet?', 'Has the manager confirmed our results yet?'.\n• Para responder brevemente que aún no terminas, usa la expresión natural **'Not yet'** ('Todavía no').",
+  "pronunciacion": "En inglés norteamericano, 'already' suena 'ol-RE-di' con acento claro en la segunda sílaba, 'just' suena 'yast' (a veces con la 't' muy suave ante otra consonante: 'aiv yas FI-nisht'), y 'yet' suena 'yet'. Recuerda escribir 'organize' y 'organized' con 'z' en inglés norteamericano.",
+  "trampa": "Cuatro errores frecuentes: primero, NO pongas 'already' en oraciones negativas ('hasn't finished yet', nunca 'hasn't finished already'). Segundo, NO metas 'yet' en medio de la oración ('Have you sent it yet?', nunca 'Have you yet sent it?'). Tercero, NO pongas 'just' antes de 'have/has' ('She has just printed', nunca 'She just have printed'). Cuarto, coloca 'already' antes del participio, no entre el verbo y el objeto ('I have already finished the checklist', no 'I have finished already the checklist').",
+  "ejemplos": [
+    {
+      "frase": "I have just finished the final version of the report.",
+      "traduccion": "Acabo de terminar la versión final del informe.",
+      "comoSeLee": "ai jav yast FI-nisht da FAI-nal VER-shon av da ri-PORT"
+    },
+    {
+      "frase": "Ana has already organized every folder on her desk.",
+      "traduccion": "Ana ya ha organizado cada carpeta en su escritorio.",
+      "comoSeLee": "A-na jas ol-RE-di OR-ga-naizd E-vri FOUL-der an jer DESK"
+    },
+    {
+      "frase": "We have already completed the checklist, so we are ahead of schedule.",
+      "traduccion": "Ya hemos completado la lista de verificación, así que vamos adelantados.",
+      "comoSeLee": "ui jav ol-RE-di kom-PLI-ted da CHEK-list, sou ui ar a-JED av SKE-yul"
+    },
+    {
+      "frase": "Ben hasn't printed the application form yet.",
+      "traduccion": "Ben todavía no ha impreso el formulario de solicitud.",
+      "comoSeLee": "ben JA-sent PRIN-ted da a-pli-KEI-shon form YET"
+    },
+    {
+      "frase": "Have you double-checked every detail on the draft yet? Not yet, I'm almost there.",
+      "traduccion": "¿Ya has revisado dos veces cada detalle del borrador? Todavía no, ya casi termino.",
+      "comoSeLee": "jav yu DA-bol-chekt E-vri DI-teil an da draft yet? nat yet, aim OL-moust der"
+    },
+    {
+      "frase": "Has the manager confirmed our results yet? No, that task is still pending.",
+      "traduccion": "¿Ya ha confirmado el gerente nuestros resultados? No, esa tarea sigue pendiente.",
+      "comoSeLee": "jas da MA-ne-yer kon-FERMD aur ri-ZALTS yet? nou, dat task is stil PEN-ding"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I have ___ sent you a quick update; check your email now! (recién)",
+      "respuesta": "just"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Maria has ___ completed her task list, so she is ahead of schedule. (ya)",
+      "respuesta": "already"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Look at the tidy desk: Lucas has ___ organized all the folders. (recién)",
+      "respuesta": "just"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We have ___ signed the final version of the document. (ya)",
+      "respuesta": "already"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Sarah ___ printed the form, so it is ready on your desk.",
+      "opciones": [
+        "already has",
+        "has already",
+        "have already"
+      ],
+      "respuesta": "has already"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I ___ double-checked every detail of the report right on time.",
+      "opciones": [
+        "just has",
+        "have yet",
+        "have just"
+      ],
+      "respuesta": "have just"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Our team ___ finished up the draft ahead of schedule.",
+      "opciones": [
+        "has already",
+        "already have",
+        "has yet"
+      ],
+      "respuesta": "has already"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: acabo de completar el formulario de solicitud.",
+      "opciones": [
+        "I",
+        "have",
+        "just",
+        "completed",
+        "the",
+        "application",
+        "form"
+      ],
+      "respuesta": "I have just completed the application form"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Carlos ya ha confirmado el resultado final.",
+      "opciones": [
+        "Carlos",
+        "has",
+        "already",
+        "confirmed",
+        "the",
+        "final",
+        "result"
+      ],
+      "respuesta": "Carlos has already confirmed the final result"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I have finished already the checklist on my desk.",
+      "respuesta": "I have already finished the checklist on my desk."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She just have printed the new report draft.",
+      "respuesta": "She has just printed the new report draft."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Acabo de organizar todos los documentos.",
+      "respuesta": "I have just organized all the documents.",
+      "aceptadas": [
+        "i have just organized all the documents",
+        "I've just organized all the documents.",
+        "i've just organized all the documents"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ella ya ha terminado su lista de tareas.",
+      "respuesta": "She has already finished her to-do list.",
+      "aceptadas": [
+        "she has already finished her to-do list",
+        "She has already finished her task list.",
+        "she has already finished her task list",
+        "She's already finished her to-do list.",
+        "She has already completed her task list."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I haven't finished the final version of the report ___. (todavía)",
+      "respuesta": "yet"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Have you confirmed your signature on the form ___? (ya, en pregunta)",
+      "respuesta": "yet"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Diego is behind schedule because he hasn't started the draft ___. (todavía)",
+      "respuesta": "yet"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Have you organized the files on your desk ___?",
+      "opciones": [
+        "yet",
+        "just",
+        "already"
+      ],
+      "respuesta": "yet"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Elena ___ sent the quick update yet.",
+      "opciones": [
+        "haven't",
+        "hasn't",
+        "didn't"
+      ],
+      "respuesta": "hasn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Are the forms ready? ___, I am almost there!",
+      "opciones": [
+        "Just now",
+        "All done",
+        "Not yet"
+      ],
+      "respuesta": "Not yet"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: todavía no he revisado dos veces este borrador.",
+      "opciones": [
+        "I",
+        "haven't",
+        "double-checked",
+        "this",
+        "draft",
+        "yet"
+      ],
+      "respuesta": "I haven't double-checked this draft yet"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿ya has impreso el informe final?",
+      "opciones": [
+        "Have",
+        "you",
+        "printed",
+        "the",
+        "final",
+        "report",
+        "yet"
+      ],
+      "respuesta": "Have you printed the final report yet"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Paul hasn't completed his checklist already.",
+      "respuesta": "Paul hasn't completed his checklist yet."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Have you yet sent the application document?",
+      "respuesta": "Have you sent the application document yet?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Todavía no hemos terminado este informe.",
+      "respuesta": "We haven't finished this report yet.",
+      "aceptadas": [
+        "we haven't finished this report yet",
+        "We have not finished this report yet.",
+        "We haven't completed this report yet.",
+        "we haven't completed this report yet"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Ya has confirmado los detalles del documento?",
+      "respuesta": "Have you confirmed the details of the document yet?",
+      "aceptadas": [
+        "have you confirmed the details of the document yet",
+        "have you confirmed the details of the document yet?",
+        "Have you confirmed the document details yet?",
+        "have you confirmed the document details yet?"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Afirmativas con just (recién) y already (ya)",
+      "regla": "Coloca **'just'** ('acabar de') y **'already'** ('ya') **entre have/has y el participio pasado**: 'I have just finished the report', 'Ana has already organized her desk'.",
+      "trampa": "No separes el participio de su objeto con 'already' ('I have already finished the checklist', no 'finished already the checklist') y usa 'has' con 'he/she/it' ('She has just printed').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Negativas y preguntas con yet (todavía / ya)",
+      "regla": "Coloca **'yet'** siempre **al final** de negativas ('Ben hasn't printed the form yet') y preguntas ('Have you confirmed the details yet?'). Para contestar 'todavía no', usa **'Not yet'**.",
+      "trampa": "Nunca uses 'already' en negativas ('hasn't completed yet', jamás 'hasn't completed already') y no coloques 'yet' antes del participio.",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

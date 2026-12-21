@@ -1,0 +1,383 @@
+{
+  "tema": 13,
+  "textos": [
+    {
+      "titulo": "Mi primer maratón en Vancouver",
+      "texto": "For years, running a marathon was the biggest dream on my bucket list, but I used to get tired after running ten minutes in the park. Last October, I made a bold promise to myself and began training step by step in Vancouver. Over the next six months, I woke up early four mornings a week, ran in cold rain and bright sun, and ate healthy food every single day. Some mornings felt really difficult, and my legs hurt a lot, so I thought about stopping a few times. Still, I did not give up! My sister Elena ran next to me on weekends, told funny jokes, and kept me confident and motivated. Yesterday morning, I finally ran my first full marathon through the city! The last hour was the hardest challenge of my life, and every muscle in my legs felt weak and sore. When I saw my parents smiling and clapping in the big crowd near the end, I smiled back and kept running. Finishing that marathon has been the most memorable moment I have had so far. I feel thrilled and proud of myself because all my hard work was really worth the effort!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer trained for six months in Vancouver before running the marathon.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many mornings a week did the writer wake up early to train?",
+          "opciones": [
+            "four mornings a week",
+            "two mornings a week",
+            "six mornings a week"
+          ],
+          "respuesta": "four mornings a week"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month did the writer start training for the marathon?",
+          "respuesta": "October",
+          "aceptadas": ["october", "last october", "in october"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer gave up during the last hour of the marathon because of weak muscles.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who was smiling and clapping in the crowd near the end?",
+          "opciones": [
+            "the writer's advisor",
+            "the writer's parents",
+            "the writer's landlord"
+          ],
+          "respuesta": "the writer's parents"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer plans to run another marathon in Toronto next spring.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of the writer's sister?",
+          "respuesta": "Elena",
+          "aceptadas": ["elena"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does the writer feel after finishing the first marathon?",
+          "opciones": [
+            "shy and very nervous",
+            "angry and disappointed",
+            "thrilled and very proud"
+          ],
+          "respuesta": "thrilled and very proud"
+        }
+      ]
+    },
+    {
+      "titulo": "Un premio inolvidable para Laura",
+      "texto": "Laura has loved playing the guitar over the years, and as a university student in Montreal, she has practiced every evening after her classes. When she was a kid, she was very shy and only played songs in her bedroom because she felt scared in front of crowds. Two years ago, her music teacher told her she had real talent and should take a bold risk. Laura decided to try out for the university music carnival for the first time. During that first test on stage, she made two mistakes and did not win a spot in the show. That failure made her sad at first, but it taught her an important lesson: hard work helps you overcome shy feelings step by step! She did not give up. She practiced every song slowly, asked kind classmates to listen to her, and became much more confident. Last Friday evening, Laura walked onto the bright stage in front of three hundred people in the audience. She played two songs calmly, and everyone clapped a lot! At the end of the ceremony, Laura won the student talent award. Holding that award was a dream come true and a big deal for her family.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Laura only play her guitar when she was a shy kid?",
+          "opciones": [
+            "in her bedroom",
+            "at the library",
+            "in the backyard"
+          ],
+          "respuesta": "in her bedroom"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura won a spot on stage during her very first test two years ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many people were in the audience last Friday evening?",
+          "respuesta": "three hundred",
+          "aceptadas": ["300", "three hundred people", "300 people"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura won the student talent award at the end of the ceremony.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What happened when Laura tried out for the carnival two years ago?",
+          "opciones": [
+            "Her guitar broke on stage.",
+            "She made two mistakes.",
+            "She forgot the address."
+          ],
+          "respuesta": "She made two mistakes."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura bought a new brown guitar with her award money.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city does Laura study at university?",
+          "respuesta": "Montreal",
+          "aceptadas": ["montreal", "in montreal"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many songs did Laura play on stage last Friday?",
+          "opciones": [
+            "four songs",
+            "five songs",
+            "two songs"
+          ],
+          "respuesta": "two songs"
+        }
+      ]
+    },
+    {
+      "titulo": "Cinco metas logradas este año",
+      "texto": "Hi Maria, How are you doing in Lima? I want to tell you about my bucket list because I have accomplished five big goals so far this year! First, I have volunteered at a children's hospital in Toronto every Sunday morning, reading fun stories and funny comic books to sick kids. Second, I have learned how to play chess with my coworker Ben, and I have won three games recently! Third, I have cooked a full Peruvian dinner for my Canadian roommates for the first time, and they loved the tasty chicken soup and warm rice. Fourth, I have climbed a tall mountain during a weekend road trip with my friends, which was an unforgettable adventure with amazing views of the green valley! Fifth, and most important for my career, I have given a twenty-minute work presentation in English without feeling nervous. My manager said I did a great job, and I felt so thrilled and proud of my hard work. I have also failed a few times on this journey, like when I burned my first dinner, but I never gave up! What goals have you achieved so far this year? Write back soon! Joel",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel has accomplished five goals on his bucket list so far this year.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week has Joel volunteered at the children's hospital?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "sundays", "sunday morning", "every sunday", "every sunday morning"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who taught or played chess with Joel recently?",
+          "opciones": [
+            "his coworker Ben",
+            "his manager Lee",
+            "his cousin Lucas"
+          ],
+          "respuesta": "his coworker Ben"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel's Canadian roommates hated the Peruvian dinner he cooked for them.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long was Joel's work presentation in English?",
+          "opciones": [
+            "ten minutes",
+            "twenty minutes",
+            "forty minutes"
+          ],
+          "respuesta": "twenty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria has climbed three mountains in Peru with her brother.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many chess games has Joel won recently?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three games", "3 games"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What small failure does Joel mention in his email?",
+          "opciones": [
+            "He lost his new notebook.",
+            "He missed a big road trip.",
+            "He burned his first dinner."
+          ],
+          "respuesta": "He burned his first dinner."
+        }
+      ]
+    },
+    {
+      "titulo": "El valor de no rendirse",
+      "texto": "Many people think that real success comes quickly, without mistakes or hard moments. In real life, every big achievement comes after a long journey full of challenges and small failures. Think about a hardworking university student who fails a difficult math midterm, or a young cook who burns hot soup at a busy restaurant. At first, failure feels really bad and awkward. Some people feel sad and disappointed, lose their focus, and give up right away. Bold people do something very different! They stop, look calmly at their mistakes, and ask what important lesson that hard moment can teach them. Over the years, people who have accomplished amazing goals in sports, music, or work have all failed at least once before succeeding. Taking a smart risk always means you might make a mistake, and that is really okay! Every time you overcome a small challenge, you grow stronger, braver, and more confident step by step. When you finally achieve your dream after months of effort and hard work, that memorable success feels much sweeter because you know it was really worth the effort.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "According to the text, people who accomplish amazing goals have usually failed at least once.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do bold people do after making a mistake?",
+          "opciones": [
+            "They look for a lesson.",
+            "They quit right away.",
+            "They hide from friends."
+          ],
+          "respuesta": "They look for a lesson."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does overcoming small challenges help you grow step by step?",
+          "respuesta": "stronger",
+          "aceptadas": ["stronger and more confident", "more confident", "confident"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says real success always comes quickly without any mistakes.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How do some people feel at first right after a failure?",
+          "opciones": [
+            "thrilled and proud",
+            "disappointed and shy",
+            "calm and relaxed"
+          ],
+          "respuesta": "disappointed and shy"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer failed three math midterms during his first year at university.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who is mentioned as burning soup at a busy restaurant?",
+          "respuesta": "a young cook",
+          "aceptadas": ["young cook", "cook", "a cook"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does success feel sweeter after months of hard work?",
+          "opciones": [
+            "Everyone buys you gifts.",
+            "You never work again.",
+            "It was worth the effort."
+          ],
+          "respuesta": "It was worth the effort."
+        }
+      ]
+    },
+    {
+      "titulo": "Voluntaria en el carnaval de verano",
+      "texto": "This summer, Sofia has volunteered at the Ottawa river carnival for the third time in her life, and it has been her most memorable experience so far! During her first two summers, Sofia only helped clean tables and hand out cold water to tired guests near the gate. This year, the carnival manager saw her hard work and asked her to lead a team of eight student volunteers on the busy food street. At first, Sofia felt a little nervous because she had never managed a team before. On Saturday afternoon, a sudden storm hit the park, and two big tents broke in the strong wind. Sofia stayed calm, quickly moved all the snacks, fruit, and bread under a safe roof, and gave each volunteer a simple job to do. Within twenty minutes, the heavy rain stopped, the bright sun came back out, and the happy crowd came back! Not one bag of food was broken or dirty. After the carnival ended on Sunday night, the manager gave Sofia a special volunteer award in front of the happy audience. Sofia felt thrilled and confident because she had overcome a huge challenge step by step.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times has Sofia volunteered at the Ottawa river carnival?",
+          "opciones": [
+            "three times",
+            "two times",
+            "five times"
+          ],
+          "respuesta": "three times"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "During her first two summers, Sofia led a big team of student volunteers.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many student volunteers were on Sofia's team this year?",
+          "respuesta": "eight",
+          "aceptadas": ["8", "eight volunteers", "8 volunteers", "eight students"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "A sudden storm broke two tents on Saturday afternoon.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Sofia move the snacks and bread during the storm?",
+          "opciones": [
+            "into a parked bus",
+            "under a safe roof",
+            "in a small car"
+          ],
+          "respuesta": "under a safe roof"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia's parents drove from Toronto to watch the carnival on Sunday.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many minutes did the sudden storm last on Saturday afternoon?",
+          "respuesta": "twenty",
+          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did the manager give Sofia on Sunday night?",
+          "opciones": [
+            "a free summer flight",
+            "a big birthday cake",
+            "a volunteer award"
+          ],
+          "respuesta": "a volunteer award"
+        }
+      ]
+    },
+    {
+      "titulo": "De tímido a seguro en el escenario",
+      "texto": "When Diego started high school in Calgary six years ago, speaking in front of a classroom was his biggest challenge. Every time a teacher called his name, his hands felt cold and his voice got very quiet. He was smart and earned high grades on written exams, but he hated giving presentations in front of classmates. During his first semester at university, Diego decided to change his habits step by step. He started a small study group with four kind classmates and practiced reading his short essays to them every Thursday afternoon. After a few months, he took a bold risk and tried out for the university student group that teaches presentation skills. He has practiced there several times each month over the last two years, and his progress has been amazing! Last month, Diego stood on a huge stage and gave a ten-minute speech about computer science in front of two hundred students and professors. He spoke calmly, made the audience laugh several times, and won first place! Today, Diego feels confident and proud of how far his brave journey has come.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego earned high grades on written exams when he was shy in high school.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week did Diego practice reading essays with his study group?",
+          "respuesta": "Thursday",
+          "aceptadas": ["thursday", "thursdays", "thursday afternoon", "every thursday", "every thursday afternoon"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was Diego's ten-minute speech on stage about?",
+          "opciones": [
+            "computer science",
+            "world history",
+            "healthy food"
+          ],
+          "respuesta": "computer science"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego started high school in Montreal ten years ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many classmates were in Diego's first university study group?",
+          "opciones": [
+            "two classmates",
+            "four classmates",
+            "nine classmates"
+          ],
+          "respuesta": "four classmates"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego's older sister also won a university speech award last year.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many students and professors were in the audience for Diego's speech?",
+          "respuesta": "two hundred",
+          "aceptadas": ["200", "two hundred people"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What place did Diego win with his speech last month?",
+          "opciones": [
+            "third place",
+            "second place",
+            "first place"
+          ],
+          "respuesta": "first place"
+        }
+      ]
+    }
+  ]
+}

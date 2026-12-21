@@ -1,0 +1,304 @@
+{
+  "tema": 14,
+  "titulo": "Present Perfect con ever, never y been vs. gone",
+  "regla": "**Experiencias de vida con 'ever' y 'never':**\n• **'ever'** ('alguna vez') se usa en **preguntas** de Present Perfect y va **entre el sujeto y el participio**: 'Have you ever traveled overseas?', 'Has Sofia ever visited historic ruins?'.\n• **'never'** ('nunca') se usa en oraciones con verbo **afirmativo** y va **entre have/has y el participio**: 'I have never seen breathtaking scenery like this', 'He has never boarded a direct flight'. Como 'never' ya es negativo, **nunca** se combina con 'haven't' o 'hasn't'.\n• Para contar cuántas veces has vivido una experiencia usa 'once', 'twice', 'three times' o 'never before'.\n\n**'been to' vs. 'gone to' (diferencia clave al viajar):**\n• **'have / has been to'** significa que la persona **fue a ese lugar y ya volvió** (habla de la experiencia): 'Joel has been to Vancouver twice' (conoce Vancouver y ahora está aquí).\n• **'have / has gone to'** significa que la persona **se fue a ese lugar y todavía está allá o en camino** (no está aquí): 'Laura has gone to Montreal' (en este momento está en Montreal, no en casa).",
+  "pronunciacion": "En inglés norteamericano, 'been' suele sonar corto como 'bin' ('aiv bin tu van-KU-ver'), no largo. En 'Have you ever…?', las palabras se enlazan con suavidad: 'jav yu E-ver'. Recuerda que 'island' tiene 's' muda ('AI-land') y 'scenery' suena 'SI-ne-ri'.",
+  "trampa": "Tres trampas clásicas: primera, **nunca** hagas doble negación con 'never' ('I have never traveled', jamás 'I haven't never traveled'). Segunda, para preguntar por experiencias de vida usa 'Have you ever…?' y NO 'Did you ever…?'. Tercera, no uses 'have gone to' para contar un viaje del que ya regresaste ('I have been to Montreal twice', nunca 'I have gone to Montreal twice' si ya estás en casa).",
+  "ejemplos": [
+    {
+      "frase": "Have you ever traveled overseas alone?",
+      "traduccion": "¿Alguna vez has viajado al extranjero solo?",
+      "comoSeLee": "jav yu E-ver TRA-veld ou-ver-SIS a-LOUN"
+    },
+    {
+      "frase": "I have never seen breathtaking coastal scenery like this before.",
+      "traduccion": "Nunca antes había visto un paisaje costero tan impresionante como este.",
+      "comoSeLee": "ai jav NE-ver sin BREZ-tei-king KOUS-tal SI-ne-ri laik dis bi-FOR"
+    },
+    {
+      "frase": "Has Sofia ever visited historic ruins? No, she has never been overseas.",
+      "traduccion": "¿Alguna vez ha visitado Sofía ruinas históricas? No, ella nunca ha estado en el extranjero.",
+      "comoSeLee": "jas so-FI-a E-ver VI-si-ted jis-TO-rik RU-ins? nou, shi jas NE-ver bin ou-ver-SIS"
+    },
+    {
+      "frase": "Joel has been to Vancouver twice, and he loved the harbor and the bay.",
+      "traduccion": "Joel ha estado en Vancouver dos veces, y le encantaron el puerto y la bahía.",
+      "comoSeLee": "yo-EL jas bin tu van-KU-ver tuais, and ji lavd da JAR-ber and da BEI"
+    },
+    {
+      "frase": "Where is Laura? She has gone to Montreal for a week, so she isn't back home.",
+      "traduccion": "¿Dónde está Laura? Se ha ido a Montreal por una semana, así que no está de vuelta en casa.",
+      "comoSeLee": "uer is LO-ra? shi jas gon tu man-tri-OL for a uik, sou shi I-sent bak JOUM"
+    },
+    {
+      "frase": "My parents have been to Paris and Madrid, and now they have gone to Toronto.",
+      "traduccion": "Mis padres han estado en París y Madrid, y ahora se han ido a Toronto.",
+      "comoSeLee": "mai PE-rents jav bin tu PA-ris and ma-DRID, and nau dei jav gon tu to-RAN-tou"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Have you ___ visited a famous landmark in Canada? (alguna vez)",
+      "respuesta": "ever"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I have ___ boarded a direct flight to Europe. (nunca)",
+      "respuesta": "never"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Has Eric ___ hiked a coastal trail by the bay? (alguna vez)",
+      "respuesta": "ever"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My cousin has ___ traveled overseas alone before. (nunca)",
+      "respuesta": "never"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ you ever discovered a quiet tourist spot off the beaten path?",
+      "opciones": [
+        "Did",
+        "Are",
+        "Have"
+      ],
+      "respuesta": "Have"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "She ___ been on a guided tour of the historic ruins.",
+      "opciones": [
+        "has never",
+        "hasn't never",
+        "have never"
+      ],
+      "respuesta": "has never"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Have your parents ___ checked in with only a carry-on?",
+      "opciones": [
+        "never",
+        "ever",
+        "twice"
+      ],
+      "respuesta": "ever"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿alguna vez has visitado ruinas históricas en Perú?",
+      "opciones": [
+        "Have",
+        "you",
+        "ever",
+        "visited",
+        "historic",
+        "ruins",
+        "in",
+        "Peru"
+      ],
+      "respuesta": "Have you ever visited historic ruins in Peru"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: nunca he volado en un vuelo directo.",
+      "opciones": [
+        "I",
+        "have",
+        "never",
+        "flown",
+        "on",
+        "a",
+        "direct",
+        "flight"
+      ],
+      "respuesta": "I have never flown on a direct flight"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I haven't never traveled to a coastal destination.",
+      "respuesta": "I have never traveled to a coastal destination."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did you ever seen that famous harbor in Halifax?",
+      "respuesta": "Have you ever seen that famous harbor in Halifax?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Alguna vez has hecho senderismo en una isla famosa?",
+      "respuesta": "Have you ever hiked on a famous island?",
+      "aceptadas": [
+        "have you ever hiked on a famous island",
+        "have you ever hiked on a famous island?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Nunca he viajado al extranjero solo.",
+      "respuesta": "I have never traveled overseas alone.",
+      "aceptadas": [
+        "i have never traveled overseas alone",
+        "I've never traveled overseas alone.",
+        "i've never traveled overseas alone"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We have ___ to Quebec twice, and we want to go back. (fuimos y volvimos)",
+      "respuesta": "been"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Paul is not at home right now; he has ___ to the airport. (está allá / en camino)",
+      "respuesta": "gone"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Have you ever ___ to a popular tourist spot in Ottawa? (visitado)",
+      "respuesta": "been"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My sister isn't here today. She ___ to Calgary for work.",
+      "opciones": [
+        "has gone",
+        "has been",
+        "have gone"
+      ],
+      "respuesta": "has gone"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Carlos knows Lima very well because he ___ there three times.",
+      "opciones": [
+        "has gone",
+        "has been",
+        "was gone"
+      ],
+      "respuesta": "has been"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Where are Ana and Ben? They ___ to the historic district for lunch.",
+      "opciones": [
+        "have been",
+        "has gone",
+        "have gone"
+      ],
+      "respuesta": "have gone"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Joel ha estado en Toronto dos veces.",
+      "opciones": [
+        "Joel",
+        "has",
+        "been",
+        "to",
+        "Toronto",
+        "twice"
+      ],
+      "respuesta": "Joel has been to Toronto twice"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Emma se ha ido a la costa hoy.",
+      "opciones": [
+        "Emma",
+        "has",
+        "gone",
+        "to",
+        "the",
+        "coast",
+        "today"
+      ],
+      "respuesta": "Emma has gone to the coast today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I have gone to Montreal twice, and I am back home now.",
+      "respuesta": "I have been to Montreal twice, and I am back home now."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Where is Mark? He has been to the store, so he isn't here.",
+      "respuesta": "Where is Mark? He has gone to the store, so he isn't here."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Hemos estado en Vancouver dos veces.",
+      "respuesta": "We have been to Vancouver twice.",
+      "aceptadas": [
+        "we have been to vancouver twice",
+        "We've been to Vancouver twice.",
+        "we've been to vancouver twice"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Lisa no está aquí; ella se ha ido a Ottawa.",
+      "respuesta": "Lisa isn't here; she has gone to Ottawa.",
+      "aceptadas": [
+        "lisa isn't here; she has gone to ottawa",
+        "Lisa is not here; she has gone to Ottawa.",
+        "Lisa isn't here; she's gone to Ottawa.",
+        "Lisa isn't here, she has gone to Ottawa."
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Experiencias de viaje con ever y never",
+      "regla": "Usa **'Have / Has + sujeto + ever + participio?'** para preguntar si alguien vivió una experiencia alguna vez, y **'have / has + never + participio'** (sin 'not') para decir que nunca ha pasado.",
+      "trampa": "No juntes 'haven't / hasn't' con 'never' ('I have never flown', nunca 'I haven't never flown') y coloca 'ever' y 'never' siempre justo antes del participio.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Diferencia entre been to y gone to",
+      "regla": "Usa **'have / has been to'** cuando alguien **visitó un lugar y ya regresó** ('Joel has been to Vancouver twice'). Usa **'have / has gone to'** cuando alguien **se fue y sigue allá o en camino** ('Laura has gone to Montreal').",
+      "trampa": "Para contar tus propios viajes pasados usa siempre 'I have been to…' (si estás hablando aquí, ya volviste; nunca 'I have gone to…' para una experiencia pasada).",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

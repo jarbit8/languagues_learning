@@ -1,0 +1,323 @@
+{
+  "tema": 18,
+  "dialogos": [
+    {
+      "titulo": "Recomendando una comedia nueva",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! Have you streamed that new Canadian comedy series yet?" },
+        { "hablante": "Paul", "texto": "Not yet, Ana! Personally, I prefer watching thrillers to watching comedies." },
+        { "hablante": "Ana", "texto": "I know! However, this series is actually hilarious and really worth watching." },
+        { "hablante": "Paul", "texto": "Really? Who is the actor who plays the main character?" },
+        { "hablante": "Ana", "texto": "His name is Mark Lee! He is a young actor from Vancouver." },
+        { "hablante": "Paul", "texto": "How many episodes are in the first season?" },
+        { "hablante": "Ana", "texto": "Only eight short episodes! Although episode one starts slowly, the plot gets exciting." },
+        { "hablante": "Paul", "texto": "Have people given it good online reviews?" },
+        { "hablante": "Ana", "texto": "Yes! Almost everyone rated it five stars, and the soundtrack is awesome too." },
+        { "hablante": "Paul", "texto": "Okay, you won! I will stream the first episode this evening!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Paul usually prefer watching?",
+          "opciones": [
+            "thrillers over comedies",
+            "documentaries over sports",
+            "comedies over thrillers"
+          ],
+          "respuesta": "thrillers over comedies"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana says episode one starts fast and gets boring later.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many episodes are in the first season of the comedy series?",
+          "respuesta": "eight",
+          "aceptadas": ["8", "eight episodes", "8 episodes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the actor who plays the main character from?",
+          "opciones": [
+            "Montreal",
+            "Vancouver",
+            "Toronto"
+          ],
+          "respuesta": "Vancouver"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Almost everyone rated the comedy series five stars online.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Un final demasiado predecible",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Did you enjoy the thriller movie we saw at the theater last night?" },
+        { "hablante": "Ben", "texto": "To be honest, Laura, I liked the first hour; however, the ending was kind of predictable." },
+        { "hablante": "Laura", "texto": "Really? In my opinion, the plot was really exciting from start to finish!" },
+        { "hablante": "Ben", "texto": "I know the director did great work, and the soundtrack had amazing sound." },
+        { "hablante": "Laura", "texto": "What about the woman who played the main character?" },
+        { "hablante": "Ben", "texto": "Oh, she performed really well! She is the best actor in the movie." },
+        { "hablante": "Laura", "texto": "Then why did you only rate it three stars on the movie website?" },
+        { "hablante": "Ben", "texto": "Because I realized the secret early in the second hour." },
+        { "hablante": "Laura", "texto": "Okay, I understand! Next weekend you can choose the movie we watch!" },
+        { "hablante": "Ben", "texto": "Deal! Let's watch a hilarious comedy that neither of us has seen!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben thought the thriller's ending was kind of predictable.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many stars did Ben rate the thriller on the movie website?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three stars", "3 stars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura think about the thriller movie's plot?",
+          "opciones": [
+            "It was slow and sad.",
+            "It was kind of boring.",
+            "It was really exciting."
+          ],
+          "respuesta": "It was really exciting."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ben want to watch next weekend?",
+          "opciones": [
+            "a hilarious comedy",
+            "a history documentary",
+            "another long thriller"
+          ],
+          "respuesta": "a hilarious comedy"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben hated the woman who played the main character.",
+          "respuesta": "false"
+        }
+      ]
+    },
+    {
+      "titulo": "Podcasts culturales en inglés",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, what are you listening to? Is it music?" },
+        { "hablante": "Lucas", "texto": "Actually, no! I am listening to a culture podcast that I started last month." },
+        { "hablante": "Emma", "texto": "Oh, cool! I am a big fan of podcasts too. What is this one about?" },
+        { "hablante": "Lucas", "texto": "It is about food, music, and traditions from cities around the world." },
+        { "hablante": "Emma", "texto": "How often do they release a new episode?" },
+        { "hablante": "Lucas", "texto": "Every Thursday morning! Each episode lasts twenty-five minutes and is very entertaining." },
+        { "hablante": "Emma", "texto": "Do you prefer listening to podcasts to watching TV?" },
+        { "hablante": "Lucas", "texto": "In general, yes! Although I enjoy good movies, podcasts are great while walking." },
+        { "hablante": "Emma", "texto": "Would you recommend it for practicing English listening?" },
+        { "hablante": "Lucas", "texto": "Yes! The hosts speak slowly, and the sound is really good!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week is a new episode of the podcast released?",
+          "respuesta": "Thursday",
+          "aceptadas": ["thursday", "thursdays", "every thursday", "thursday morning"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long does each episode of Lucas's podcast last?",
+          "opciones": [
+            "fifteen minutes",
+            "twenty-five minutes",
+            "forty-five minutes"
+          ],
+          "respuesta": "twenty-five minutes"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma is also a big fan of podcasts.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas started listening to this culture podcast two years ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Lucas prefer podcasts when he is walking?",
+          "opciones": [
+            "They show big subtitles.",
+            "They are always free music.",
+            "They are great on walks."
+          ],
+          "respuesta": "They are great on walks."
+        }
+      ]
+    },
+    {
+      "titulo": "Documentales con subtítulos en inglés",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, I streamed a French documentary about sea life last night!" },
+        { "hablante": "Joel", "texto": "Nice! To be honest, documentaries are usually not my type." },
+        { "hablante": "Maria", "texto": "I used to think that too! However, this director made it really exciting." },
+        { "hablante": "Joel", "texto": "Did you watch it in French with English subtitles?" },
+        { "hablante": "Maria", "texto": "Yes! Watching with English subtitles helped me learn ten new words easily." },
+        { "hablante": "Joel", "texto": "Really? On the other hand, don't subtitles make it harder to see the scenery?" },
+        { "hablante": "Maria", "texto": "At first, yes; actually, after ten minutes, you realize it feels very easy!" },
+        { "hablante": "Joel", "texto": "If you ask me, learning language while relaxing is a smart habit." },
+        { "hablante": "Maria", "texto": "It really is! I recommend this documentary to everyone who loves animals and culture." },
+        { "hablante": "Joel", "texto": "Send me the link! I will watch it with subtitles on Sunday!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What kind of documentary did Maria stream last night?",
+          "opciones": [
+            "a French sea documentary",
+            "a Spanish history show",
+            "a Canadian sports movie"
+          ],
+          "respuesta": "a French sea documentary"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel says documentaries have always been his favorite type of movie.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Watching with English subtitles helped Maria learn ten new words.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day does Joel plan to watch the documentary?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "on sunday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Maria say about reading subtitles after ten minutes?",
+          "opciones": [
+            "It gives you a headache.",
+            "It hides all the actors.",
+            "It feels very easy."
+          ],
+          "respuesta": "It feels very easy."
+        }
+      ]
+    },
+    {
+      "titulo": "Espectáculo en vivo o música en casa",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, I went to an awesome live show at the downtown theater on Saturday!" },
+        { "hablante": "Lee", "texto": "Cool! Who performed on stage, Sofia?" },
+        { "hablante": "Sofia", "texto": "A Peruvian guitar player who lives in Toronto! Her sound was unforgettable." },
+        { "hablante": "Lee", "texto": "Nice! Personally, I prefer streaming songs at home to going to live shows." },
+        { "hablante": "Sofia", "texto": "Why? Don't you love the feeling when the audience claps together?" },
+        { "hablante": "Lee", "texto": "On the other hand, big theaters are often crowded, and tickets are expensive." },
+        { "hablante": "Sofia", "texto": "Although big concerts cost a lot, this small theater ticket was only twenty dollars!" },
+        { "hablante": "Lee", "texto": "Twenty dollars? Actually, that is a really reasonable price!" },
+        { "hablante": "Sofia", "texto": "Yes, and she is performing again next Friday. You should come with us!" },
+        { "hablante": "Lee", "texto": "In my opinion, a cozy live show for twenty dollars is worth trying!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "The guitar player who performed on Saturday lives in Toronto.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much did Sofia's ticket for the small theater cost?",
+          "opciones": [
+            "ten dollars",
+            "twenty dollars",
+            "fifty dollars"
+          ],
+          "respuesta": "twenty dollars"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When is the guitar player performing again?",
+          "respuesta": "next Friday",
+          "aceptadas": ["friday", "on friday", "on next friday"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee usually prefers crowded live shows to streaming songs at home.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Lee usually avoid big live concerts?",
+          "opciones": [
+            "They are crowded and costly.",
+            "He hates listening to guitar.",
+            "The theaters are too cold."
+          ],
+          "respuesta": "They are crowded and costly."
+        }
+      ]
+    },
+    {
+      "titulo": "Confiar o no en las reseñas",
+      "lineas": [
+        { "hablante": "Elena", "texto": "David, do you always read online reviews before you stream a series?" },
+        { "hablante": "David", "texto": "Yes, Elena! In general, I check how people rate a movie before watching it." },
+        { "hablante": "Elena", "texto": "If you ask me, online reviews aren't always right about what you will like." },
+        { "hablante": "David", "texto": "Why do you say that? Did you watch something that had bad reviews?" },
+        { "hablante": "Elena", "texto": "Yes! Last week I watched a comedy which only got two stars online." },
+        { "hablante": "David", "texto": "And was it boring and predictable?" },
+        { "hablante": "Elena", "texto": "Not at all! Actually, I thought the characters were hilarious and the ending was sweet." },
+        { "hablante": "David", "texto": "On the other hand, last month I streamed a famous thriller with five stars." },
+        { "hablante": "Elena", "texto": "Did you enjoy it?" },
+        { "hablante": "David", "texto": "To be honest, I realized after twenty minutes that it was not my type!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Elena thought the comedy with two stars was boring and predictable.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many stars did the famous thriller that David streamed have?",
+          "opciones": [
+            "two stars",
+            "three stars",
+            "five stars"
+          ],
+          "respuesta": "five stars"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "After how many minutes did David realize the thriller was not his type?",
+          "respuesta": "twenty",
+          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Elena's opinion about online reviews?",
+          "opciones": [
+            "They are always very honest.",
+            "They are not always right.",
+            "They only talk about music."
+          ],
+          "respuesta": "They are not always right."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David usually checks how people rate a movie before watching it.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

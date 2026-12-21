@@ -1,0 +1,323 @@
+{
+  "tema": 16,
+  "dialogos": [
+    {
+      "titulo": "Amigos desde la escuela primaria",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! Who was that friendly man you talked to at the café?" },
+        { "hablante": "Paul", "texto": "Oh, that is my childhood friend Diego! We have known each other for ages." },
+        { "hablante": "Ana", "texto": "Really? How long have you two been close friends?" },
+        { "hablante": "Paul", "texto": "Since elementary school! That means we have been buddies for sixteen years." },
+        { "hablante": "Ana", "texto": "Oh, what a strong bond! Do you still have a lot in common?" },
+        { "hablante": "Paul", "texto": "Yes! We both love soccer, hiking, and board games, just like when we were kids." },
+        { "hablante": "Ana", "texto": "Did you stay in touch when Diego moved to Vancouver?" },
+        { "hablante": "Paul", "texto": "Always! We have called each other every Sunday since he left Toronto." },
+        { "hablante": "Ana", "texto": "You can really rely on a loyal buddy like him." },
+        { "hablante": "Paul", "texto": "Yes, I trust him completely, and he supports me no matter what!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long have Paul and Diego been close friends?",
+          "opciones": [
+            "for sixteen years",
+            "for six months",
+            "for three years"
+          ],
+          "respuesta": "for sixteen years"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul and Diego met for the first time at university.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week have Paul and Diego called each other?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "sundays", "every sunday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which city did Diego move to?",
+          "opciones": [
+            "Montreal",
+            "Vancouver",
+            "Calgary"
+          ],
+          "respuesta": "Vancouver"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul and Diego still enjoy soccer, hiking, and board games.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Perdonar después de una discusión",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, do you have a minute? I need some honest advice about Chloe." },
+        { "hablante": "Ben", "texto": "Sure, Laura! You and Chloe have been close friends since high school. What happened?" },
+        { "hablante": "Laura", "texto": "We had a small argument yesterday because I forgot her birthday dinner." },
+        { "hablante": "Ben", "texto": "Oh no! Have you spoken to her since last night?" },
+        { "hablante": "Laura", "texto": "Yes, I apologized in person this morning and brought her favorite warm coffee." },
+        { "hablante": "Ben", "texto": "Good job! Did she forgive you after you apologized?" },
+        { "hablante": "Laura", "texto": "Yes! She smiled warmly, forgave me, and we made up right away!" },
+        { "hablante": "Ben", "texto": "I am so happy! Real friendship lasts forever when both friends are honest." },
+        { "hablante": "Laura", "texto": "I also made a promise to put every birthday in my notebook from now on." },
+        { "hablante": "Ben", "texto": "That is very thoughtful! You two have a caring and loyal bond." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Laura and Chloe have been close friends since high school.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Laura bring when she apologized to Chloe in person?",
+          "respuesta": "coffee",
+          "aceptadas": ["warm coffee", "her favorite coffee", "her favorite warm coffee"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Laura and Chloe have an argument yesterday?",
+          "opciones": [
+            "Laura lost Chloe's new coat.",
+            "Laura broke Chloe's guitar.",
+            "Laura forgot Chloe's dinner."
+          ],
+          "respuesta": "Laura forgot Chloe's dinner."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What happened after Laura apologized to Chloe?",
+          "opciones": [
+            "Chloe forgave her right away.",
+            "Chloe stayed angry all week.",
+            "Chloe left for another city."
+          ],
+          "respuesta": "Chloe forgave her right away."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura only sent Chloe a short text message to apologize.",
+          "respuesta": "false"
+        }
+      ]
+    },
+    {
+      "titulo": "Una pareja muy feliz",
+      "lineas": [
+        { "hablante": "Mia", "texto": "Noah, I loved meeting your sister Olivia and her boyfriend Liam yesterday!" },
+        { "hablante": "Noah", "texto": "Aren't they a great couple? They are so caring and supportive of each other." },
+        { "hablante": "Mia", "texto": "How long have Olivia and Liam been together?" },
+        { "hablante": "Noah", "texto": "They have been a couple for four years, since they met in math class." },
+        { "hablante": "Mia", "texto": "Oh, nice! How long have they lived in Ottawa?" },
+        { "hablante": "Noah", "texto": "They have lived in Ottawa since 2023, right after Olivia got her new job." },
+        { "hablante": "Mia", "texto": "Do they ever argue about chores or budgets at home?" },
+        { "hablante": "Noah", "texto": "Rarely! They talk calmly, listen well, and trust each other every day." },
+        { "hablante": "Mia", "texto": "It is amazing when a partner is also your best friend." },
+        { "hablante": "Noah", "texto": "Yes! My family really hopes they stay happy together forever!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Since which year have Olivia and Liam lived in Ottawa?",
+          "respuesta": "2023",
+          "aceptadas": ["since 2023", "in 2023"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Olivia and Liam first meet?",
+          "opciones": [
+            "at a downtown café",
+            "in their math class",
+            "at a summer festival"
+          ],
+          "respuesta": "in their math class"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Olivia and Liam have been a couple for four years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Olivia and Liam argue angrily about chores every single day.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Olivia and Liam move to Ottawa in 2023?",
+          "opciones": [
+            "Liam started university there.",
+            "Noah bought a house there.",
+            "Olivia got a new job there."
+          ],
+          "respuesta": "Olivia got a new job there."
+        }
+      ]
+    },
+    {
+      "titulo": "Un familiar en quien confiar",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, which relative do you rely on most when you need honest advice?" },
+        { "hablante": "Joel", "texto": "My uncle Luis! I have trusted him all my life, since childhood." },
+        { "hablante": "Maria", "texto": "Why do you have a really close relationship with him?" },
+        { "hablante": "Joel", "texto": "Because he is always calm, thoughtful, and supportive, no matter what comes." },
+        { "hablante": "Maria", "texto": "How long has your uncle lived near your family in Lima?" },
+        { "hablante": "Joel", "texto": "He has lived in our neighborhood for twenty years, just two streets away!" },
+        { "hablante": "Maria", "texto": "That is awesome! Do you see him in person often?" },
+        { "hablante": "Joel", "texto": "Yes, we have eaten lunch together every Saturday since I started university." },
+        { "hablante": "Maria", "texto": "Has he ever helped you during a difficult moment?" },
+        { "hablante": "Joel", "texto": "Many times! When I failed an exam, his advice made me confident again." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is the relative that Joel has trusted all his life?",
+          "opciones": [
+            "his uncle Luis",
+            "his cousin Eric",
+            "his brother Sam"
+          ],
+          "respuesta": "his uncle Luis"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel's uncle Luis lives far away in another country.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel and his uncle have eaten lunch together every Saturday since university began.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many years has Uncle Luis lived in Joel's neighborhood?",
+          "respuesta": "twenty",
+          "aceptadas": ["20", "twenty years", "20 years"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Uncle Luis's advice help Joel feel confident again?",
+          "opciones": [
+            "when he lost his wallet",
+            "when he quit his old job",
+            "when he failed an exam"
+          ],
+          "respuesta": "when he failed an exam"
+        }
+      ]
+    },
+    {
+      "titulo": "Reencuentro en persona después de años",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee! Guess who I am meeting for lunch this afternoon?" },
+        { "hablante": "Lee", "texto": "Who are you meeting, Sofia? You look so excited today!" },
+        { "hablante": "Sofia", "texto": "My old friend Anna! We have not seen each other in person for five years!" },
+        { "hablante": "Lee", "texto": "Five years? How long have you known her?" },
+        { "hablante": "Sofia", "texto": "I have known her since 2014, when we were classmates in Arequipa." },
+        { "hablante": "Lee", "texto": "Have you stayed in touch since she moved to Calgary?" },
+        { "hablante": "Sofia", "texto": "Yes! We have sent voice messages and photos every month since then." },
+        { "hablante": "Lee", "texto": "That shows a loyal friendship can really last across any distance!" },
+        { "hablante": "Sofia", "texto": "True! She is visiting Toronto for three days with her boyfriend Mark." },
+        { "hablante": "Lee", "texto": "Have a great time! Tell Anna hello from me!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia and Anna have known each other since 2014.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long has it been since Sofia saw Anna in person?",
+          "opciones": [
+            "three years",
+            "five years",
+            "ten years"
+          ],
+          "respuesta": "five years"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city were Sofia and Anna classmates in 2014?",
+          "respuesta": "Arequipa",
+          "aceptadas": ["arequipa", "in arequipa"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia and Anna stopped staying in touch after Anna moved to Calgary.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is visiting Toronto with Anna for three days?",
+          "opciones": [
+            "her boyfriend Mark",
+            "her cousin Diego",
+            "her brother Kevin"
+          ],
+          "respuesta": "her boyfriend Mark"
+        }
+      ]
+    },
+    {
+      "titulo": "El secreto de un matrimonio largo",
+      "lineas": [
+        { "hablante": "Elena", "texto": "David, congratulations to your parents! Did they celebrate their anniversary yesterday?" },
+        { "hablante": "David", "texto": "Yes! My parents have been married for thirty years, since 1996!" },
+        { "hablante": "Elena", "texto": "Thirty years! How long have they known each other?" },
+        { "hablante": "David", "texto": "Since 1992! They met at a library when my dad borrowed my mom's pen." },
+        { "hablante": "Elena", "texto": "What a sweet story! What keeps their relationship so strong?" },
+        { "hablante": "David", "texto": "They say trust, honest talks, and keeping every promise matter most." },
+        { "hablante": "Elena", "texto": "Do they still spend a lot of free time together?" },
+        { "hablante": "David", "texto": "Yes! They have walked in the park every morning for fifteen years." },
+        { "hablante": "Elena", "texto": "That is so thoughtful and caring. They really support each other!" },
+        { "hablante": "David", "texto": "Yes, they are loyal partners and my favorite story of true love!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "David's parents met for the first time at a restaurant.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long have David's parents been married?",
+          "opciones": [
+            "for fifteen years",
+            "for twenty years",
+            "for thirty years"
+          ],
+          "respuesta": "for thirty years"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which year did David's parents first meet each other?",
+          "respuesta": "1992",
+          "aceptadas": ["in 1992", "since 1992"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What have David's parents done every morning for fifteen years?",
+          "opciones": [
+            "cooked hot soup at home",
+            "walked together in the park",
+            "played chess at the library"
+          ],
+          "respuesta": "walked together in the park"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David's dad borrowed his mom's pen when they first met.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

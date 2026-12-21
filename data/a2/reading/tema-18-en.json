@@ -1,0 +1,383 @@
+{
+  "tema": 18,
+  "textos": [
+    {
+      "titulo": "Reseña de la primera temporada de Winter",
+      "texto": "Last October, a young Canadian director named Paul Smith released a new thriller series called Winter on a popular streaming website. In general, I am not a big fan of thrillers because many of them have predictable endings; however, Winter is actually one of the most exciting shows I have streamed all year! The plot tells the story of a smart lawyer who moves to a cold coastal town in Canada and discovers an old family secret that no one wants to talk about. The Peruvian-Canadian actor who plays the main character performs with real skill and makes every quiet moment feel really exciting. Although episode three moves kind of slowly, the other seven episodes keep you watching right to the end! Another detail which makes this first season special is the breathtaking winter scenery and the unforgettable guitar soundtrack. In my opinion, the sound and music fit the cold white landscape really well. To be honest, a few short parts feel predictable, and the ending leaves two questions open for season two. Still, if you ask me, Winter is completely worth watching, and I happily rate season one four and a half stars out of five!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer is usually not a big fan of thrillers because many have predictable endings.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many episodes are in the first season of Winter?",
+          "opciones": [
+            "eight episodes",
+            "three episodes",
+            "seven episodes"
+          ],
+          "respuesta": "eight episodes"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month was the series Winter released?",
+          "respuesta": "October",
+          "aceptadas": ["october", "last october", "in october"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The writer says episode three is the fastest and most exciting episode in the season.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the main character's job in the thriller series?",
+          "opciones": [
+            "a city doctor",
+            "a smart lawyer",
+            "a music teacher"
+          ],
+          "respuesta": "a smart lawyer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Season two of Winter has already started in Vancouver this winter.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does the series soundtrack use for its unforgettable music?",
+          "respuesta": "guitar",
+          "aceptadas": ["the guitar", "a guitar"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many stars does the writer give season one of Winter?",
+          "opciones": [
+            "three stars",
+            "five full stars",
+            "four and a half"
+          ],
+          "respuesta": "four and a half"
+        }
+      ]
+    },
+    {
+      "titulo": "Comedias o suspenso: cuestión de gustos",
+      "texto": "Every Friday night, friends and couples who want to stream a movie together ask the same fun question: should we watch a hilarious comedy or an exciting thriller? People love very different kinds of culture, and both kinds of movies have big fans around the world. Personally, many busy employees say they prefer watching comedies to watching thrillers after a long, hard week at the office. In their opinion, a funny series with smart characters helps them relax, laugh a lot, and forget about work deadlines for two hours. On the other hand, thriller fans say comedies are often kind of predictable and boring. They prefer movies which have surprising plots, exciting soundtracks, and smart endings that keep them thinking until the final minute! Actually, many movie directors today put both kinds of stories in the same movie or series, putting funny moments in an exciting thriller plot. Although everyone has a favorite kind of movie that fits their mood, trying a movie that is not usually your type can bring a great surprise. In general, the best culture is any story which makes you feel something real!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do many busy employees prefer watching comedies on Friday night?",
+          "opciones": [
+            "They help them relax.",
+            "They are always shorter.",
+            "They have strong music."
+          ],
+          "respuesta": "They help them relax."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Thriller fans say comedies are always full of surprising plots and smart endings.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What do many directors today put in an exciting thriller plot?",
+          "respuesta": "funny moments",
+          "aceptadas": ["comedy", "humor", "jokes"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Trying a movie that is not usually your type can bring a great surprise.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do thriller fans love in a movie, according to the text?",
+          "opciones": [
+            "sweet love stories",
+            "surprising plots",
+            "quiet river views"
+          ],
+          "respuesta": "surprising plots"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Comedy movies earn more money at movie theaters in Canada than thrillers do.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which evening do many friends and couples choose a movie to stream together?",
+          "respuesta": "Friday night",
+          "aceptadas": ["friday", "fridays", "on friday", "on friday night"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does the writer say is the best culture in general?",
+          "opciones": [
+            "movies with five stars",
+            "series with ten seasons",
+            "stories that feel real"
+          ],
+          "respuesta": "stories that feel real"
+        }
+      ]
+    },
+    {
+      "titulo": "Aprender cultura con podcasts y subtítulos",
+      "texto": "Two years ago, Joel wanted to improve his English listening skills in Toronto, so he tried reading boring word lists and long notebooks every evening. To be honest, he quickly felt tired and stopped after three weeks! Then his coworker Maria recommended something much more entertaining: streaming English documentaries with English subtitles and listening to culture podcasts on the bus. At first, Joel thought reading subtitles would make movies feel like hard homework; however, after only two episodes, he realized he was learning real American and Canadian words without feeling stressed! Today, Joel is a big fan of two weekly podcasts which talk about Canadian history, local food, and city music. Personally, he prefers listening to podcasts to watching short social media videos while walking to work because each twenty-minute episode teaches him useful sentences and trains his ear for real English sound. Although he still misses a few fast jokes in hilarious comedies, he understands almost every single word in every documentary he streams! If you ask Joel, putting language practice together with culture that you really enjoy is the smartest habit any student can build.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel stopped reading boring word lists after three weeks because he felt tired.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who recommended streaming documentaries with subtitles and listening to podcasts to Joel?",
+          "respuesta": "Maria",
+          "aceptadas": ["maria", "his coworker maria", "his coworker"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many weekly podcasts is Joel a big fan of today?",
+          "opciones": [
+            "two podcasts",
+            "five podcasts",
+            "ten podcasts"
+          ],
+          "respuesta": "two podcasts"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel already understands every single fast joke in English comedies without missing any.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long is each episode of the podcasts Joel listens to while walking?",
+          "opciones": [
+            "ten minutes",
+            "twenty minutes",
+            "forty minutes"
+          ],
+          "respuesta": "twenty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Joel plans to start his own Spanish culture podcast in Toronto next fall.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "After how many episodes did Joel realize subtitles helped him learn real words?",
+          "respuesta": "two",
+          "aceptadas": ["2", "two episodes", "2 episodes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Joel prefer listening to podcasts over while walking to work?",
+          "opciones": [
+            "long music concerts",
+            "short phone games",
+            "social media videos"
+          ],
+          "respuesta": "social media videos"
+        }
+      ]
+    },
+    {
+      "titulo": "Una noche divertida en el teatro de Montreal",
+      "texto": "Last Saturday evening, Mia surprised her boyfriend Noah with two tickets to a live comedy show at a historic theater downtown in Montreal. To be honest, Noah was not very excited at first! Personally, he prefers streaming a quiet series on his comfortable couch to putting on nice clothes and going out into a busy crowd. However, because Mia was a big fan of the three Canadian actors who were performing that night, Noah smiled and went with her happily. The cozy theater only had one hundred seats, so every person in the audience had a great view of the bright stage and heard every word and sound really well! For ninety minutes, the three actors performed hilarious short stories about city life, noisy neighbors, and awkward first dates. Although Noah thought live comedy was not his type, he actually laughed so hard that tears came to his eyes! After the funny ending, everyone in the audience stood up and clapped for three full minutes. On the walk back home, Noah told Mia he rated the live show five stars and wanted to buy tickets for next month's live show too!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia surprised Noah with tickets to a live comedy show in Montreal last Saturday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many seats did the cozy historic theater have?",
+          "opciones": [
+            "one hundred seats",
+            "three hundred seats",
+            "fifty small seats"
+          ],
+          "respuesta": "one hundred seats"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many Canadian actors performed on stage that night?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three actors", "3 actors"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah was very excited from the very first moment Mia told him about the live show.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did the three actors perform on stage?",
+          "opciones": [
+            "thirty minutes",
+            "ninety minutes",
+            "two hours"
+          ],
+          "respuesta": "ninety minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia and Noah ate dinner at a French restaurant before the show started.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many stars did Noah rate the live show on the walk back home?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five stars", "5 stars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Noah usually prefer doing instead of going out to live shows?",
+          "opciones": [
+            "playing chess at home",
+            "hiking on rainy trails",
+            "streaming on his couch"
+          ],
+          "respuesta": "streaming on his couch"
+        }
+      ]
+    },
+    {
+      "titulo": "¿Debemos confiar siempre en las reseñas?",
+      "texto": "Before streaming a new series or buying movie theater tickets, millions of people check online reviews to see how other people rate the story. In general, reviews can be a useful tool: if hundreds of people say a thriller has a boring plot or bad sound, you can save both time and money! On the other hand, trusting star numbers too much can make you miss amazing culture! Everyone likes different things, so a hilarious comedy that gets only three stars from serious movie fans might actually become your favorite movie of the year. In the same way, a famous documentary which wins major awards and five-star reviews might still be not your type. If you ask big movie fans, the smartest habit is reading two or three honest written reviews instead of looking only at stars. Look for notes about the actors, the soundtrack, and the main plot instead of secrets about the ending! Better still, ask a close friend who knows your favorite movies well to recommend a show. Reviews are a good starting guide, although your own opinion always matters most!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How can online reviews be useful before you buy movie tickets?",
+          "opciones": [
+            "They save time and money.",
+            "They give you free seats.",
+            "They show the full ending."
+          ],
+          "respuesta": "They save time and money."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says you should only look at star numbers and never read written reviews.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many honest written reviews does the text recommend reading?",
+          "respuesta": "two or three",
+          "aceptadas": ["2 or 3", "two", "three"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "According to the text, a movie with five-star reviews might still not be your type.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who is a better person to ask to recommend a good show?",
+          "opciones": [
+            "a theater worker",
+            "a close friend",
+            "a movie director"
+          ],
+          "respuesta": "a close friend"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most young people write online reviews right away after leaving a movie theater.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Whose opinion does the writer say always matters most in the end?",
+          "respuesta": "your own",
+          "aceptadas": ["your own opinion", "yours", "your opinion"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you look for in written reviews, according to the text?",
+          "opciones": [
+            "ticket prices downtown",
+            "the actors' real ages",
+            "actors and soundtrack"
+          ],
+          "respuesta": "actors and soundtrack"
+        }
+      ]
+    },
+    {
+      "titulo": "El director que cambió mi opinión",
+      "texto": "Hi Diego, Guess what? I just watched two documentaries that completely changed my opinion about real-life movies! You know me: personally, I have always said documentaries are kind of slow and not my type, because I prefer streaming hilarious comedies or exciting series with my roommates. However, last Sunday my sister recommended a Canadian director named Eric Lee who makes short documentaries about coastal culture and local music around Canada and Peru. Because it was raining outside, I streamed his first documentary about people who build small boats in Halifax, and I could not stop watching! The breathtaking harbor scenery, the warm local voices, and the peaceful guitar soundtrack were unforgettable. Right after that, I streamed his second documentary about traditional mountain festivals in Peru, which had English and Spanish subtitles and made me feel so proud of our culture! Although each documentary lasts only fifty minutes, both tell better, more honest stories than many two-hour thrillers at the theater. To be honest, I am now a big fan of Eric Lee's work and rated both movies five stars online! I really recommend them, so let's watch his next release together! Claudia",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia used to say documentaries were kind of slow and not her type.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of the Canadian director whose documentaries Claudia watched?",
+          "respuesta": "Eric Lee",
+          "aceptadas": ["eric lee", "eric"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the first documentary that Claudia streamed last Sunday about?",
+          "opciones": [
+            "small boats in Halifax",
+            "tall trails in Peru",
+            "city cooks in Montreal"
+          ],
+          "respuesta": "small boats in Halifax"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Each of Eric Lee's two documentaries lasts more than two hours.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What was the weather like when Claudia decided to stream the first documentary?",
+          "opciones": [
+            "It was snowing hard.",
+            "It was raining outside.",
+            "It was hot and sunny."
+          ],
+          "respuesta": "It was raining outside."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric Lee is making a third documentary about winter sports in Calgary right now.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes does each of Eric Lee's documentaries last?",
+          "respuesta": "fifty",
+          "aceptadas": ["50", "fifty minutes", "50 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which two languages were in the subtitles of the documentary about Peru?",
+          "opciones": [
+            "French and English",
+            "German and Spanish",
+            "English and Spanish"
+          ],
+          "respuesta": "English and Spanish"
+        }
+      ]
+    }
+  ]
+}

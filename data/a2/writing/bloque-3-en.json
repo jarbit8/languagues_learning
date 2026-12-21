@@ -1,0 +1,341 @@
+{
+  "bloque": 3,
+  "consignas": [
+    {
+      "tema": 13,
+      "consigna": "Escribe un email a un amigo (Ben) contándole dos metas importantes de tu lista de deseos que has logrado hasta ahora este año (correr una maratón y trabajar como voluntario) y cómo te sientes con ese esfuerzo.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Ben! I want to tell you about my bucket list. So far this year, I have achieved two big goals! First, I have run my first marathon in Lima, and finishing it was a memorable moment. Second, I have volunteered at a school event several times to help kids with math. Both journeys have taught me a great lesson about hard work. I feel really thrilled and proud of my effort. Have you accomplished any new goals recently?",
+      "checklist": [
+        "Usé Present Perfect afirmativo (have achieved, have run, have volunteered, have taught)",
+        "Incluí expresiones temporales del tema (so far, several times, recently)",
+        "Usé vocabulario de experiencias y logros (bucket list, marathon, memorable moment, lesson, proud of, effort)",
+        "Cerré con una pregunta en Present Perfect (Have you accomplished...?)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 13,
+      "consigna": "Escribe un mensaje a tu prima (Sofia) contándole que hiciste pruebas para un festival de música, cómo superaste un fracaso anterior, por qué no te has rendido y cómo te sientes hoy.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Sofia! Guess what? I have recently tried out for a music festival at my university, and they chose me! Last semester, I felt nervous on stage in front of a big audience. That failure was hard, but I haven't given up on my dream. Over the years, I have practiced guitar step by step. Now I have overcome that challenge, and I feel bold and confident. Playing on stage is a dream come true for me!",
+      "checklist": [
+        "Combiné Present Perfect afirmativo y negativo (have tried out, haven't given up, have practiced, have overcome)",
+        "Usé participios irregulares correctamente (given up, overcome)",
+        "Incluí vocabulario de retos y logros (stage, audience, failure, step by step, challenge, bold, confident, a dream come true)",
+        "Mantuve un tono cercano y entusiasta para un mensaje familiar",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 13,
+      "consigna": "Examen: escribe un email formal a una asesora de becas (Ms. Smith) resumiendo los logros académicos, el voluntariado y los retos que has superado hasta ahora, mencionando además algo que no has hecho antes.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello Ms. Smith, I am writing to apply for the computer science scholarship. So far at university, I have worked hard and achieved high grades in every subject. I have also volunteered as a math tutor several times and helped classmates pass difficult midterms. My team has won an award for a research project, which was a big deal. I haven't studied abroad before, but I have overcome many challenges and succeeded with real effort. I look forward to hearing from you!",
+      "checklist": [
+        "Usé saludo y cierre formales adecuados para una beca (Hello Ms. Smith / I look forward to hearing from you)",
+        "Usé have y has correctamente según el sujeto (I have worked / My team has won)",
+        "Incluí una oración negativa en Present Perfect (I haven't studied abroad before)",
+        "Usé vocabulario de logros y universidad (scholarship, achieved, volunteered, award, a big deal, overcome, succeeded)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 13,
+      "consigna": "Examen de bloque: escribe un email a un amigo (Carlos) poniéndolo al día sobre tu año: integra Present Perfect (logros y algo que no has hecho) con infinitivos/gerundios (decided to, enjoy + -ing, keep + -ing) y comparativos.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Carlos! How are you? This year has been an amazing journey for me. I decided to take a bold risk and change my study habits. So far, I have accomplished more goals than last year and have learned important lessons. I enjoy volunteering on the weekend, and I have met kind people at every event. I haven't run a marathon this year, but I keep practicing step by step. Today I feel more confident than before. What have you achieved recently?",
+      "checklist": [
+        "Integré Present Perfect afirmativo, negativo y en pregunta (has been, have accomplished, haven't run, What have you achieved...?)",
+        "Combiné infinitivos y gerundios del bloque anterior (decided to take, enjoy volunteering, keep practicing)",
+        "Incluí comparativos y léxico norteamericano (more goals than, more confident than, on the weekend)",
+        "Usé vocabulario de experiencias personales (journey, bold risk, accomplished, lessons, step by step)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 14,
+      "consigna": "Escribe un email a una amiga (Emma) para planear sus vacaciones de verano: hazle dos preguntas con Have you ever…?, cuéntale dos cosas que nunca has hecho (never) y menciona un destino donde ya has estado dos veces (been to).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Emma! I am planning our summer vacation itinerary and need your ideas! Have you ever visited a coastal destination in Canada? I have been to Vancouver twice, and the harbor and bay scenery are breathtaking. Have you ever hiked a mountain trail near the sea? I have never been to Halifax or Quebec, and I have never boarded a direct flight with only a carry-on. We can discover historic landmarks and quiet spots off the beaten path. Let me know!",
+      "checklist": [
+        "Formulé dos preguntas correctas con Have you ever + participio",
+        "Usé have never + participio sin doble negación (I have never been / I have never boarded)",
+        "Usé have been to para un destino que ya visité y del que volví (have been to Vancouver twice)",
+        "Incluí vocabulario de viajes norteamericano (vacation, itinerary, coastal, harbor, carry-on, direct flight, off the beaten path)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 14,
+      "consigna": "Escribe un email a tus padres contándoles que ya regresaste de tu viaje a Quebec: describe los lugares que visitaste usando have been to y explica dónde se han ido tu compañero de departamento y tu vecina usando has gone to.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Mom and Dad! I am back home in Toronto now, and I have unpacked my travel bag. My trip to Quebec was unforgettable! My friends and I have been to the historic district, a famous monument, and a local market near the harbor. We also took a guided tour and wandered around old streets. My roommate Paul isn't here today because he has gone to Ottawa for a week. My neighbor Anna has gone to Calgary too. I'll call you tomorrow!",
+      "checklist": [
+        "Contrasté correctamente have been to (lugares que visité y ya volví) con has gone to (personas que siguen allá)",
+        "Usé vocabulario de viajes del tema (back home, unpacked, travel bag, historic district, monument, guided tour, wandered)",
+        "Mantuve coherencia entre Present Perfect y Past Simple (have been / took / wandered)",
+        "Usé ortografía y léxico norteamericano (roommate, neighbor, harbor)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 14,
+      "consigna": "Examen: escribe un email a un amigo canadiense (Noah) que quiere viajar a Perú: pregúntale por sus experiencias con Have you ever…?, recomienda lugares donde has estado (been to), cuenta algo que nunca has hecho (never) y menciona adónde se ha ido tu hermana (gone to).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Noah! I am thrilled that you want to visit Peru! Have you ever explored historic ruins high in the mountains? I have been to Arequipa and Lima many times, and the coastal scenery and local food are amazing. Have you ever taken a guided tour in a famous tourist spot? I have never traveled overseas alone, so I always read a guidebook first. My sister has gone to Montreal this month, so you can stay in her room. See you soon!",
+      "checklist": [
+        "Incluí dos preguntas con Have you ever + participio",
+        "Usé have been to para experiencias pasadas y has gone to para alguien que está fuera",
+        "Usé have never + participio con ortografía norteamericana (never traveled overseas alone)",
+        "Usé vocabulario del tema (historic ruins, coastal scenery, guided tour, tourist spot, guidebook)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 14,
+      "consigna": "Examen de bloque: escribe un email a una amiga (Laura) comparando destinos turísticos de Canadá y Perú: integra ever, never, been to y gone to junto con logros personales (Tema 13) y superlativos.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Laura! Over the years, I have traveled to many popular destinations, and visiting Canada has been a big achievement on my bucket list. I have been to Montreal twice, and its historic district is by far the coziest place I have discovered. In Peru, the mountain landscape has the most breathtaking scenery. I have never crossed a border by train, and I haven't been to Europe. My brother has gone to Halifax this week. Have you ever hiked there?",
+      "checklist": [
+        "Combiné ever, never, been to y gone to sin errores",
+        "Integré vocabulario del Tema 13 y Tema 14 (over the years, achievement, bucket list, popular destinations, landscape, breathtaking scenery)",
+        "Incluí superlativos correctos (by far the coziest, the most breathtaking)",
+        "Usé ortografía norteamericana (traveled con una sola l)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 15,
+      "consigna": "Escribe un email breve de actualización laboral a tu gerente (Mr. Lee) sobre un informe para un cliente: indica qué tareas ya completaste (already), qué acabas de terminar (just) y qué falta todavía (haven't ... yet).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello Mr. Lee, I am writing to give you a quick update on our client report. Our team is on track for Friday's deadline. I have already organized every folder on my desk and completed the first checklist. I have just finished up the draft and double-checked every important detail and result. We are almost there! I haven't printed the final version yet, and one signature is still pending. I will send the finished document right on time. Thank you!",
+      "checklist": [
+        "Coloqué already y just entre have y el participio (have already organized, have just finished up)",
+        "Usé yet al final de una oración negativa (haven't printed the final version yet)",
+        "Incluí vocabulario laboral de seguimiento (quick update, on track, folder, checklist, draft, double-checked, pending, right on time)",
+        "Usé ortografía norteamericana (organized con z)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 15,
+      "consigna": "Escribe un mensaje a tu compañero de estudio (Lucas) sobre una presentación universitaria: cuéntale qué ya organizaste (already) y qué acabas de revisar (just), hazle dos preguntas con yet y di qué todavía no terminas.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Lucas! I want to check our task list for tomorrow's university presentation. We are ahead of schedule so far! I have already completed the research folder and organized all our notes. I have just double-checked the draft and fixed two small mistakes. Have you printed our final report yet? Also, have you confirmed the lab results with Professor Lee yet? I haven't finished my flashcards yet, but they will be ready soon. Good job this week! Let me know.",
+      "checklist": [
+        "Usé already y just en afirmativas en la posición correcta",
+        "Formulé dos preguntas con Have you ... yet? al final",
+        "Usé yet en negativa (haven't finished ... yet)",
+        "Integré vocabulario del tema y de universidad (task list, ahead of schedule, folder, draft, lab results, flashcards, good job)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 15,
+      "consigna": "Examen: escribe un email formal a una asesora universitaria (Ms. Smith) sobre tu solicitud de beca: informa qué formularios ya enviaste (already), qué acabas de revisar y firmar (just), qué documento sigue pendiente (hasn't ... yet) y pregunta si ya revisó tu carpeta (yet).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello Ms. Smith, I am writing to confirm every detail of my scholarship application. I have already completed the online form and sent my university grades. I have just double-checked my checklist and signed the final version of my essay just in time. One document is still pending because my advisor hasn't printed his letter yet. He promised to hand it in tomorrow. Have you checked my folder yet? Please let me know if anything is pending. Thank you!",
+      "checklist": [
+        "Mantuve tono formal y claro desde el saludo hasta el cierre",
+        "Usé already, just y yet correctamente en afirmativas, negativas y preguntas",
+        "Usé tercera persona en negativa (my advisor hasn't printed ... yet)",
+        "Incluí vocabulario del tema (confirm, detail, application, form, checklist, final version, just in time, pending, folder)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 15,
+      "consigna": "Examen de bloque: escribe un email a una amiga (Maria) poniéndola al día sobre tu semana entre un logro laboral y los preparativos de tu viaje a Calgary: integra just, already y yet junto con Present Perfect de logros (Tema 13) y viajes (Tema 14).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Maria! Lately, I have been really busy, but I have achieved a big work milestone! I have already finished my to-do list, organized my tidy desk, and confirmed the final report ahead of schedule. Now I am getting ready for my trip to Calgary. I have never been there before! I have just packed my carry-on and printed my itinerary, but I haven't checked in for my flight yet. My brother has already gone to the airport. Talk soon!",
+      "checklist": [
+        "Combiné already, just y yet con precisión en sus posiciones",
+        "Integré experiencias y viajes de los Temas 13 y 14 (achieved a big work milestone, never been there before, has already gone to)",
+        "Usé vocabulario norteamericano de oficina y viaje (to-do list, organized, ahead of schedule, carry-on, itinerary, checked in)",
+        "Mantuve coherencia y ritmo natural en el correo",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 16,
+      "consigna": "Escribe un email a un nuevo amigo en Toronto (Kevin) describiendo tu amistad más cercana: indica desde hace cuánto conoces a tu mejor amigo usando for y since, qué tienen en común, por qué confías en él y haz una pregunta con How long…?",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Kevin! You asked about my closest friendship back home. My best buddy is Diego, and I have known him for fifteen years. We have been close friends since elementary school, and we have stayed in touch since then. We have a lot in common, like soccer, hiking, and music. Diego is honest, loyal, and thoughtful, so I have always relied on his advice. We support each other no matter what. How long have you known your childhood friend?",
+      "checklist": [
+        "Usé Present Perfect (nunca presente simple) para estados que siguen hoy (have known, have been, have stayed in touch)",
+        "Contrasté correctamente for (duración: for fifteen years) y since (inicio: since elementary school, since then)",
+        "Cerré con una pregunta bien formada con How long have you...?",
+        "Usé vocabulario de amistad del tema (friendship, buddy, close friends, in common, honest, loyal, thoughtful, relied on, advice, no matter what)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 16,
+      "consigna": "Escribe un mensaje afectuoso a tu amigo de la infancia (Diego) a quien no ves en persona desde hace mucho tiempo: usa for ages y since high school, discúlpate por no haberlo llamado últimamente y hazle dos preguntas con How long…?",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Diego! I miss you so much! We haven't seen each other in person for ages, but our bond has stayed strong since high school. I want to apologize because I haven't called you for two months. Work has been really busy lately, and I feel bad about that. You have been a caring and supportive friend all my life. How long have you lived in Vancouver now? Also, how long have you worked at your new company? Let's talk soon!",
+      "checklist": [
+        "Usé for con cantidades de tiempo (for ages, for two months) y since con punto de inicio (since high school)",
+        "Formulé dos preguntas correctas con How long have you + participio?",
+        "Usé ortografía norteamericana (apologize con z) y vocabulario afectivo (in person, bond, caring, supportive, all my life)",
+        "Expresé una disculpa sincera y mantuve tono cálido",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 16,
+      "consigna": "Examen: escribe un email a una amiga (Sarah) pidiéndole consejo tras una pequeña discusión con tu compañero de departamento: explica con for y since hace cuánto lo conoces, cuenta que ya se disculparon y perdonaron, y hazle dos preguntas con How long…?",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Sarah! I need your honest advice about a close friendship. I have known my roommate Marc for three years, and we have shared this apartment since 2024. Last week, we had a small argument about chores and rent. We have already apologized, forgiven each other, and made up, because trust is important. Still, things feel a little awkward. How long have you lived with your partner Paul? And how long have you two known how to handle arguments? Thanks!",
+      "checklist": [
+        "Usé for (for three years) y since (since 2024) con Present Perfect",
+        "Usé participios irregulares y regulares del tema (known, apologized, forgiven, made up)",
+        "Incluí dos preguntas bien estructuradas con How long have you...?",
+        "Usé vocabulario de relaciones y convivencia (advice, close friendship, roommate, argument, trust, awkward, partner)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 16,
+      "consigna": "Examen de bloque: escribe un email a tu prima canadiense (Olivia) hablando sobre la familia y tus metas este año: integra for, since y How long…? junto con logros (Tema 13), viajes (Tema 14) y avances recientes (Tema 15).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Olivia! I have thought about you a lot lately! We haven't met in person since my graduation, but I have stayed in touch with our relatives for years. You have been my favorite supportive cousin since childhood. So far this year, I have overcome many challenges and already completed my scholarship application. I have never been to Ottawa, and I haven't booked my flight yet. How long have you and your boyfriend lived near the university? Write back soon!",
+      "checklist": [
+        "Combiné for, since y How long…? con fluidez",
+        "Integré gramática de los Temas 13 a 15 (overcome challenges, already completed, never been to, haven't booked ... yet)",
+        "Usé ortografía norteamericana (favorite) y vocabulario de relaciones (in person, stayed in touch, relatives, supportive, childhood, boyfriend)",
+        "Organicé el mensaje con transiciones claras y cierre cordial",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 17,
+      "consigna": "Escribe un email formal a soporte técnico (Mr. Smith) reportando un problema en tu computadora portátil: usa Present Perfect para lo que ha pasado hoy y ya intentaste, y Past Simple para hechos cerrados (hace dos días, ayer, anoche).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello Mr. Smith, I need help from tech support with my office laptop. It has frozen three times today, and my wireless connection has been offline since nine o'clock. Two days ago, I installed the new software update. Yesterday afternoon, the system crashed and showed an error message on a black screen. I have already rebooted the device and checked the settings, and I backed up my data last night. Still, the bug hasn't stopped. Could you take a look soon?",
+      "checklist": [
+        "Usé Present Perfect para el estado actual y período abierto (has frozen three times today, has been offline since, have already rebooted, hasn't stopped)",
+        "Cambié a Past Simple con marcadores cerrados (Two days ago I installed, Yesterday afternoon the system crashed, backed up last night)",
+        "Usé vocabulario tecnológico del tema (tech support, laptop, wireless connection, offline, software update, error message, black screen, rebooted, settings, data, bug)",
+        "Cerré con una petición educada formal (Could you take a look soon?)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 17,
+      "consigna": "Escribe un mensaje a tu compañera de trabajo (Ana) explicando por qué estuviste sin conexión esta mañana: relata paso a paso lo que ocurrió en Past Simple (hace una hora, anoche, a las diez) y actualiza en Present Perfect lo que ya respaldaste y lo que aún no subes.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Ana! Sorry I was offline this morning! Everything went wrong with my devices. First, my cell phone ran out of battery an hour ago because my charger cable broke last night. Then, my laptop froze at ten o'clock and showed a black screen. I rebooted it a few minutes ago, and now it is finally back to normal. I have already backed up all our files on cloud storage, but I haven't uploaded the report yet. I'll send the link soon!",
+      "checklist": [
+        "Usé Past Simple para cada hecho con hora o momento exacto (ran out of battery an hour ago, broke last night, froze at ten, rebooted a few minutes ago)",
+        "Cambié a Present Perfect para el estado actual (have already backed up, haven't uploaded ... yet)",
+        "Usé léxico norteamericano (cell phone, charger cable, cloud storage, back to normal, link)",
+        "Ordené la explicación con conectores claros (First, Then, now)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 17,
+      "consigna": "Examen: escribe un email a tu amigo informático (Joel) pidiéndole ayuda con tu teléfono celular: combina Present Perfect (problemas desde el lunes, lo que ya intentaste, Have you ever…?) con Past Simple (ayer, hace diez minutos, When did…?).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Joel! Could you give me some advice? My cell phone has been really slow since Monday, and it has crashed four times so far. Yesterday, it ran out of storage, and I couldn't log in with my username. Ten minutes ago, it froze when I clicked a link. I have already restarted it and uploaded my photos automatically to cloud storage. Have you ever seen a bug like this? When did you last update your device settings? Thanks!",
+      "checklist": [
+        "Usé Present Perfect con since, so far, already y ever sin errores",
+        "Usé Past Simple con Yesterday, Ten minutes ago y When did...?",
+        "Usé vocabulario digital del tema (cell phone, crashed, out of storage, log in, username, froze, link, restarted, uploaded, automatically, cloud storage, bug, settings)",
+        "Combiné ambos tiempos con naturalidad en una petición real",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 17,
+      "consigna": "Examen de bloque: escribe un email a tu gerente (Ms. Lee) informando cómo resolvieron una caída del sistema de ayer: integra Past Simple vs. Present Perfect (Tema 17) con just, already, yet (Tema 15) y for/since (Tema 16).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello Ms. Lee, I am writing to share a quick update after yesterday's system crash. Our office had no signal for two hours yesterday afternoon, and my laptop froze when I clicked the backup button. I am relieved because tech support fixed the bug this morning, and everything has been back to normal since noon. I have already uploaded our final report to cloud storage, and I have just double-checked every detail. We haven't lost any data, and we are on track.",
+      "checklist": [
+        "Contrasté Past Simple (had no signal yesterday afternoon, froze, fixed this morning) con Present Perfect (has been ... since noon, have already uploaded, have just double-checked, haven't lost)",
+        "Usé for para una duración cerrada en pasado (for two hours yesterday) y since para un estado actual (since noon)",
+        "Integré vocabulario de los Temas 15 y 17 (quick update, system crash, no signal, backup button, tech support, back to normal, cloud storage, double-checked, data, on track)",
+        "Mantuve un tono profesional y tranquilizador para una gerente",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 18,
+      "consigna": "Escribe un email a una amiga (Chloe) recomendándole una serie canadiense que viste en línea: usa expresiones de opinión (To be honest, In my opinion), prefer…to, y los conectores although, however y actually.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Chloe! I want to recommend an exciting Canadian series that I streamed on the weekend. To be honest, I usually prefer watching documentaries to watching thrillers. At first, I thought this show wasn't my type; actually, I became a big fan after the first episode! Although the plot is kind of slow in the first season, the soundtrack and main character are amazing. However, the ending was a little predictable. In my opinion, it is really worth watching. Try it with subtitles!",
+      "checklist": [
+        "Usé frases de opinión naturales (To be honest, In my opinion, worth watching)",
+        "Usé prefer + -ing + to + -ing correctamente (prefer watching documentaries to watching thrillers)",
+        "Usé although (sin but), however y actually ('en realidad') con sentido preciso",
+        "Incluí vocabulario de entretenimiento norteamericano (series, streamed, on the weekend, episode, plot, season, soundtrack, main character, ending, predictable, subtitles)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 18,
+      "consigna": "Escribe una breve reseña por correo para tu club de cine sobre una comedia que vieron en el cine del centro: describe al director, al actor principal y la banda sonora usando cláusulas relativas (who, which, that) y equilibra tu opinión con although y however.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hello everyone! Here is my review of the new comedy movie that we saw at the movie theater downtown. First, the director who released this story did a great job. The actor who played the main character was hilarious, and the theater audience laughed all evening. We also loved the soundtrack which had exciting local music. Although the plot was a little predictable, it was entertaining from start to finish. However, the sound was a little low. I rate it nine out of ten!",
+      "checklist": [
+        "Usé cláusulas relativas con who (para personas: director, actor), which (soundtrack) y that (comedy movie)",
+        "Equilibré puntos positivos y negativos usando Although y However",
+        "Usé vocabulario norteamericano de cine y reseñas (review, comedy movie, movie theater, director, actor, hilarious, soundtrack, entertaining, sound, rate)",
+        "Evité repetir el pronombre objeto al final de la cláusula relativa",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 18,
+      "consigna": "Examen: escribe un email a tu amigo canadiense (Mark) comparando dos planes para el sábado (ver una serie en línea en casa o ir a un espectáculo en vivo en el centro): usa Personally, If you ask me, prefer…to, although, on the other hand, however, actually y cláusulas con who y which.",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Mark! For Saturday evening, we can stream a thriller at home or go to a live show downtown. Personally, I prefer going to a live show to staying on the couch. If you ask me, the comedy actor who performs at that theater is hilarious. Although tickets are more expensive, the culture and sound are unforgettable. On the other hand, streaming a series which has English subtitles is relaxing. However, I realized I actually want to go out! Which plan do you prefer?",
+      "checklist": [
+        "Expresé mi opinión y preferencia con Personally, If you ask me y prefer -ing to -ing",
+        "Usé cuatro conectores correctamente (Although, On the other hand, However, actually)",
+        "Incluí cláusulas relativas con who (the comedy actor who performs) y which (a series which has)",
+        "Usé ortografía y léxico norteamericano (theater, realized, couch, subtitles)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    },
+    {
+      "tema": 18,
+      "consigna": "Examen de bloque: escribe un email integrador a una amiga en el extranjero (Elena) resumiendo tu año entre viajes, amistad, tecnología y entretenimiento: combina Present Perfect (logros, been to/never, just/yet, for), Past Simple con fecha exacta, prefer…to, although/however y cláusulas relativas (who/that).",
+      "minPalabras": 70,
+      "maxPalabras": 90,
+      "respuestaModelo": "Hi Elena! I can't believe how fast this year has gone! So far, I have achieved huge goals and been to Montreal twice, although I have never traveled to Europe. We have stayed in touch for years, and I have just finished the podcast that you recommended last week. My laptop crashed yesterday; however, tech support fixed it quickly. I haven't streamed the new season yet, because I prefer documentaries to thrillers. The director who made it is amazing! Write soon!",
+      "checklist": [
+        "Integré Present Perfect de todo el Bloque 3 (has gone, have achieved, been to, have never traveled, have stayed in touch for years, have just finished, haven't streamed ... yet)",
+        "Contrasté con Past Simple en momentos cerrados (recommended last week, crashed yesterday, fixed it)",
+        "Incluí prefer A to B, conectores (although, however) y cláusulas relativas (that you recommended, who made it)",
+        "Usé vocabulario norteamericano de todos los temas del bloque (traveled, podcast, laptop, tech support, streamed, season, documentaries, thrillers, director)",
+        "Escribí entre 70 y 90 palabras"
+      ]
+    }
+  ]
+}

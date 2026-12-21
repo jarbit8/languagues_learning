@@ -1,0 +1,383 @@
+{
+  "tema": 16,
+  "textos": [
+    {
+      "titulo": "Veinte años de amistad verdadera",
+      "texto": "Lucas and Mark have been close friends since childhood in Winnipeg, and their loyal bond has stayed strong for twenty years! They first met on their first day of elementary school when both boys sat next to each other and discovered they had the same green backpack and loved drawing animals. All through high school, they played soccer on the same team, walked home together every afternoon, and trusted each other with every secret. Five years ago, Lucas moved to Toronto for university while Mark stayed in Winnipeg to work as an accountant. At first, both buddies felt sad because living in different cities was a big change. Since then, they have still stayed in touch every single week! Every Sunday evening, they call each other for thirty minutes to share work updates, funny anecdotes, and honest advice. They have also visited each other in person every summer since Lucas left Winnipeg. Last July, Mark flew to Toronto for five days, and they hiked near the lake just like in the good old days. Lucas says he can rely on Mark no matter what, and both know their caring friendship will last forever!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas and Mark have been close friends for twenty years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Lucas and Mark first meet each other?",
+          "opciones": [
+            "at elementary school",
+            "at a Toronto library",
+            "at a summer carnival"
+          ],
+          "respuesta": "at elementary school"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Mark's job in Winnipeg?",
+          "respuesta": "accountant",
+          "aceptadas": ["an accountant"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas and Mark have not seen each other in person since Lucas moved to Toronto.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When do Lucas and Mark call each other every week?",
+          "opciones": [
+            "Friday morning",
+            "Sunday evening",
+            "Monday afternoon"
+          ],
+          "respuesta": "Sunday evening"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark plans to move to Toronto next year to share an apartment with Lucas.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color was the backpack that both Lucas and Mark had on their first day?",
+          "respuesta": "green",
+          "aceptadas": ["a green backpack"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "For how many days did Mark visit Toronto last July?",
+          "opciones": [
+            "two days",
+            "ten days",
+            "five days"
+          ],
+          "respuesta": "five days"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo perdonar después de una discusión",
+      "texto": "The closest friends and happiest couples still have an argument from time to time. When two people care about each other and spend many years together, small mistakes and tired evenings can easily lead to angry words. Many people think a good relationship never has arguments, but that is really not true! What makes a loyal bond strong is what two people do right after an argument comes up. First, wait until both people feel calm before talking together in person. Sending fast, angry text messages from your phone often makes a small problem feel much bigger and harder to fix. Second, be honest about your own mistake and apologize with kind, thoughtful words. Saying sorry is not a weakness; it shows you are brave, honest, and caring. Third, when an old friend or partner apologizes honestly, try to forgive them and make up instead of staying angry for ages. Staying angry in your heart for months hurts both people and breaks trust. When you keep your promises, listen closely, and support each other through hard moments, every difficult day can make your friendship stronger than before!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does the text say you should avoid sending fast, angry text messages?",
+          "opciones": [
+            "They make problems bigger.",
+            "Phones often lose battery.",
+            "Friends never read texts."
+          ],
+          "respuesta": "They make problems bigger."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "According to the text, truly strong relationships never have any arguments at all.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How should both people feel before talking in person after an argument?",
+          "respuesta": "calm",
+          "aceptadas": ["feel calm"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says apologizing shows you are brave, thoughtful, and caring.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What comes from staying angry in your heart for months?",
+          "opciones": [
+            "Your friend buys gifts.",
+            "It breaks real trust.",
+            "You forget old stories."
+          ],
+          "respuesta": "It breaks real trust."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Talking to a family advisor always ends arguments in under ten minutes.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should you do when an honest friend apologizes to you?",
+          "respuesta": "forgive them",
+          "aceptadas": ["forgive", "make up", "forgive them and make up"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is saying sorry NOT a sign of, according to the text?",
+          "opciones": [
+            "a kind bond",
+            "honest trust",
+            "a weakness"
+          ],
+          "respuesta": "a weakness"
+        }
+      ]
+    },
+    {
+      "titulo": "Una carta para mi mejor amiga",
+      "texto": "Hi Kate, Happy ten-year friendship anniversary! Can you believe we have known each other since September 2016? I still smile when I remember our first week of high school in Halifax. It was raining heavily outside, I had forgotten my umbrella at home, and you kindly shared yours while we walked to the bus stop! Since that rainy Tuesday, you have been my closest friend and the person I rely on most. Over the years, we have shared so many unforgettable moments together: studying late for math exams, laughing at funny movies on your sofa, and cooking messy dinners on weekends. Thank you for always being so honest, supportive, and thoughtful, no matter what comes in our lives. When I felt stressed and broke during my first semester at university, your warm advice and kind support helped me stay confident and never give up! We have busy jobs now and cannot meet every day, but we have stayed in touch every single week without fail. Let's celebrate in person this Saturday with cake and coffee at our favorite downtown café! I promise to be your loyal friend forever. Love, Chloe",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe and Kate have known each other since September 2016.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Kate share with Chloe on that rainy Tuesday in high school?",
+          "respuesta": "her umbrella",
+          "aceptadas": ["umbrella", "an umbrella"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Chloe and Kate go to high school together?",
+          "opciones": [
+            "in Halifax",
+            "in Calgary",
+            "in Ottawa"
+          ],
+          "respuesta": "in Halifax"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe and Kate still meet in person every single day after work.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Kate's warm advice help Chloe stay confident?",
+          "opciones": [
+            "during a trip to Peru",
+            "in her first semester",
+            "at a summer carnival"
+          ],
+          "respuesta": "in her first semester"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kate bought Chloe a white watch for their ten-year anniversary.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day will Chloe and Kate celebrate together at their favorite café?",
+          "respuesta": "Saturday",
+          "aceptadas": ["saturday", "this saturday", "on saturday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What will Chloe and Kate have at the downtown café?",
+          "opciones": [
+            "warm soup and rice",
+            "pizza and cold tea",
+            "cake and warm coffee"
+          ],
+          "respuesta": "cake and warm coffee"
+        }
+      ]
+    },
+    {
+      "titulo": "Mi tía Rosa, mi consejera favorita",
+      "texto": "Every family has one special relative that everyone trusts and loves, and in my family that person is my aunt Rosa! I have relied on her all my life, since I was a curious little boy growing up in Arequipa. Every time I had a difficult argument with a classmate or felt worried about a school exam, Aunt Rosa always made time to sit with me, listen calmly, and give honest, thoughtful advice. She never laughed at my small problems, and she always kept every secret I told her. Six years ago, Aunt Rosa moved to Calgary with her husband Luis to start a new job as a nurse at a big clinic. When she left Peru, I worried that we might lose our close bond. Happily, I was completely wrong! Since 2020, we have called each other every Sunday afternoon without missing a single week, and she has sent me caring letters on every birthday. Last winter, I finally visited her in Calgary for two weeks, and seeing her in person again felt amazing. I have learned so much about being kind and loyal from Aunt Rosa, and I hope to stay close to her forever!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego has relied on his aunt Rosa since he was a little boy in Arequipa.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Aunt Rosa's job in Calgary?",
+          "opciones": [
+            "She is a nurse.",
+            "She is a lawyer.",
+            "She is a teacher."
+          ],
+          "respuesta": "She is a nurse."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is the name of Aunt Rosa's husband?",
+          "respuesta": "Luis",
+          "aceptadas": ["luis"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego and Aunt Rosa stopped talking often after she moved to Calgary in 2020.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "For how long did Diego visit Aunt Rosa in Calgary last winter?",
+          "opciones": [
+            "for five days",
+            "for two weeks",
+            "for one month"
+          ],
+          "respuesta": "for two weeks"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Aunt Rosa and Luis have three children who go to university in Calgary.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day do Diego and Aunt Rosa call each other every week?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "sundays", "sunday afternoon", "every sunday", "every sunday afternoon"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has Aunt Rosa sent Diego on every birthday since 2020?",
+          "opciones": [
+            "new board games",
+            "winter sweaters",
+            "caring letters"
+          ],
+          "respuesta": "caring letters"
+        }
+      ]
+    },
+    {
+      "titulo": "Dos parejas con mucho en común",
+      "texto": "Sarah and Kevin have been a happy couple for four years, ever since they met in a university history class in Vancouver! On their first week together, they discovered they had a lot in common: both loved hiking scenic mountain trails, cooking healthy vegetable soup, and playing board games on rainy Friday nights. Two years ago, they rented a cozy two-bedroom apartment on a quiet street near a green park. That same month, they met their next-door neighbors, Lisa and Alex, who have lived in that building since 2019! At first, the two couples only said hello in the hallway, but one rainy evening Lisa came to their door to borrow a cup of sugar. Since that simple moment, all four have become loyal close friends! For the past two years, the two couples have cooked dinner together every Saturday evening and taken turns choosing a fun game to play after dessert. When Kevin hurt his ankle hiking last fall, Alex drove him straight to the clinic and Lisa brought hot soup. Having supportive friends right next door has made their neighborhood feel like a real home.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Sarah and Kevin first meet four years ago?",
+          "opciones": [
+            "in a history class",
+            "in a hallway rain",
+            "at a downtown park"
+          ],
+          "respuesta": "in a history class"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lisa and Alex moved into the apartment building after Sarah and Kevin.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Lisa come to Sarah and Kevin's door to borrow one rainy evening?",
+          "respuesta": "sugar",
+          "aceptadas": ["a cup of sugar", "some sugar"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The two couples have cooked dinner together every Saturday evening for two years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who drove Kevin to the clinic when he hurt his ankle last fall?",
+          "opciones": [
+            "his landlord",
+            "his neighbor Alex",
+            "his brother Ben"
+          ],
+          "respuesta": "his neighbor Alex"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah and Kevin plan to buy a spacious house outside Vancouver next year.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Since which year have Lisa and Alex lived in the apartment building?",
+          "respuesta": "2019",
+          "aceptadas": ["since 2019", "in 2019"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do the four friends do after dessert on Saturday evenings?",
+          "opciones": [
+            "walk in the dark",
+            "watch soccer games",
+            "play a fun game"
+          ],
+          "respuesta": "play a fun game"
+        }
+      ]
+    },
+    {
+      "titulo": "Mantener vivas las amistades a distancia",
+      "texto": "Moving to another city or emigrating to a new country is an amazing adventure, but many people feel worried about losing their old friends back home. Can a strong friendship stay close when two buddies live far away in different countries for years? Friends who have lived abroad for a long time say yes, if both people make thoughtful effort every week! First, do not wait for big events to send a message. Sharing a quick photo of your coffee, a funny memory from school, or a short voice message once a week keeps your bond warm and real. Second, plan a good time each month for a longer phone call so you can really listen to each other calmly. Third, remember important dates like birthdays, graduations, and work milestones. Sending a kind message or a short paper letter shows your friend that you care no matter how far away you live. Finally, every time you travel back home, make time to meet your childhood friends in person, just for one quiet hour at a café. Distance can change your schedule, but it cannot break loyal trust!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says sharing small weekly updates like photos or voice messages keeps a bond warm.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How often does the text say you should plan a longer phone call?",
+          "respuesta": "each month",
+          "aceptadas": ["once a month", "every month", "monthly"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does remembering birthdays and milestones show your old friend?",
+          "opciones": [
+            "that you still care",
+            "that you have money",
+            "that you moved home"
+          ],
+          "respuesta": "that you still care"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says you should only message old friends when a big event comes.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What should you try to do every time you travel back home?",
+          "opciones": [
+            "buy expensive coats",
+            "meet friends in person",
+            "stay home all week"
+          ],
+          "respuesta": "meet friends in person"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Video calls work much better than paper letters for keeping friendships strong.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What can distance change without breaking loyal trust?",
+          "respuesta": "your schedule",
+          "aceptadas": ["schedule", "a schedule"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "For how long should you meet a childhood friend at a café if you are busy?",
+          "opciones": [
+            "for five full days",
+            "for a full weekend",
+            "for one quiet hour"
+          ],
+          "respuesta": "for one quiet hour"
+        }
+      ]
+    }
+  ]
+}

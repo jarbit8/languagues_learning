@@ -1,0 +1,323 @@
+{
+  "tema": 17,
+  "dialogos": [
+    {
+      "titulo": "La laptop congelada antes de clase",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul, can you help me? My laptop has frozen twice this morning!" },
+        { "hablante": "Paul", "texto": "Oh no! When did the software bug first start?" },
+        { "hablante": "Ana", "texto": "I installed a new software update last night, and it crashed ten minutes ago." },
+        { "hablante": "Paul", "texto": "Have you tried rebooting the device yet?" },
+        { "hablante": "Ana", "texto": "Not yet! A few minutes ago, the screen just went black." },
+        { "hablante": "Paul", "texto": "Hold the power button for five seconds to restart the system." },
+        { "hablante": "Ana", "texto": "Okay, I held the button! Wait, it is turning on again now!" },
+        { "hablante": "Paul", "texto": "Awesome! Have you backed up your university files recently?" },
+        { "hablante": "Ana", "texto": "Yes, I uploaded all my important data to cloud storage on Sunday!" },
+        { "hablante": "Paul", "texto": "What a relief! Look, your screen is already back to normal!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times has Ana's laptop frozen this morning?",
+          "opciones": [
+            "twice",
+            "three times",
+            "five times"
+          ],
+          "respuesta": "twice"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana installed the new software update two weeks ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day did Ana upload her important data to cloud storage?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "on sunday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Paul tell Ana to do to restart the system?",
+          "opciones": [
+            "unplug the wireless mouse",
+            "hold the button five seconds",
+            "call tech support right away"
+          ],
+          "respuesta": "hold the button five seconds"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana's laptop screen went black a few minutes ago.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Sin espacio ni batería en el celular",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! Did you upload the photos from our hike yesterday?" },
+        { "hablante": "Ben", "texto": "No, Laura! My cell phone ran out of storage last night, and I got an error message." },
+        { "hablante": "Laura", "texto": "Oh, that is really bad! Have you backed up your old videos to cloud storage yet?" },
+        { "hablante": "Ben", "texto": "Not yet! I tried uploading them an hour ago, but the wifi had no signal." },
+        { "hablante": "Laura", "texto": "And look at your screen: you have low battery too!" },
+        { "hablante": "Ben", "texto": "Yes, I forgot my charger cable at home this morning." },
+        { "hablante": "Laura", "texto": "No problem! I brought a backup charger in my bag. Plug it in here!" },
+        { "hablante": "Ben", "texto": "Thanks, Laura! Have you ever used the cloud backup settings?" },
+        { "hablante": "Laura", "texto": "Yes, I turned them on last month, and my photos save automatically now!" },
+        { "hablante": "Ben", "texto": "Smart! Once my phone charges, I will change those settings right away!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben's cell phone ran out of storage last night.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where did Ben forget his charger cable this morning?",
+          "respuesta": "at home",
+          "aceptadas": ["home"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Ben fail to upload his videos an hour ago?",
+          "opciones": [
+            "He lost his username.",
+            "His screen was frozen.",
+            "The wifi had no signal."
+          ],
+          "respuesta": "The wifi had no signal."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Laura turn on her cloud backup settings?",
+          "opciones": [
+            "last month",
+            "last night",
+            "last week"
+          ],
+          "respuesta": "last month"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura forgot to bring a backup charger in her bag.",
+          "respuesta": "false"
+        }
+      ]
+    },
+    {
+      "titulo": "Conexión inalámbrica fuera de línea",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, is your laptop connected to the office wifi right now?" },
+        { "hablante": "Lucas", "texto": "No, Emma! The wireless connection has been offline since nine o'clock!" },
+        { "hablante": "Emma", "texto": "Wait, really? Have you called tech support yet?" },
+        { "hablante": "Lucas", "texto": "Yes, I called them twenty minutes ago, and a technician checked the cable." },
+        { "hablante": "Emma", "texto": "What did the technician find?" },
+        { "hablante": "Lucas", "texto": "A loose cable in the hallway broke our signal, so he replaced it." },
+        { "hablante": "Emma", "texto": "Have you restarted your laptop since he fixed the cable?" },
+        { "hablante": "Lucas", "texto": "I rebooted it a few minutes ago, and look, three notifications just came in!" },
+        { "hablante": "Emma", "texto": "Awesome! My cell phone is connected again too, so everything is back to normal!" },
+        { "hablante": "Lucas", "texto": "Great! Now I can upload the client report before noon!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Since what time has the office wireless connection been offline?",
+          "respuesta": "nine o'clock",
+          "aceptadas": ["9", "nine", "9:00", "9 o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did the office wifi lose its signal?",
+          "opciones": [
+            "a bad software update",
+            "a loose hallway cable",
+            "a low laptop battery"
+          ],
+          "respuesta": "a loose hallway cable"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lucas called tech support twenty minutes ago.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The office wireless connection is still offline at the end.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lucas want to upload before noon?",
+          "opciones": [
+            "his vacation photos",
+            "the software backup",
+            "the client report"
+          ],
+          "respuesta": "the client report"
+        }
+      ]
+    },
+    {
+      "titulo": "No puede iniciar sesión en su cuenta",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, have you logged in to the university website today?" },
+        { "hablante": "Joel", "texto": "I tried five minutes ago, Maria, but I kept getting a red error message!" },
+        { "hablante": "Maria", "texto": "Did you change your password or username recently?" },
+        { "hablante": "Joel", "texto": "Yes! I changed my password last Friday, and now I have forgotten the new one." },
+        { "hablante": "Maria", "texto": "No problem! Click the help link under the blue log-in button." },
+        { "hablante": "Joel", "texto": "Okay, I clicked the link, and it sent a message to my email!" },
+        { "hablante": "Maria", "texto": "Have you opened that email on your cell phone yet?" },
+        { "hablante": "Joel", "texto": "Yes, I just opened it and saved a strong password in my settings." },
+        { "hablante": "Maria", "texto": "Great! Have you logged in safely now?" },
+        { "hablante": "Joel", "texto": "Yes! My account is open, and I downloaded the homework file!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Joel get a red error message five minutes ago?",
+          "opciones": [
+            "He forgot his new password.",
+            "His laptop ran out of battery.",
+            "The university app crashed."
+          ],
+          "respuesta": "He forgot his new password."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel changed his university password yesterday afternoon.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel downloaded the homework file after logging in.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color is the log-in button on the university website?",
+          "respuesta": "blue",
+          "aceptadas": ["the blue button"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did the website send a message after Joel clicked the link?",
+          "opciones": [
+            "to Maria's laptop",
+            "to tech support",
+            "to Joel's email"
+          ],
+          "respuesta": "to Joel's email"
+        }
+      ]
+    },
+    {
+      "titulo": "Un error en la aplicación de estudio",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, have you used that new English study app this week?" },
+        { "hablante": "Lee", "texto": "Yes! I downloaded it on Monday, and I have practiced with it every evening." },
+        { "hablante": "Sofia", "texto": "Has it crashed on your cell phone? Mine has frozen three times since Tuesday!" },
+        { "hablante": "Lee", "texto": "Yes, mine crashed once on Tuesday because of a small bug!" },
+        { "hablante": "Sofia", "texto": "How did you fix the error?" },
+        { "hablante": "Lee", "texto": "I opened my settings yesterday and installed the new software update." },
+        { "hablante": "Sofia", "texto": "Has it worked properly since you updated the app?" },
+        { "hablante": "Lee", "texto": "Yes! It has not frozen once since yesterday, and it saves my progress automatically." },
+        { "hablante": "Sofia", "texto": "Awesome! I will update mine right now while I have strong wifi." },
+        { "hablante": "Lee", "texto": "Good idea! Also turn off extra notifications so your battery lasts longer!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia's study app has frozen three times since Tuesday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Lee download the English study app?",
+          "opciones": [
+            "on Sunday",
+            "on Monday",
+            "on Friday"
+          ],
+          "respuesta": "on Monday"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What did Lee install yesterday to fix the bug?",
+          "respuesta": "software update",
+          "aceptadas": ["a software update", "the software update", "an update", "the new software update"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee's app has crashed twice since he installed the update yesterday.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Lee tell Sofia to turn off extra notifications?",
+          "opciones": [
+            "so her battery lasts longer",
+            "so her screen stays bright",
+            "so her wifi runs faster"
+          ],
+          "respuesta": "so her battery lasts longer"
+        }
+      ]
+    },
+    {
+      "titulo": "Cargador roto en el aeropuerto",
+      "lineas": [
+        { "hablante": "Olivia", "texto": "Liam, why do you look so worried? Did we miss our flight?" },
+        { "hablante": "Liam", "texto": "No, Olivia! My cell phone ran out of battery twenty minutes ago!" },
+        { "hablante": "Olivia", "texto": "Oh no! Is our boarding pass saved on your device?" },
+        { "hablante": "Liam", "texto": "Yes, and my charger cable broke yesterday while I packed my suitcase!" },
+        { "hablante": "Olivia", "texto": "Don't panic! Have you checked that outlet right behind our seats?" },
+        { "hablante": "Liam", "texto": "Yes, the outlet works, but I have not bought a new cable yet." },
+        { "hablante": "Olivia", "texto": "Take my backup cable! I have already charged my phone to one hundred." },
+        { "hablante": "Liam", "texto": "Thank you so much! I plugged it in, and the black screen just turned on!" },
+        { "hablante": "Olivia", "texto": "Awesome! Also send me the boarding pass link when it logs in." },
+        { "hablante": "Liam", "texto": "I will! You just saved our summer trip to Toronto!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Olivia and Liam missed their flight to Toronto.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Liam's charger cable break?",
+          "opciones": [
+            "while at the airport gate",
+            "about twenty minutes ago",
+            "yesterday while packing"
+          ],
+          "respuesta": "yesterday while packing"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where is the working outlet that Olivia shows Liam?",
+          "respuesta": "behind seats",
+          "aceptadas": ["behind their seats", "behind our seats", "behind the seats"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Olivia help Liam at the airport?",
+          "opciones": [
+            "She bought a new phone.",
+            "She lent him her cable.",
+            "She printed his passport."
+          ],
+          "respuesta": "She lent him her cable."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Olivia has already charged her phone to one hundred.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

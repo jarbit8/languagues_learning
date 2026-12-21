@@ -1,0 +1,383 @@
+{
+  "tema": 15,
+  "textos": [
+    {
+      "titulo": "Un gran hito en la oficina de Toronto",
+      "texto": "Laura and her five coworkers in Toronto have worked very hard lately on a huge report for an important Canadian client. When they started the project six weeks ago, the task list looked long and challenging, and everyone felt a little stressed about the Friday deadline. To stay on track, Laura wrote a simple checklist for every employee and asked everyone to keep their desks tidy and their computer folders well organized. That smart habit worked really well! By Wednesday afternoon, the team has already completed almost all of the tasks, well ahead of schedule! Yesterday, Ben finished up the final budget numbers, and Ana double-checked every single number and date so there would be zero mistakes. This morning, Laura has just printed three clean documents of the final version and put them in blue folders for the client meeting. Better still, their manager Mr. Smith has already confirmed the results and put his signature on the front document! Only one small task is still pending: Laura has not sent the quick update email to the Montreal office yet, and she is writing it right now. Everyone feels ready because this milestone is a huge team achievement!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura and her five coworkers have worked on the client report for six weeks.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Laura write so every employee could stay on track?",
+          "opciones": [
+            "a simple checklist",
+            "a new work budget",
+            "a longer schedule"
+          ],
+          "respuesta": "a simple checklist"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many clean documents of the final report has Laura just printed?",
+          "respuesta": "three",
+          "aceptadas": ["3", "three documents", "3 documents"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura has already sent the quick update email to the Montreal office.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who double-checked every single number and date on the report yesterday?",
+          "opciones": [
+            "Ben",
+            "Ana",
+            "Mr. Smith"
+          ],
+          "respuesta": "Ana"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mr. Smith promised to give the team a raise after the Friday meeting.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color are the folders that hold the printed final version?",
+          "respuesta": "blue",
+          "aceptadas": ["blue folders"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has Mr. Smith already done on the front document?",
+          "opciones": [
+            "He printed extra folders.",
+            "He sent it to Lima.",
+            "He put his signature."
+          ],
+          "respuesta": "He put his signature."
+        }
+      ]
+    },
+    {
+      "titulo": "Correo de actualización sobre el ensayo",
+      "texto": "Hi Elena, I am writing to send you a quick update about our university history essay because the deadline is Thursday at five o'clock! Good news: our group is right on track and almost there! I have already organized all our research notes into one shared folder and completed the first two parts of the draft. This morning, I also double-checked every historic date and city name so we do not lose a high grade. Mia has just finished writing the third part about Canadian coastal cities, and she sent her document to me ten minutes ago. Her writing is really strong and easy to read! What about Noah? He has not emailed his final part yet because he had a long math lab this morning, but he texted me just now and promised to finish it before seven o'clock this evening. Have you checked the front paper and our list of books yet? Once Noah sends his part and you confirm those small details, I will print the final version at the library tomorrow morning. We will hand it in ahead of schedule! Good job so far! David",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When is the deadline for the university history essay?",
+          "opciones": [
+            "Thursday at five",
+            "Tuesday at seven",
+            "Friday at noon"
+          ],
+          "respuesta": "Thursday at five"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah has already emailed his final part to David this morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which class kept Noah busy this morning?",
+          "respuesta": "math lab",
+          "aceptadas": ["a math lab", "a long math lab", "math"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia sent her third part about Canadian coastal cities ten minutes ago.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where will David print the final version tomorrow morning?",
+          "opciones": [
+            "at his office",
+            "at the library",
+            "at Mia's house"
+          ],
+          "respuesta": "at the library"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena earned the highest grade in the history class on the midterm.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Before what time did Noah promise to finish his part this evening?",
+          "respuesta": "seven o'clock",
+          "aceptadas": ["7", "seven", "7:00", "7 o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did David double-check this morning?",
+          "opciones": [
+            "his math homework",
+            "the library hours",
+            "dates and city names"
+          ],
+          "respuesta": "dates and city names"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo mantener tu escritorio ordenado",
+      "texto": "Have you felt behind schedule at work or university lately? Sometimes the problem is not having too much work, it is having a messy desk and no simple plan! When important forms, old drafts, and pending documents sit all over your table, you waste twenty minutes every morning just searching for one folder. Organized people use three easy habits to stay on track every week. First, spend five minutes at the end of each day putting every paper into a clean folder so your desk starts tidy the next morning. Second, write a short to-do list with only your three most important tasks for the day. Finishing each task gives you a great feeling of progress and helps you avoid feeling stressed. Third, always double-check every detail and signature on a form before you print or submit it. Catching a small mistake early saves hours of extra work later! When you build these tidy habits little by little, you stop working at the last minute, finish your reports ahead of schedule, and enjoy your evenings once you are all done!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "A messy desk can make people waste twenty minutes every morning searching for a folder.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes should you spend at the end of each day tidying your papers?",
+          "respuesta": "five",
+          "aceptadas": ["5", "five minutes", "5 minutes"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many important tasks should you put on your to-do list?",
+          "opciones": [
+            "only three tasks",
+            "at least ten tasks",
+            "about twelve tasks"
+          ],
+          "respuesta": "only three tasks"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says you should print documents first and check for mistakes after submitting them.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does catching a small mistake early save you?",
+          "opciones": [
+            "money on new desks",
+            "hours of extra work",
+            "days of summer rest"
+          ],
+          "respuesta": "hours of extra work"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Using colored folders is better than using white paper folders.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What do you avoid feeling when you finish each task on your to-do list?",
+          "respuesta": "stressed",
+          "aceptadas": ["feeling stressed"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When can you enjoy your evenings calmly, according to the text?",
+          "opciones": [
+            "after moving desks",
+            "before writing lists",
+            "once you are all done"
+          ],
+          "respuesta": "once you are all done"
+        }
+      ]
+    },
+    {
+      "titulo": "Solicitud lista justo a tiempo",
+      "texto": "Rosa has been very busy lately because she decided to apply for a full-time accounting job at a big company in Ottawa! The company asked every person to submit a complete application folder before Tuesday at noon, and Rosa did not want to miss a single detail. On Saturday morning, she wrote a careful checklist on her tidy kitchen table. First, she updated her resume with her latest university achievements and her part-time office experience. Next, she wrote a strong letter telling the manager why she was a great fit for the job, and her sister Maria reviewed the first draft on Sunday afternoon. By Monday morning, Rosa has already printed every form and gotten her professor's signature on her grade document! Earlier today, at eleven thirty, Rosa double-checked her checklist one last time, confirmed her email address and phone number on the application form, and clicked send! She submitted everything just in time, thirty minutes before the noon deadline! The company has not called her for an interview yet, but Rosa feels proud, calm, and ready for the next step on her career journey.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Rosa applied for a full-time accounting job at a company in Ottawa.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When was the company's deadline for submitting the application folder?",
+          "opciones": [
+            "Tuesday at noon",
+            "Monday at noon",
+            "Sunday at five"
+          ],
+          "respuesta": "Tuesday at noon"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who reviewed Rosa's first draft letter on Sunday afternoon?",
+          "respuesta": "Maria",
+          "aceptadas": ["maria", "her sister", "her sister maria"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The company has already called Rosa to schedule her job interview.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many minutes before the deadline did Rosa submit her application?",
+          "opciones": [
+            "ten minutes early",
+            "thirty minutes early",
+            "sixty minutes early"
+          ],
+          "respuesta": "thirty minutes early"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Rosa has worked as a bank cashier in Toronto for three years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Whose signature did Rosa get on her grade document?",
+          "respuesta": "her professor's",
+          "aceptadas": ["professor", "her professor", "professor's"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Rosa write her careful checklist on Saturday morning?",
+          "opciones": [
+            "at the city library",
+            "in her university lab",
+            "at her kitchen table"
+          ],
+          "respuesta": "at her kitchen table"
+        }
+      ]
+    },
+    {
+      "titulo": "Preparando la presentación de ciencias",
+      "texto": "Kevin and Sarah have worked together all week on their final science presentation for Professor Lee's class in Winnipeg. At the start of the week, they felt a little behind schedule because their lab results arrived two days late on Wednesday morning. Instead of getting scared, they split the task list in half and got right to work! Kevin has already organized all the lab photos and built clean picture notes for the classroom screen. He also double-checked every temperature and water detail so their numbers fit the printed lab report. And Sarah has just finished up the final version of their speaking notes after reviewing two earlier drafts! She has also printed a short review document for every classmate in the room. Right now, it is Thursday evening, and their presentation is tomorrow at nine o'clock in the morning. They are almost there! Only one task is still pending: they have not practiced speaking together yet. This evening, they will meet at the campus café for one hour, practice twice from start to finish, and check that they stay under ten minutes. Tomorrow morning, they will be completely ready!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Kevin and Sarah feel a little behind schedule early in the week?",
+          "opciones": [
+            "Lab results arrived late.",
+            "Kevin caught the bad flu.",
+            "Sarah lost her notebook."
+          ],
+          "respuesta": "Lab results arrived late."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin and Sarah have already practiced speaking together three times.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time is Kevin and Sarah's presentation tomorrow morning?",
+          "respuesta": "nine o'clock",
+          "aceptadas": ["9", "nine", "9:00", "9 o'clock"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah has printed a short review document for every classmate in the room.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where will Kevin and Sarah meet this evening to practice?",
+          "opciones": [
+            "at Kevin's apartment",
+            "at the campus café",
+            "in the science lab"
+          ],
+          "respuesta": "at the campus café"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Professor Lee gives higher grades to students who wear elegant clothes.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which Canadian city are Kevin and Sarah studying?",
+          "respuesta": "Winnipeg",
+          "aceptadas": ["winnipeg", "in winnipeg"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long must Kevin and Sarah's presentation stay under?",
+          "opciones": [
+            "under five minutes",
+            "under twenty minutes",
+            "under ten minutes"
+          ],
+          "respuesta": "under ten minutes"
+        }
+      ]
+    },
+    {
+      "titulo": "Logros recientes en la biblioteca de Calgary",
+      "texto": "It has been a very busy month at the Calgary city library, and the employees have just shared a quick update about their latest milestones! First, the library team has already organized five hundred new English and Spanish books on the bright second floor, two weeks ahead of schedule. Every desk and study table looks clean, modern, and tidy for university students studying for final exams. Second, the front-desk team has just printed new student reading checklists and summer class schedules, and they are already ready for students to take home for free! Third, the library manager has confirmed twelve volunteer tutors who will help high school students with math and writing every Tuesday and Thursday afternoon. Almost every task on the spring to-do list is all done! Only two small jobs are still pending: the electricians have not finished fixing three broken lamps in the basement study room yet, and the library has not opened its garden reading place outdoors yet because spring weather is still cold. Once those two tasks finish next week, the Calgary library will be completely ready for a busy summer!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "The Calgary library team has already organized five hundred new books ahead of schedule.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which floor did the library team organize the new English and Spanish books?",
+          "respuesta": "second floor",
+          "aceptadas": ["second", "the second floor", "2nd floor", "2nd"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many volunteer tutors has the library manager confirmed?",
+          "opciones": [
+            "twelve tutors",
+            "five tutors",
+            "twenty tutors"
+          ],
+          "respuesta": "twelve tutors"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The electricians have already finished fixing all the broken lamps in the basement.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "On which days will the volunteer tutors help high school students?",
+          "opciones": [
+            "Monday and Friday",
+            "Tuesday and Thursday",
+            "Saturday and Sunday"
+          ],
+          "respuesta": "Tuesday and Thursday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The Calgary library stays open until midnight every Saturday.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Why has the library not opened its garden reading place outdoors yet?",
+          "respuesta": "cold weather",
+          "aceptadas": ["weather is cold", "it is cold", "still cold", "spring weather is still cold", "cold"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much do the new reading checklists cost for library students?",
+          "opciones": [
+            "two dollars each",
+            "five dollars each",
+            "they are free"
+          ],
+          "respuesta": "they are free"
+        }
+      ]
+    }
+  ]
+}

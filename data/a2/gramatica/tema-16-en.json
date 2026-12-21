@@ -1,0 +1,307 @@
+{
+  "tema": 16,
+  "titulo": "Present Perfect con for, since y How long have you…?",
+  "regla": "**Acciones y estados que empezaron en el pasado y continúan hoy:**\n• Para decir cuánto tiempo lleva ocurriendo algo que **sigue siendo verdad ahora**, en inglés se usa **Present Perfect** (NO presente simple): 'I have known Ben for ten years' (todavía lo conozco), 'We have stayed in touch since high school' (seguimos en contacto).\n\n**'for' (duración) vs. 'since' (punto de inicio):**\n• **'for' + cantidad de tiempo (duración):** 'for ten years', 'for three months', 'for two weeks', 'for a long time', 'for ages'. Responde a *¿cuánto tiempo?*.\n• **'since' + momento exacto en que empezó:** 'since 2018', 'since January', 'since childhood', 'since high school', 'since last summer', o una cláusula en Past Simple ('since we met at university', 'since we were kids'). Responde a *¿desde cuándo?*.\n\n**Preguntar por la duración con 'How long…?':**\n• Estructura: **'How long + have / has + sujeto + participio pasado…?'**\n• Ejemplos: 'How long have you known Lucas?', 'How long has Sofia lived in Toronto?', 'How long have David and Mia been married?'.",
+  "pronunciacion": "En inglés norteamericano, 'for' suele debilitarse a 'fer' dentro de la frase ('fer ten YIRS', 'fer EI-yes'), mientras que 'since' mantiene su 's' final clara ('sins CHAIRLD-jud' → 'sins CHAILD-jud'). Recuerda escribir 'apologize' con 'z' y pronunciar 'known' con 'k' muda ('noun').",
+  "trampa": "Dos trampas gigantes para hispanohablantes: primera, en español decimos 'Conozco a Mark desde 2016' en presente, pero en inglés **siempre** se usa Present Perfect: 'I have known Mark since 2016' (nunca 'I know Mark since 2016'). Segunda, no confundas 'for' con 'since': 'for five years' (duración, nunca 'since five years') y 'since 2019' (inicio, nunca 'for 2019').",
+  "ejemplos": [
+    {
+      "frase": "I have known my close friend Ben for ten years.",
+      "traduccion": "Conozco a mi amigo cercano Ben desde hace diez años.",
+      "comoSeLee": "ai jav noun mai klous frend ben fer ten YIRS"
+    },
+    {
+      "frase": "Ana and I have stayed in touch since high school.",
+      "traduccion": "Ana y yo nos hemos mantenido en contacto desde la secundaria.",
+      "comoSeLee": "A-na and ai jav steid in tach sins JAI skul"
+    },
+    {
+      "frase": "My parents have been married since 2005, and they have supported each other for ages.",
+      "traduccion": "Mis padres llevan casados desde 2005 y se han apoyado mutuamente desde hace muchísimo tiempo.",
+      "comoSeLee": "mai PE-rents jav bin MA-rid sins tu ZAU-sand faiv, and dei jav sa-POR-ted ich A-der fer EI-yes"
+    },
+    {
+      "frase": "How long have you known your childhood friend Lucas? I have known him since elementary school.",
+      "traduccion": "¿Desde hace cuánto conoces a tu amigo de infancia Lucas? Lo conozco desde la primaria.",
+      "comoSeLee": "jau long jav yu noun yor CHAILD-jud frend LU-kas? ai jav noun jim sins e-le-MEN-te-ri skul"
+    },
+    {
+      "frase": "How long has Sofia lived in Toronto? She has lived there for three years.",
+      "traduccion": "¿Cuánto tiempo lleva Sofía viviendo en Toronto? Lleva viviendo allí tres años.",
+      "comoSeLee": "jau long jas so-FI-a livd in to-RAN-tou? shi jas livd der fer zri YIRS"
+    },
+    {
+      "frase": "Joel and Maria have been loyal friends since they met at university.",
+      "traduccion": "Joel y María han sido amigos leales desde que se conocieron en la universidad.",
+      "comoSeLee": "yo-EL and ma-RI-a jav bin LOI-al frends sins dei met at yu-ni-VER-si-ti"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I have trusted my buddy Diego ___ twelve years. (for / since)",
+      "respuesta": "for"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We have been close friends ___ childhood. (for / since)",
+      "respuesta": "since"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My aunt and uncle have lived in Calgary ___ 2018. (for / since)",
+      "respuesta": "since"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Elena hasn't seen her old friend in person ___ ages. (for / since)",
+      "respuesta": "for"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My sister and her boyfriend have been a couple ___ three years.",
+      "opciones": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "respuesta": "for"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul has stayed in touch with his relatives ___ last summer.",
+      "opciones": [
+        "for",
+        "since",
+        "from"
+      ],
+      "respuesta": "since"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We have shared a strong bond ___ we were kids.",
+      "opciones": [
+        "for",
+        "ago",
+        "since"
+      ],
+      "respuesta": "since"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: he confiado en mi mejor amigo durante años.",
+      "opciones": [
+        "I",
+        "have",
+        "trusted",
+        "my",
+        "best",
+        "friend",
+        "for",
+        "years"
+      ],
+      "respuesta": "I have trusted my best friend for years"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ellos se han mantenido en contacto desde la secundaria.",
+      "opciones": [
+        "They",
+        "have",
+        "stayed",
+        "in",
+        "touch",
+        "since",
+        "high",
+        "school"
+      ],
+      "respuesta": "They have stayed in touch since high school"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I have known my caring neighbor since five years.",
+      "respuesta": "I have known my caring neighbor for five years."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Sarah has relied on her partner for 2019.",
+      "respuesta": "Sarah has relied on her partner since 2019."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Hemos sido amigos cercanos desde la infancia.",
+      "respuesta": "We have been close friends since childhood.",
+      "aceptadas": [
+        "we have been close friends since childhood",
+        "We've been close friends since childhood.",
+        "we've been close friends since childhood"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Él ha vivido en Lima durante seis meses.",
+      "respuesta": "He has lived in Lima for six months.",
+      "aceptadas": [
+        "he has lived in lima for six months",
+        "He's lived in Lima for six months.",
+        "he's lived in lima for six months"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ long have you known your girlfriend Olivia? (pregunta de duración)",
+      "respuesta": "How"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "How long ___ David and Mia been married? (have / has)",
+      "respuesta": "have"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "How long has your relative ___ in Vancouver? (live)",
+      "respuesta": "lived"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ have you and Kevin been close friends?",
+      "opciones": [
+        "How many",
+        "How long",
+        "How much"
+      ],
+      "respuesta": "How long"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I ___ my honest buddy Noah since elementary school.",
+      "opciones": [
+        "am knowing",
+        "know",
+        "have known"
+      ],
+      "respuesta": "have known"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How long ___ your sister known her supportive roommate?",
+      "opciones": [
+        "has",
+        "did",
+        "was"
+      ],
+      "respuesta": "has"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿cuánto tiempo hace que conoces a tu pareja?",
+      "opciones": [
+        "How",
+        "long",
+        "have",
+        "you",
+        "known",
+        "your",
+        "partner"
+      ],
+      "respuesta": "How long have you known your partner"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿cuánto tiempo ha estado Ana en contacto con su primo?",
+      "opciones": [
+        "How",
+        "long",
+        "has",
+        "Ana",
+        "stayed",
+        "in",
+        "touch",
+        "with",
+        "her",
+        "cousin"
+      ],
+      "respuesta": "How long has Ana stayed in touch with her cousin"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I know my childhood friend Mark since 2016.",
+      "respuesta": "I have known my childhood friend Mark since 2016."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "How long do you live in this neighborhood?",
+      "respuesta": "How long have you lived in this neighborhood?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Cuánto tiempo hace que conoces a Laura?",
+      "respuesta": "How long have you known Laura?",
+      "aceptadas": [
+        "how long have you known laura",
+        "how long have you known laura?"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Conozco a mi amiga cercana Chloe desde 2020.",
+      "respuesta": "I have known my close friend Chloe since 2020.",
+      "aceptadas": [
+        "i have known my close friend chloe since 2020",
+        "I've known my close friend Chloe since 2020.",
+        "i've known my close friend chloe since 2020"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Duración (for) vs. punto de inicio (since)",
+      "regla": "Usa **'for'** con **cantidades de tiempo** ('for ten years', 'for six months', 'for ages') y **'since'** con el **momento de inicio** ('since 2018', 'since childhood', 'since high school', 'since we met').",
+      "trampa": "Nunca pongas 'since' delante de una cantidad de tiempo ('for five years', jamás 'since five years') ni 'for' delante de un año o fecha ('since 2019', jamás 'for 2019').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Preguntas con How long…? y estados hasta hoy",
+      "regla": "Para preguntar cuánto tiempo lleva vigente una relación o estado usa **'How long + have/has + sujeto + participio…?'** ('How long have you known Lucas?'). Responde siempre con **Present Perfect** ('I have known him since…').",
+      "trampa": "En inglés nunca uses Present Simple con 'since' o 'for' para un estado que empezó en el pasado ('I have known her since 2020', jamás 'I know her since 2020' ni 'How long do you live here?').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

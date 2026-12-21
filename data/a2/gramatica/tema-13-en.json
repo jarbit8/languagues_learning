@@ -1,0 +1,302 @@
+{
+  "tema": 13,
+  "titulo": "Present Perfect básico: have/has + participio (experiencias personales)",
+  "regla": "**Para qué sirve el Present Perfect:**\n• Habla de **experiencias de vida** y **logros** sin decir exactamente cuándo ocurrieron ('I have run two marathons', 'Ana has won an award'), o de acciones que empezaron en el pasado y siguen conectadas con el presente ('so far', 'recently', 'over the years', 'in my life').\n\n**Afirmativo (`sujeto + have / has + participio pasado`):**\n• Con **I / you / we / they** usa **'have'** (contracción: `'ve`): 'I have achieved my goal', 'We've worked hard'.\n• Con **he / she / it** usa **'has'** (contracción: `'s`): 'She has overcome a big challenge', 'Joel's learned a lot'.\n• **Participios regulares:** terminan en **'-ed'** ('achieved', 'accomplished', 'succeeded', 'tried out', 'volunteered').\n• **Participios irregulares clave:** 'be → been', 'do → done', 'see → seen', 'win → won', 'run → run', 'give up → given up', 'overcome → overcome', 'speak → spoken', 'take → taken', 'write → written', 'get → gotten'.\n\n**Negativo (`haven't / hasn't + participio`) y preguntas (`Have / Has + sujeto + participio?`):**\n• Negativo: 'I haven't given up', 'He hasn't tried out for the team'.\n• Pregunta y respuesta corta: 'Have you volunteered this year? Yes, I have. / No, I haven't.' · 'Has Laura won an award? Yes, she has. / No, she hasn't.'",
+  "pronunciacion": "En inglés norteamericano natural, 'have' y 'has' casi siempre se contraen y suenan suaves en afirmativo: 'I've' suena 'aiv' ('aiv a-CHIVD'), 'we've' suena 'uiv' y 'she's' suena 'shis'. En negativo, 'haven't' suena 'JA-vent' y 'hasn't' suena 'JA-sent', con la 't' final suave.",
+  "trampa": "Dos errores típicos desde el español: primero, NO confundas 'have' con 'has' en tercera persona ('She has achieved', nunca 'She have achieved'). Segundo, usa siempre el **participio pasado** y NO el pasado simple cuando son diferentes ('I have seen', nunca 'I have saw'; 'He has given up', nunca 'He has gave up'). Tampoco digas 'Yes, I have' con contracción (nunca 'Yes, I've').",
+  "ejemplos": [
+    {
+      "frase": "I have achieved a big goal on my bucket list this year.",
+      "traduccion": "He logrado una gran meta de mi lista de deseos este año.",
+      "comoSeLee": "ai jav a-CHIVD a big goul an mai BA-ket list dis yir"
+    },
+    {
+      "frase": "Ana has overcome a difficult challenge and feels really confident.",
+      "traduccion": "Ana ha superado un reto difícil y se siente muy segura de sí misma.",
+      "comoSeLee": "A-na jas ou-ver-KAM a DI-fi-kolt CHA-leny and fils RI-li KAN-fi-dent"
+    },
+    {
+      "frase": "We have run two marathons so far, and it has been an amazing journey.",
+      "traduccion": "Hemos corrido dos maratones hasta ahora y ha sido un viaje increíble.",
+      "comoSeLee": "ui jav ran tu MA-ra-zans sou far, and it jas bin an a-MEI-sing YER-ni"
+    },
+    {
+      "frase": "Joel hasn't given up on his dream after that difficult failure.",
+      "traduccion": "Joel no se ha rendido con su sueño después de ese fracaso difícil.",
+      "comoSeLee": "yo-EL JA-sent GUI-ven ap an jis drim AF-ter dat DI-fi-kolt FEIL-yer"
+    },
+    {
+      "frase": "Have you tried out for the school team? Yes, I have!",
+      "traduccion": "¿Has hecho pruebas para el equipo de la escuela? ¡Sí, lo he hecho!",
+      "comoSeLee": "jav yu traid aut for da skul tim? yes, ai JAV!"
+    },
+    {
+      "frase": "Has Laura won an award for her talent? No, she hasn't, but she has worked hard.",
+      "traduccion": "¿Ha ganado Laura un premio por su talento? No, pero ha trabajado duro.",
+      "comoSeLee": "jas LO-ra uan an a-UORD for jer TA-lent? nou, shi JA-sent, bat shi jas uerkt jard"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ accomplished a big goal on my bucket list so far. (have / has)",
+      "respuesta": "have"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Maria ___ overcome many challenges over the years. (have / has)",
+      "respuesta": "has"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We have ___ two marathons in our city this year. (run)",
+      "respuesta": "run"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Joel has ___ three awards for his computer science projects. (win)",
+      "respuesta": "won"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My sister ___ a memorable lesson from that experience.",
+      "opciones": [
+        "has learned",
+        "have learned",
+        "has learn"
+      ],
+      "respuesta": "has learned"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Paul and Ben ___ as volunteers at the hospital several times.",
+      "opciones": [
+        "has worked",
+        "have worked",
+        "have work"
+      ],
+      "respuesta": "have worked"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I ___ spoken in front of a big audience at least once.",
+      "opciones": [
+        "has",
+        "am",
+        "have"
+      ],
+      "respuesta": "have"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: he logrado un gran éxito este año.",
+      "opciones": [
+        "I",
+        "have",
+        "achieved",
+        "a",
+        "great",
+        "success",
+        "this",
+        "year"
+      ],
+      "respuesta": "I have achieved a great success this year"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Sarah ha ganado un premio increíble recientemente.",
+      "opciones": [
+        "Sarah",
+        "has",
+        "won",
+        "an",
+        "amazing",
+        "award",
+        "recently"
+      ],
+      "respuesta": "Sarah has won an amazing award recently"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Diego have finished his first marathon this month.",
+      "respuesta": "Diego has finished his first marathon this month."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We have saw a memorable carnival in Peru a few times.",
+      "respuesta": "We have seen a memorable carnival in Peru a few times."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "He intentado muchas cosas nuevas en mi vida.",
+      "respuesta": "I have tried many new things in my life.",
+      "aceptadas": [
+        "i have tried many new things in my life",
+        "I've tried many new things in my life.",
+        "i've tried many new things in my life"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Ella ha superado un reto muy difícil.",
+      "respuesta": "She has overcome a very difficult challenge.",
+      "aceptadas": [
+        "she has overcome a very difficult challenge",
+        "She's overcome a very difficult challenge.",
+        "She has overcome a very hard challenge."
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I ___ given up on my goal because it is worth the effort. (negativo con contracción)",
+      "respuesta": "haven't"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Carlos ___ tried out for the soccer team this year. (negativo con contracción)",
+      "respuesta": "hasn't"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ you taken a bold risk in your career so far? (pregunta)",
+      "respuesta": "Have"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Emma ___ spoken on a big stage before.",
+      "opciones": [
+        "haven't",
+        "hasn't",
+        "didn't"
+      ],
+      "respuesta": "hasn't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ your brother finished his first marathon?",
+      "opciones": [
+        "Have",
+        "Did",
+        "Has"
+      ],
+      "respuesta": "Has"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Have they volunteered at the festival? Yes, ___.",
+      "opciones": [
+        "they have",
+        "they did",
+        "they are"
+      ],
+      "respuesta": "they have"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no nos hemos rendido con nuestro proyecto.",
+      "opciones": [
+        "We",
+        "haven't",
+        "given",
+        "up",
+        "on",
+        "our",
+        "project"
+      ],
+      "respuesta": "We haven't given up on our project"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿ha logrado Ana su sueño recientemente?",
+      "opciones": [
+        "Has",
+        "Ana",
+        "achieved",
+        "her",
+        "dream",
+        "recently"
+      ],
+      "respuesta": "Has Ana achieved her dream recently"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "They hasn't accomplished all their goals so far.",
+      "respuesta": "They haven't accomplished all their goals so far."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Has you met a confident volunteer at the event?",
+      "respuesta": "Have you met a confident volunteer at the event?"
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "No he ganado un premio hasta ahora.",
+      "respuesta": "I haven't won an award so far.",
+      "aceptadas": [
+        "i haven't won an award so far",
+        "I have not won an award so far.",
+        "i have not won an award so far"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "¿Ha trabajado Lucas como voluntario este año?",
+      "respuesta": "Has Lucas worked as a volunteer this year?",
+      "aceptadas": [
+        "has lucas worked as a volunteer this year",
+        "has lucas worked as a volunteer this year?"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Afirmativo: have / has + participio pasado",
+      "regla": "Usa **'have + participio'** con 'I / you / we / they' y **'has + participio'** con 'he / she / it'. Los regulares suman '-ed' ('achieved', 'volunteered') y los irregulares usan su tercera forma ('won', 'run', 'seen', 'overcome', 'spoken').",
+      "trampa": "Con 'he / she / it' usa siempre 'has' ('Maria has overcome', no 'have'). Y nunca pongas pasado simple en lugar de participio ('have seen', nunca 'have saw').",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Negativo (haven't / hasn't) y preguntas (Have / Has…?)",
+      "regla": "**Negativo:** 'haven't / hasn't + participio' ('Joel hasn't given up'). **Preguntas:** 'Have / Has + sujeto + participio?' ('Have you tried out?', 'Has Laura won an award?'). **Respuestas cortas:** 'Yes, I have / No, I haven't'.",
+      "trampa": "En preguntas y negativas el verbo principal sigue en **participio** ('hasn't given up', 'Have you taken?'), no en forma base. Y nunca contraigas una respuesta corta afirmativa ('Yes, I have', no 'Yes, I've').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

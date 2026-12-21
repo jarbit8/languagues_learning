@@ -1,0 +1,383 @@
+{
+  "tema": 17,
+  "textos": [
+    {
+      "titulo": "Una mañana difícil con la tecnología",
+      "texto": "Yesterday morning was one of the hardest mornings Kevin has ever had at university in Toronto! At nine o'clock, he sat down at his desk to upload his final history report, and suddenly everything went wrong with his devices. First, his laptop froze twice while he tried to open the report folder. When he restarted the computer, a red error message came on the screen every time he clicked the university website link. Kevin checked his wireless connection and saw that his apartment wifi had gone offline during the night! He tried using his cell phone instead, but it had low battery, and his charger cable was broken. Feeling panicked, Kevin walked quickly to the campus library and called tech support at ten o'clock. A kind technician helped him reboot his laptop, install a pending software update, and check his network settings. Within twenty minutes, his laptop was back to normal, and he uploaded the report right on time! Since yesterday afternoon, his device has worked properly without a single crash, and he has already turned on cloud storage to back up all his data automatically every evening.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin's laptop froze twice yesterday morning while he tried to open his report folder.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why could Kevin not use his cell phone instead of his laptop?",
+          "opciones": [
+            "It had low battery.",
+            "He lost his username.",
+            "It fell on the floor."
+          ],
+          "respuesta": "It had low battery."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "At what time did Kevin call tech support from the campus library?",
+          "respuesta": "ten o'clock",
+          "aceptadas": ["10", "ten", "10:00", "10 o'clock"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin's laptop has crashed three more times since yesterday afternoon.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did it take for Kevin's laptop to get back to normal with tech support?",
+          "opciones": [
+            "about two hours",
+            "within twenty minutes",
+            "until next morning"
+          ],
+          "respuesta": "within twenty minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin paid forty dollars to buy a new charger cable at the campus store.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where has Kevin turned on his laptop to back up all his data automatically?",
+          "respuesta": "cloud storage",
+          "aceptadas": ["on cloud storage", "to cloud storage"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color was the error message on Kevin's laptop screen?",
+          "opciones": [
+            "yellow",
+            "green",
+            "red"
+          ],
+          "respuesta": "red"
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo proteger tus datos en la nube",
+      "texto": "Have you ever lost important photos or a long university essay because your laptop crashed suddenly? Almost every student and office employee has lived through that bad moment at least once! Last year, a serious software bug hit thousands of laptops and cell phones around Canada and the United States, turning screens black right in the middle of the busy day. People who had never backed up their files lost months of hard work and unforgettable family pictures in just one second. Others who used cloud storage stayed completely calm because all their data was safe online! Turning on a backup system is much easier than most people think. First, open your device settings and turn on cloud storage so your phone uploads new photos automatically every time it is connected to wifi. Second, keep one backup folder on your computer for important documents like resumes, reports, and travel passes, and back it up every Sunday evening. Third, never wait until your cell phone runs out of storage before organizing old videos. Taking ten minutes today to back up your data can save you days of hard work tomorrow!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What happened last year when a serious software bug hit thousands of devices?",
+          "opciones": [
+            "Screens went black suddenly.",
+            "Chargers stopped working.",
+            "Passwords changed by hand."
+          ],
+          "respuesta": "Screens went black suddenly."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "People who used cloud storage lost months of important work during last year's bug.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week does the text say you should back up important documents?",
+          "respuesta": "Sunday",
+          "aceptadas": ["sunday", "sundays", "sunday evening", "every sunday", "every sunday evening"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Turning on cloud storage in your settings lets your phone upload photos automatically on wifi.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many minutes today can save you days of hard work tomorrow?",
+          "opciones": [
+            "thirty minutes",
+            "ten minutes",
+            "fifty minutes"
+          ],
+          "respuesta": "ten minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Cloud storage accounts for students in Canada are always completely free forever.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should you not wait for your cell phone to run out of before organizing videos?",
+          "respuesta": "storage",
+          "aceptadas": ["out of storage"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which documents does the text mention putting in a backup folder?",
+          "opciones": [
+            "old movie tickets",
+            "supermarket bills",
+            "resumes and reports"
+          ],
+          "respuesta": "resumes and reports"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo al soporte técnico de la empresa",
+      "texto": "Hello Tech Support Team, My name is Anna Smith, and I work in the accounting office on the fourth floor in Ottawa. I am writing from my cell phone because my work laptop has had serious system problems since Tuesday afternoon, and I have not been able to fix them yet. First, the wireless connection went offline at three o'clock on Tuesday, and since then my laptop has shown no signal while every coworker next to me is connected to the office wifi! Second, when I tried to open our monthly budget file yesterday morning, my laptop froze for five minutes and then showed a black screen. I held the power button to reboot the device, checked every cable on my desk, and restarted the system twice, but I still got an error message when I tried to log in with my username. Happily, I backed up all my client files to cloud storage last Monday, so no important data is lost. Could a technician come to desk twelve this afternoon to inspect my laptop and install any pending software update? Thank you very much! Anna Smith",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna is writing her email to tech support from her cell phone.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which floor is Anna's accounting office in Ottawa?",
+          "respuesta": "fourth floor",
+          "aceptadas": ["fourth", "the fourth floor", "4th", "4th floor"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When did Anna's laptop wireless connection first go offline?",
+          "opciones": [
+            "Tuesday at three",
+            "Monday at noon",
+            "Friday at nine"
+          ],
+          "respuesta": "Tuesday at three"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "None of Anna's coworkers on the fourth floor are connected to the office wifi either.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why has Anna not lost any important client data?",
+          "opciones": [
+            "She printed ten papers.",
+            "She backed it up Monday.",
+            "She sent it to her boss."
+          ],
+          "respuesta": "She backed it up Monday."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna has worked in the Ottawa accounting office for six years.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Anna's desk number on the fourth floor?",
+          "respuesta": "twelve",
+          "aceptadas": ["12", "desk 12", "desk twelve"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times did Anna restart her laptop system?",
+          "opciones": [
+            "four times",
+            "five times",
+            "twice"
+          ],
+          "respuesta": "twice"
+        }
+      ]
+    },
+    {
+      "titulo": "Un sábado completamente desconectado",
+      "texto": "Last Saturday, Eric had a big phone surprise that turned out to be the most relaxing day he has had all year! Early in the morning, a strong winter storm hit his neighborhood in Montreal and brought a six-hour power outage. Right away, his home wifi went offline, his laptop had no internet connection, and his cell phone battery was very low because he had forgotten to plug in his charger on Friday night. Ten minutes later, his cell phone ran out of battery and went completely black! At first, Eric felt really tired and nervous because he had never spent a full Saturday offline without checking messages, emails, and social media notifications. After thirty minutes, he decided to stop feeling stressed. He made hot tea, read half of an old adventure book he had started months ago, and walked to his neighbor's house to play chess! When the power finally came back on at four o'clock and his devices turned back on, Eric felt calm and rested! Since last Saturday, he has turned off extra phone notifications every weekend and has bought a small backup charger for emergencies.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "A strong winter storm brought a six-hour power outage in Eric's neighborhood last Saturday.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Eric's cell phone run out of battery so quickly on Saturday morning?",
+          "opciones": [
+            "He forgot to plug it in.",
+            "His cable broke at work.",
+            "He watched ten movies."
+          ],
+          "respuesta": "He forgot to plug it in."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What game did Eric play at his neighbor's house during the power outage?",
+          "respuesta": "chess",
+          "aceptadas": ["played chess"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric felt thrilled and calm during the very first minute his phone went black.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "At what time did the power finally come back on in Montreal?",
+          "opciones": [
+            "at twelve noon",
+            "at four o'clock",
+            "at eight o'clock"
+          ],
+          "respuesta": "at four o'clock"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Eric's neighbor cooked warm chicken soup for lunch while they played chess.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What has Eric bought for emergencies since last Saturday?",
+          "respuesta": "backup charger",
+          "aceptadas": ["a backup charger", "a small backup charger", "charger"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What new habit has Eric kept every weekend since last Saturday?",
+          "opciones": [
+            "leaving his phone at work",
+            "reading three books daily",
+            "turning off notifications"
+          ],
+          "respuesta": "turning off notifications"
+        }
+      ]
+    },
+    {
+      "titulo": "Actualizando todos mis dispositivos",
+      "texto": "Sarah has owned the same gray cell phone for four years, and she loves it because it is small, light, and easy to carry in her winter coat. Lately, her phone has become very slow and has run out of storage almost every single week! Two days ago, when she tried to take a nice picture of her dog in the park, her camera froze and showed an error message saying her storage was completely full. Sarah thought about buying an expensive new device at the mall, but her brother Diego gave her much smarter advice last night! Together, they connected her cell phone to her laptop with a cable and uploaded two thousand old photos and forty long videos to her cloud storage account. Next, Sarah opened her phone settings, turned off five old apps she had not opened since 2024, and installed the latest software update over home wifi. Finally, she rebooted the device and waited three minutes. This morning, her four-year-old phone has worked fast and properly without freezing once! Sarah has saved more than six hundred dollars, and her cell phone feels completely new again.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "For how many years has Sarah owned her cell phone?",
+          "opciones": [
+            "for four years",
+            "for two years",
+            "for six years"
+          ],
+          "respuesta": "for four years"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah bought a new expensive cell phone at the mall last night.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many old photos did Sarah upload to her cloud storage account?",
+          "respuesta": "two thousand",
+          "aceptadas": ["2000", "2,000", "two thousand photos", "2000 photos"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah's camera froze two days ago while she tried to take a picture of her dog.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many old apps did Sarah turn off in her phone settings?",
+          "opciones": [
+            "two old apps",
+            "five old apps",
+            "ten old apps"
+          ],
+          "respuesta": "five old apps"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah's brother Diego works as a computer programmer in Vancouver.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many dollars has Sarah saved by fixing her old phone?",
+          "respuesta": "six hundred",
+          "aceptadas": ["600", "$600", "more than six hundred", "six hundred dollars", "600 dollars"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Sarah do last after installing the software update?",
+          "opciones": [
+            "She bought a new cable.",
+            "She called tech support.",
+            "She rebooted the device."
+          ],
+          "respuesta": "She rebooted the device."
+        }
+      ]
+    },
+    {
+      "titulo": "El problema del enlace antiguo",
+      "texto": "Last Wednesday morning, Mark arrived at his office in Halifax thirty minutes early because he wanted to upload an important client folder before his nine o'clock meeting. He turned on his laptop, connected to the office wireless network, and clicked the saved link on his screen to log in. Right away, a red error message came on the screen: wrong username or password! Mark felt confused because he has used the same username and password for two years without a single error! He tried logging in three more times slowly, checking every letter on his keyboard, and then he rebooted his laptop. Still nothing worked! At eight forty-five, Mark asked his coworker Lisa to take a quick look at his screen. Lisa smiled and saw the mistake in five seconds! Two weeks ago, the company moved its cloud storage to a new website address, and tech support sent everyone the new link by email. Mark had clicked the old saved link by accident! Once Lisa sent him the new link, Mark logged in right away, uploaded the folder, and saved the new link. Since Wednesday, he has never had an error logging in again!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark arrived at his Halifax office thirty minutes early last Wednesday morning.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "At what time was Mark's important meeting on Wednesday morning?",
+          "respuesta": "nine o'clock",
+          "aceptadas": ["9", "nine", "9:00", "9 o'clock"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why did Mark get an error message when he tried to log in?",
+          "opciones": [
+            "He clicked an old link.",
+            "His wifi had no signal.",
+            "His keyboard was broken."
+          ],
+          "respuesta": "He clicked an old link."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark had forgotten his username and had to ask tech support for a new one.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did it take Lisa to see Mark's mistake on his screen?",
+          "opciones": [
+            "ten minutes",
+            "five seconds",
+            "thirty minutes"
+          ],
+          "respuesta": "five seconds"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark bought Lisa a warm coffee later that morning to say thank you.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When did the company move its cloud storage to a new website address?",
+          "respuesta": "two weeks ago",
+          "aceptadas": ["two weeks"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did tech support first share the new website link with employees?",
+          "opciones": [
+            "on a paper form",
+            "in a phone call",
+            "by company email"
+          ],
+          "respuesta": "by company email"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "tema": 14,
+  "textos": [
+    {
+      "titulo": "Dos viajes inolvidables a Canadá",
+      "texto": "Elena loves discovering new destinations, and she has been to Canada twice over the last three years! On her first trip in July, she took a direct flight from Lima to Toronto with only one carry-on bag. She stayed in a cozy hotel downtown, climbed a famous tall landmark, and took a guided tour of the historic district near the lake. Her second trip was to Vancouver last May, and she says she has never seen breathtaking coastal scenery like that before! Every morning, Elena walked along the sunny harbor and watched boats crossing the quiet bay with white mountains behind them. Instead of visiting only crowded tourist spots, she also rode a local bus to a small beach off the beaten path and ate delicious fish soup at a family restaurant. Right now, Elena is back home in Peru planning her next itinerary with a Canadian guidebook. And what about her brother David? He is not at home this week because he has gone to Montreal for a ten-day university excursion! Elena has never been to Montreal before, so she cannot wait to see David's photos when he comes back home.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena has visited Canada twice over the last three years.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What bag did Elena take on her direct flight to Toronto?",
+          "opciones": [
+            "one carry-on bag",
+            "two checked bags",
+            "one huge suitcase"
+          ],
+          "respuesta": "one carry-on bag"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which month did Elena visit Vancouver?",
+          "respuesta": "May",
+          "aceptadas": ["may", "last may", "in may"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena's brother David is back home with her in Lima right now.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where has Elena's brother David gone this week?",
+          "opciones": [
+            "to Ottawa",
+            "to Montreal",
+            "to Calgary"
+          ],
+          "respuesta": "to Montreal"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena bought ten souvenirs for her coworkers at the Vancouver harbor.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What food did Elena eat at the family restaurant near the small beach?",
+          "respuesta": "fish soup",
+          "aceptadas": ["soup", "delicious fish soup"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long is David's university excursion in Montreal?",
+          "opciones": [
+            "four days",
+            "seven days",
+            "ten days"
+          ],
+          "respuesta": "ten days"
+        }
+      ]
+    },
+    {
+      "titulo": "Consejos para viajar solo por primera vez",
+      "texto": "Have you ever traveled overseas alone? Many people feel nervous before their first trip alone, but people who have done it once often say it is an unforgettable adventure! Here are four simple lessons from friends who have traveled all around the world by themselves. First, pack light! Traveling with a small carry-on and a backpack instead of a heavy checked bag makes boarding trains, crossing borders, and checking in at airports much easier and faster. Second, buy a good guidebook before your departure and build a simple itinerary, but leave free afternoons to wander through local neighborhoods without a strict schedule. Some of the best memories come when you discover a quiet café or park off the beaten path! Third, book at least one guided tour during your first two days in a new city. A friendly local guide will teach you the history of famous monuments and landmarks while helping you meet other tourists. Finally, always save your hotel address, passport photo, and round-trip ticket numbers on your phone. Once you unpack your travel bag and explore a new destination by yourself, you will feel brave and confident!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does the text say you should pack only a carry-on and backpack?",
+          "opciones": [
+            "Checking in is much faster.",
+            "Guidebooks cost much less.",
+            "Flights are always direct."
+          ],
+          "respuesta": "Checking in is much faster."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says you should plan every single minute of your afternoons strictly.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When should you book at least one guided tour in a new city?",
+          "respuesta": "first two days",
+          "aceptadas": ["the first two days", "during your first two days", "your first two days"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "A friendly local guide can help you learn history and meet other tourists.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where do some of the best travel memories come from, according to the text?",
+          "opciones": [
+            "in crowded airport gates",
+            "off the beaten path",
+            "at busy train stations"
+          ],
+          "respuesta": "off the beaten path"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most tourists who go overseas alone prefer staying in coastal cabins.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What should you buy before your departure to help build your itinerary?",
+          "respuesta": "a guidebook",
+          "aceptadas": ["guidebook", "a good guidebook", "good guidebook"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which things should you save on your phone during the trip?",
+          "opciones": [
+            "maps of every mountain",
+            "songs for long flights",
+            "hotel and ticket numbers"
+          ],
+          "respuesta": "hotel and ticket numbers"
+        }
+      ]
+    },
+    {
+      "titulo": "Correo desde el puerto de Halifax",
+      "texto": "Hi Lucas, Hello from Halifax! As you know, I have gone to the Canadian coast for a one-week summer vacation, and I have never seen a more beautiful harbor in my life! I boarded a direct flight from Toronto on Monday morning and arrived right on time. After I checked in and unpacked my travel bag at a cozy historic hotel, I walked straight down to the coastal bay. The cool sea wind and bright blue sky felt amazing after the hot summer weather in Toronto! Yesterday, I took a three-hour guided tour through the old historic district and saw a famous tall monument with a breathtaking view of the city and blue water. This morning, I wandered off the beaten path and discovered a small local market where I bought warm bread, sweet apples, and hot tea. I have also taken more than eighty pictures of bright blue and yellow houses along the sunny harbor! Have you ever been to Halifax before? If not, you really must visit next summer. I fly back home on Sunday evening, so let's grab coffee on Tuesday afternoon! Best, Ben",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben took a direct flight from Toronto to Halifax on Monday morning.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long was Ben's guided tour through the old district yesterday?",
+          "respuesta": "three hours",
+          "aceptadas": ["three-hour", "3 hours", "three", "3"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Ben buy warm bread, apples, and hot tea this morning?",
+          "opciones": [
+            "at a local market",
+            "at his small hotel",
+            "at the city airport"
+          ],
+          "respuesta": "at a local market"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben plans to fly back home to Toronto on Friday morning.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many pictures of houses along the harbor has Ben taken so far?",
+          "opciones": [
+            "fewer than twenty",
+            "more than eighty",
+            "fifteen pictures"
+          ],
+          "respuesta": "more than eighty"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas visited Halifax twice with his parents when he was a teenager.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day does Ben want to grab coffee with Lucas back home?",
+          "respuesta": "Tuesday",
+          "aceptadas": ["tuesday", "on tuesday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long is Ben's summer vacation in Halifax?",
+          "opciones": [
+            "three days",
+            "two weeks",
+            "one week"
+          ],
+          "respuesta": "one week"
+        }
+      ]
+    },
+    {
+      "titulo": "Ruinas antiguas y paisajes de montaña",
+      "texto": "Every year, thousands of tourists from all around the world fly to Peru to visit its famous historic ruins high in the green mountains. Many people who have been to this unforgettable landmark say they have never seen a landscape so breathtaking before! To visit the ruins, most tourists take a scenic morning train along a fast river through a green valley, while bold people choose to hike a historic mountain trail for four days with backpacks and tents. Early in the morning, soft white clouds hide the old walls and small streets, and then the warm sun slowly lights up the monuments in the valley. Local guides share amazing stories about the people who built these strong old houses hundreds of years ago without modern tools. Because it is a very popular tourist spot, tourists should book their round-trip train tickets and park passes months before their trip. After exploring the famous ruins, smart tourists also spend two days wandering quiet local villages close by, buying warm hats at local markets, and trying tasty Peruvian soup. Every person who has visited these mountains comes back home with memories for life!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Most tourists take a scenic morning train along a river to visit the ruins.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long do bold tourists walk on the historic mountain trail?",
+          "opciones": [
+            "for four days",
+            "for two weeks",
+            "for six hours"
+          ],
+          "respuesta": "for four days"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What hides the old walls early in the morning before the sun comes out?",
+          "respuesta": "clouds",
+          "aceptadas": ["white clouds", "soft white clouds", "soft clouds"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The text says tourists can easily buy train tickets at the last minute without a reservation.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What can tourists buy at local markets in the quiet villages close by?",
+          "opciones": [
+            "expensive new phones",
+            "warm local hats",
+            "modern camping tents"
+          ],
+          "respuesta": "warm local hats"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The train ride through the valley costs ninety dollars for each passenger.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days do smart tourists also spend wandering quiet villages close by?",
+          "respuesta": "two days",
+          "aceptadas": ["two", "2", "2 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who shares stories about the people who built the old houses?",
+          "opciones": [
+            "bus drivers",
+            "hotel landlords",
+            "local guides"
+          ],
+          "respuesta": "local guides"
+        }
+      ]
+    },
+    {
+      "titulo": "Un cruce de frontera muy tranquilo",
+      "texto": "Anna lives in Vancouver, close to the border between Canada and the United States, and she has done that border crossing four times in her life! She still remembers her very first border crossing five years ago, when she rode a morning bus with her university classmates. Back then, she felt really nervous while waiting at customs because she had never crossed into another country by bus before. Everything went well, and the border officer smiled after checking her passport and visa in less than two minutes! After that day, Anna has become a calm and organized tourist. Last month, she planned a weekend road trip with her cousin Kate to explore coastal towns near the sea. Before leaving, they saved their hotel reservation on their phones, packed one small travel bag each, and checked the highway traffic early in the morning. Their round trip was peaceful and fun, with scenic views of tall forest trees and blue bays. Right now, Anna's parents are not in Vancouver either: they have gone to Ottawa to visit Anna's grandparents for ten days, while Anna is back home taking care of their family dog!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times has Anna crossed the border between Canada and the United States?",
+          "opciones": [
+            "four times",
+            "twice",
+            "six times"
+          ],
+          "respuesta": "four times"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna felt completely calm and relaxed during her very first border crossing five years ago.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who went on the weekend road trip with Anna last month?",
+          "respuesta": "Kate",
+          "aceptadas": ["kate", "her cousin kate", "her cousin"]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna's parents have gone to Ottawa to visit her grandparents right now.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How long did the border officer take to check Anna's passport on her first trip?",
+          "opciones": [
+            "more than an hour",
+            "under two minutes",
+            "about thirty minutes"
+          ],
+          "respuesta": "under two minutes"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anna's cousin Kate works as a nurse at a Vancouver hospital.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is Anna taking care of back home while her parents are in Ottawa?",
+          "respuesta": "their dog",
+          "aceptadas": ["dog", "the dog", "the family dog", "their family dog"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Anna cross the border five years ago?",
+          "opciones": [
+            "on a fast train",
+            "on a direct flight",
+            "on a morning bus"
+          ],
+          "respuesta": "on a morning bus"
+        }
+      ]
+    },
+    {
+      "titulo": "Lugares fuera del camino turístico",
+      "texto": "Carlos is a Canadian tourist who has been to five different countries so far: Peru, Mexico, Spain, Italy, and Japan! When friends ask him about his favorite destination, they think he will name a huge capital city or a famous monument from a guidebook. Instead, Carlos always talks about quiet towns off the beaten path! He says that popular tourist spots are often crowded, noisy, and way more expensive than small villages just thirty minutes away by local bus. During his trip to Spain last spring, Carlos spent two days seeing historic landmarks in Madrid, and then he wandered to a peaceful mountain village with small streets and bright flower balconies. There, he stayed in a cozy family hotel, ate delicious hot soup, and talked with friendly local people for hours. He says he has never felt so welcome in any other place in the world! Next October, Carlos plans to board an overseas flight to Colombia with only his backpack and camera. Have you ever left your strict itinerary behind to discover a hidden local village? Carlos says doing it at least once will change how you travel for life!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos has visited five different countries so far.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which country does Carlos plan to fly to next October?",
+          "respuesta": "Colombia",
+          "aceptadas": ["colombia", "to colombia"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Carlos prefer small villages over popular tourist spots?",
+          "opciones": [
+            "Tourist spots are crowded.",
+            "Villages have bigger malls.",
+            "Buses there are always free."
+          ],
+          "respuesta": "Tourist spots are crowded."
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos spent two full weeks exploring landmarks in Madrid last spring.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How far away are many peaceful villages from popular spots, according to Carlos?",
+          "opciones": [
+            "three hours by plane",
+            "thirty minutes by bus",
+            "two days by train"
+          ],
+          "respuesta": "thirty minutes by bus"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos speaks both French and German fluently.",
+          "respuesta": "not given"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When did Carlos visit Spain?",
+          "respuesta": "spring",
+          "aceptadas": ["last spring", "in spring"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What two things will Carlos bring on his overseas flight to Colombia?",
+          "opciones": [
+            "two suitcases and shoes",
+            "a tent and sunscreen",
+            "a backpack and camera"
+          ],
+          "respuesta": "a backpack and camera"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "tema": 14,
+  "dialogos": [
+    {
+      "titulo": "Viajando al extranjero solo",
+      "lineas": [
+        { "hablante": "Claudia", "texto": "Hi, Diego! Have you ever traveled overseas alone on a long trip?" },
+        { "hablante": "Diego", "texto": "Yes, Claudia! I have been to Canada twice by myself." },
+        { "hablante": "Claudia", "texto": "Awesome! Which famous Canadian cities have you visited on your trips?" },
+        { "hablante": "Diego", "texto": "I have been to Vancouver and Montreal. Both are amazing destinations!" },
+        { "hablante": "Claudia", "texto": "Did you take a direct flight from Lima?" },
+        { "hablante": "Diego", "texto": "No, I had one stop, and I traveled with only a carry-on bag." },
+        { "hablante": "Claudia", "texto": "Really? I have never traveled overseas without bringing a big checked bag!" },
+        { "hablante": "Diego", "texto": "A small carry-on makes checking in and boarding the plane much faster." },
+        { "hablante": "Claudia", "texto": "Which city had the best coastal scenery?" },
+        { "hablante": "Diego", "texto": "Vancouver! The harbor, the bay, and the tall mountains are breathtaking!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times has Diego been to Canada alone?",
+          "opciones": [
+            "twice",
+            "three times",
+            "never before"
+          ],
+          "respuesta": "twice"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Diego took a direct flight from Lima to Canada.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What kind of bag did Diego travel with?",
+          "respuesta": "a carry-on",
+          "aceptadas": ["carry-on", "carry-on bag", "a carry-on bag"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which destination had breathtaking coastal scenery, according to Diego?",
+          "opciones": [
+            "Montreal",
+            "Vancouver",
+            "Toronto"
+          ],
+          "respuesta": "Vancouver"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Claudia has never traveled overseas without a checked bag.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Ha estado vs. se ha ido",
+      "lineas": [
+        { "hablante": "Sarah", "texto": "Hey, Kevin! Is your sister Mia back home from her trip?" },
+        { "hablante": "Kevin", "texto": "No, Sarah! She has gone to Paris for ten days with her friends." },
+        { "hablante": "Sarah", "texto": "Oh, awesome! Has she ever been to Europe before?" },
+        { "hablante": "Kevin", "texto": "No, she has never been overseas before, so she was really excited." },
+        { "hablante": "Sarah", "texto": "What about you? Have you ever been to France?" },
+        { "hablante": "Kevin", "texto": "Yes, I have been to Paris once! I loved the famous monuments and restaurants." },
+        { "hablante": "Sarah", "texto": "Did Mia plan a strict itinerary with a guidebook?" },
+        { "hablante": "Kevin", "texto": "She bought a guidebook, but she also wants to wander the historic districts." },
+        { "hablante": "Sarah", "texto": "Has she sent you any photos of famous landmarks?" },
+        { "hablante": "Kevin", "texto": "Yes! She sent five photos from a guided tour this morning!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Mia is still in Paris right now.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "For how many days has Mia gone to Paris?",
+          "respuesta": "ten days",
+          "aceptadas": ["ten", "10", "10 days"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Kevin say about Mia's travel experience?",
+          "opciones": [
+            "She has lived in France.",
+            "She has been there twice.",
+            "She has never been abroad."
+          ],
+          "respuesta": "She has never been abroad."
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times has Kevin been to Paris?",
+          "opciones": [
+            "once",
+            "twice",
+            "four times"
+          ],
+          "respuesta": "once"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Mia forgot to send Kevin any photos from her trip.",
+          "respuesta": "false"
+        }
+      ]
+    },
+    {
+      "titulo": "Ruinas históricas en Perú",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Paul, have you ever visited historic ruins in America?" },
+        { "hablante": "Paul", "texto": "Never before! Have you been to famous ruins in Peru?" },
+        { "hablante": "Ana", "texto": "Yes, I have been to amazing mountain ruins twice with my family." },
+        { "hablante": "Paul", "texto": "Was it hard to hike up to the landmark?" },
+        { "hablante": "Ana", "texto": "A little, because we hiked early in the morning, but the landscape was breathtaking!" },
+        { "hablante": "Paul", "texto": "Did you take a guided tour, or did you wander by yourself?" },
+        { "hablante": "Ana", "texto": "We booked a local guided tour, and our guide told unforgettable stories." },
+        { "hablante": "Paul", "texto": "Is it a very popular tourist spot?" },
+        { "hablante": "Ana", "texto": "Yes, very popular! On the second day, we also explored a quiet village." },
+        { "hablante": "Paul", "texto": "Going off the beaten path sounds amazing! I must visit Peru soon!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many times has Ana been to the mountain ruins in Peru?",
+          "respuesta": "twice",
+          "aceptadas": ["two", "2", "two times", "2 times"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Paul say about visiting historic ruins?",
+          "opciones": [
+            "He went there last summer.",
+            "He has never seen ruins.",
+            "He has hiked there twice."
+          ],
+          "respuesta": "He has never seen ruins."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana booked a local guided tour at the ruins.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana says the ruins are an empty place that no one knows.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ana and her family explore on the second day?",
+          "opciones": [
+            "a busy coastal harbor",
+            "a modern city mall",
+            "a quiet local village"
+          ],
+          "respuesta": "a quiet local village"
+        }
+      ]
+    },
+    {
+      "titulo": "Recorriendo el puerto y la bahía",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Ben, have you ever been to Halifax on the coast of Canada?" },
+        { "hablante": "Ben", "texto": "Yes! I have been to Halifax once, and I loved the harbor!" },
+        { "hablante": "Laura", "texto": "Nice! What did you discover in the historic district?" },
+        { "hablante": "Ben", "texto": "I wandered down small streets and found a cozy local café near the bay." },
+        { "hablante": "Laura", "texto": "A cozy local café with warm bread? That sounds off the beaten path!" },
+        { "hablante": "Ben", "texto": "Yes, a café with warm bread! I have never eaten better soup either." },
+        { "hablante": "Laura", "texto": "Did you stay near the harbor after you unpacked your travel bag?" },
+        { "hablante": "Ben", "texto": "Yes! My small hotel had a breathtaking view of the coastal bay." },
+        { "hablante": "Laura", "texto": "Have your parents ever visited Halifax too?" },
+        { "hablante": "Ben", "texto": "No, they have never been to Halifax, so I want to take them soon!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Ben discover while wandering the historic district?",
+          "opciones": [
+            "a cozy café near the bay",
+            "a huge mall near a park",
+            "a famous train station"
+          ],
+          "respuesta": "a cozy café near the bay"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben's parents have been to Halifax several times.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben's hotel had a view of the coastal bay.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which coastal city in Canada has Ben visited once?",
+          "respuesta": "Halifax",
+          "aceptadas": ["halifax", "in halifax"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What food did Ben love at the local café in Halifax?",
+          "opciones": [
+            "sweet meat and tea",
+            "sweet cake and milk",
+            "warm bread and soup"
+          ],
+          "respuesta": "warm bread and soup"
+        }
+      ]
+    },
+    {
+      "titulo": "Itinerario y cruce de frontera",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Joel, have you ever done a border crossing by bus?" },
+        { "hablante": "Joel", "texto": "Yes! I have crossed from Canada to the United States twice by bus." },
+        { "hablante": "Maria", "texto": "Was the border crossing easy, or did you wait a long time?" },
+        { "hablante": "Joel", "texto": "It was easy! I showed my passport, my visa, and my round-trip ticket." },
+        { "hablante": "Maria", "texto": "Did you have to unpack your travel bag at customs?" },
+        { "hablante": "Joel", "texto": "No, they only asked about my itinerary and where I planned to stay." },
+        { "hablante": "Maria", "texto": "Have you ever missed a flight or a bus on a trip?" },
+        { "hablante": "Joel", "texto": "Never! I always check in early and keep my travel papers in my backpack." },
+        { "hablante": "Maria", "texto": "Smart habit! Where is your cousin Luis right now?" },
+        { "hablante": "Joel", "texto": "He has gone to Mexico for a week, and he comes back Sunday!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Joel has crossed the border between Canada and the United States twice by bus.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did customs officers ask Joel about?",
+          "opciones": [
+            "his favorite local food",
+            "his itinerary and hotel",
+            "his work and his salary"
+          ],
+          "respuesta": "his itinerary and hotel"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where has Joel's cousin Luis gone for a week?",
+          "respuesta": "Mexico",
+          "aceptadas": ["mexico", "to mexico"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel has missed a bus during a border crossing before.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does Joel keep his travel papers?",
+          "opciones": [
+            "in his backpack",
+            "in his checked bag",
+            "in his hotel room"
+          ],
+          "respuesta": "in his backpack"
+        }
+      ]
+    },
+    {
+      "titulo": "Viajeros por todo el mundo",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, has your uncle Eric traveled all around the world?" },
+        { "hablante": "Lee", "texto": "Yes! He has been to Spain, Italy, Japan, and Brazil!" },
+        { "hablante": "Sofia", "texto": "Amazing! Where is he right now? Is he back home in Calgary?" },
+        { "hablante": "Lee", "texto": "No, he has gone to Japan again to hike near a famous mountain!" },
+        { "hablante": "Sofia", "texto": "Have you ever flown to Japan with him?" },
+        { "hablante": "Lee", "texto": "No, I have never boarded an overseas flight to Japan before." },
+        { "hablante": "Sofia", "texto": "Which countries have you been to so far?" },
+        { "hablante": "Lee", "texto": "I have been to Peru and Colombia! I discovered amazing historic landmarks there." },
+        { "hablante": "Sofia", "texto": "Do you prefer popular tourist spots or quiet local towns?" },
+        { "hablante": "Lee", "texto": "Quiet towns off the beaten path! You meet friendlier people all around." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee's uncle Eric is back home in Calgary right now.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where has Lee's uncle Eric gone right now?",
+          "opciones": [
+            "He has gone to Brazil.",
+            "He has gone to Italy.",
+            "He has gone to Japan."
+          ],
+          "respuesta": "He has gone to Japan."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Which two countries in America has Lee visited?",
+          "respuesta": "Peru and Colombia",
+          "aceptadas": ["peru and colombia", "colombia and peru"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Lee prefer quiet towns off the beaten path?",
+          "opciones": [
+            "Flights are much faster.",
+            "People are much friendlier.",
+            "Hotels are always free."
+          ],
+          "respuesta": "People are much friendlier."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lee has never boarded an overseas flight to Japan.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}

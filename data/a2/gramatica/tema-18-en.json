@@ -1,0 +1,312 @@
+{
+  "tema": 18,
+  "titulo": "Opiniones, preferencias (prefer…to), conectores y cláusulas relativas (who / which / that)",
+  "regla": "**Dar opiniones y preferencias con naturalidad:**\n• Para opinar usa frases iniciales seguidas de coma: **'In my opinion,'**, **'Personally,'**, **'To be honest,'**, **'If you ask me,'** ('In my opinion, this thriller is worth watching').\n• Para preferencias usa **'prefer + sustantivo + to + sustantivo'** ('I prefer comedies to thrillers') o **'prefer + verbo-ing + to + verbo-ing'** ('I prefer watching documentaries to watching thrillers').\n\n**Conectores de contraste y matiz:**\n• **'Although'** ('aunque') une dos ideas en una misma oración: 'Although the plot was slow at first, the ending was exciting'.\n• **'However'** ('sin embargo') y **'On the other hand'** ('por otro lado') contrastan dos oraciones completas y llevan coma ('The soundtrack was great; however, the ending was predictable').\n• **'Actually'** significa **'en realidad / de hecho'** (para corregir o sorprender), NO 'actualmente': 'I thought it was boring; actually, it is hilarious!'.\n\n**Cláusulas relativas definitorias (`who`, `which`, `that`):**\n• **'who'** se usa para **personas**: 'That is the actor who played the main character'.\n• **'which'** se usa para **cosas, lugares u obras**: 'We streamed a documentary which had an amazing soundtrack'.\n• **'that'** sirve para **personas o cosas** en inglés cotidiano: 'This is the live show that everyone recommended'.",
+  "pronunciacion": "En inglés norteamericano, 'actually' suele sonar en tres sílabas ('AK-chu-li' o 'AK-shua-li'), 'theater' suena 'ZI-a-der' y 'documentary' suena 'da-kyu-MEN-te-ri'. Recuerda escribir 'realize', 'favorite', 'theater' y 'movie' en inglés norteamericano.",
+  "trampa": "Cuatro trampas esenciales: primera, **nunca** uses 'although' y 'but' en la misma oración ('Although it was long, I enjoyed it', jamás 'Although it was long, but I enjoyed it'). Segunda, usa **'prefer A to B'** (jamás 'prefer A than B'). Tercera, 'actually' es un falso amigo: significa 'en realidad', no 'actualmente'. Cuarta, en cláusulas relativas NO repitas el objeto al final ('the series that we streamed', jamás 'the series that we streamed it') y NO uses 'which' para personas.",
+  "ejemplos": [
+    {
+      "frase": "In my opinion, this thriller is worth watching; however, the ending is kind of predictable.",
+      "traduccion": "En mi opinión, vale la pena ver esta película de suspenso; sin embargo, el final es algo predecible.",
+      "comoSeLee": "in mai o-PIN-yon, dis ZRI-ler is uerz UA-ching; jau-E-ver, di EN-ding is kaind av pri-DIK-ta-bol"
+    },
+    {
+      "frase": "Although I like comedies, I prefer watching documentaries to watching thrillers.",
+      "traduccion": "Aunque me gustan las comedias, prefiero ver documentales a ver películas de suspenso.",
+      "comoSeLee": "ol-DOU ai laik KA-me-dis, ai pri-FER UA-ching da-kyu-MEN-te-ris tu UA-ching ZRI-lers"
+    },
+    {
+      "frase": "To be honest, I thought that podcast was boring; actually, it is hilarious!",
+      "traduccion": "Para ser honesto, pensé que ese podcast era aburrido; en realidad, ¡es divertidísimo!",
+      "comoSeLee": "tu bi A-nest, ai zot dat PAD-kast uaz BO-ring; AK-chu-li, it is ji-LE-ri-as!"
+    },
+    {
+      "frase": "That is the Canadian actor who played the main character in my favorite series.",
+      "traduccion": "Ese es el actor canadiense que interpretó al personaje principal en mi serie favorita.",
+      "comoSeLee": "dat is da ka-NEI-di-an AK-ter ju pleid da mein KA-rak-ter in mai FEI-vo-rit SI-ris"
+    },
+    {
+      "frase": "We streamed a documentary which had an amazing soundtrack and great reviews.",
+      "traduccion": "Vimos en línea un documental que tenía una banda sonora increíble y excelentes reseñas.",
+      "comoSeLee": "ui strimd a da-kyu-MEN-te-ri uich jad an a-MEI-sing SAUND-trak and greit ri-VIUS"
+    },
+    {
+      "frase": "This is the live show that everyone recommended last weekend.",
+      "traduccion": "Este es el espectáculo en vivo que todos recomendaron el fin de semana pasado.",
+      "comoSeLee": "dis is da laiv shou dat E-vri-uan re-ko-MEN-ded last UIK-end"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "In my ___, the new comedy series is hilarious and worth watching. (opinión)",
+      "respuesta": "opinion"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I prefer streaming a documentary ___ watching a predictable thriller. (prefer A ... B)",
+      "respuesta": "to"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ the plot was slow at first, the ending was really exciting. (aunque)",
+      "respuesta": "Although"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "The soundtrack was great; ___, the main character was kind of boring. (sin embargo)",
+      "respuesta": "however"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Personally, I prefer live shows ___ movies at a movie theater.",
+      "opciones": [
+        "to",
+        "than",
+        "for"
+      ],
+      "respuesta": "to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I thought the comedy wasn't my type; ___, it made me laugh a lot!",
+      "opciones": [
+        "however",
+        "although",
+        "actually"
+      ],
+      "respuesta": "actually"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ the first episode was short, I became a big fan of the season.",
+      "opciones": [
+        "However",
+        "Although",
+        "Actually"
+      ],
+      "respuesta": "Although"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: en mi opinión, esa serie realmente vale la pena verla.",
+      "opciones": [
+        "In",
+        "my",
+        "opinion",
+        "that",
+        "series",
+        "is",
+        "really",
+        "worth",
+        "watching"
+      ],
+      "respuesta": "In my opinion that series is really worth watching"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: prefiero ver comedias a ver documentales.",
+      "opciones": [
+        "I",
+        "prefer",
+        "watching",
+        "comedies",
+        "to",
+        "watching",
+        "documentaries"
+      ],
+      "respuesta": "I prefer watching comedies to watching documentaries"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Although the movie was long, but I enjoyed the plot.",
+      "respuesta": "Although the movie was long, I enjoyed the plot."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My brother prefers documentaries than comedy series.",
+      "respuesta": "My brother prefers documentaries to comedy series."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Si me preguntas, este episodio es divertidísimo.",
+      "respuesta": "If you ask me, this episode is hilarious.",
+      "aceptadas": [
+        "if you ask me, this episode is hilarious",
+        "if you ask me this episode is hilarious"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Prefiero ver películas con subtítulos a escuchar podcasts.",
+      "respuesta": "I prefer watching movies with subtitles to listening to podcasts.",
+      "aceptadas": [
+        "i prefer watching movies with subtitles to listening to podcasts"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "She is the director ___ released that famous documentary last year. (persona)",
+      "respuesta": "who"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I loved the podcast ___ you recommended on Monday. (cosa, no 'that')",
+      "respuesta": "which"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "We watched a comedy ___ is hilarious and entertaining. (pronombre relativo con 'th-')",
+      "respuesta": "that"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "That is the actor ___ performed at the theater downtown.",
+      "opciones": [
+        "which",
+        "who",
+        "what"
+      ],
+      "respuesta": "who"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "This is the thriller ___ has the highest reviews this season.",
+      "opciones": [
+        "who",
+        "where",
+        "which"
+      ],
+      "respuesta": "which"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Here is the soundtrack ___ I downloaded after the live show.",
+      "opciones": [
+        "that",
+        "who",
+        "what"
+      ],
+      "respuesta": "that"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: él es el actor que interpretó al personaje principal.",
+      "opciones": [
+        "He",
+        "is",
+        "the",
+        "actor",
+        "who",
+        "played",
+        "the",
+        "main",
+        "character"
+      ],
+      "respuesta": "He is the actor who played the main character"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: vimos una serie que tiene un final emocionante.",
+      "opciones": [
+        "We",
+        "watched",
+        "a",
+        "series",
+        "that",
+        "has",
+        "an",
+        "exciting",
+        "ending"
+      ],
+      "respuesta": "We watched a series that has an exciting ending"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I met the local director which made that culture documentary.",
+      "respuesta": "I met the local director who made that culture documentary.",
+      "aceptadas": [
+        "I met the local director that made that culture documentary.",
+        "i met the local director who made that culture documentary",
+        "i met the local director that made that culture documentary"
+      ]
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "That is the comedy series that we streamed it last weekend.",
+      "respuesta": "That is the comedy series that we streamed last weekend."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Él es el director que lanzó ese documental famoso.",
+      "respuesta": "He is the director who released that famous documentary.",
+      "aceptadas": [
+        "he is the director who released that famous documentary",
+        "He is the director that released that famous documentary.",
+        "He's the director who released that famous documentary.",
+        "He's the director that released that famous documentary."
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Me encantó el podcast que recomendaste.",
+      "respuesta": "I loved the podcast that you recommended.",
+      "aceptadas": [
+        "i loved the podcast that you recommended",
+        "I loved the podcast which you recommended.",
+        "i loved the podcast which you recommended"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "Opiniones, prefer…to y conectores (however, although, actually)",
+      "regla": "Usa **'In my opinion / Personally / To be honest / If you ask me'** para opinar, **'prefer A to B'** (sustantivos o '-ing') para preferencias, **'although'** ('aunque'), **'however'** ('sin embargo') y **'actually'** ('en realidad').",
+      "trampa": "Nunca pongas 'although' y 'but' juntos en la misma oración, usa 'to' (no 'than') tras 'prefer', y recuerda que 'actually' significa 'en realidad', no 'actualmente'.",
+      "ejemplos": [
+        0,
+        1,
+        2
+      ],
+      "ejercicios": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "titulo": "Cláusulas relativas definitorias: who, which y that",
+      "regla": "Une información que identifica a una persona o cosa con **'who'** (personas: 'the actor who played…'), **'which'** (cosas: 'a documentary which had…') y **'that'** (personas o cosas: 'the show that everyone recommended').",
+      "trampa": "No uses 'which' para personas ni 'who' para cosas, y nunca repitas el pronombre objeto al final ('the series that we streamed', jamás 'that we streamed it').",
+      "ejemplos": [
+        3,
+        4,
+        5
+      ],
+      "ejercicios": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

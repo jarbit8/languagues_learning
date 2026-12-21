@@ -1,0 +1,323 @@
+{
+  "tema": 13,
+  "dialogos": [
+    {
+      "titulo": "Primer maratón terminado",
+      "lineas": [
+        { "hablante": "Ana", "texto": "Hi, Paul! Guess what? I have finished my first marathon in Toronto!" },
+        { "hablante": "Paul", "texto": "No way, Ana! Congratulations! That is a really big deal!" },
+        { "hablante": "Ana", "texto": "Thank you! It has been an amazing journey over the last six months." },
+        { "hablante": "Paul", "texto": "Have you run a marathon before, or was this the first time?" },
+        { "hablante": "Ana", "texto": "For the first time! It has been on my bucket list for a long time." },
+        { "hablante": "Paul", "texto": "How did you overcome the challenge when your legs got tired?" },
+        { "hablante": "Ana", "texto": "I kept moving step by step and did not give up." },
+        { "hablante": "Paul", "texto": "You must feel so thrilled and proud of your achievement!" },
+        { "hablante": "Ana", "texto": "I do! All that hard work was really worth the effort." },
+        { "hablante": "Paul", "texto": "What a memorable moment! Let's celebrate with pizza this evening!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has Ana accomplished for the first time?",
+          "opciones": [
+            "She has finished a marathon.",
+            "She has won a soccer game.",
+            "She has climbed a mountain."
+          ],
+          "respuesta": "She has finished a marathon."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ana has run three marathons in Toronto before.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city did Ana finish her marathon?",
+          "respuesta": "Toronto",
+          "aceptadas": ["toronto", "in toronto"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Ana overcome her tired legs during the marathon?",
+          "opciones": [
+            "She stopped and called a taxi.",
+            "She moved forward step by step.",
+            "She rested at a quiet park."
+          ],
+          "respuesta": "She moved forward step by step."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Paul wants to celebrate Ana's achievement with pizza this evening.",
+          "respuesta": "true"
+        }
+      ]
+    },
+    {
+      "titulo": "Pruebas para el equipo de básquet",
+      "lineas": [
+        { "hablante": "Laura", "texto": "Hey, Ben! You look really happy today. Has something amazing happened?" },
+        { "hablante": "Ben", "texto": "Yes! I have tried out for the university basketball team, and I succeeded!" },
+        { "hablante": "Laura", "texto": "Awesome! Have you practiced a lot for this moment?" },
+        { "hablante": "Ben", "texto": "Yes, I have practiced every morning at the gym over the last year." },
+        { "hablante": "Laura", "texto": "I remember last fall when you felt sad after a difficult failure." },
+        { "hablante": "Ben", "texto": "That failure taught me a great lesson. I never gave up on my dream." },
+        { "hablante": "Laura", "texto": "Your hard work and talent have really paid off!" },
+        { "hablante": "Ben", "texto": "Thank you! Wearing the team shirt is a dream come true for me." },
+        { "hablante": "Laura", "texto": "Wait, the new blue team shirt? That is a huge achievement!" },
+        { "hablante": "Ben", "texto": "Yes, our new blue team shirt! I feel so confident now!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Ben has tried out for the university basketball team and succeeded.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where has Ben practiced every morning over the last year?",
+          "respuesta": "the gym",
+          "aceptadas": ["gym", "at the gym"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did last fall's failure teach Ben?",
+          "opciones": [
+            "to try out for tennis",
+            "to change his university",
+            "to never give up on dreams"
+          ],
+          "respuesta": "to never give up on dreams"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color is the university basketball team shirt?",
+          "opciones": [
+            "blue",
+            "gray",
+            "green"
+          ],
+          "respuesta": "blue"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ben feels nervous and worried after making the team.",
+          "respuesta": "false"
+        }
+      ]
+    },
+    {
+      "titulo": "Cantando frente al público",
+      "lineas": [
+        { "hablante": "Emma", "texto": "Lucas, have you heard? I sang on stage at the city carnival!" },
+        { "hablante": "Lucas", "texto": "Really, Emma? You used to feel so shy in front of an audience!" },
+        { "hablante": "Emma", "texto": "I know! That was a bold risk for me, but I wanted to try." },
+        { "hablante": "Lucas", "texto": "Have you taken singing classes recently?" },
+        { "hablante": "Emma", "texto": "Yes, I have practiced with a music teacher a few times each week." },
+        { "hablante": "Lucas", "texto": "How did you feel when you walked out onto the stage?" },
+        { "hablante": "Emma", "texto": "At first my hands felt cold, but then I smiled and sang two songs." },
+        { "hablante": "Lucas", "texto": "Did the audience clap for you after the songs?" },
+        { "hablante": "Emma", "texto": "Yes! Everyone clapped a lot! I have overcome my shy feeling in crowds." },
+        { "hablante": "Lucas", "texto": "I am so proud of you! That is an amazing success!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many songs did Emma sing on stage at the carnival?",
+          "respuesta": "two",
+          "aceptadas": ["2", "two songs", "2 songs"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was singing on stage a bold risk for Emma?",
+          "opciones": [
+            "She broke her guitar last week.",
+            "She used to feel very shy.",
+            "She hated music at school."
+          ],
+          "respuesta": "She used to feel very shy."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Emma has practiced with a music teacher recently.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The audience stayed quiet after Emma finished her songs.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where did Emma sing in front of an audience?",
+          "opciones": [
+            "at her cousin's wedding",
+            "at the university library",
+            "at the city carnival"
+          ],
+          "respuesta": "at the city carnival"
+        }
+      ]
+    },
+    {
+      "titulo": "Un premio por trabajo voluntario",
+      "lineas": [
+        { "hablante": "Maria", "texto": "Hi, Joel! I saw your photo online. You have won a volunteer award!" },
+        { "hablante": "Joel", "texto": "Thanks, Maria! I felt so surprised and thrilled when they called my name." },
+        { "hablante": "Maria", "texto": "Where have you volunteered over the years?" },
+        { "hablante": "Joel", "texto": "I have helped young kids read books at the city library every Saturday." },
+        { "hablante": "Maria", "texto": "How many children have you helped so far?" },
+        { "hablante": "Joel", "texto": "More than forty kids! Teaching them step by step has been a great journey." },
+        { "hablante": "Maria", "texto": "Has it been difficult to find time with your university classes?" },
+        { "hablante": "Joel", "texto": "Sometimes, yes. I have worked hard, but every Saturday is worth the effort." },
+        { "hablante": "Maria", "texto": "Your parents must be really proud of your achievement!" },
+        { "hablante": "Joel", "texto": "They sat in the front seats at the ceremony with big smiles!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has Joel done as a volunteer every Saturday?",
+          "opciones": [
+            "He has helped kids read books.",
+            "He has taught math at a school.",
+            "He has cleaned the city park."
+          ],
+          "respuesta": "He has helped kids read books."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel has helped fewer than ten children at the library so far.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Joel's parents attended the award ceremony.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "On which day of the week has Joel volunteered at the library?",
+          "respuesta": "Saturday",
+          "aceptadas": ["saturday", "saturdays", "every saturday"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Joel feel when they called his name for the award?",
+          "opciones": [
+            "shy and very tired",
+            "confused and nervous",
+            "surprised and thrilled"
+          ],
+          "respuesta": "surprised and thrilled"
+        }
+      ]
+    },
+    {
+      "titulo": "Metas de la lista de deseos",
+      "lineas": [
+        { "hablante": "Sofia", "texto": "Lee, have you written a bucket list for your twenties?" },
+        { "hablante": "Lee", "texto": "Yes! I have accomplished three goals on my list so far." },
+        { "hablante": "Sofia", "texto": "Awesome! Tell me what you have achieved in your life." },
+        { "hablante": "Lee", "texto": "I have climbed a tall mountain in Canada and learned to cook Peruvian soup." },
+        { "hablante": "Sofia", "texto": "Oh, nice! What is the third achievement on your bucket list?" },
+        { "hablante": "Lee", "texto": "I have spoken English at an office meeting without feeling nervous!" },
+        { "hablante": "Sofia", "texto": "That is a big deal! Have you tried any bold sports outdoors?" },
+        { "hablante": "Lee", "texto": "Not so far, but I want to swim in the cold sea at least once." },
+        { "hablante": "Sofia", "texto": "You are braver than me! I have only visited the beach in summer." },
+        { "hablante": "Lee", "texto": "Every small effort brings us closer to our biggest dreams!" }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Lee has accomplished three goals on his bucket list so far.",
+          "respuesta": "true"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Which food has Lee learned to cook?",
+          "opciones": [
+            "French sweet cake",
+            "Peruvian warm soup",
+            "Canadian warm fish"
+          ],
+          "respuesta": "Peruvian warm soup"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where has Lee spoken English without feeling nervous?",
+          "respuesta": "a meeting",
+          "aceptadas": ["meeting", "an office meeting", "at a meeting", "at an office meeting"]
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Sofia loves swimming in the cold sea during winter.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lee want to do at least once in the future?",
+          "opciones": [
+            "swim in the cold sea",
+            "run a winter marathon",
+            "play guitar on stage"
+          ],
+          "respuesta": "swim in the cold sea"
+        }
+      ]
+    },
+    {
+      "titulo": "Aprender de un fracaso",
+      "lineas": [
+        { "hablante": "Elena", "texto": "David, you look so confident today! How is your new coffee project?" },
+        { "hablante": "David", "texto": "Great, Elena! We have succeeded and won our first big client in Ottawa!" },
+        { "hablante": "Elena", "texto": "Congratulations! Have you overcome the budget problem from last year?" },
+        { "hablante": "David", "texto": "Yes! Last year's failure was hard, but it gave me my best lesson." },
+        { "hablante": "Elena", "texto": "What have you changed in your work recently?" },
+        { "hablante": "David", "texto": "I have learned to plan step by step and ask smart people for help." },
+        { "hablante": "Elena", "texto": "Have you felt scared about taking another risk?" },
+        { "hablante": "David", "texto": "A few times, yes! Still, I haven't given up on my goal." },
+        { "hablante": "Elena", "texto": "You have worked so hard over the years. I am proud of you!" },
+        { "hablante": "David", "texto": "Thanks! Sharing this moment with my team is a dream come true." }
+      ],
+      "preguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "David gave up on his coffee project after last year's failure.",
+          "respuesta": "false"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has David's coffee project achieved recently?",
+          "opciones": [
+            "It opened a store in Lima.",
+            "It hired ten new interns.",
+            "It won its first big client."
+          ],
+          "respuesta": "It won its first big client."
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "In which city did David win his first big client?",
+          "respuesta": "Ottawa",
+          "aceptadas": ["ottawa", "in ottawa"]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What has David learned to do recently?",
+          "opciones": [
+            "work late every night",
+            "plan step by step well",
+            "avoid talking to clients"
+          ],
+          "respuesta": "plan step by step well"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "David says last year's failure gave him his best lesson.",
+          "respuesta": "true"
+        }
+      ]
+    }
+  ]
+}
