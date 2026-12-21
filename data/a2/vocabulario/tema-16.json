@@ -1,0 +1,357 @@
+{
+  "tema": 16,
+  "titulo": "Relaciones y amistades",
+  "conceptos": [
+    {
+      "id": "a2-t16-001",
+      "es": "desde",
+      "texto": "since",
+      "ejemplo": "I have lived in Arequipa since 2020.",
+      "pron": "SINS",
+      "ipa": "/sɪns/",
+      "nota": "Usa 'since' con el punto de inicio (since Monday, since 2020) y 'for' con la duración (for two years)."
+    },
+    {
+      "id": "a2-t16-002",
+      "es": "amistad",
+      "texto": "friendship",
+      "ejemplo": "Our friendship has lasted for ten years.",
+      "pron": "FREND-ship",
+      "ipa": "/ˈfrendʃɪp/"
+    },
+    {
+      "id": "a2-t16-003",
+      "es": "relación",
+      "texto": "relationship",
+      "ejemplo": "Ana and Paul have a strong relationship.",
+      "pron": "ri-LEI-shon-ship",
+      "ipa": "/rɪˈleɪʃnʃɪp/"
+    },
+    {
+      "id": "a2-t16-004",
+      "es": "confianza",
+      "texto": "trust",
+      "ejemplo": "Trust is very important in every family.",
+      "pron": "TRAST",
+      "ipa": "/trʌst/"
+    },
+    {
+      "id": "a2-t16-005",
+      "es": "apoyo",
+      "texto": "support",
+      "ejemplo": "Thank you for your support during my studies.",
+      "pron": "sa-PORT",
+      "ipa": "/səˈpɔːrt/"
+    },
+    {
+      "id": "a2-t16-006",
+      "texto": "close friend",
+      "es": "amigo cercano / íntimo",
+      "pron": "klous frend",
+      "ejemplo": "Paul has been my close friend for ten years."
+    },
+    {
+      "id": "a2-t16-007",
+      "es": "pareja / compañero",
+      "texto": "partner",
+      "ejemplo": "Laura and her partner have moved to Vancouver.",
+      "pron": "PART-ner",
+      "ipa": "/ˈpɑːrtnər/"
+    },
+    {
+      "id": "a2-t16-008",
+      "texto": "buddy",
+      "es": "compañero / pata (informal)",
+      "pron": "BA-di",
+      "ipa": "/ˈbʌdi/",
+      "ejemplo": "Paul has been my study buddy since March."
+    },
+    {
+      "id": "a2-t16-009",
+      "es": "pareja (de dos personas)",
+      "texto": "couple",
+      "ejemplo": "They have been a happy couple for five years.",
+      "pron": "KA-pol",
+      "ipa": "/ˈkʌpl/"
+    },
+    {
+      "id": "a2-t16-010",
+      "es": "novio",
+      "texto": "boyfriend",
+      "ejemplo": "Sofia has known her boyfriend since high school.",
+      "pron": "BOI-frend",
+      "ipa": "/ˈbɔɪfrend/"
+    },
+    {
+      "id": "a2-t16-011",
+      "es": "novia",
+      "texto": "girlfriend",
+      "ejemplo": "Lucas has planned a trip with his girlfriend.",
+      "pron": "GUERL-frend",
+      "ipa": "/ˈɡɜːrlfrend/"
+    },
+    {
+      "id": "a2-t16-012",
+      "es": "pariente / familiar",
+      "texto": "relative",
+      "ejemplo": "We have visited a relative in Canada.",
+      "pron": "RE-la-tiv",
+      "ipa": "/ˈrelətɪv/"
+    },
+    {
+      "id": "a2-t16-013",
+      "es": "consejo / consejos",
+      "texto": "advice",
+      "ejemplo": "My dad always gives me good advice.",
+      "pron": "ad-VAIS",
+      "ipa": "/ədˈvaɪs/",
+      "nota": "Es incontable en inglés: nunca se dice 'an advice' ni 'advices'."
+    },
+    {
+      "id": "a2-t16-014",
+      "es": "discusión / pelea verbal",
+      "texto": "argument",
+      "ejemplo": "They had a small argument yesterday, but they are fine now.",
+      "pron": "AR-guiu-ment",
+      "ipa": "/ˈɑːrɡjumənt/",
+      "nota": "En la vida diaria suele significar discusión, no solo argumento lógico."
+    },
+    {
+      "id": "a2-t16-015",
+      "texto": "promise",
+      "es": "promesa",
+      "pron": "PRA-mis",
+      "ipa": "/ˈprɑːmɪs/",
+      "ejemplo": "A loyal friend always keeps a promise."
+    },
+    {
+      "id": "a2-t16-016",
+      "texto": "bond",
+      "es": "vínculo / lazo",
+      "pron": "band",
+      "ipa": "/bɑːnd/",
+      "ejemplo": "Good friends build a strong bond over time."
+    },
+    {
+      "id": "a2-t16-017",
+      "es": "cercano (en relación)",
+      "texto": "close",
+      "ejemplo": "My sister and I are very close.",
+      "pron": "KLOUS",
+      "ipa": "/kloʊs/",
+      "nota": "Como adjetivo termina en /s/ (KLOUS); el verbo 'to close' (cerrar) termina en /z/ (/kloʊz/)."
+    },
+    {
+      "id": "a2-t16-018",
+      "es": "honesto / sincero",
+      "texto": "honest",
+      "ejemplo": "Maria is always honest with her friends.",
+      "pron": "A-nest",
+      "ipa": "/ˈɑːnɪst/",
+      "nota": "La 'h' inicial es muda: suena A-nest."
+    },
+    {
+      "id": "a2-t16-019",
+      "es": "leal / fiel",
+      "texto": "loyal",
+      "ejemplo": "Joel has been a loyal friend for many years.",
+      "pron": "LOI-al",
+      "ipa": "/ˈlɔɪəl/"
+    },
+    {
+      "id": "a2-t16-020",
+      "texto": "caring",
+      "es": "cariñoso / considerado",
+      "pron": "KE-ring",
+      "ipa": "/ˈkerɪŋ/",
+      "ejemplo": "She is a very caring mother and friend."
+    },
+    {
+      "id": "a2-t16-021",
+      "es": "comprensivo / que apoya",
+      "texto": "supportive",
+      "ejemplo": "My parents have been very supportive of my career.",
+      "pron": "sa-POR-tiv",
+      "ipa": "/səˈpɔːrtɪv/"
+    },
+    {
+      "id": "a2-t16-022",
+      "texto": "thoughtful",
+      "es": "atento / detallista",
+      "pron": "ZOT-fel",
+      "ipa": "/ˈθɔːtfəl/",
+      "ejemplo": "It was thoughtful of you to call me."
+    },
+    {
+      "id": "a2-t16-023",
+      "es": "para siempre",
+      "texto": "forever",
+      "ejemplo": "True friends stay in your heart forever.",
+      "pron": "for-E-ver",
+      "ipa": "/fərˈevər/"
+    },
+    {
+      "id": "a2-t16-024",
+      "es": "confiar en",
+      "texto": "to trust",
+      "ejemplo": "I have trusted Ana since we were children.",
+      "pron": "tu TRAST",
+      "ipa": "/trʌst/",
+      "pasado": "trusted",
+      "participio": "trusted",
+      "nota": "Va directo sin preposición: 'I trust you' (no 'trust in you' en uso normal)."
+    },
+    {
+      "id": "a2-t16-025",
+      "es": "discutir",
+      "texto": "to argue",
+      "ejemplo": "My brother and I have never argued about money.",
+      "pron": "tu AR-guiu",
+      "ipa": "/ˈɑːrɡjuː/",
+      "pasado": "argued",
+      "participio": "argued"
+    },
+    {
+      "id": "a2-t16-026",
+      "es": "perdonar",
+      "texto": "to forgive",
+      "ejemplo": "She has already forgiven him for his mistake.",
+      "pron": "tu for-GUIV",
+      "ipa": "/fərˈɡɪv/",
+      "pasado": "forgave",
+      "participio": "forgiven"
+    },
+    {
+      "id": "a2-t16-027",
+      "es": "mantenerse en contacto",
+      "texto": "to stay in touch",
+      "literal": "quedarse en toque",
+      "ejemplo": "We have stayed in touch by text since graduation.",
+      "pron": "tu STEI in TACH",
+      "ipa": "/steɪ ɪn tʌtʃ/",
+      "pasado": "stayed in touch",
+      "participio": "stayed in touch",
+      "tambien": "to keep in touch"
+    },
+    {
+      "id": "a2-t16-028",
+      "texto": "to rely on",
+      "es": "confiar en / contar con",
+      "pron": "tu ri-LAI on",
+      "ipa": "/rɪˈlaɪ ɑːn/",
+      "pasado": "relied on",
+      "participio": "relied on",
+      "ejemplo": "You can always rely on your best friend."
+    },
+    {
+      "id": "a2-t16-029",
+      "es": "disculparse",
+      "texto": "to apologize",
+      "ejemplo": "Lucas has apologized for arriving late.",
+      "pron": "tu a-PA-la-yais",
+      "ipa": "/əˈpɑːlədʒaɪz/",
+      "pasado": "apologized",
+      "participio": "apologized"
+    },
+    {
+      "id": "a2-t16-030",
+      "es": "amigo de la infancia",
+      "texto": "childhood friend",
+      "ejemplo": "Ben is my childhood friend from Arequipa.",
+      "pron": "CHAILD-jud frend",
+      "ipa": "/ˈtʃaɪldhʊd frend/"
+    },
+    {
+      "id": "a2-t16-031",
+      "es": "desde entonces",
+      "texto": "since then",
+      "ejemplo": "We met in 2019 and have been friends since then.",
+      "pron": "sins DEN"
+    },
+    {
+      "id": "a2-t16-032",
+      "es": "durante años / por años",
+      "texto": "for years",
+      "ejemplo": "Laura and Maria have known each other for years.",
+      "pron": "for YIRS"
+    },
+    {
+      "id": "a2-t16-033",
+      "texto": "for ages",
+      "es": "hace muchísimo tiempo",
+      "pron": "for EI-yes",
+      "ejemplo": "We have known each other for ages."
+    },
+    {
+      "id": "a2-t16-034",
+      "texto": "since childhood",
+      "es": "desde la infancia",
+      "pron": "sins CHAILD-jud",
+      "ejemplo": "We have been best friends since childhood."
+    },
+    {
+      "id": "a2-t16-035",
+      "es": "¿cuánto tiempo...?",
+      "texto": "how long...?",
+      "literal": "¿qué tan largo...?",
+      "ejemplo": "How long have you known your best friend?",
+      "pron": "jau LONG"
+    },
+    {
+      "id": "a2-t16-036",
+      "texto": "to make up",
+      "es": "reconciliarse",
+      "pron": "tu meik ap",
+      "ipa": "/meɪk ʌp/",
+      "pasado": "made up",
+      "participio": "made up",
+      "ejemplo": "They argued yesterday, but they made up today."
+    },
+    {
+      "id": "a2-t16-037",
+      "texto": "old friend",
+      "es": "viejo amigo",
+      "pron": "ould frend",
+      "ejemplo": "I met an old friend downtown today."
+    },
+    {
+      "id": "a2-t16-038",
+      "es": "el uno al otro / mutuamente",
+      "texto": "each other",
+      "ejemplo": "My sister and I call each other every week.",
+      "pron": "ich A-der",
+      "ipa": "/iːtʃ ˈʌðər/"
+    },
+    {
+      "id": "a2-t16-039",
+      "es": "en común",
+      "texto": "in common",
+      "ejemplo": "We have many hobbies in common.",
+      "pron": "in KA-men",
+      "ipa": "/ɪn ˈkɑːmən/"
+    },
+    {
+      "id": "a2-t16-040",
+      "es": "en persona",
+      "texto": "in person",
+      "ejemplo": "We talked online for months before meeting in person.",
+      "pron": "in PER-sen"
+    },
+    {
+      "id": "a2-t16-041",
+      "es": "toda mi vida",
+      "texto": "all my life",
+      "ejemplo": "I have loved soccer all my life.",
+      "pron": "ol mai LAIF"
+    },
+    {
+      "id": "a2-t16-042",
+      "es": "pase lo que pase",
+      "texto": "no matter what",
+      "literal": "no importa qué",
+      "ejemplo": "A loyal friend helps you no matter what.",
+      "pron": "nou MA-ter uat",
+      "rapido": "nou-MA-der-uat — la t suena d"
+    }
+  ]
+}

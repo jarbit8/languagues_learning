@@ -1,0 +1,368 @@
+{
+  "tema": 18,
+  "titulo": "Entretenimiento y cultura",
+  "conceptos": [
+    {
+      "id": "a2-t18-001",
+      "es": "serie (de televisión)",
+      "texto": "series",
+      "ejemplo": "We have watched a great comedy series this week.",
+      "pron": "SI-ris",
+      "ipa": "/ˈsɪriːz/",
+      "nota": "Se escribe igual en singular y en plural: 'one series', 'two series'."
+    },
+    {
+      "id": "a2-t18-002",
+      "es": "pódcast",
+      "texto": "podcast",
+      "ejemplo": "I listen to an English podcast on the bus.",
+      "pron": "PAD-kast",
+      "ipa": "/ˈpɑːdkæst/"
+    },
+    {
+      "id": "a2-t18-003",
+      "es": "trama / argumento",
+      "texto": "plot",
+      "ejemplo": "The plot of this movie is very interesting.",
+      "pron": "PLAT",
+      "ipa": "/plɑːt/"
+    },
+    {
+      "id": "a2-t18-004",
+      "es": "personaje",
+      "texto": "character",
+      "ejemplo": "Ana loves the funniest character in the show.",
+      "pron": "KE-rak-ter",
+      "ipa": "/ˈkærəktər/",
+      "nota": "La 'ch' aquí suena /k/, igual que en 'school'."
+    },
+    {
+      "id": "a2-t18-005",
+      "es": "episodio / capítulo",
+      "texto": "episode",
+      "ejemplo": "Have you watched the last episode yet?",
+      "pron": "E-pi-soud",
+      "ipa": "/ˈepɪsoʊd/"
+    },
+    {
+      "id": "a2-t18-006",
+      "es": "temporada (de una serie)",
+      "texto": "season",
+      "ejemplo": "The first season has only eight episodes.",
+      "pron": "SI-sen",
+      "ipa": "/ˈsiːzn/"
+    },
+    {
+      "id": "a2-t18-007",
+      "es": "banda sonora",
+      "texto": "soundtrack",
+      "ejemplo": "I have listened to that movie soundtrack all week.",
+      "pron": "SAUND-trak",
+      "ipa": "/ˈsaʊndtræk/"
+    },
+    {
+      "id": "a2-t18-008",
+      "es": "reseña / crítica",
+      "texto": "review",
+      "ejemplo": "Paul always reads a review before going to the movie theater.",
+      "pron": "ri-VIU",
+      "ipa": "/rɪˈvjuː/"
+    },
+    {
+      "id": "a2-t18-009",
+      "es": "comedia",
+      "texto": "comedy",
+      "ejemplo": "We watched a funny comedy on Friday night.",
+      "pron": "KA-me-di",
+      "ipa": "/ˈkɑːmədi/"
+    },
+    {
+      "id": "a2-t18-010",
+      "es": "suspenso / thriller",
+      "texto": "thriller",
+      "ejemplo": "Laura prefers an exciting thriller over a comedy.",
+      "pron": "ZRI-ler",
+      "ipa": "/ˈθrɪlər/"
+    },
+    {
+      "id": "a2-t18-011",
+      "es": "documental",
+      "texto": "documentary",
+      "ejemplo": "Joel watched a documentary about Canadian history.",
+      "pron": "da-kiu-MEN-te-ri",
+      "ipa": "/ˌdɑːkjuˈmentəri/"
+    },
+    {
+      "id": "a2-t18-012",
+      "es": "actor",
+      "texto": "actor",
+      "ejemplo": "He is my favorite actor in American movies.",
+      "pron": "AK-ter",
+      "ipa": "/ˈæktər/"
+    },
+    {
+      "id": "a2-t18-013",
+      "es": "director (de cine)",
+      "texto": "director",
+      "ejemplo": "This director has made five amazing movies.",
+      "pron": "da-REK-ter",
+      "ipa": "/dəˈrektər/"
+    },
+    {
+      "id": "a2-t18-014",
+      "es": "final (de película o libro)",
+      "texto": "ending",
+      "ejemplo": "Do not tell me the ending of the story!",
+      "pron": "EN-ding",
+      "ipa": "/ˈendɪŋ/"
+    },
+    {
+      "id": "a2-t18-015",
+      "es": "subtítulos",
+      "texto": "subtitles",
+      "ejemplo": "I watch English series with English subtitles.",
+      "pron": "SAB-tai-tols",
+      "ipa": "/ˈsʌbtaɪtlz/",
+      "rapido": "SAB-tai-dols — la t suena d"
+    },
+    {
+      "id": "a2-t18-016",
+      "es": "cultura",
+      "texto": "culture",
+      "ejemplo": "Traveling helps you learn about local culture.",
+      "pron": "KAL-cher",
+      "ipa": "/ˈkʌltʃər/"
+    },
+    {
+      "id": "a2-t18-017",
+      "es": "entretenido",
+      "texto": "entertaining",
+      "ejemplo": "The live show was very entertaining for everyone.",
+      "pron": "en-ter-TEI-ning",
+      "ipa": "/ˌentərˈteɪnɪŋ/",
+      "rapido": "e-ner-TEI-ning — se comen la primera t"
+    },
+    {
+      "id": "a2-t18-018",
+      "es": "emocionante",
+      "texto": "exciting",
+      "ejemplo": "The last episode was really exciting.",
+      "pron": "ik-SAI-ting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "rapido": "ik-SAI-ding — la t suena d"
+    },
+    {
+      "id": "a2-t18-019",
+      "es": "predecible",
+      "texto": "predictable",
+      "ejemplo": "The plot was kind of predictable, but the music was great.",
+      "pron": "pri-DIK-ta-bol",
+      "ipa": "/prɪˈdɪktəbl/"
+    },
+    {
+      "id": "a2-t18-020",
+      "es": "graciosísimo / divertidísimo",
+      "texto": "hilarious",
+      "ejemplo": "That new comedy series is hilarious!",
+      "pron": "ji-LE-ri-es",
+      "ipa": "/hɪˈleriəs/"
+    },
+    {
+      "id": "a2-t18-021",
+      "es": "sin embargo",
+      "texto": "however",
+      "ejemplo": "The movie is long. However, it is very entertaining.",
+      "pron": "jau-E-ver",
+      "ipa": "/haʊˈevər/",
+      "nota": "Suele ir al inicio de una oración nueva seguido de coma."
+    },
+    {
+      "id": "a2-t18-022",
+      "es": "aunque",
+      "texto": "although",
+      "ejemplo": "Although I like comedies, I prefer thrillers.",
+      "pron": "ol-DOU",
+      "ipa": "/ɔːlˈðoʊ/",
+      "tambien": "even though · though"
+    },
+    {
+      "id": "a2-t18-023",
+      "es": "en realidad / de hecho",
+      "texto": "actually",
+      "ejemplo": "Actually, I have never watched that series.",
+      "pron": "AK-chu-a-li",
+      "ipa": "/ˈæktʃuəli/",
+      "nota": "Falso amigo: no significa 'actualmente' (eso es 'currently'), sino 'en realidad'."
+    },
+    {
+      "id": "a2-t18-024",
+      "es": "recomendar",
+      "texto": "to recommend",
+      "ejemplo": "Sofia has recommended a great podcast about travel.",
+      "pron": "tu re-ka-MEND",
+      "ipa": "/ˌrekəˈmend/",
+      "pasado": "recommended",
+      "participio": "recommended"
+    },
+    {
+      "id": "a2-t18-025",
+      "es": "ver o escuchar en streaming",
+      "texto": "to stream",
+      "ejemplo": "We streamed two episodes on our TV last night.",
+      "pron": "tu STRIM",
+      "ipa": "/striːm/",
+      "pasado": "streamed",
+      "participio": "streamed"
+    },
+    {
+      "id": "a2-t18-026",
+      "es": "calificar / puntuar",
+      "texto": "to rate",
+      "ejemplo": "Most people have rated this movie five stars.",
+      "pron": "tu REIT",
+      "ipa": "/reɪt/",
+      "pasado": "rated",
+      "participio": "rated"
+    },
+    {
+      "id": "a2-t18-027",
+      "es": "estrenar / lanzar",
+      "texto": "to release",
+      "ejemplo": "They released the second season last month.",
+      "pron": "tu ri-LIS",
+      "ipa": "/rɪˈliːs/",
+      "pasado": "released",
+      "participio": "released"
+    },
+    {
+      "id": "a2-t18-028",
+      "es": "actuar / presentarse en vivo",
+      "texto": "to perform",
+      "ejemplo": "Emma has performed at the city theater twice.",
+      "pron": "tu per-FORM",
+      "ipa": "/pərˈfɔːrm/",
+      "pasado": "performed",
+      "participio": "performed"
+    },
+    {
+      "id": "a2-t18-029",
+      "es": "darse cuenta",
+      "texto": "to realize",
+      "ejemplo": "I did not realize the actor was Canadian.",
+      "pron": "tu RI-a-lais",
+      "ipa": "/ˈriːəlaɪz/",
+      "pasado": "realized",
+      "participio": "realized",
+      "nota": "Falso amigo: no significa 'realizar', significa darse cuenta."
+    },
+    {
+      "id": "a2-t18-030",
+      "es": "en mi opinión",
+      "texto": "in my opinion",
+      "ejemplo": "In my opinion, the book is better than the movie.",
+      "pron": "in mai a-PIN-yen",
+      "ipa": "/ɪn maɪ əˈpɪnjən/"
+    },
+    {
+      "id": "a2-t18-031",
+      "es": "para ser honesto / la verdad",
+      "texto": "to be honest",
+      "ejemplo": "To be honest, I found the first episode boring.",
+      "pron": "tu bi A-nest",
+      "ipa": "/tu bi ˈɑːnɪst/",
+      "rapido": "tu-bi-A-nest",
+      "tambien": "honestly"
+    },
+    {
+      "id": "a2-t18-032",
+      "es": "vale la pena verla",
+      "texto": "worth watching",
+      "literal": "digno de ver",
+      "ejemplo": "This documentary is short and really worth watching.",
+      "pron": "UERZ UA-ching",
+      "ipa": "/wɜːrθ ˈwɑːtʃɪŋ/"
+    },
+    {
+      "id": "a2-t18-033",
+      "es": "por otro lado",
+      "texto": "on the other hand",
+      "literal": "en la otra mano",
+      "ejemplo": "The movie is expensive at the theater. On the other hand, the sound is amazing.",
+      "pron": "an di A-der jand"
+    },
+    {
+      "id": "a2-t18-034",
+      "es": "si me preguntas / para mí",
+      "texto": "if you ask me",
+      "ejemplo": "If you ask me, the soundtrack is the best thing in the movie.",
+      "pron": "if yu ASK mi",
+      "rapido": "if-ya-ASK-mi"
+    },
+    {
+      "id": "a2-t18-035",
+      "es": "no es mi estilo / no es de mi gusto",
+      "texto": "not my type",
+      "literal": "no es mi tipo",
+      "ejemplo": "Thrillers are not my type, so I prefer comedies.",
+      "pron": "nat mai TAIP",
+      "tambien": "not my thing"
+    },
+    {
+      "id": "a2-t18-036",
+      "es": "personaje principal / protagonista",
+      "texto": "main character",
+      "ejemplo": "The main character is brave and honest.",
+      "pron": "mein KE-rak-ter"
+    },
+    {
+      "id": "a2-t18-037",
+      "es": "espectáculo en vivo",
+      "texto": "live show",
+      "ejemplo": "Ben has never been to a live show in Toronto.",
+      "pron": "LAIV shou",
+      "ipa": "/laɪv ʃoʊ/",
+      "nota": "Como adjetivo ('en vivo') suena LAIV (/laɪv/), distinto del verbo 'to live' (/lɪv/)."
+    },
+    {
+      "id": "a2-t18-038",
+      "es": "gran fanático / muy fan",
+      "texto": "big fan",
+      "ejemplo": "Maria is a big fan of Canadian music.",
+      "pron": "big FAN"
+    },
+    {
+      "id": "a2-t18-039",
+      "es": "en general",
+      "texto": "in general",
+      "ejemplo": "In general, I enjoy listening to podcasts in the morning.",
+      "pron": "in YE-ne-ral",
+      "ipa": "/ɪn ˈdʒenrəl/"
+    },
+    {
+      "id": "a2-t18-040",
+      "texto": "sound",
+      "es": "sonido",
+      "pron": "saund",
+      "ipa": "/saʊnd/",
+      "ejemplo": "The sound in this theater is amazing."
+    },
+    {
+      "id": "a2-t18-041",
+      "texto": "personally",
+      "es": "personalmente",
+      "pron": "PER-se-ne-li",
+      "ipa": "/ˈpɜːrsənəli/",
+      "ejemplo": "Personally, I love good comedy movies."
+    },
+    {
+      "id": "a2-t18-042",
+      "es": "más o menos / un poco (informal)",
+      "texto": "kind of",
+      "literal": "tipo de",
+      "ejemplo": "The ending was kind of sad, although I liked it.",
+      "pron": "KAIND ov",
+      "rapido": "KAIN-da (kinda) — muy común al hablar",
+      "tambien": "sort of"
+    }
+  ]
+}

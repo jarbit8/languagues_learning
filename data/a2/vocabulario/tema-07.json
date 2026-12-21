@@ -1,0 +1,385 @@
+{
+  "tema": 7,
+  "titulo": "Alquiler y vivienda",
+  "conceptos": [
+    {
+      "id": "a2-t07-001",
+      "es": "alquiler, renta",
+      "texto": "rent",
+      "ejemplo": "The rent for this apartment is cheaper than my old place.",
+      "pron": "RENT",
+      "ipa": "/rent/"
+    },
+    {
+      "id": "a2-t07-002",
+      "es": "propietario, casero",
+      "texto": "landlord",
+      "ejemplo": "Our new landlord is friendlier than the old one.",
+      "pron": "LAND-lord",
+      "ipa": "/ˈlænd.lɔːrd/",
+      "nota": "En inglés norteamericano se usa landlord tanto para hombre como de forma general; también existe landlady."
+    },
+    {
+      "id": "a2-t07-003",
+      "es": "inquilino",
+      "texto": "tenant",
+      "ejemplo": "Paul is the quietest tenant on this floor.",
+      "pron": "TE-nant",
+      "ipa": "/ˈten.ənt/"
+    },
+    {
+      "id": "a2-t07-004",
+      "es": "compañero de departamento",
+      "texto": "roommate",
+      "ejemplo": "My roommate is very clean and friendly.",
+      "pron": "RUM-meit",
+      "ipa": "/ˈruːm.meɪt/",
+      "nota": "En Estados Unidos y Canadá se dice roommate incluso cuando cada uno tiene su propio cuarto."
+    },
+    {
+      "id": "a2-t07-005",
+      "es": "contrato de alquiler",
+      "texto": "lease",
+      "ejemplo": "Ana signed a one-year lease in Toronto.",
+      "pron": "LIS",
+      "ipa": "/liːs/",
+      "nota": "Termina en sonido /s/ suave, no /z/."
+    },
+    {
+      "id": "a2-t07-006",
+      "es": "depósito, garantía",
+      "texto": "deposit",
+      "ejemplo": "The deposit is one month of rent.",
+      "pron": "di-PA-sit",
+      "ipa": "/dɪˈpɑː.zɪt/",
+      "tambien": "security deposit"
+    },
+    {
+      "id": "a2-t07-007",
+      "es": "vecindario, barrio",
+      "texto": "neighborhood",
+      "ejemplo": "This neighborhood is safer and quieter than downtown.",
+      "pron": "NEI-ber-jud",
+      "ipa": "/ˈneɪ.bər.hʊd/",
+      "nota": "Ortografía norteamericana sin u: neighborhood."
+    },
+    {
+      "id": "a2-t07-008",
+      "es": "vecino, vecina",
+      "texto": "neighbor",
+      "ejemplo": "My neighbor next door is very kind.",
+      "pron": "NEI-ber",
+      "ipa": "/ˈneɪ.bər/"
+    },
+    {
+      "id": "a2-t07-009",
+      "es": "servicios básicos (agua, luz, gas)",
+      "texto": "utilities",
+      "ejemplo": "Utilities are more expensive in winter than in summer.",
+      "pron": "yu-TI-li-tis",
+      "ipa": "/juːˈtɪl.ə.tiz/"
+    },
+    {
+      "id": "a2-t07-010",
+      "es": "ascensor",
+      "texto": "elevator",
+      "ejemplo": "The elevator is faster than the stairs.",
+      "pron": "E-le-vei-ter",
+      "ipa": "/ˈel.ə.veɪ.tər/",
+      "tambien": "lift (en Reino Unido)"
+    },
+    {
+      "id": "a2-t07-011",
+      "es": "pasillo",
+      "texto": "hallway",
+      "ejemplo": "The hallway is brighter than before.",
+      "pron": "JOL-uei",
+      "ipa": "/ˈhɔːl.weɪ/"
+    },
+    {
+      "id": "a2-t07-012",
+      "es": "sótano",
+      "texto": "basement",
+      "ejemplo": "The basement is cooler than the bedroom in summer.",
+      "pron": "BEIS-ment",
+      "ipa": "/ˈbeɪs.mənt/"
+    },
+    {
+      "id": "a2-t07-013",
+      "es": "lavandería, ropa por lavar",
+      "texto": "laundry",
+      "ejemplo": "I do my laundry in the basement on Sunday.",
+      "pron": "LON-dri",
+      "ipa": "/ˈlɔːn.dri/"
+    },
+    {
+      "id": "a2-t07-014",
+      "es": "muebles, mobiliario",
+      "texto": "furniture",
+      "ejemplo": "Their new furniture is nicer than ours.",
+      "pron": "FER-ni-cher",
+      "ipa": "/ˈfɜːr.nɪ.tʃər/",
+      "nota": "Es incontable en inglés: nunca se dice furnitures."
+    },
+    {
+      "id": "a2-t07-015",
+      "es": "amoblado, amueblado",
+      "texto": "furnished",
+      "ejemplo": "A furnished apartment is more expensive, but it is easier.",
+      "pron": "FER-nisht",
+      "ipa": "/ˈfɜːr.nɪʃt/"
+    },
+    {
+      "id": "a2-t07-016",
+      "es": "espacioso, amplio",
+      "texto": "spacious",
+      "ejemplo": "This living room is more spacious than my old room.",
+      "pron": "SPEI-shas",
+      "ipa": "/ˈspeɪ.ʃəs/"
+    },
+    {
+      "id": "a2-t07-017",
+      "es": "acogedor",
+      "texto": "cozy",
+      "ejemplo": "Laura's studio apartment is small, but it is the coziest place.",
+      "pron": "KOU-si",
+      "ipa": "/ˈkoʊ.zi/"
+    },
+    {
+      "id": "a2-t07-018",
+      "texto": "studio",
+      "es": "estudio (apartamento de un ambiente)",
+      "pron": "STUU-di-ou",
+      "ipa": "/ˈstuːdioʊ/",
+      "ejemplo": "My studio is small, bright, and clean."
+    },
+    {
+      "id": "a2-t07-019",
+      "texto": "huge",
+      "es": "enorme",
+      "pron": "jiuuy",
+      "ipa": "/hjuːdʒ/",
+      "ejemplo": "The kitchen in this apartment is huge."
+    },
+    {
+      "id": "a2-t07-020",
+      "es": "luminoso, brillante",
+      "texto": "bright",
+      "ejemplo": "With three big windows, this kitchen is the brightest room.",
+      "pron": "BRAIT",
+      "ipa": "/braɪt/",
+      "nota": "La gh es muda."
+    },
+    {
+      "id": "a2-t07-021",
+      "es": "moderno",
+      "texto": "modern",
+      "ejemplo": "That apartment is more modern than this house.",
+      "pron": "MA-dern",
+      "ipa": "/ˈmɑː.dərn/"
+    },
+    {
+      "id": "a2-t07-022",
+      "es": "cómodo",
+      "texto": "comfortable",
+      "ejemplo": "This sofa is more comfortable than the old chair.",
+      "pron": "KAMF-ter-bol",
+      "ipa": "/ˈkʌmf.tər.bəl/",
+      "rapido": "KAMF-ter-bol — se pronuncia en 3 sílabas, no en 4",
+      "tambien": "comfy (informal)"
+    },
+    {
+      "id": "a2-t07-023",
+      "es": "conveniente, práctico, bien ubicado",
+      "texto": "convenient",
+      "ejemplo": "This apartment is very convenient near the subway.",
+      "pron": "kon-VI-nient",
+      "ipa": "/kənˈviːn.jənt/"
+    },
+    {
+      "id": "a2-t07-024",
+      "es": "alquilar",
+      "texto": "to rent",
+      "ejemplo": "Ben rented a smaller apartment near the park.",
+      "pron": "tu RENT",
+      "ipa": "/rent/",
+      "pasado": "rented",
+      "participio": "rented"
+    },
+    {
+      "id": "a2-t07-025",
+      "es": "poder pagar, permitirse",
+      "texto": "to afford",
+      "ejemplo": "I can afford a cozy place, but not a huge house.",
+      "pron": "tu a-FORD",
+      "ipa": "/əˈfɔːrd/",
+      "pasado": "afforded",
+      "participio": "afforded",
+      "nota": "Casi siempre se usa con can o can't: I can't afford it."
+    },
+    {
+      "id": "a2-t07-026",
+      "es": "firmar",
+      "texto": "to sign",
+      "ejemplo": "We signed the lease yesterday afternoon.",
+      "pron": "tu SAIN",
+      "ipa": "/saɪn/",
+      "pasado": "signed",
+      "participio": "signed",
+      "nota": "La g es muda: SAIN."
+    },
+    {
+      "id": "a2-t07-027",
+      "es": "compartir",
+      "texto": "to share",
+      "ejemplo": "Emma shares a spacious apartment with her sister.",
+      "pron": "tu SHER",
+      "ipa": "/ʃer/",
+      "pasado": "shared",
+      "participio": "shared"
+    },
+    {
+      "id": "a2-t07-028",
+      "es": "comparar",
+      "texto": "to compare",
+      "ejemplo": "We compared three apartments in Vancouver before we decided.",
+      "pron": "tu kom-PER",
+      "ipa": "/kəmˈper/",
+      "pasado": "compared",
+      "participio": "compared"
+    },
+    {
+      "id": "a2-t07-029",
+      "es": "ser dueño de, poseer",
+      "texto": "to own",
+      "ejemplo": "Mr. Lee owns two houses in this neighborhood.",
+      "pron": "tu OUN",
+      "ipa": "/oʊn/",
+      "pasado": "owned",
+      "participio": "owned"
+    },
+    {
+      "id": "a2-t07-030",
+      "es": "mudarse (entrar a vivir)",
+      "texto": "to move in",
+      "literal": "moverse adentro",
+      "ejemplo": "Lucas is going to move in on the first of May.",
+      "pron": "tu muv IN",
+      "ipa": "/muːv ɪn/",
+      "pasado": "moved in",
+      "participio": "moved in",
+      "rapido": "mu-VIN"
+    },
+    {
+      "id": "a2-t07-031",
+      "es": "mudarse (salir de una vivienda)",
+      "texto": "to move out",
+      "literal": "moverse afuera",
+      "ejemplo": "The old tenant moved out last week.",
+      "pron": "tu muv AUT",
+      "ipa": "/muːv aʊt/",
+      "pasado": "moved out",
+      "participio": "moved out",
+      "rapido": "mu-VAUT"
+    },
+    {
+      "id": "a2-t07-032",
+      "es": "en alquiler, se alquila",
+      "texto": "for rent",
+      "ejemplo": "There is a bright room for rent near the university.",
+      "pron": "for RENT",
+      "ipa": "/fɔːr rent/"
+    },
+    {
+      "id": "a2-t07-033",
+      "es": "servicios incluidos",
+      "texto": "utilities included",
+      "ejemplo": "This place is nine hundred dollars a month, utilities included.",
+      "pron": "yu-TI-li-tis in-KLU-ded",
+      "ipa": "/juːˈtɪl.ə.tiz ɪnˈkluː.dɪd/"
+    },
+    {
+      "id": "a2-t07-034",
+      "es": "espacio de estacionamiento",
+      "texto": "parking spot",
+      "ejemplo": "The house has a parking spot, which is more convenient for my car.",
+      "pron": "PAR-king SPAT",
+      "ipa": "/ˈpɑːr.kɪŋ spɑːt/",
+      "tambien": "parking space"
+    },
+    {
+      "id": "a2-t07-035",
+      "es": "cerca del centro",
+      "texto": "close to downtown",
+      "ejemplo": "Living close to downtown is noisier, but faster for work.",
+      "pron": "klous tu daun-TAUN",
+      "ipa": "/kloʊs tuː ˌdaʊnˈtaʊn/",
+      "nota": "En Norteamérica downtown es el centro de la ciudad y se usa sin the."
+    },
+    {
+      "id": "a2-t07-036",
+      "es": "que acepta mascotas",
+      "texto": "pet-friendly",
+      "ejemplo": "Sofia found a pet-friendly apartment for her dog.",
+      "pron": "pet-FREND-li",
+      "ipa": "/ˈpetˌfrend.li/"
+    },
+    {
+      "id": "a2-t07-037",
+      "es": "a poca distancia a pie",
+      "texto": "walking distance",
+      "literal": "distancia caminando",
+      "ejemplo": "The supermarket is within walking distance of our place.",
+      "pron": "UO-king DIS-tans",
+      "ipa": "/ˈwɔː.kɪŋ ˈdɪs.təns/",
+      "nota": "Se suele decir in walking distance o within walking distance."
+    },
+    {
+      "id": "a2-t07-038",
+      "es": "en el segundo piso",
+      "texto": "on the second floor",
+      "ejemplo": "Our apartment is on the second floor, right next to the elevator.",
+      "pron": "an da SE-kond FLOR",
+      "ipa": "/ɑːn ðə ˈsek.ənd flɔːr/",
+      "nota": "En Norteamérica la planta baja es the first floor y el piso de arriba es the second floor."
+    },
+    {
+      "id": "a2-t07-039",
+      "es": "justo al frente, cruzando la calle",
+      "texto": "right across the street",
+      "literal": "justo a través de la calle",
+      "ejemplo": "There is a nice park right across the street.",
+      "pron": "rait a-KROS da STRIT",
+      "ipa": "/raɪt əˈkrɔːs ðə striːt/"
+    },
+    {
+      "id": "a2-t07-040",
+      "es": "mucho mejor",
+      "texto": "much better",
+      "ejemplo": "This neighborhood is much better than my old one.",
+      "pron": "mach BE-ter",
+      "ipa": "/mʌtʃ ˈbet.ər/",
+      "rapido": "mach BE-der — la t suena d suave",
+      "tambien": "way better · a lot better"
+    },
+    {
+      "id": "a2-t07-041",
+      "es": "muchísimo más caro",
+      "texto": "way more expensive",
+      "literal": "camino más caro",
+      "ejemplo": "Rent in Vancouver is way more expensive than in Peru.",
+      "pron": "uei mor iks-PEN-siv",
+      "ipa": "/weɪ mɔːr ɪkˈspen.sɪv/",
+      "nota": "Way + comparativo es muy común en el inglés hablado de EE.UU. y Canadá."
+    },
+    {
+      "id": "a2-t07-042",
+      "es": "por mucho el mejor",
+      "texto": "by far the best",
+      "literal": "por lejos el mejor",
+      "ejemplo": "This bright apartment is by far the best place we saw today.",
+      "pron": "bai FAR da BEST",
+      "ipa": "/baɪ fɑːr ðə best/"
+    }
+  ]
+}

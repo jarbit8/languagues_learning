@@ -1,0 +1,378 @@
+{
+  "tema": 23,
+  "titulo": "Vida cotidiana en Canadá",
+  "conceptos": [
+    {
+      "id": "a2-t23-001",
+      "es": "pase de transporte público",
+      "texto": "transit pass",
+      "ejemplo": "Do you know where I can buy a monthly transit pass?",
+      "pron": "TRAN-sit pas",
+      "ipa": "/ˈtrænzɪt pæs/"
+    },
+    {
+      "id": "a2-t23-002",
+      "es": "cruce peatonal, paso de cebra",
+      "texto": "crosswalk",
+      "ejemplo": "Always wait for the light at the crosswalk.",
+      "pron": "KROS-uok",
+      "ipa": "/ˈkrɔːswɔːk/",
+      "nota": "En Canadá los autos se detienen siempre ante el peatón en el crosswalk."
+    },
+    {
+      "id": "a2-t23-003",
+      "es": "baño público (Canadá)",
+      "texto": "washroom",
+      "ejemplo": "Excuse me, could you tell me where the washroom is?",
+      "pron": "UASH-rum",
+      "ipa": "/ˈwɑːʃruːm/",
+      "tambien": "restroom (EE.UU.) · bathroom",
+      "nota": "Palabra clave en Canadá: allá casi siempre verás letreros de 'Washrooms', no 'Restrooms'."
+    },
+    {
+      "id": "a2-t23-004",
+      "es": "tienda de comestibles, supermercado",
+      "texto": "grocery store",
+      "ejemplo": "Do you know what time the grocery store closes?",
+      "pron": "GROU-se-ri stor",
+      "ipa": "/ˈɡroʊsəri stɔːr/",
+      "rapido": "GROUS-ri stor"
+    },
+    {
+      "id": "a2-t23-005",
+      "es": "botas de invierno",
+      "texto": "winter boots",
+      "ejemplo": "You'll definitely need warm winter boots in Toronto.",
+      "pron": "UIN-ter buts",
+      "rapido": "UI-ner buts"
+    },
+    {
+      "id": "a2-t23-006",
+      "es": "tormenta de nieve",
+      "texto": "snowstorm",
+      "ejemplo": "Do you know if the buses will run during the snowstorm?",
+      "pron": "SNOU-storm",
+      "ipa": "/ˈsnoʊstɔːrm/"
+    },
+    {
+      "id": "a2-t23-007",
+      "es": "recién llegado, nuevo residente",
+      "texto": "newcomer",
+      "ejemplo": "Every newcomer can get free English help at the library.",
+      "pron": "NU-ka-mer",
+      "ipa": "/ˈnuːkʌmər/",
+      "nota": "Término oficial y cotidiano en Canadá para quienes acaban de mudarse al país."
+    },
+    {
+      "id": "a2-t23-008",
+      "es": "documento de identidad",
+      "texto": "ID card",
+      "ejemplo": "Could you tell me if I need my ID card to register?",
+      "pron": "ai-DI kard",
+      "ipa": "/ˌaɪˈdiː kɑːrd/"
+    },
+    {
+      "id": "a2-t23-009",
+      "es": "centro comunitario",
+      "texto": "community center",
+      "ejemplo": "Do you know where the nearest community center is?",
+      "pron": "ko-MIU-ni-ti SEN-ter",
+      "ipa": "/kəˈmjuːnəti ˈsentər/",
+      "rapido": "ko-MIU-ne-di SE-ner",
+      "nota": "En Canadá también lo verás escrito 'community centre' con -re."
+    },
+    {
+      "id": "a2-t23-010",
+      "es": "licencia de conducir",
+      "texto": "driver's license",
+      "ejemplo": "Could you tell me how to renew my driver's license?",
+      "pron": "DRAI-vers LAI-sens",
+      "ipa": "/ˈdraɪvərz ˈlaɪsəns/",
+      "nota": "En Canadá suele escribirse 'driver's licence' con C."
+    },
+    {
+      "id": "a2-t23-011",
+      "es": "tarjeta de salud pública",
+      "texto": "health card",
+      "ejemplo": "Joel is applying for his provincial health card this week.",
+      "pron": "JELZ kard",
+      "ipa": "/helθ kɑːrd/",
+      "nota": "En Canadá cada provincia tiene la suya (como OHIP en Ontario o MSP en BC)."
+    },
+    {
+      "id": "a2-t23-012",
+      "es": "cuenta bancaria",
+      "texto": "bank account",
+      "ejemplo": "I'm wondering if I can open a bank account today.",
+      "pron": "bank a-KAUNT",
+      "ipa": "/bæŋk əˈkaʊnt/"
+    },
+    {
+      "id": "a2-t23-013",
+      "es": "código postal (Canadá)",
+      "texto": "postal code",
+      "ejemplo": "Could you tell me the postal code for this address?",
+      "pron": "POUS-tol koud",
+      "ipa": "/ˈpoʊstəl koʊd/",
+      "tambien": "zip code (en EE.UU.)",
+      "nota": "En Canadá alterna letras y números, como M5V 2T6."
+    },
+    {
+      "id": "a2-t23-014",
+      "texto": "provincial",
+      "es": "provincial (de la provincia)",
+      "pron": "pre-VIN-shel",
+      "ipa": "/prəˈvɪnʃəl/",
+      "ejemplo": "You need a provincial health card in Canada."
+    },
+    {
+      "id": "a2-t23-015",
+      "es": "suburbio, zona residencial",
+      "texto": "suburb",
+      "ejemplo": "Living in a quiet suburb is cheaper than downtown.",
+      "pron": "SA-berb",
+      "ipa": "/ˈsʌbɜːrb/"
+    },
+    {
+      "id": "a2-t23-016",
+      "es": "transporte público",
+      "texto": "public transit",
+      "ejemplo": "Public transit in Vancouver is clean and punctual.",
+      "pron": "PA-blik TRAN-sit",
+      "ipa": "/ˈpʌblɪk ˈtrænzɪt/",
+      "tambien": "public transportation"
+    },
+    {
+      "id": "a2-t23-017",
+      "es": "ruta de autobús",
+      "texto": "bus route",
+      "ejemplo": "Could you tell me which bus route goes to the university?",
+      "pron": "bas RUT",
+      "ipa": "/bʌs ruːt/",
+      "nota": "En Norteamérica 'route' se pronuncia RUT o RAUT; ambas son normales."
+    },
+    {
+      "id": "a2-t23-018",
+      "es": "tarifa, pasaje",
+      "texto": "fare",
+      "ejemplo": "Do you know how much the bus fare is?",
+      "pron": "FER",
+      "ipa": "/fer/"
+    },
+    {
+      "id": "a2-t23-019",
+      "es": "impuesto a las ventas",
+      "texto": "sales tax",
+      "ejemplo": "Remember that sales tax isn't included in the price.",
+      "pron": "seils TAKS",
+      "ipa": "/seɪlz tæks/",
+      "nota": "En Canadá y EE.UU. el impuesto se suma recién en la caja al pagar."
+    },
+    {
+      "id": "a2-t23-020",
+      "es": "contenedor de reciclaje",
+      "texto": "recycling bin",
+      "ejemplo": "Do you know where the blue recycling bin goes?",
+      "pron": "ri-SAI-kling bin",
+      "ipa": "/riːˈsaɪklɪŋ bɪn/"
+    },
+    {
+      "id": "a2-t23-021",
+      "es": "requisito",
+      "texto": "requirement",
+      "ejemplo": "Could you tell me every requirement for a local ID card?",
+      "pron": "ri-KUAI-er-ment",
+      "ipa": "/rɪˈkwaɪərmənt/"
+    },
+    {
+      "id": "a2-t23-022",
+      "es": "congelado, heladísimo",
+      "texto": "freezing",
+      "ejemplo": "It's freezing outside today, so wear gloves and a scarf.",
+      "pron": "FRI-sing",
+      "ipa": "/ˈfriːzɪŋ/"
+    },
+    {
+      "id": "a2-t23-023",
+      "es": "con hielo, resbaloso",
+      "texto": "icy",
+      "ejemplo": "Be careful! The sidewalk is very icy after a snowstorm.",
+      "pron": "AI-si",
+      "ipa": "/ˈaɪsi/"
+    },
+    {
+      "id": "a2-t23-024",
+      "texto": "public",
+      "es": "público / pública",
+      "pron": "PA-blik",
+      "ipa": "/ˈpʌblɪk/",
+      "ejemplo": "Public transit in Toronto is very easy to use."
+    },
+    {
+      "id": "a2-t23-025",
+      "es": "viajar diario al trabajo o estudio",
+      "texto": "to commute",
+      "ejemplo": "Ben commutes forty minutes to downtown Toronto.",
+      "pron": "tu ko-MIUT",
+      "ipa": "/kəˈmjuːt/",
+      "pasado": "commuted",
+      "participio": "commuted"
+    },
+    {
+      "id": "a2-t23-026",
+      "es": "registrarse, inscribirse",
+      "texto": "to register",
+      "ejemplo": "You can register online for classes at the community center.",
+      "pron": "tu RE-yis-ter",
+      "ipa": "/ˈredʒɪstər/",
+      "pasado": "registered",
+      "participio": "registered"
+    },
+    {
+      "id": "a2-t23-027",
+      "es": "renovar",
+      "texto": "to renew",
+      "ejemplo": "I need to renew my transit pass before January first.",
+      "pron": "tu ri-NU",
+      "ipa": "/rɪˈnuː/",
+      "pasado": "renewed",
+      "participio": "renewed"
+    },
+    {
+      "id": "a2-t23-028",
+      "es": "dejar (algo o a alguien)",
+      "texto": "to drop off",
+      "literal": "dejar caer afuera",
+      "ejemplo": "Can you drop off this package at the post office?",
+      "pron": "tu drap OF",
+      "ipa": "/drɑːp ɔːf/",
+      "pasado": "dropped off",
+      "participio": "dropped off",
+      "rapido": "dra-POF"
+    },
+    {
+      "id": "a2-t23-029",
+      "es": "recoger",
+      "texto": "to pick up",
+      "literal": "escoger arriba",
+      "ejemplo": "I'll pick up milk and bread at the grocery store.",
+      "pron": "tu pik AP",
+      "ipa": "/pɪk ʌp/",
+      "pasado": "picked up",
+      "participio": "picked up",
+      "rapido": "pi-KAP"
+    },
+    {
+      "id": "a2-t23-030",
+      "es": "hacer transbordo, transferir",
+      "texto": "to transfer",
+      "ejemplo": "Do you know where I need to transfer to the subway?",
+      "pron": "tu trans-FER",
+      "ipa": "/trænsˈfɜːr/",
+      "pasado": "transferred",
+      "participio": "transferred"
+    },
+    {
+      "id": "a2-t23-031",
+      "es": "¿podría decirme dónde...?",
+      "texto": "Could you tell me where...?",
+      "ejemplo": "Could you tell me where the nearest pharmacy is?",
+      "pron": "kud yu tel mi UER",
+      "rapido": "ku-ya tel mi UER",
+      "nota": "En preguntas indirectas el verbo va al final: '...where the pharmacy IS?' (no 'is the pharmacy')."
+    },
+    {
+      "id": "a2-t23-032",
+      "es": "¿sabe a qué hora...?",
+      "texto": "Do you know what time...?",
+      "ejemplo": "Do you know what time the bank opens on Saturday?",
+      "pron": "du yu nou uat TAIM",
+      "rapido": "d'ya nou wa-TAIM",
+      "nota": "Sin auxiliar do/does en la segunda parte: '...what time the bank opens?'."
+    },
+    {
+      "id": "a2-t23-033",
+      "es": "¿sabe si...?",
+      "texto": "Do you know if...?",
+      "ejemplo": "Do you know if this bus goes downtown?",
+      "pron": "du yu nou IF",
+      "rapido": "d'ya nou IF"
+    },
+    {
+      "id": "a2-t23-034",
+      "es": "¿podría decirme cuánto...?",
+      "texto": "Could you tell me how much...?",
+      "ejemplo": "Could you tell me how much a transit pass costs?",
+      "pron": "kud yu tel mi jau MACH",
+      "rapido": "ku-ya tel mi jau MACH"
+    },
+    {
+      "id": "a2-t23-035",
+      "es": "me pregunto si...",
+      "texto": "I'm wondering if...",
+      "ejemplo": "I'm wondering if I can pay with cash here.",
+      "pron": "aim UAN-de-ring if",
+      "ipa": "/aɪm ˈwʌndərɪŋ ɪf/",
+      "nota": "Fórmula muy educada en Canadá; termina con punto, no con signo de pregunta."
+    },
+    {
+      "id": "a2-t23-036",
+      "es": "disculpe, ¿está ocupado este asiento?",
+      "texto": "Excuse me, is this seat taken?",
+      "literal": "disculpe, ¿está tomado este asiento?",
+      "ejemplo": "Excuse me, is this seat taken? No, go ahead and sit!",
+      "pron": "iks-KIUS mi, is dis sit TEI-ken"
+    },
+    {
+      "id": "a2-t23-037",
+      "es": "pasa tu tarjeta sin contacto",
+      "texto": "tap your card",
+      "literal": "toca suavemente tu tarjeta",
+      "ejemplo": "Just tap your card when you get on the bus.",
+      "pron": "tap yor KARD",
+      "ipa": "/tæp jʊr kɑːrd/",
+      "nota": "En Canadá pagar 'sin contacto' (bus o tienda) siempre se llama 'tap'."
+    },
+    {
+      "id": "a2-t23-038",
+      "es": "el impuesto no está incluido",
+      "texto": "tax isn't included",
+      "ejemplo": "The sweater is thirty dollars, and tax isn't included.",
+      "pron": "taks I-zent in-KLU-ded",
+      "ipa": "/tæks ˈɪzənt ɪnˈkluːdɪd/"
+    },
+    {
+      "id": "a2-t23-039",
+      "es": "abierto al público",
+      "texto": "open to the public",
+      "ejemplo": "Do you know if the community center is open to the public?",
+      "pron": "OU-pen tu de PA-blik"
+    },
+    {
+      "id": "a2-t23-040",
+      "es": "horario de atención",
+      "texto": "business hours",
+      "literal": "horas de negocio",
+      "ejemplo": "Could you tell me your business hours on Friday?",
+      "pron": "BIS-nes AU-ers",
+      "ipa": "/ˈbɪznəs ˈaʊərz/"
+    },
+    {
+      "id": "a2-t23-041",
+      "es": "hora punta",
+      "texto": "rush hour",
+      "literal": "hora de prisa",
+      "ejemplo": "The subway is always full during rush hour.",
+      "pron": "rash AU-er",
+      "ipa": "/ˈrʌʃ aʊər/"
+    },
+    {
+      "id": "a2-t23-042",
+      "es": "a la vuelta de la esquina",
+      "texto": "around the corner",
+      "ejemplo": "The grocery store is just around the corner from my apartment.",
+      "pron": "a-RAUND de KOR-ner",
+      "ipa": "/əˈraʊnd ðə ˈkɔːrnər/"
+    }
+  ]
+}

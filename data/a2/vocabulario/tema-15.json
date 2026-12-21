@@ -1,0 +1,357 @@
+{
+  "tema": 15,
+  "titulo": "Actividades y logros recientes",
+  "conceptos": [
+    {
+      "id": "a2-t15-001",
+      "es": "ya",
+      "texto": "already",
+      "ejemplo": "I have already finished my homework.",
+      "pron": "ol-RE-di",
+      "ipa": "/ɔːlˈredi/",
+      "nota": "En Present Perfect suele ir entre 'have/has' y el participio."
+    },
+    {
+      "id": "a2-t15-002",
+      "es": "todavía / ya (en negativas y preguntas)",
+      "texto": "yet",
+      "ejemplo": "Have you sent the email yet?",
+      "pron": "YET",
+      "ipa": "/jet/",
+      "nota": "Siempre va al final de la oración en preguntas y negaciones."
+    },
+    {
+      "id": "a2-t15-003",
+      "texto": "desk",
+      "es": "escritorio",
+      "pron": "desk",
+      "ipa": "/desk/",
+      "ejemplo": "My desk is clean and ready for work."
+    },
+    {
+      "id": "a2-t15-004",
+      "es": "tarea (asignada o pendiente)",
+      "texto": "task",
+      "ejemplo": "I have just completed my last task for today.",
+      "pron": "TASK",
+      "ipa": "/tæsk/"
+    },
+    {
+      "id": "a2-t15-005",
+      "es": "informe / reporte",
+      "texto": "report",
+      "ejemplo": "Paul has already written the weekly report.",
+      "pron": "ri-PORT",
+      "ipa": "/rɪˈpɔːrt/"
+    },
+    {
+      "id": "a2-t15-006",
+      "es": "carpeta",
+      "texto": "folder",
+      "ejemplo": "Put all the documents in the blue folder.",
+      "pron": "FOUL-der",
+      "ipa": "/ˈfoʊldər/"
+    },
+    {
+      "id": "a2-t15-007",
+      "es": "actualización / novedad",
+      "texto": "update",
+      "ejemplo": "Our boss has sent an update by email.",
+      "pron": "AP-deit",
+      "ipa": "/ˈʌpdeɪt/"
+    },
+    {
+      "id": "a2-t15-008",
+      "texto": "application",
+      "es": "solicitud / postulación",
+      "pron": "a-pli-KEI-shen",
+      "ipa": "/ˌæplɪˈkeɪʃən/",
+      "ejemplo": "I have already sent my university application."
+    },
+    {
+      "id": "a2-t15-009",
+      "texto": "checklist",
+      "es": "lista de verificación",
+      "pron": "CHEK-list",
+      "ipa": "/ˈtʃeklɪst/",
+      "ejemplo": "I just finished every task on my checklist."
+    },
+    {
+      "id": "a2-t15-010",
+      "texto": "to-do list",
+      "es": "lista de pendientes",
+      "pron": "tu-DUU list",
+      "ejemplo": "I checked two tasks off my to-do list."
+    },
+    {
+      "id": "a2-t15-011",
+      "es": "documento",
+      "texto": "document",
+      "ejemplo": "Have you saved the document on your computer?",
+      "pron": "DA-kiu-ment",
+      "ipa": "/ˈdɑːkjumənt/"
+    },
+    {
+      "id": "a2-t15-012",
+      "es": "formulario",
+      "texto": "form",
+      "ejemplo": "Joel has already completed the visa form.",
+      "pron": "FORM",
+      "ipa": "/fɔːrm/"
+    },
+    {
+      "id": "a2-t15-013",
+      "es": "firma",
+      "texto": "signature",
+      "ejemplo": "This paper needs your signature at the end.",
+      "pron": "SIG-na-cher",
+      "ipa": "/ˈsɪɡnətʃər/"
+    },
+    {
+      "id": "a2-t15-014",
+      "es": "borrador",
+      "texto": "draft",
+      "ejemplo": "Emma has written the first draft of her letter.",
+      "pron": "DRAFT",
+      "ipa": "/dræft/"
+    },
+    {
+      "id": "a2-t15-015",
+      "es": "resultado",
+      "texto": "result",
+      "ejemplo": "We have not seen the exam result yet.",
+      "pron": "ri-SALT",
+      "ipa": "/rɪˈzʌlt/"
+    },
+    {
+      "id": "a2-t15-016",
+      "es": "detalle",
+      "texto": "detail",
+      "ejemplo": "Sofia has checked every detail in the report.",
+      "pron": "DI-teil",
+      "ipa": "/ˈdiːteɪl/"
+    },
+    {
+      "id": "a2-t15-017",
+      "es": "hito / logro clave",
+      "texto": "milestone",
+      "ejemplo": "Graduating from university is an important milestone.",
+      "pron": "MAIL-stoun",
+      "ipa": "/ˈmaɪlstoʊn/"
+    },
+    {
+      "id": "a2-t15-018",
+      "es": "terminado",
+      "texto": "finished",
+      "ejemplo": "The report is finished and ready for our boss.",
+      "pron": "FI-nisht",
+      "ipa": "/ˈfɪnɪʃt/"
+    },
+    {
+      "id": "a2-t15-019",
+      "es": "listo",
+      "texto": "ready",
+      "ejemplo": "Are you ready for the test tomorrow?",
+      "pron": "RE-di",
+      "ipa": "/ˈredi/"
+    },
+    {
+      "id": "a2-t15-020",
+      "es": "pendiente",
+      "texto": "pending",
+      "ejemplo": "I still have two pending tasks at the office.",
+      "pron": "PEN-ding",
+      "ipa": "/ˈpendɪŋ/"
+    },
+    {
+      "id": "a2-t15-021",
+      "texto": "tidy",
+      "es": "ordenado / arreglado",
+      "pron": "TAI-di",
+      "ipa": "/ˈtaɪdi/",
+      "ejemplo": "My desk is tidy now."
+    },
+    {
+      "id": "a2-t15-022",
+      "es": "últimamente",
+      "texto": "lately",
+      "ejemplo": "I have been very busy at work lately.",
+      "pron": "LEIT-li",
+      "ipa": "/ˈleɪtli/",
+      "rapido": "LEI-li — la t casi no suena"
+    },
+    {
+      "id": "a2-t15-023",
+      "es": "casi",
+      "texto": "almost",
+      "ejemplo": "We have almost finished our group project.",
+      "pron": "OL-moust",
+      "ipa": "/ˈɔːlmoʊst/"
+    },
+    {
+      "id": "a2-t15-024",
+      "es": "completar",
+      "texto": "to complete",
+      "ejemplo": "Maria has already completed all her classes.",
+      "pron": "tu kam-PLIT",
+      "ipa": "/kəmˈpliːt/",
+      "pasado": "completed",
+      "participio": "completed"
+    },
+    {
+      "id": "a2-t15-025",
+      "texto": "to finish up",
+      "es": "terminar / rematar",
+      "pron": "tu FI-nish ap",
+      "ipa": "/ˈfɪnɪʃ ʌp/",
+      "pasado": "finished up",
+      "participio": "finished up",
+      "ejemplo": "I have just finished up the weekly report."
+    },
+    {
+      "id": "a2-t15-026",
+      "es": "organizar",
+      "texto": "to organize",
+      "ejemplo": "Lucas has organized all his files into folders.",
+      "pron": "tu OR-ga-nais",
+      "ipa": "/ˈɔːrɡənaɪz/",
+      "pasado": "organized",
+      "participio": "organized"
+    },
+    {
+      "id": "a2-t15-027",
+      "texto": "to print",
+      "es": "imprimir",
+      "pron": "tu print",
+      "ipa": "/prɪnt/",
+      "pasado": "printed",
+      "participio": "printed",
+      "ejemplo": "Have you printed the form yet?"
+    },
+    {
+      "id": "a2-t15-028",
+      "es": "revisar dos veces / verificar bien",
+      "texto": "to double-check",
+      "ejemplo": "I have double-checked every number in the report.",
+      "pron": "tu DA-bol chek",
+      "ipa": "/ˌdʌbl ˈtʃek/",
+      "pasado": "double-checked",
+      "participio": "double-checked"
+    },
+    {
+      "id": "a2-t15-029",
+      "es": "confirmar",
+      "texto": "to confirm",
+      "ejemplo": "The hotel has confirmed our reservation by email.",
+      "pron": "tu kan-FERM",
+      "ipa": "/kənˈfɜːrm/",
+      "pasado": "confirmed",
+      "participio": "confirmed"
+    },
+    {
+      "id": "a2-t15-030",
+      "es": "todavía no / aún no",
+      "texto": "not yet",
+      "ejemplo": "Have you packed your bag? Not yet.",
+      "pron": "nat YET",
+      "rapido": "na-YET"
+    },
+    {
+      "id": "a2-t15-031",
+      "es": "justo a tiempo",
+      "texto": "just in time",
+      "literal": "justo en tiempo",
+      "ejemplo": "We submitted the project just in time.",
+      "pron": "yast in TAIM",
+      "rapido": "yas-tin-TAIM"
+    },
+    {
+      "id": "a2-t15-032",
+      "es": "justo ahora / recién",
+      "texto": "just now",
+      "ejemplo": "Ana called the office just now.",
+      "pron": "yast NAU",
+      "rapido": "yas-NAU"
+    },
+    {
+      "id": "a2-t15-033",
+      "es": "todo listo / ya terminé",
+      "texto": "all done",
+      "literal": "todo hecho",
+      "ejemplo": "I have sent the files, so I am all done for today.",
+      "pron": "ol DAN",
+      "tambien": "all set"
+    },
+    {
+      "id": "a2-t15-034",
+      "es": "antes de lo previsto / adelantado",
+      "texto": "ahead of schedule",
+      "literal": "adelante del horario",
+      "ejemplo": "Our team finished the task ahead of schedule.",
+      "pron": "a-JED ov SKE-yul",
+      "ipa": "/əˈhed əv ˈskedʒuːl/"
+    },
+    {
+      "id": "a2-t15-035",
+      "es": "atrasado (con el plazo)",
+      "texto": "behind schedule",
+      "literal": "detrás del horario",
+      "ejemplo": "We are behind schedule because the week was busy.",
+      "pron": "bi-JAIND SKE-yul",
+      "ipa": "/bɪˈhaɪnd ˈskedʒuːl/"
+    },
+    {
+      "id": "a2-t15-036",
+      "es": "por buen camino / al día",
+      "texto": "on track",
+      "literal": "en la pista",
+      "ejemplo": "Our project is on track for Friday.",
+      "pron": "an TRAK"
+    },
+    {
+      "id": "a2-t15-037",
+      "es": "exactamente a tiempo",
+      "texto": "right on time",
+      "ejemplo": "The train arrived right on time.",
+      "pron": "rait an TAIM"
+    },
+    {
+      "id": "a2-t15-038",
+      "texto": "task list",
+      "es": "lista de tareas",
+      "pron": "task list",
+      "ejemplo": "I have already finished half of my task list."
+    },
+    {
+      "id": "a2-t15-039",
+      "es": "versión final",
+      "texto": "final version",
+      "ejemplo": "Paul has just saved the final version in the folder.",
+      "pron": "FAI-nal VER-shon",
+      "ipa": "/ˈfaɪnl ˈvɜːrʒn/"
+    },
+    {
+      "id": "a2-t15-040",
+      "es": "breve actualización / avance rápido",
+      "texto": "quick update",
+      "ejemplo": "Let me give you a quick update on our project.",
+      "pron": "kuik AP-deit"
+    },
+    {
+      "id": "a2-t15-041",
+      "es": "ya casi / casi listo",
+      "texto": "almost there",
+      "literal": "casi allí",
+      "ejemplo": "Keep going, we are almost there!",
+      "pron": "OL-moust der"
+    },
+    {
+      "id": "a2-t15-042",
+      "es": "buen trabajo",
+      "texto": "good job",
+      "ejemplo": "Good job! You passed the exam with a great grade.",
+      "pron": "gud YAB",
+      "tambien": "nice work · well done"
+    }
+  ]
+}

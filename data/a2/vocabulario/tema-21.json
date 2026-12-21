@@ -1,0 +1,369 @@
+{
+  "tema": 21,
+  "titulo": "Problemas y soluciones",
+  "conceptos": [
+    {
+      "id": "a2-t21-001",
+      "es": "solución",
+      "texto": "solution",
+      "ejemplo": "If we work together, we'll find a practical solution.",
+      "pron": "so-LU-shon",
+      "ipa": "/səˈluːʃən/"
+    },
+    {
+      "id": "a2-t21-002",
+      "es": "opción",
+      "texto": "option",
+      "ejemplo": "If the train is full, the bus is our best option.",
+      "pron": "AP-shon",
+      "ipa": "/ˈɑːpʃən/"
+    },
+    {
+      "id": "a2-t21-003",
+      "es": "plan de respaldo, plan B",
+      "texto": "backup plan",
+      "ejemplo": "If it rains on Saturday, we'll use our backup plan.",
+      "pron": "BAK-ap plan",
+      "ipa": "/ˈbækʌp plæn/",
+      "tambien": "plan B"
+    },
+    {
+      "id": "a2-t21-004",
+      "texto": "face",
+      "es": "enfrentar / cara",
+      "pron": "feis",
+      "ipa": "/feɪs/",
+      "ejemplo": "If we plan well, we will face fewer problems."
+    },
+    {
+      "id": "a2-t21-005",
+      "texto": "danger",
+      "es": "peligro",
+      "pron": "DEIN-yer",
+      "ipa": "/ˈdeɪndʒər/",
+      "ejemplo": "If you drive carefully, you avoid danger."
+    },
+    {
+      "id": "a2-t21-006",
+      "es": "práctico",
+      "texto": "practical",
+      "ejemplo": "Taking the subway is a practical way to avoid traffic.",
+      "pron": "PRAK-ti-kol",
+      "ipa": "/ˈpræktɪkəl/"
+    },
+    {
+      "id": "a2-t21-007",
+      "es": "problema, inconveniente",
+      "texto": "issue",
+      "ejemplo": "If there's an issue with the wifi, call me right away.",
+      "pron": "I-shu",
+      "ipa": "/ˈɪʃuː/",
+      "nota": "En trabajo y servicio al cliente, 'issue' suena más suave y profesional que 'problem'."
+    },
+    {
+      "id": "a2-t21-008",
+      "es": "consecuencia",
+      "texto": "consequence",
+      "ejemplo": "If you forget the deadline, you'll face a bad consequence.",
+      "pron": "KAN-se-kuens",
+      "ipa": "/ˈkɑːnsəkwəns/"
+    },
+    {
+      "id": "a2-t21-009",
+      "es": "alternativa",
+      "texto": "alternative",
+      "ejemplo": "If the hotel is expensive, we'll find a cheap alternative.",
+      "pron": "ol-TER-na-tiv",
+      "ipa": "/ɔːlˈtɜːrnətɪv/",
+      "rapido": "ol-TER-na-div"
+    },
+    {
+      "id": "a2-t21-010",
+      "es": "problema, apuro",
+      "texto": "trouble",
+      "ejemplo": "If you lose your passport, you'll be in big trouble.",
+      "pron": "TRA-bol",
+      "ipa": "/ˈtrʌbəl/",
+      "nota": "Incontable: se dice 'in trouble', no 'in a trouble'."
+    },
+    {
+      "id": "a2-t21-011",
+      "es": "advertencia, aviso",
+      "texto": "warning",
+      "ejemplo": "If there's a storm warning, we won't drive to the lake.",
+      "pron": "UOR-ning",
+      "ipa": "/ˈwɔːrnɪŋ/"
+    },
+    {
+      "id": "a2-t21-012",
+      "es": "seguridad",
+      "texto": "safety",
+      "ejemplo": "Your safety comes first when the road has ice.",
+      "pron": "SEIF-ti",
+      "ipa": "/ˈseɪfti/"
+    },
+    {
+      "id": "a2-t21-013",
+      "es": "causa",
+      "texto": "cause",
+      "ejemplo": "If we find the cause of the issue, we can solve it.",
+      "pron": "KOZ",
+      "ipa": "/kɔːz/"
+    },
+    {
+      "id": "a2-t21-014",
+      "es": "efecto",
+      "texto": "effect",
+      "ejemplo": "A small delay can have a big effect on our schedule.",
+      "pron": "i-FEKT",
+      "ipa": "/ɪˈfekt/"
+    },
+    {
+      "id": "a2-t21-015",
+      "es": "atajo",
+      "texto": "shortcut",
+      "ejemplo": "If we take this shortcut, we'll arrive ten minutes early.",
+      "pron": "SHORT-kat",
+      "ipa": "/ˈʃɔːrtkʌt/"
+    },
+    {
+      "id": "a2-t21-016",
+      "texto": "whole",
+      "es": "entero / completo",
+      "pron": "joul",
+      "ipa": "/hoʊl/",
+      "ejemplo": "One small mistake can delay the whole day."
+    },
+    {
+      "id": "a2-t21-017",
+      "es": "desvío",
+      "texto": "detour",
+      "ejemplo": "If the bridge is closed, drivers will take a detour.",
+      "pron": "DI-tur",
+      "ipa": "/ˈdiːtʊr/"
+    },
+    {
+      "id": "a2-t21-018",
+      "texto": "obstacle",
+      "es": "obstáculo",
+      "pron": "AB-ste-kel",
+      "ipa": "/ˈɑːbstəkəl/",
+      "ejemplo": "Every obstacle has a practical solution."
+    },
+    {
+      "id": "a2-t21-019",
+      "texto": "wise",
+      "es": "sabio / sensato",
+      "pron": "uaiz",
+      "ipa": "/waɪz/",
+      "ejemplo": "Saving extra money is a wise decision."
+    },
+    {
+      "id": "a2-t21-020",
+      "texto": "risky",
+      "es": "arriesgado / riesgoso",
+      "pron": "RIS-ki",
+      "ipa": "/ˈrɪski/",
+      "ejemplo": "Leaving late is risky when there is traffic."
+    },
+    {
+      "id": "a2-t21-021",
+      "texto": "tricky",
+      "es": "complicado / engañoso",
+      "pron": "TRI-ki",
+      "ipa": "/ˈtrɪki/",
+      "ejemplo": "That math problem is tricky, but we can solve it."
+    },
+    {
+      "id": "a2-t21-022",
+      "es": "efectivo, eficaz",
+      "texto": "effective",
+      "ejemplo": "A backup plan is an effective way to prevent trouble.",
+      "pron": "i-FEK-tiv",
+      "ipa": "/ɪˈfektɪv/"
+    },
+    {
+      "id": "a2-t21-023",
+      "es": "de lo contrario, si no",
+      "texto": "otherwise",
+      "ejemplo": "Leave early; otherwise, you'll miss the bus.",
+      "pron": "A-der-uais",
+      "ipa": "/ˈʌðərwaɪz/"
+    },
+    {
+      "id": "a2-t21-024",
+      "es": "resolver",
+      "texto": "to solve",
+      "ejemplo": "If we talk calmly, we'll solve the issue today.",
+      "pron": "tu SALV",
+      "ipa": "/sɑːlv/",
+      "pasado": "solved",
+      "participio": "solved"
+    },
+    {
+      "id": "a2-t21-025",
+      "es": "prevenir, evitar que pase",
+      "texto": "to prevent",
+      "ejemplo": "A reminder will prevent a careless mistake.",
+      "pron": "tu pri-VENT",
+      "ipa": "/prɪˈvent/",
+      "pasado": "prevented",
+      "participio": "prevented"
+    },
+    {
+      "id": "a2-t21-026",
+      "es": "advertir",
+      "texto": "to warn",
+      "ejemplo": "If the road is closed, I'll warn Ana right away.",
+      "pron": "tu UORN",
+      "ipa": "/wɔːrn/",
+      "pasado": "warned",
+      "participio": "warned"
+    },
+    {
+      "id": "a2-t21-027",
+      "es": "retrasar, demorar",
+      "texto": "to delay",
+      "ejemplo": "The snow might delay our flight by two hours.",
+      "pron": "tu di-LEI",
+      "ipa": "/dɪˈleɪ/",
+      "pasado": "delayed",
+      "participio": "delayed"
+    },
+    {
+      "id": "a2-t21-028",
+      "es": "perderse algo bueno",
+      "texto": "to miss out",
+      "literal": "fallar afuera",
+      "ejemplo": "If you don't book early, you'll miss out on the discount.",
+      "pron": "tu mis AUT",
+      "ipa": "/mɪs aʊt/",
+      "pasado": "missed out",
+      "participio": "missed out",
+      "rapido": "mi-SAUT",
+      "nota": "Usa 'on' antes de lo que te pierdes: miss out ON the party."
+    },
+    {
+      "id": "a2-t21-029",
+      "texto": "to verify",
+      "es": "verificar / comprobar",
+      "pron": "tu VE-ri-fai",
+      "ipa": "/ˈverɪfaɪ/",
+      "pasado": "verified",
+      "participio": "verified",
+      "ejemplo": "If you verify the address, you will avoid a delay."
+    },
+    {
+      "id": "a2-t21-030",
+      "es": "por si acaso, en caso de que",
+      "texto": "in case",
+      "ejemplo": "Take your jacket in case it gets cold later.",
+      "pron": "in KEIS",
+      "ipa": "/ɪn keɪs/",
+      "tambien": "just in case"
+    },
+    {
+      "id": "a2-t21-031",
+      "es": "asegúrate de, asegurarse de",
+      "texto": "make sure",
+      "literal": "haz seguro",
+      "ejemplo": "Make sure you charge your phone before the trip.",
+      "pron": "meik SHUR",
+      "rapido": "meik SHER"
+    },
+    {
+      "id": "a2-t21-032",
+      "es": "siempre y cuando",
+      "texto": "as long as",
+      "literal": "tan largo como",
+      "ejemplo": "We'll be on time as long as there's no traffic jam.",
+      "pron": "as LONG as",
+      "rapido": "ez LONG ez"
+    },
+    {
+      "id": "a2-t21-033",
+      "es": "más vale prevenir que lamentar",
+      "texto": "better safe than sorry",
+      "literal": "mejor seguro que arrepentido",
+      "ejemplo": "Let's bring cash too—better safe than sorry.",
+      "pron": "BE-ter seif dan SA-ri",
+      "rapido": "BE-der seif den SA-ri"
+    },
+    {
+      "id": "a2-t21-034",
+      "es": "¿y si...?",
+      "texto": "what if...?",
+      "ejemplo": "What if the store is closed when we get there?",
+      "pron": "uat IF",
+      "rapido": "wa-DIF"
+    },
+    {
+      "id": "a2-t21-035",
+      "es": "si todo sale bien",
+      "texto": "if all goes well",
+      "literal": "si todo va bien",
+      "ejemplo": "If all goes well, we'll arrive in Toronto before noon.",
+      "pron": "if OL gous uel"
+    },
+    {
+      "id": "a2-t21-036",
+      "es": "peor escenario, en el peor de los casos",
+      "texto": "worst-case scenario",
+      "ejemplo": "In a worst-case scenario, we'll take a taxi home.",
+      "pron": "uerst-keis se-NE-ri-ou",
+      "ipa": "/ˌwɜːrst keɪs səˈnerioʊ/"
+    },
+    {
+      "id": "a2-t21-037",
+      "es": "una solución rápida",
+      "texto": "a quick fix",
+      "literal": "un arreglo rápido",
+      "ejemplo": "Turning off the phone is a quick fix for that issue.",
+      "pron": "a kuik FIKS",
+      "ipa": "/ə kwɪk fɪks/"
+    },
+    {
+      "id": "a2-t21-038",
+      "es": "por seguridad, para ir a la segura",
+      "texto": "on the safe side",
+      "literal": "en el lado seguro",
+      "ejemplo": "Let's leave ten minutes early, just to be on the safe side.",
+      "pron": "an de SEIF said"
+    },
+    {
+      "id": "a2-t21-039",
+      "texto": "just in case",
+      "es": "por si acaso",
+      "pron": "yast in keis",
+      "ejemplo": "Bring a jacket just in case it gets cold."
+    },
+    {
+      "id": "a2-t21-040",
+      "es": "bajo control",
+      "texto": "under control",
+      "ejemplo": "Don't worry, everything is under control now.",
+      "pron": "AN-der kon-TROUL",
+      "ipa": "/ˈʌndər kənˈtroʊl/"
+    },
+    {
+      "id": "a2-t21-041",
+      "es": "una pérdida de tiempo",
+      "texto": "a waste of time",
+      "literal": "un desperdicio de tiempo",
+      "ejemplo": "If we wait without a plan, it'll be a waste of time.",
+      "pron": "a ueist ov TAIM",
+      "ipa": "/ə weɪst əv taɪm/",
+      "rapido": "a ueis-tov TAIM"
+    },
+    {
+      "id": "a2-t21-042",
+      "es": "no es gran cosa, no pasa nada",
+      "texto": "no big deal",
+      "literal": "ningún gran trato",
+      "ejemplo": "If we reschedule for Tuesday, it's no big deal.",
+      "pron": "nou big DIL",
+      "ipa": "/noʊ bɪɡ diːl/",
+      "tambien": "not a big deal"
+    }
+  ]
+}

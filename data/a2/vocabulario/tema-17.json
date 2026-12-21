@@ -1,0 +1,359 @@
+{
+  "tema": 17,
+  "titulo": "Tecnología y problemas digitales",
+  "conceptos": [
+    {
+      "id": "a2-t17-001",
+      "es": "computadora portátil / laptop",
+      "texto": "laptop",
+      "ejemplo": "My laptop crashed last night during class.",
+      "pron": "LAP-tap",
+      "ipa": "/ˈlæptɑːp/"
+    },
+    {
+      "id": "a2-t17-002",
+      "es": "cargador",
+      "texto": "charger",
+      "ejemplo": "I forgot my charger at the office yesterday.",
+      "pron": "CHAR-yer",
+      "ipa": "/ˈtʃɑːrdʒər/"
+    },
+    {
+      "id": "a2-t17-003",
+      "es": "cable",
+      "texto": "cable",
+      "ejemplo": "This phone cable is broken, so I need a new one.",
+      "pron": "KEI-bol",
+      "ipa": "/ˈkeɪbl/"
+    },
+    {
+      "id": "a2-t17-004",
+      "es": "copia de seguridad",
+      "texto": "backup",
+      "ejemplo": "Joel has already made a backup of his photos.",
+      "pron": "BAK-ap",
+      "ipa": "/ˈbækʌp/"
+    },
+    {
+      "id": "a2-t17-005",
+      "es": "fallo de software / error de programa",
+      "texto": "bug",
+      "literal": "insecto",
+      "ejemplo": "The programmer found a big bug in the app.",
+      "pron": "BAG",
+      "ipa": "/bʌɡ/"
+    },
+    {
+      "id": "a2-t17-006",
+      "es": "almacenamiento",
+      "texto": "storage",
+      "ejemplo": "My phone has very little storage left.",
+      "pron": "STO-rich",
+      "ipa": "/ˈstɔːrɪdʒ/"
+    },
+    {
+      "id": "a2-t17-007",
+      "texto": "connected",
+      "es": "conectado / conectada",
+      "pron": "ke-NEK-ted",
+      "ipa": "/kəˈnektɪd/",
+      "ejemplo": "My laptop is connected to the internet now."
+    },
+    {
+      "id": "a2-t17-008",
+      "es": "dispositivo",
+      "texto": "device",
+      "ejemplo": "Have you connected your device to the wifi?",
+      "pron": "di-VAIS",
+      "ipa": "/dɪˈvaɪs/"
+    },
+    {
+      "id": "a2-t17-009",
+      "es": "software / programa",
+      "texto": "software",
+      "ejemplo": "We installed new software on our work computers.",
+      "pron": "SAFT-uer",
+      "ipa": "/ˈsɔːftwer/",
+      "nota": "Es incontable en inglés: no se dice 'a software' ni 'softwares'."
+    },
+    {
+      "id": "a2-t17-010",
+      "es": "sistema",
+      "texto": "system",
+      "ejemplo": "The system has been very slow since Monday.",
+      "pron": "SIS-tem",
+      "ipa": "/ˈsɪstəm/"
+    },
+    {
+      "id": "a2-t17-011",
+      "es": "señal",
+      "texto": "signal",
+      "ejemplo": "The phone signal is weak in the mountains.",
+      "pron": "SIG-nal",
+      "ipa": "/ˈsɪɡnəl/"
+    },
+    {
+      "id": "a2-t17-012",
+      "es": "conexión",
+      "texto": "connection",
+      "ejemplo": "Our internet connection stopped ten minutes ago.",
+      "pron": "ka-NEK-shon",
+      "ipa": "/kəˈnekʃn/"
+    },
+    {
+      "id": "a2-t17-013",
+      "es": "configuración / ajustes",
+      "texto": "settings",
+      "ejemplo": "Open the phone settings to change the language.",
+      "pron": "SE-tings",
+      "ipa": "/ˈsetɪŋz/",
+      "rapido": "SE-dings — la t suena d"
+    },
+    {
+      "id": "a2-t17-014",
+      "es": "botón",
+      "texto": "button",
+      "ejemplo": "Click the green button to save your file.",
+      "pron": "BA-ten",
+      "ipa": "/ˈbʌtn/",
+      "rapido": "BA-tn — corte seco en la t"
+    },
+    {
+      "id": "a2-t17-015",
+      "es": "enlace",
+      "texto": "link",
+      "ejemplo": "Paul sent me the link by message last night.",
+      "pron": "LINK",
+      "ipa": "/lɪŋk/"
+    },
+    {
+      "id": "a2-t17-016",
+      "es": "notificación",
+      "texto": "notification",
+      "ejemplo": "I have gotten a notification from the bank app.",
+      "pron": "nou-ti-fi-KEI-shon",
+      "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/"
+    },
+    {
+      "id": "a2-t17-017",
+      "es": "nombre de usuario",
+      "texto": "username",
+      "ejemplo": "I forgot my username and password yesterday.",
+      "pron": "YU-ser-neim",
+      "ipa": "/ˈjuːzərneɪm/"
+    },
+    {
+      "id": "a2-t17-018",
+      "es": "error (técnico)",
+      "texto": "error",
+      "ejemplo": "The website showed an error when I paid.",
+      "pron": "E-rer",
+      "ipa": "/ˈerər/"
+    },
+    {
+      "id": "a2-t17-019",
+      "es": "datos",
+      "texto": "data",
+      "ejemplo": "Have you saved all your important data?",
+      "pron": "DEI-ta",
+      "ipa": "/ˈdeɪtə/",
+      "rapido": "DEI-da — la t suena d"
+    },
+    {
+      "id": "a2-t17-020",
+      "texto": "offline",
+      "es": "sin conexión",
+      "pron": "of-LAIN",
+      "ipa": "/ˌɔːfˈlaɪn/",
+      "ejemplo": "This app works offline on my phone."
+    },
+    {
+      "id": "a2-t17-021",
+      "texto": "frozen",
+      "es": "congelado / trabado (pantalla)",
+      "pron": "FROU-zen",
+      "ipa": "/ˈfroʊzən/",
+      "ejemplo": "My laptop screen is frozen again."
+    },
+    {
+      "id": "a2-t17-022",
+      "es": "inalámbrico",
+      "texto": "wireless",
+      "ejemplo": "Laura bought a wireless mouse for her laptop.",
+      "pron": "UAI-er-les",
+      "ipa": "/ˈwaɪərləs/"
+    },
+    {
+      "id": "a2-t17-023",
+      "texto": "automatically",
+      "es": "automáticamente",
+      "pron": "o-de-MA-ti-kli",
+      "ipa": "/ˌɔːtəˈmætɪkli/",
+      "ejemplo": "The phone saves your photos automatically."
+    },
+    {
+      "id": "a2-t17-024",
+      "es": "reiniciar",
+      "texto": "to restart",
+      "ejemplo": "Have you restarted your laptop yet?",
+      "pron": "tu ri-START",
+      "ipa": "/ˌriːˈstɑːrt/",
+      "pasado": "restarted",
+      "participio": "restarted"
+    },
+    {
+      "id": "a2-t17-025",
+      "es": "colgarse / cerrarse de golpe",
+      "texto": "to crash",
+      "literal": "chocar",
+      "ejemplo": "The app crashed twice yesterday.",
+      "pron": "tu KRASH",
+      "ipa": "/kræʃ/",
+      "pasado": "crashed",
+      "participio": "crashed"
+    },
+    {
+      "id": "a2-t17-026",
+      "es": "congelarse / quedarse trabado",
+      "texto": "to freeze",
+      "ejemplo": "My screen froze five minutes ago.",
+      "pron": "tu FRIS",
+      "ipa": "/friːz/",
+      "pasado": "froze",
+      "participio": "frozen",
+      "nota": "Verbo irregular muy usado tanto para el frío como para pantallas trabadas."
+    },
+    {
+      "id": "a2-t17-027",
+      "texto": "to reboot",
+      "es": "reiniciar (un equipo)",
+      "pron": "tu rii-BUUT",
+      "ipa": "/ˌriːˈbuːt/",
+      "pasado": "rebooted",
+      "participio": "rebooted",
+      "ejemplo": "I rebooted my laptop when the screen froze."
+    },
+    {
+      "id": "a2-t17-028",
+      "es": "subir (un archivo a internet)",
+      "texto": "to upload",
+      "ejemplo": "Sofia uploaded her report to the folder last night.",
+      "pron": "tu ap-LOUD",
+      "ipa": "/ˌʌpˈloʊd/",
+      "pasado": "uploaded",
+      "participio": "uploaded"
+    },
+    {
+      "id": "a2-t17-029",
+      "es": "hacer copia de seguridad",
+      "texto": "to back up",
+      "literal": "respaldar arriba",
+      "ejemplo": "I have backed up all my photos this week.",
+      "pron": "tu bak AP",
+      "ipa": "/bæk ʌp/",
+      "pasado": "backed up",
+      "participio": "backed up",
+      "nota": "El verbo se escribe separado ('back up'); el sustantivo va junto ('backup')."
+    },
+    {
+      "id": "a2-t17-030",
+      "es": "sin batería",
+      "texto": "out of battery",
+      "literal": "fuera de batería",
+      "ejemplo": "My cell phone is out of battery right now.",
+      "pron": "aut ov BA-te-ri",
+      "rapido": "au-da-BA-de-ri"
+    },
+    {
+      "id": "a2-t17-031",
+      "es": "batería baja",
+      "texto": "low battery",
+      "ejemplo": "My laptop has low battery, so I need the charger.",
+      "pron": "lou BA-te-ri"
+    },
+    {
+      "id": "a2-t17-032",
+      "es": "actualización de software",
+      "texto": "software update",
+      "ejemplo": "I installed a software update last night.",
+      "pron": "SAFT-uer AP-deit"
+    },
+    {
+      "id": "a2-t17-033",
+      "es": "celular / teléfono móvil",
+      "texto": "cell phone",
+      "ejemplo": "Maria has had the same cell phone for three years.",
+      "pron": "SEL foun",
+      "ipa": "/ˈsel foʊn/",
+      "tambien": "phone · mobile phone (Reino Unido)"
+    },
+    {
+      "id": "a2-t17-034",
+      "es": "almacenamiento en la nube",
+      "texto": "cloud storage",
+      "ejemplo": "We use cloud storage for our family photos.",
+      "pron": "KLAUD STO-rich"
+    },
+    {
+      "id": "a2-t17-035",
+      "es": "soporte técnico",
+      "texto": "tech support",
+      "ejemplo": "Lucas called tech support when his laptop froze.",
+      "pron": "TEK sa-port"
+    },
+    {
+      "id": "a2-t17-036",
+      "es": "sin señal",
+      "texto": "no signal",
+      "ejemplo": "There was no signal on the subway this morning.",
+      "pron": "nou SIG-nal"
+    },
+    {
+      "id": "a2-t17-037",
+      "es": "sin espacio de almacenamiento",
+      "texto": "out of storage",
+      "literal": "fuera de almacenamiento",
+      "ejemplo": "My phone is out of storage because of so many videos.",
+      "pron": "aut ov STO-rich"
+    },
+    {
+      "id": "a2-t17-038",
+      "es": "mensaje de error",
+      "texto": "error message",
+      "ejemplo": "Have you ever seen this error message before?",
+      "pron": "E-rer ME-sich"
+    },
+    {
+      "id": "a2-t17-039",
+      "es": "pantalla negra",
+      "texto": "black screen",
+      "ejemplo": "My computer showed a black screen, so I restarted it.",
+      "pron": "blak SKRIN"
+    },
+    {
+      "id": "a2-t17-040",
+      "es": "de vuelta a la normalidad",
+      "texto": "back to normal",
+      "ejemplo": "After the update, the wifi is back to normal.",
+      "pron": "bak tu NOR-mal"
+    },
+    {
+      "id": "a2-t17-041",
+      "texto": "to log in",
+      "es": "iniciar sesión",
+      "pron": "tu log in",
+      "ipa": "/lɔːɡ ɪn/",
+      "pasado": "logged in",
+      "participio": "logged in",
+      "ejemplo": "I logged in to my account this morning."
+    },
+    {
+      "id": "a2-t17-042",
+      "es": "hace unos minutos",
+      "texto": "a few minutes ago",
+      "ejemplo": "The system crashed a few minutes ago.",
+      "pron": "a FIU MI-nits a-GOU",
+      "nota": "Con 'ago' se usa siempre Past Simple, nunca Present Perfect."
+    }
+  ]
+}

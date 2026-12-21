@@ -1,0 +1,365 @@
+{
+  "tema": 2,
+  "titulo": "Infancia y recuerdos",
+  "conceptos": [
+    {
+      "id": "a2-t02-001",
+      "es": "infancia / niñez",
+      "texto": "childhood",
+      "ejemplo": "My childhood in Peru was very happy.",
+      "pron": "CHAILD-jud",
+      "ipa": "/ˈtʃaɪldhʊd/"
+    },
+    {
+      "id": "a2-t02-002",
+      "es": "recuerdo / memoria",
+      "texto": "memory",
+      "ejemplo": "I have a great memory of that summer.",
+      "pron": "ME-mo-ri",
+      "ipa": "/ˈmeməri/"
+    },
+    {
+      "id": "a2-t02-003",
+      "es": "niño / chico",
+      "texto": "kid",
+      "ejemplo": "When I was a kid, I loved soccer.",
+      "pron": "KID",
+      "tambien": "child (más formal; en EE.UU. y Canadá se oye mucho más kid)"
+    },
+    {
+      "id": "a2-t02-004",
+      "es": "adolescente",
+      "texto": "teenager",
+      "ejemplo": "As a teenager, Joel listened to music every day.",
+      "pron": "TI-nei-yer",
+      "ipa": "/ˈtiːneɪdʒər/",
+      "tambien": "teen"
+    },
+    {
+      "id": "a2-t02-005",
+      "es": "escuela primaria",
+      "texto": "elementary school",
+      "ejemplo": "Laura went to a small elementary school.",
+      "pron": "e-le-MEN-ta-ri skul",
+      "ipa": "/ˌelɪˈmentri skuːl/",
+      "tambien": "grade school · en Reino Unido dicen 'primary school'"
+    },
+    {
+      "id": "a2-t02-006",
+      "es": "secundaria / preparatoria",
+      "texto": "high school",
+      "ejemplo": "Paul played basketball in high school.",
+      "pron": "JAI skul",
+      "nota": "En EE.UU. y Canadá cubre los últimos 4 años antes de la universidad."
+    },
+    {
+      "id": "a2-t02-007",
+      "es": "patio de juegos / parque infantil",
+      "texto": "playground",
+      "ejemplo": "The kids ran and played at the playground.",
+      "pron": "PLEI-graund",
+      "ipa": "/ˈpleɪɡraʊnd/"
+    },
+    {
+      "id": "a2-t02-008",
+      "es": "juguete",
+      "texto": "toy",
+      "ejemplo": "My favorite toy was a small red car.",
+      "pron": "TOI"
+    },
+    {
+      "id": "a2-t02-009",
+      "es": "juego de mesa",
+      "texto": "board game",
+      "ejemplo": "We played board games with our cousins on rainy days.",
+      "pron": "BORD gueim",
+      "ipa": "/ˈbɔːrd ɡeɪm/"
+    },
+    {
+      "id": "a2-t02-010",
+      "es": "dibujo animado / caricatura",
+      "texto": "cartoon",
+      "ejemplo": "I watched cartoons every Saturday morning.",
+      "pron": "kar-TUN",
+      "ipa": "/kɑːrˈtuːn/"
+    },
+    {
+      "id": "a2-t02-011",
+      "es": "cómic / historieta",
+      "texto": "comic book",
+      "ejemplo": "Ben read comic books in his bedroom.",
+      "pron": "KA-mik buk"
+    },
+    {
+      "id": "a2-t02-012",
+      "es": "diario personal",
+      "texto": "diary",
+      "ejemplo": "Emma wrote in her diary every night.",
+      "pron": "DAI-a-ri",
+      "ipa": "/ˈdaɪəri/",
+      "tambien": "journal"
+    },
+    {
+      "id": "a2-t02-013",
+      "es": "álbum (de fotos)",
+      "texto": "album",
+      "ejemplo": "My grandmother showed me an old photo album.",
+      "pron": "AL-bam",
+      "ipa": "/ˈælbəm/"
+    },
+    {
+      "id": "a2-t02-014",
+      "es": "ciudad natal / pueblo natal",
+      "texto": "hometown",
+      "ejemplo": "Arequipa is my hometown, and I love it.",
+      "pron": "JOUM-taun",
+      "ipa": "/ˈhoʊmtaʊn/"
+    },
+    {
+      "id": "a2-t02-015",
+      "es": "pueblo / ciudad pequeña",
+      "texto": "town",
+      "ejemplo": "My parents lived in a quiet town years ago.",
+      "pron": "TAUN",
+      "ipa": "/taʊn/"
+    },
+    {
+      "id": "a2-t02-016",
+      "es": "aldea / pueblito",
+      "texto": "village",
+      "ejemplo": "My grandfather was born in a small mountain village.",
+      "pron": "VI-lich",
+      "ipa": "/ˈvɪlɪdʒ/"
+    },
+    {
+      "id": "a2-t02-017",
+      "es": "uniforme",
+      "texto": "uniform",
+      "ejemplo": "We wore a blue uniform at school.",
+      "pron": "YU-ni-form",
+      "ipa": "/ˈjuːnɪfɔːrm/",
+      "nota": "Lleva artículo 'a' (no 'an') porque suena con /j/: a uniform."
+    },
+    {
+      "id": "a2-t02-018",
+      "es": "recreo (escolar)",
+      "texto": "recess",
+      "ejemplo": "At recess, we played soccer with our classmates.",
+      "pron": "RI-ses",
+      "ipa": "/ˈriːses/",
+      "nota": "Palabra estándar en escuelas de EE.UU. y Canadá para el recreo."
+    },
+    {
+      "id": "a2-t02-019",
+      "es": "estricto",
+      "texto": "strict",
+      "ejemplo": "Our math teacher was very strict, but kind.",
+      "pron": "STRIKT"
+    },
+    {
+      "id": "a2-t02-020",
+      "es": "curioso",
+      "texto": "curious",
+      "ejemplo": "Sofia was a curious child and asked many questions.",
+      "pron": "KIU-ri-es",
+      "ipa": "/ˈkjʊriəs/"
+    },
+    {
+      "id": "a2-t02-021",
+      "es": "tranquilo / callado",
+      "texto": "quiet",
+      "ejemplo": "Our street was very quiet at night.",
+      "pron": "KUAI-et",
+      "ipa": "/ˈkwaɪət/",
+      "nota": "No confundir con quite /kwaɪt/ (bastante)."
+    },
+    {
+      "id": "a2-t02-022",
+      "es": "ruidoso",
+      "texto": "noisy",
+      "ejemplo": "The classroom was noisy before the teacher arrived.",
+      "pron": "NOI-zi",
+      "ipa": "/ˈnɔɪzi/"
+    },
+    {
+      "id": "a2-t02-023",
+      "es": "desordenado",
+      "texto": "messy",
+      "ejemplo": "My bedroom was always messy when I was ten.",
+      "pron": "ME-si"
+    },
+    {
+      "id": "a2-t02-024",
+      "es": "crecer / cultivar",
+      "texto": "to grow",
+      "ejemplo": "My grandmother grew tomatoes and flowers in her garden.",
+      "pron": "tu GROU",
+      "ipa": "/ɡroʊ/",
+      "pasado": "grew",
+      "participio": "grown",
+      "nota": "Con 'up' significa criarse / hacerse adulto: I grew up in Peru."
+    },
+    {
+      "id": "a2-t02-025",
+      "es": "llegar a ser / convertirse en",
+      "texto": "to become",
+      "ejemplo": "My classmate Maria became a doctor.",
+      "pron": "tu bi-KAM",
+      "ipa": "/bɪˈkʌm/",
+      "pasado": "became",
+      "participio": "become"
+    },
+    {
+      "id": "a2-t02-026",
+      "es": "esconder / esconderse",
+      "texto": "to hide",
+      "ejemplo": "The kids hid behind the big tree.",
+      "pron": "tu JAID",
+      "ipa": "/haɪd/",
+      "pasado": "hid",
+      "participio": "hidden"
+    },
+    {
+      "id": "a2-t02-027",
+      "es": "construir / armar",
+      "texto": "to build",
+      "ejemplo": "My dad built a small table in the garage.",
+      "pron": "tu BILD",
+      "ipa": "/bɪld/",
+      "pasado": "built",
+      "participio": "built",
+      "nota": "La 'u' es muda: BILD."
+    },
+    {
+      "id": "a2-t02-028",
+      "es": "extrañar / perder (un bus o clase)",
+      "texto": "to miss",
+      "ejemplo": "I miss my old school and my friends.",
+      "pron": "tu MIS",
+      "ipa": "/mɪs/",
+      "pasado": "missed",
+      "participio": "missed",
+      "nota": "Sirve para extrañar a alguien y también para perder el bus (I missed the bus)."
+    },
+    {
+      "id": "a2-t02-029",
+      "es": "llevarse bien",
+      "texto": "to get along",
+      "literal": "conseguir a lo largo",
+      "ejemplo": "My sister and I always got along well.",
+      "pron": "tu guet a-LONG",
+      "ipa": "/ɡet əˈlɔːŋ/",
+      "pasado": "got along",
+      "participio": "gotten along",
+      "rapido": "ge-da-LONG"
+    },
+    {
+      "id": "a2-t02-030",
+      "es": "hace años",
+      "texto": "years ago",
+      "literal": "años atrás",
+      "ejemplo": "We lived in that house ten years ago.",
+      "pron": "yirz a-GOU",
+      "nota": "ago siempre va AL FINAL: ten years ago (nunca 'ago ten years')."
+    },
+    {
+      "id": "a2-t02-031",
+      "es": "cuando era niño/a",
+      "texto": "when I was a kid",
+      "ejemplo": "When I was a kid, I drew animals every day.",
+      "pron": "uen ai uas a KID",
+      "rapido": "we-nai-wa-za-KID"
+    },
+    {
+      "id": "a2-t02-032",
+      "es": "en aquel entonces / en esa época",
+      "texto": "back then",
+      "literal": "atrás entonces",
+      "ejemplo": "We didn't have phones or wifi back then.",
+      "pron": "bak DEN",
+      "rapido": "bak-DEN"
+    },
+    {
+      "id": "a2-t02-033",
+      "es": "en el pasado",
+      "texto": "in the past",
+      "ejemplo": "Life in our town was slower in the past.",
+      "pron": "in da PAST"
+    },
+    {
+      "id": "a2-t02-034",
+      "es": "en ese momento / por aquel entonces",
+      "texto": "at that time",
+      "ejemplo": "My brother was only five years old at that time.",
+      "pron": "at dat TAIM"
+    },
+    {
+      "id": "a2-t02-035",
+      "es": "los viejos buenos tiempos",
+      "texto": "good old days",
+      "ejemplo": "My grandfather loves talking about the good old days.",
+      "pron": "gud ould DEIZ",
+      "rapido": "gu-doul DEIZ"
+    },
+    {
+      "id": "a2-t02-036",
+      "es": "mejor amigo/a",
+      "texto": "best friend",
+      "ejemplo": "Ana was my best friend in elementary school.",
+      "pron": "best FREND",
+      "rapido": "bes FREND — la t casi desaparece",
+      "tambien": "BFF (en chat)"
+    },
+    {
+      "id": "a2-t02-037",
+      "es": "solía (hábito pasado)",
+      "texto": "used to",
+      "literal": "usado a",
+      "ejemplo": "I used to play chess with my uncle.",
+      "pron": "YUST tu",
+      "ipa": "/ˈjuːst tə/",
+      "rapido": "YUS-tu — la d se pega a la t",
+      "nota": "Para hábitos del pasado que ya no haces hoy."
+    },
+    {
+      "id": "a2-t02-038",
+      "es": "ya no",
+      "texto": "not anymore",
+      "ejemplo": "We don't live in that apartment anymore.",
+      "pron": "nat e-ni-MOR",
+      "nota": "anymore va al final de la frase negativa: I don't live there anymore."
+    },
+    {
+      "id": "a2-t02-039",
+      "es": "durante mucho tiempo",
+      "texto": "for a long time",
+      "ejemplo": "We were classmates for a long time.",
+      "pron": "for a long TAIM",
+      "rapido": "fer a long TAIM"
+    },
+    {
+      "id": "a2-t02-040",
+      "es": "recuerdo cuando",
+      "texto": "I remember when",
+      "ejemplo": "I remember when we went to the beach every summer.",
+      "pron": "ai ri-MEM-ber uen",
+      "rapido": "ai ri-MEM-ber wen"
+    },
+    {
+      "id": "a2-t02-041",
+      "es": "al crecer / durante la niñez",
+      "texto": "growing up",
+      "ejemplo": "Growing up in a small town was quiet and safe.",
+      "pron": "GROU-ing AP",
+      "rapido": "grou-ing-AP"
+    },
+    {
+      "id": "a2-t02-042",
+      "es": "todo el tiempo / a cada rato",
+      "texto": "all the time",
+      "ejemplo": "My cousins and I hung out in the backyard all the time.",
+      "pron": "ol da TAIM",
+      "rapido": "ol-da-TAIM"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "tema": 19,
+  "titulo": "Planes y compromisos",
+  "conceptos": [
+    {
+      "id": "a2-t19-001",
+      "texto": "planner",
+      "es": "agenda / planificador",
+      "pron": "PLA-ner",
+      "ipa": "/ˈplænər/",
+      "ejemplo": "I write all my plans in my planner."
+    },
+    {
+      "id": "a2-t19-002",
+      "es": "programación de horarios",
+      "texto": "scheduling",
+      "ejemplo": "Scheduling our outing for Saturday is easy.",
+      "pron": "SKE-yu-ling",
+      "ipa": "/ˈskedʒuːlɪŋ/"
+    },
+    {
+      "id": "a2-t19-003",
+      "texto": "get-together",
+      "es": "reunión informal / junta",
+      "pron": "GET-te-ge-der",
+      "ejemplo": "We are having a small get-together on Saturday."
+    },
+    {
+      "id": "a2-t19-004",
+      "es": "calendario",
+      "texto": "calendar",
+      "ejemplo": "Let's put the event on our calendar.",
+      "pron": "KA-len-der",
+      "ipa": "/ˈkæləndər/"
+    },
+    {
+      "id": "a2-t19-005",
+      "es": "recordatorio",
+      "texto": "reminder",
+      "ejemplo": "I'm going to save a reminder on my phone.",
+      "pron": "ri-MAIN-der",
+      "ipa": "/rɪˈmaɪndər/"
+    },
+    {
+      "id": "a2-t19-006",
+      "texto": "gathering",
+      "es": "reunión social / encuentro",
+      "pron": "GA-de-ring",
+      "ipa": "/ˈɡæðərɪŋ/",
+      "ejemplo": "We are going to a family gathering on Sunday."
+    },
+    {
+      "id": "a2-t19-007",
+      "es": "sede, lugar del evento",
+      "texto": "venue",
+      "ejemplo": "The venue is near the city center.",
+      "pron": "VE-niu",
+      "ipa": "/ˈvenjuː/"
+    },
+    {
+      "id": "a2-t19-008",
+      "es": "disponible",
+      "texto": "available",
+      "ejemplo": "Are you available on Thursday afternoon?",
+      "pron": "a-VEI-la-bol",
+      "ipa": "/əˈveɪləbəl/"
+    },
+    {
+      "id": "a2-t19-009",
+      "es": "no disponible",
+      "texto": "unavailable",
+      "ejemplo": "Paul is unavailable tomorrow morning because of work.",
+      "pron": "an-a-VEI-la-bol",
+      "ipa": "/ˌʌnəˈveɪləbəl/"
+    },
+    {
+      "id": "a2-t19-010",
+      "es": "compromiso",
+      "texto": "commitment",
+      "ejemplo": "Laura has a family commitment this Sunday.",
+      "pron": "ko-MIT-ment",
+      "ipa": "/kəˈmɪtmənt/"
+    },
+    {
+      "id": "a2-t19-011",
+      "es": "acuerdo, preparativo",
+      "texto": "arrangement",
+      "ejemplo": "We're making an arrangement for our trip to Toronto.",
+      "pron": "a-REINCH-ment",
+      "ipa": "/əˈreɪndʒmənt/"
+    },
+    {
+      "id": "a2-t19-012",
+      "es": "confirmación",
+      "texto": "confirmation",
+      "ejemplo": "I got the hotel confirmation by email.",
+      "pron": "kan-fer-MEI-shon",
+      "ipa": "/ˌkɑːnfərˈmeɪʃən/"
+    },
+    {
+      "id": "a2-t19-013",
+      "es": "cancelación",
+      "texto": "cancellation",
+      "ejemplo": "There is no fee for a cancellation in advance.",
+      "pron": "kan-se-LEI-shon",
+      "ipa": "/ˌkænsəˈleɪʃən/",
+      "nota": "En EE.UU. el sustantivo lleva doble L (cancellation), pero el pasado lleva una (canceled)."
+    },
+    {
+      "id": "a2-t19-014",
+      "texto": "agenda",
+      "es": "agenda / orden del día",
+      "pron": "a-YEN-da",
+      "ipa": "/əˈdʒendə/",
+      "ejemplo": "What is on our agenda for Monday morning?"
+    },
+    {
+      "id": "a2-t19-015",
+      "texto": "companion",
+      "es": "compañero de viaje o plan",
+      "pron": "kem-PAN-ien",
+      "ipa": "/kəmˈpænjən/",
+      "ejemplo": "My mom is my favorite travel companion."
+    },
+    {
+      "id": "a2-t19-016",
+      "texto": "organizer",
+      "es": "organizador / organizadora",
+      "pron": "OR-ge-nai-zer",
+      "ipa": "/ˈɔːrɡənaɪzər/",
+      "ejemplo": "Laura is the organizer of our weekend trip."
+    },
+    {
+      "id": "a2-t19-017",
+      "es": "salida, paseo",
+      "texto": "outing",
+      "ejemplo": "We're planning a weekend outing to the lake.",
+      "pron": "AU-ting",
+      "ipa": "/ˈaʊtɪŋ/",
+      "rapido": "AU-ding — la t suena d suave"
+    },
+    {
+      "id": "a2-t19-018",
+      "es": "franja horaria, turno",
+      "texto": "time slot",
+      "ejemplo": "The three o'clock time slot is still available.",
+      "pron": "TAIM slat",
+      "ipa": "/taɪm slɑːt/"
+    },
+    {
+      "id": "a2-t19-019",
+      "es": "día de semana",
+      "texto": "weekday",
+      "ejemplo": "I'm very busy on a weekday, so let's meet on Sunday.",
+      "pron": "UIK-dei",
+      "ipa": "/ˈwiːkdeɪ/",
+      "nota": "De lunes a viernes; el opuesto es weekend."
+    },
+    {
+      "id": "a2-t19-020",
+      "es": "flexible",
+      "texto": "flexible",
+      "ejemplo": "My schedule is flexible this Friday.",
+      "pron": "FLEK-si-bol",
+      "ipa": "/ˈfleksəbəl/"
+    },
+    {
+      "id": "a2-t19-021",
+      "texto": "tentative",
+      "es": "tentativo / por confirmar",
+      "pron": "TEN-te-tiv",
+      "ipa": "/ˈtentətɪv/",
+      "ejemplo": "We have a tentative plan for Friday evening."
+    },
+    {
+      "id": "a2-t19-022",
+      "texto": "booked solid",
+      "es": "totalmente ocupado (agenda llena)",
+      "pron": "bukt SA-lid",
+      "ejemplo": "My calendar is booked solid this week."
+    },
+    {
+      "id": "a2-t19-023",
+      "es": "próximo, por venir",
+      "texto": "upcoming",
+      "ejemplo": "We are excited about our upcoming trip.",
+      "pron": "AP-ka-ming",
+      "ipa": "/ˈʌpkʌmɪŋ/"
+    },
+    {
+      "id": "a2-t19-024",
+      "es": "de antemano",
+      "texto": "beforehand",
+      "ejemplo": "Please text me beforehand if you can't come.",
+      "pron": "bi-FOR-jand",
+      "ipa": "/bɪˈfɔːrhænd/"
+    },
+    {
+      "id": "a2-t19-025",
+      "es": "organizar, coordinar",
+      "texto": "to arrange",
+      "ejemplo": "Ana is going to arrange dinner for ten people.",
+      "pron": "tu a-REINCH",
+      "ipa": "/əˈreɪndʒ/",
+      "pasado": "arranged",
+      "participio": "arranged"
+    },
+    {
+      "id": "a2-t19-026",
+      "es": "reprogramar",
+      "texto": "to reschedule",
+      "ejemplo": "I need to reschedule my appointment for Monday.",
+      "pron": "tu ri-SKE-yul",
+      "ipa": "/ˌriːˈskedʒuːl/",
+      "pasado": "rescheduled",
+      "participio": "rescheduled"
+    },
+    {
+      "id": "a2-t19-027",
+      "texto": "to invite over",
+      "es": "invitar a casa",
+      "pron": "tu in-VAIT OU-ver",
+      "ipa": "/ɪnˈvaɪt ˈoʊvər/",
+      "pasado": "invited over",
+      "participio": "invited over",
+      "ejemplo": "We are inviting our friends over for dinner."
+    },
+    {
+      "id": "a2-t19-028",
+      "es": "cancelar",
+      "texto": "to cancel",
+      "ejemplo": "They canceled the outing because of the rain.",
+      "pron": "tu KAN-sel",
+      "ipa": "/ˈkænsəl/",
+      "pasado": "canceled",
+      "participio": "canceled",
+      "nota": "En EE.UU. se escribe canceled con una sola L."
+    },
+    {
+      "id": "a2-t19-029",
+      "es": "aparecer, llegar a una cita",
+      "texto": "to show up",
+      "literal": "mostrar arriba",
+      "ejemplo": "Emma is going to show up at six with her sister.",
+      "pron": "tu shou AP",
+      "ipa": "/ʃoʊ ʌp/",
+      "pasado": "showed up",
+      "participio": "shown up",
+      "rapido": "shou-WAP"
+    },
+    {
+      "id": "a2-t19-030",
+      "texto": "to join",
+      "es": "unirse / acompañar",
+      "pron": "tu yoin",
+      "ipa": "/dʒɔɪn/",
+      "pasado": "joined",
+      "participio": "joined",
+      "ejemplo": "Are you going to join us tonight?"
+    },
+    {
+      "id": "a2-t19-031",
+      "es": "tengo muchas ganas, lo espero con ilusión",
+      "texto": "I'm looking forward to it",
+      "literal": "estoy mirando hacia adelante a eso",
+      "ejemplo": "We're visiting Vancouver next month, and I'm looking forward to it!",
+      "pron": "aim LU-king FOR-uerd tu it",
+      "rapido": "aim lu-kin FOR-wer-du-it"
+    },
+    {
+      "id": "a2-t19-032",
+      "es": "cuenta conmigo",
+      "texto": "count me in",
+      "literal": "cuéntame adentro",
+      "ejemplo": "Are you going to the soccer game? Count me in!",
+      "pron": "kaunt mi IN",
+      "ipa": "/kaʊnt miː ɪn/",
+      "nota": "El opuesto es 'count me out' (no cuentes conmigo)."
+    },
+    {
+      "id": "a2-t19-033",
+      "es": "¿a qué hora te conviene?",
+      "texto": "what time works for you?",
+      "literal": "¿qué hora trabaja para ti?",
+      "ejemplo": "We're meeting tomorrow. What time works for you?",
+      "pron": "uat TAIM uerks for yu",
+      "rapido": "wa-TAIM uerks fer-yu"
+    },
+    {
+      "id": "a2-t19-034",
+      "es": "me parece bien, me sirve",
+      "texto": "that works for me",
+      "literal": "eso trabaja para mí",
+      "ejemplo": "Four o'clock at the café? Yes, that works for me.",
+      "pron": "dat UERKS for mi",
+      "rapido": "da-TUERKS fer-mi",
+      "tambien": "sounds good · works for me"
+    },
+    {
+      "id": "a2-t19-035",
+      "es": "anotémoslo tentativamente",
+      "texto": "let's pencil it in",
+      "literal": "pongámoslo con lápiz adentro",
+      "ejemplo": "Let's pencil it in for Friday and confirm on Thursday.",
+      "pron": "lets PEN-sil it IN",
+      "rapido": "lets PEN-se-li-DIN",
+      "nota": "Como escribir con lápiz para poder borrar si cambia el horario."
+    },
+    {
+      "id": "a2-t19-036",
+      "es": "surgió un imprevisto",
+      "texto": "something came up",
+      "literal": "algo vino arriba",
+      "ejemplo": "Sorry, something came up at work, so I need to reschedule.",
+      "pron": "SAM-zing keim AP",
+      "rapido": "SAM-zin kei-MAP"
+    },
+    {
+      "id": "a2-t19-037",
+      "texto": "ahead of time",
+      "es": "con anticipación",
+      "pron": "a-JED ev taim",
+      "ejemplo": "Let us confirm the table ahead of time."
+    },
+    {
+      "id": "a2-t19-038",
+      "es": "con anticipación",
+      "texto": "in advance",
+      "literal": "en avance",
+      "ejemplo": "We are buying our train tickets two weeks in advance.",
+      "pron": "in ad-VANS",
+      "ipa": "/ɪn ædˈvæns/"
+    },
+    {
+      "id": "a2-t19-039",
+      "es": "con poco aviso",
+      "texto": "on short notice",
+      "literal": "en aviso corto",
+      "ejemplo": "Sorry to cancel on short notice.",
+      "pron": "an short NOU-tis",
+      "ipa": "/ɑːn ʃɔːrt ˈnoʊtɪs/",
+      "rapido": "an short NOU-dis"
+    },
+    {
+      "id": "a2-t19-040",
+      "es": "¿estás libre el...?",
+      "texto": "are you free on...?",
+      "ejemplo": "Are you free on Saturday afternoon for coffee?",
+      "pron": "ar yu FRI an",
+      "rapido": "ar-ya FRI an"
+    },
+    {
+      "id": "a2-t19-041",
+      "es": "reserva la fecha",
+      "texto": "save the date",
+      "literal": "guarda la fecha",
+      "ejemplo": "Save the date! My birthday party is on May tenth.",
+      "pron": "seiv de DEIT"
+    },
+    {
+      "id": "a2-t19-042",
+      "es": "voy llegando tarde",
+      "texto": "I'm running late",
+      "literal": "estoy corriendo tarde",
+      "ejemplo": "I'm running late, so I'm going to arrive at seven fifteen.",
+      "pron": "aim RA-ning LEIT",
+      "rapido": "aim ra-nin LEIT",
+      "tambien": "I'm behind schedule"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "tema": 3,
+  "titulo": "Viajes y excursiones",
+  "conceptos": [
+    {
+      "id": "a2-t03-001",
+      "es": "excursión",
+      "texto": "excursion",
+      "ejemplo": "We went on a mountain excursion last Sunday.",
+      "pron": "ik-SKER-shon",
+      "ipa": "/ɪkˈskɜːrʒən/"
+    },
+    {
+      "id": "a2-t03-002",
+      "es": "aventura",
+      "texto": "adventure",
+      "ejemplo": "Our trip to Canada was an awesome adventure.",
+      "pron": "ad-VEN-cher",
+      "ipa": "/ədˈventʃər/"
+    },
+    {
+      "id": "a2-t03-003",
+      "es": "mochila",
+      "texto": "backpack",
+      "ejemplo": "Joel packed water and snacks in his backpack.",
+      "pron": "BAK-pak",
+      "ipa": "/ˈbækpæk/",
+      "tambien": "en Reino Unido también dicen 'rucksack'"
+    },
+    {
+      "id": "a2-t03-004",
+      "es": "carpa / tienda de campaña",
+      "texto": "tent",
+      "ejemplo": "We slept in a tent near the lake.",
+      "pron": "TENT"
+    },
+    {
+      "id": "a2-t03-005",
+      "es": "sendero / ruta de caminata",
+      "texto": "trail",
+      "ejemplo": "The forest trail was long but beautiful.",
+      "pron": "TREIL",
+      "ipa": "/treɪl/"
+    },
+    {
+      "id": "a2-t03-006",
+      "es": "vista / paisaje",
+      "texto": "view",
+      "ejemplo": "We saw an awesome view from the mountain.",
+      "pron": "VIU",
+      "ipa": "/vjuː/"
+    },
+    {
+      "id": "a2-t03-007",
+      "es": "isla",
+      "texto": "island",
+      "ejemplo": "We took a boat to a small island.",
+      "pron": "AI-land",
+      "ipa": "/ˈaɪlənd/",
+      "nota": "La 's' es completamente muda: AI-land."
+    },
+    {
+      "id": "a2-t03-008",
+      "es": "valle",
+      "texto": "valley",
+      "ejemplo": "The green valley was between two big mountains.",
+      "pron": "VA-li",
+      "ipa": "/ˈvæli/"
+    },
+    {
+      "id": "a2-t03-009",
+      "es": "cascada / catarata",
+      "texto": "waterfall",
+      "ejemplo": "Ana took pictures near the waterfall.",
+      "pron": "UO-ter-fol",
+      "ipa": "/ˈwɔːtərfɔːl/"
+    },
+    {
+      "id": "a2-t03-010",
+      "es": "costa",
+      "texto": "coast",
+      "ejemplo": "We drove along the coast on Saturday.",
+      "pron": "KOUST",
+      "ipa": "/koʊst/"
+    },
+    {
+      "id": "a2-t03-011",
+      "es": "campamento / zona de camping",
+      "texto": "campsite",
+      "ejemplo": "We arrived at the campsite before dinner.",
+      "pron": "KAMP-sait",
+      "ipa": "/ˈkæmpsaɪt/"
+    },
+    {
+      "id": "a2-t03-012",
+      "es": "cabaña",
+      "texto": "cabin",
+      "ejemplo": "Our family stayed in a warm cabin in the forest.",
+      "pron": "KA-bin",
+      "ipa": "/ˈkæbɪn/"
+    },
+    {
+      "id": "a2-t03-013",
+      "es": "ferri / transbordador",
+      "texto": "ferry",
+      "ejemplo": "We took the ferry to Vancouver Island.",
+      "pron": "FE-ri",
+      "ipa": "/ˈferi/"
+    },
+    {
+      "id": "a2-t03-014",
+      "es": "ruta / recorrido",
+      "texto": "route",
+      "ejemplo": "Paul chose the scenic route along the lake.",
+      "pron": "RUT",
+      "ipa": "/ruːt/",
+      "tambien": "en EE.UU. también se pronuncia RAUT (/raʊt/)"
+    },
+    {
+      "id": "a2-t03-015",
+      "es": "turismo / recorrido turístico",
+      "texto": "sightseeing",
+      "ejemplo": "We did a lot of sightseeing in Toronto.",
+      "pron": "SAIT-si-ing",
+      "ipa": "/ˈsaɪtsiːɪŋ/"
+    },
+    {
+      "id": "a2-t03-016",
+      "es": "senderismo / caminata en montaña",
+      "texto": "hiking",
+      "ejemplo": "Maria loves hiking in the mountains on the weekend.",
+      "pron": "JAI-king",
+      "ipa": "/ˈhaɪkɪŋ/"
+    },
+    {
+      "id": "a2-t03-017",
+      "es": "linterna",
+      "texto": "flashlight",
+      "ejemplo": "Bring a flashlight for the campsite at night.",
+      "pron": "FLASH-lait",
+      "tambien": "en Reino Unido dicen 'torch'"
+    },
+    {
+      "id": "a2-t03-018",
+      "es": "bloqueador solar",
+      "texto": "sunscreen",
+      "ejemplo": "It was sunny, so I put on sunscreen.",
+      "pron": "SAN-skrin",
+      "tambien": "sunblock"
+    },
+    {
+      "id": "a2-t03-019",
+      "es": "autopista / carretera principal",
+      "texto": "highway",
+      "ejemplo": "We drove fast on the highway to the coast.",
+      "pron": "JAI-uei",
+      "ipa": "/ˈhaɪweɪ/",
+      "tambien": "freeway · en Reino Unido dicen 'motorway'"
+    },
+    {
+      "id": "a2-t03-020",
+      "es": "estacionamiento",
+      "texto": "parking lot",
+      "ejemplo": "We left our car in the parking lot near the trail.",
+      "pron": "PAR-king lat",
+      "tambien": "en Reino Unido dicen 'car park'"
+    },
+    {
+      "id": "a2-t03-021",
+      "es": "pintoresco / con buena vista",
+      "texto": "scenic",
+      "ejemplo": "The train ride along the coast was very scenic.",
+      "pron": "SI-nik",
+      "ipa": "/ˈsiːnɪk/",
+      "nota": "La 'c' inicial después de la 's' es muda: SI-nik."
+    },
+    {
+      "id": "a2-t03-022",
+      "es": "tranquilo / apacible",
+      "texto": "peaceful",
+      "ejemplo": "The lake was quiet and peaceful in the morning.",
+      "pron": "PIS-ful",
+      "ipa": "/ˈpiːsfəl/"
+    },
+    {
+      "id": "a2-t03-023",
+      "es": "inolvidable",
+      "texto": "unforgettable",
+      "ejemplo": "Our road trip to the valley was unforgettable.",
+      "pron": "an-for-GUE-ta-bol",
+      "ipa": "/ˌʌnfərˈɡetəbəl/"
+    },
+    {
+      "id": "a2-t03-024",
+      "es": "atrapar / tomar (un bus o tren)",
+      "texto": "to catch",
+      "ejemplo": "We ran and caught the early train.",
+      "pron": "tu KACH",
+      "ipa": "/kætʃ/",
+      "pasado": "caught",
+      "participio": "caught",
+      "nota": "caught se pronuncia KOT (/kɔːt/)."
+    },
+    {
+      "id": "a2-t03-025",
+      "es": "elegir / escoger",
+      "texto": "to choose",
+      "ejemplo": "Emma chose the window seat on the plane.",
+      "pron": "tu CHUZ",
+      "ipa": "/tʃuːz/",
+      "pasado": "chose",
+      "participio": "chosen"
+    },
+    {
+      "id": "a2-t03-026",
+      "es": "montar / viajar en (bici, bus)",
+      "texto": "to ride",
+      "ejemplo": "Lucas rode his bike along the river trail.",
+      "pron": "tu RAID",
+      "ipa": "/raɪd/",
+      "pasado": "rode",
+      "participio": "ridden"
+    },
+    {
+      "id": "a2-t03-027",
+      "es": "perderse",
+      "texto": "to get lost",
+      "literal": "ponerse perdido",
+      "ejemplo": "We got lost in the forest without a map.",
+      "pron": "tu guet LOST",
+      "ipa": "/ɡet lɔːst/",
+      "pasado": "got lost",
+      "participio": "gotten lost",
+      "nota": "En inglés norteamericano el participio es gotten lost."
+    },
+    {
+      "id": "a2-t03-028",
+      "es": "explorar / recorrer",
+      "texto": "to explore",
+      "ejemplo": "They explored the old city center on foot.",
+      "pron": "tu ik-SPLOR",
+      "ipa": "/ɪkˈsplɔːr/",
+      "pasado": "explored",
+      "participio": "explored"
+    },
+    {
+      "id": "a2-t03-029",
+      "es": "escalar / subir",
+      "texto": "to climb",
+      "ejemplo": "We climbed a small mountain and saw the lake.",
+      "pron": "tu KLAIM",
+      "ipa": "/klaɪm/",
+      "pasado": "climbed",
+      "participio": "climbed",
+      "nota": "La 'b' final es muda: KLAIM."
+    },
+    {
+      "id": "a2-t03-030",
+      "es": "en camino",
+      "texto": "on my way",
+      "ejemplo": "I am on my way to the train station now.",
+      "pron": "on mai UEI",
+      "rapido": "on-mai-UEI",
+      "tambien": "OMW (en chat)"
+    },
+    {
+      "id": "a2-t03-031",
+      "es": "viaje por carretera",
+      "texto": "road trip",
+      "ejemplo": "Last summer, we took a road trip in Canada.",
+      "pron": "ROUD trip"
+    },
+    {
+      "id": "a2-t03-032",
+      "es": "excursión de un día",
+      "texto": "day trip",
+      "ejemplo": "We took a day trip to a quiet town near Lima.",
+      "pron": "DEI trip",
+      "nota": "Ida y vuelta el mismo día, sin pasar la noche."
+    },
+    {
+      "id": "a2-t03-033",
+      "es": "tomar fotos",
+      "texto": "take pictures",
+      "literal": "tomar imágenes",
+      "ejemplo": "Tourists love to take pictures of the waterfall.",
+      "pron": "teik PIK-cherz",
+      "tambien": "take photos"
+    },
+    {
+      "id": "a2-t03-034",
+      "es": "hacer turismo / recorrer lugares",
+      "texto": "go sightseeing",
+      "ejemplo": "We went sightseeing in Montreal on Saturday.",
+      "pron": "gou SAIT-si-ing"
+    },
+    {
+      "id": "a2-t03-035",
+      "es": "ir de campamento / acampar",
+      "texto": "go camping",
+      "ejemplo": "My friends went camping in the forest last weekend.",
+      "pron": "gou KAM-ping"
+    },
+    {
+      "id": "a2-t03-036",
+      "es": "boleto de ida y vuelta",
+      "texto": "round-trip ticket",
+      "ejemplo": "I bought a round-trip ticket to Ottawa.",
+      "pron": "raund-trip TI-ket",
+      "tambien": "en Reino Unido dicen 'return ticket'"
+    },
+    {
+      "id": "a2-t03-037",
+      "es": "boleto solo de ida",
+      "texto": "one-way ticket",
+      "ejemplo": "Ben only needed a one-way ticket to Toronto.",
+      "pron": "uan-uei TI-ket",
+      "tambien": "en Reino Unido dicen 'single ticket'"
+    },
+    {
+      "id": "a2-t03-038",
+      "es": "temprano en la mañana",
+      "texto": "early in the morning",
+      "ejemplo": "We woke up early in the morning to catch the ferry.",
+      "pron": "ER-li in da MOR-ning",
+      "rapido": "er-li-in-da-MOR-ning"
+    },
+    {
+      "id": "a2-t03-039",
+      "es": "en medio de",
+      "texto": "in the middle of",
+      "ejemplo": "Our cabin was in the middle of the forest.",
+      "pron": "in da MI-del ov",
+      "rapido": "in-da-MI-del-ov"
+    },
+    {
+      "id": "a2-t03-040",
+      "es": "muy lejos / lejano",
+      "texto": "far away",
+      "ejemplo": "The island was far away from the city.",
+      "pron": "far a-UEI",
+      "rapido": "fa-ra-UEI"
+    },
+    {
+      "id": "a2-t03-041",
+      "es": "vale la pena",
+      "texto": "worth it",
+      "literal": "valioso eso",
+      "ejemplo": "The trail was hard, but the view was worth it.",
+      "pron": "UERZ it",
+      "ipa": "/ˈwɜːrθ ɪt/",
+      "rapido": "UER-zit"
+    },
+    {
+      "id": "a2-t03-042",
+      "es": "¡qué vista!",
+      "texto": "What a view!",
+      "ejemplo": "Look at the valley and the lake. What a view!",
+      "pron": "uat a VIU",
+      "rapido": "wa-da-VIU — la t suena como d suave"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "tema": 22,
+  "titulo": "Reclamos y atención al cliente",
+  "conceptos": [
+    {
+      "id": "a2-t22-001",
+      "texto": "to reply",
+      "es": "responder (un mensaje/correo)",
+      "pron": "tu ri-PLAI",
+      "ipa": "/rɪˈplaɪ/",
+      "pasado": "replied",
+      "participio": "replied",
+      "ejemplo": "Customer service replied to my email today."
+    },
+    {
+      "id": "a2-t22-002",
+      "es": "cambio (de producto)",
+      "texto": "exchange",
+      "ejemplo": "I'd like an exchange for a bigger size, please.",
+      "pron": "iks-CHEINCH",
+      "ipa": "/ɪksˈtʃeɪndʒ/"
+    },
+    {
+      "id": "a2-t22-003",
+      "es": "garantía",
+      "texto": "warranty",
+      "ejemplo": "Does this phone come with a one-year warranty?",
+      "pron": "UOR-an-ti",
+      "ipa": "/ˈwɔːrənti/",
+      "rapido": "UOR-en-i"
+    },
+    {
+      "id": "a2-t22-004",
+      "es": "dañado",
+      "texto": "damaged",
+      "ejemplo": "The package arrived damaged yesterday.",
+      "pron": "DA-michd",
+      "ipa": "/ˈdæmɪdʒd/"
+    },
+    {
+      "id": "a2-t22-005",
+      "es": "faltante, que falta",
+      "texto": "missing",
+      "ejemplo": "One part is missing from my online order.",
+      "pron": "MI-sing",
+      "ipa": "/ˈmɪsɪŋ/"
+    },
+    {
+      "id": "a2-t22-006",
+      "es": "atención al cliente",
+      "texto": "customer service",
+      "ejemplo": "I called customer service about my missing package.",
+      "pron": "KAS-to-mer SER-vis",
+      "ipa": "/ˈkʌstəmər ˈsɜːrvɪs/"
+    },
+    {
+      "id": "a2-t22-007",
+      "es": "representante, agente",
+      "texto": "representative",
+      "ejemplo": "A polite representative helped me solve the issue.",
+      "pron": "re-pri-ZEN-ta-tiv",
+      "ipa": "/ˌreprɪˈzentətɪv/",
+      "tambien": "rep (forma corta común)"
+    },
+    {
+      "id": "a2-t22-008",
+      "es": "educado, cortés",
+      "texto": "polite",
+      "ejemplo": "It's always better to stay polite when you complain.",
+      "pron": "po-LAIT",
+      "ipa": "/pəˈlaɪt/"
+    },
+    {
+      "id": "a2-t22-009",
+      "es": "grosero, maleducado",
+      "texto": "rude",
+      "ejemplo": "The waiter was rude, so Paul spoke with the manager.",
+      "pron": "RUD",
+      "ipa": "/ruːd/"
+    },
+    {
+      "id": "a2-t22-010",
+      "es": "reclamo, queja",
+      "texto": "complaint",
+      "ejemplo": "Ana sent a polite complaint by email.",
+      "pron": "kom-PLEINT",
+      "ipa": "/kəmˈpleɪnt/",
+      "nota": "En inglés se dice 'make a complaint' o 'file a complaint'."
+    },
+    {
+      "id": "a2-t22-011",
+      "texto": "line",
+      "es": "línea / fila",
+      "pron": "lain",
+      "ipa": "/laɪn/",
+      "ejemplo": "Please hold the line for one minute."
+    },
+    {
+      "id": "a2-t22-012",
+      "es": "política, reglamento",
+      "texto": "policy",
+      "ejemplo": "Our store policy gives you thirty days to return shoes.",
+      "pron": "PA-li-si",
+      "ipa": "/ˈpɑːləsi/"
+    },
+    {
+      "id": "a2-t22-013",
+      "es": "crédito de tienda, vale",
+      "texto": "store credit",
+      "ejemplo": "Without a receipt, they can only offer store credit.",
+      "pron": "stor KRE-dit",
+      "ipa": "/stɔːr ˈkredɪt/",
+      "nota": "Muy común en tiendas de EE.UU. y Canadá cuando no dan reembolso en efectivo."
+    },
+    {
+      "id": "a2-t22-014",
+      "es": "número de pedido",
+      "texto": "order number",
+      "ejemplo": "Could you tell me your order number, please?",
+      "pron": "OR-der NAM-ber"
+    },
+    {
+      "id": "a2-t22-015",
+      "es": "paquete",
+      "texto": "package",
+      "ejemplo": "My package didn't arrive on Tuesday.",
+      "pron": "PA-kich",
+      "ipa": "/ˈpækɪdʒ/",
+      "tambien": "parcel (más británico o de correos formales)"
+    },
+    {
+      "id": "a2-t22-016",
+      "es": "entrega, envío",
+      "texto": "delivery",
+      "ejemplo": "There was a two-day delay in the delivery.",
+      "pron": "di-LI-ve-ri",
+      "ipa": "/dɪˈlɪvəri/"
+    },
+    {
+      "id": "a2-t22-017",
+      "es": "defectuoso",
+      "texto": "defective",
+      "ejemplo": "This camera is defective, so I'd like to replace it.",
+      "pron": "di-FEK-tiv",
+      "ipa": "/dɪˈfektɪv/"
+    },
+    {
+      "id": "a2-t22-018",
+      "es": "molestia, inconveniente",
+      "texto": "inconvenience",
+      "ejemplo": "We apologize for the inconvenience with your order.",
+      "pron": "in-kon-VI-niens",
+      "ipa": "/ˌɪnkənˈviːnjəns/"
+    },
+    {
+      "id": "a2-t22-019",
+      "es": "envío, despacho",
+      "texto": "shipping",
+      "ejemplo": "Shipping is free if you spend fifty dollars.",
+      "pron": "SHI-ping",
+      "ipa": "/ˈʃɪpɪŋ/"
+    },
+    {
+      "id": "a2-t22-020",
+      "es": "reemplazo",
+      "texto": "replacement",
+      "ejemplo": "They'll send a free replacement tomorrow morning.",
+      "pron": "ri-PLEIS-ment",
+      "ipa": "/rɪˈpleɪsmənt/"
+    },
+    {
+      "id": "a2-t22-021",
+      "es": "satisfecho",
+      "texto": "satisfied",
+      "ejemplo": "Maria was very satisfied with the fast refund.",
+      "pron": "SA-tis-faid",
+      "ipa": "/ˈsætɪsfaɪd/"
+    },
+    {
+      "id": "a2-t22-022",
+      "es": "inaceptable",
+      "texto": "unacceptable",
+      "ejemplo": "Waiting three weeks for a reply is unacceptable.",
+      "pron": "an-ak-SEP-ta-bol",
+      "ipa": "/ˌʌnəkˈseptəbəl/"
+    },
+    {
+      "id": "a2-t22-023",
+      "texto": "helpful",
+      "es": "servicial / útil",
+      "pron": "JELP-fel",
+      "ipa": "/ˈhelpfəl/",
+      "ejemplo": "The store representative was very helpful."
+    },
+    {
+      "id": "a2-t22-024",
+      "es": "justo, razonable",
+      "texto": "fair",
+      "ejemplo": "A full refund or a free replacement sounds fair.",
+      "pron": "FER",
+      "ipa": "/fer/"
+    },
+    {
+      "id": "a2-t22-025",
+      "es": "quejarse, reclamar",
+      "texto": "to complain",
+      "ejemplo": "Laura didn't want to complain, but the soup was cold.",
+      "pron": "tu kom-PLEIN",
+      "ipa": "/kəmˈpleɪn/",
+      "pasado": "complained",
+      "participio": "complained",
+      "nota": "Se usa 'complain about' (quejarse de): complain about the price."
+    },
+    {
+      "id": "a2-t22-026",
+      "es": "cambiar (un producto por otro)",
+      "texto": "to exchange",
+      "ejemplo": "Could I exchange these black boots for brown ones?",
+      "pron": "tu iks-CHEINCH",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pasado": "exchanged",
+      "participio": "exchanged"
+    },
+    {
+      "id": "a2-t22-027",
+      "es": "devolver",
+      "texto": "to return",
+      "ejemplo": "I'd like to return this sweater; it's the wrong size.",
+      "pron": "tu ri-TERN",
+      "ipa": "/rɪˈtɜːrn/",
+      "pasado": "returned",
+      "participio": "returned"
+    },
+    {
+      "id": "a2-t22-028",
+      "texto": "to explain",
+      "es": "explicar",
+      "pron": "tu ik-SPLEIN",
+      "ipa": "/ɪkˈspleɪn/",
+      "pasado": "explained",
+      "participio": "explained",
+      "ejemplo": "Could you explain the return policy?"
+    },
+    {
+      "id": "a2-t22-029",
+      "texto": "to cancel an order",
+      "es": "cancelar un pedido",
+      "pron": "tu KAN-sel an OR-der",
+      "ejemplo": "I would like to cancel an order from yesterday."
+    },
+    {
+      "id": "a2-t22-030",
+      "es": "entregar, enviar",
+      "texto": "to deliver",
+      "ejemplo": "They delivered the package to the wrong address.",
+      "pron": "tu di-LI-ver",
+      "ipa": "/dɪˈlɪvər/",
+      "pasado": "delivered",
+      "participio": "delivered"
+    },
+    {
+      "id": "a2-t22-031",
+      "es": "¿podría repetir eso?",
+      "texto": "Could you say that again?",
+      "ejemplo": "Sorry, the phone line is bad. Could you say that again?",
+      "pron": "kud yu sei dat a-GUEN",
+      "rapido": "ku-ya sei da-da-GUEN"
+    },
+    {
+      "id": "a2-t22-032",
+      "es": "me gustaría hablar con...",
+      "texto": "I'd like to speak with...",
+      "ejemplo": "Hello, I'd like to speak with the store manager, please.",
+      "pron": "aid laik tu SPIK uiz",
+      "rapido": "aid LAIK-ta spik uiz",
+      "tambien": "I'd like to talk to..."
+    },
+    {
+      "id": "a2-t22-033",
+      "es": "¿le importaría...?",
+      "texto": "Would you mind...?",
+      "literal": "¿te importaría (en tu mente)...?",
+      "ejemplo": "Would you mind checking my order number?",
+      "pron": "uud yu MAIND",
+      "ipa": "/wʊd juː maɪnd/",
+      "rapido": "uu-ya MAIND",
+      "nota": "El verbo que sigue va en -ing (Would you mind waiting?) y para decir que sí ayudas, respondes 'Not at all!'."
+    },
+    {
+      "id": "a2-t22-034",
+      "es": "¿podría ayudarme con...?",
+      "texto": "Could you help me with...?",
+      "ejemplo": "Could you help me with a refund for this ticket?",
+      "pron": "kud yu JELP mi uiz",
+      "rapido": "ku-ya JELP mi uiz"
+    },
+    {
+      "id": "a2-t22-035",
+      "es": "quisiera un reembolso completo",
+      "texto": "I'd like a full refund",
+      "ejemplo": "The computer doesn't turn on, so I'd like a full refund.",
+      "pron": "aid laik a ful RI-fand",
+      "rapido": "aid lai-ka ful RI-fand"
+    },
+    {
+      "id": "a2-t22-036",
+      "es": "parece que hay un error",
+      "texto": "there seems to be a mistake",
+      "ejemplo": "Excuse me, there seems to be a mistake on my check.",
+      "pron": "der SIMS tu bi a mis-TEIK",
+      "nota": "Mucho más cortés que decir directamente 'You made a mistake'."
+    },
+    {
+      "id": "a2-t22-037",
+      "es": "esto no es lo que pedí",
+      "texto": "this isn't what I ordered",
+      "ejemplo": "Sorry, this isn't what I ordered; I asked for chicken soup.",
+      "pron": "dis I-zent uat ai OR-derd"
+    },
+    {
+      "id": "a2-t22-038",
+      "es": "disculpe las molestias",
+      "texto": "sorry for the inconvenience",
+      "ejemplo": "We'll fix it today—sorry for the inconvenience.",
+      "pron": "SA-ri for di in-kon-VI-niens"
+    },
+    {
+      "id": "a2-t22-039",
+      "es": "espere un momento, por favor",
+      "texto": "hold on, please",
+      "literal": "sostén encima, por favor",
+      "ejemplo": "Hold on, please. I'll check the store policy right now.",
+      "pron": "jould AN plis",
+      "rapido": "joul-DAN plis"
+    },
+    {
+      "id": "a2-t22-040",
+      "es": "lo pondré en espera",
+      "texto": "I'll put you on hold",
+      "literal": "te pondré en sostener",
+      "ejemplo": "I'll put you on hold for one minute while I call the manager.",
+      "pron": "ail put yu an JOULD",
+      "rapido": "al pu-chu an JOULD"
+    },
+    {
+      "id": "a2-t22-041",
+      "es": "comprobante de compra",
+      "texto": "proof of purchase",
+      "ejemplo": "Could you show me your proof of purchase or receipt?",
+      "pron": "pruf ov PER-ches",
+      "ipa": "/pruːf əv ˈpɜːrtʃəs/",
+      "rapido": "pru-fov PER-ches"
+    },
+    {
+      "id": "a2-t22-042",
+      "es": "¿en qué le puedo ayudar?",
+      "texto": "how can I assist you?",
+      "ejemplo": "Welcome to customer service! How can I assist you today?",
+      "pron": "jau kan ai a-SIST yu",
+      "ipa": "/haʊ kæn aɪ əˈsɪst juː/",
+      "rapido": "jau ke-nai a-SIS-chu",
+      "tambien": "how can I help you?"
+    }
+  ]
+}

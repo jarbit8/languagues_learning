@@ -21,7 +21,7 @@ const BRITANICO = [
   [/\bcolours?\b/gi, 'color(s)', 'ortografía'],
   [/\bcoloured\b/gi, 'colored', 'ortografía'],
   [/\bfavourite\b/gi, 'favorite', 'ortografía'],
-  [/\bneighbou?rs?\b/gi, 'neighbor(s)', 'ortografía'],
+  [/\bneighbours?\b/gi, 'neighbor(s)', 'ortografía'],
   [/\bbehaviour\b/gi, 'behavior', 'ortografía'],
   [/\bflavour\b/gi, 'flavor', 'ortografía'],
   [/\bhumour\b/gi, 'humor', 'ortografía'],

@@ -1,0 +1,394 @@
+{
+  "tema": 8,
+  "titulo": "Servicios y reparaciones",
+  "conceptos": [
+    {
+      "id": "a2-t08-001",
+      "es": "plomero, gasfitero",
+      "texto": "plumber",
+      "ejemplo": "We need to call a plumber because the kitchen pipe has a leak.",
+      "pron": "PLA-mer",
+      "ipa": "/ˈplʌm.ər/",
+      "nota": "La b es completamente muda: PLA-mer."
+    },
+    {
+      "id": "a2-t08-002",
+      "es": "electricista",
+      "texto": "electrician",
+      "ejemplo": "The landlord has to call an electrician for the broken outlet.",
+      "pron": "i-lek-TRI-shan",
+      "ipa": "/ɪˌlekˈtrɪʃ.ən/"
+    },
+    {
+      "id": "a2-t08-003",
+      "es": "técnico",
+      "texto": "technician",
+      "ejemplo": "A technician is going to check out the heater tomorrow morning.",
+      "pron": "tek-NI-shan",
+      "ipa": "/tekˈnɪʃ.ən/"
+    },
+    {
+      "id": "a2-t08-004",
+      "es": "mantenimiento",
+      "texto": "maintenance",
+      "ejemplo": "You have to text maintenance when something breaks in the apartment.",
+      "pron": "MEIN-te-nans",
+      "ipa": "/ˈmeɪn.tən.əns/"
+    },
+    {
+      "id": "a2-t08-005",
+      "es": "daño",
+      "texto": "damage",
+      "ejemplo": "The water leak made big damage to the floor.",
+      "pron": "DA-miy",
+      "ipa": "/ˈdæm.ɪdʒ/"
+    },
+    {
+      "id": "a2-t08-006",
+      "es": "fuga, gotera",
+      "texto": "leak",
+      "ejemplo": "There is a leak under the bathroom sink.",
+      "pron": "LIK",
+      "ipa": "/liːk/"
+    },
+    {
+      "id": "a2-t08-007",
+      "es": "tubería, cañería",
+      "texto": "pipe",
+      "ejemplo": "The plumber needs to replace an old pipe in the basement.",
+      "pron": "PAIP",
+      "ipa": "/paɪp/"
+    },
+    {
+      "id": "a2-t08-008",
+      "es": "grifo, caño",
+      "texto": "faucet",
+      "ejemplo": "The kitchen faucet is loose and needs to be fixed.",
+      "pron": "FO-set",
+      "ipa": "/ˈfɔː.sɪt/",
+      "tambien": "tap (más común en Reino Unido)"
+    },
+    {
+      "id": "a2-t08-009",
+      "es": "lavadero, lavamanos",
+      "texto": "sink",
+      "ejemplo": "Do not put cooking fat down the kitchen sink.",
+      "pron": "SINK",
+      "ipa": "/sɪŋk/"
+    },
+    {
+      "id": "a2-t08-010",
+      "es": "desagüe",
+      "texto": "drain",
+      "ejemplo": "The shower drain is clogged, so the water goes down slowly.",
+      "pron": "DREIN",
+      "ipa": "/dreɪn/"
+    },
+    {
+      "id": "a2-t08-011",
+      "es": "calentador, calefacción",
+      "texto": "heater",
+      "ejemplo": "The heater broke down on the coldest night of winter.",
+      "pron": "JI-ter",
+      "ipa": "/ˈhiː.tər/",
+      "rapido": "JI-der"
+    },
+    {
+      "id": "a2-t08-012",
+      "es": "aire acondicionado",
+      "texto": "air conditioning",
+      "ejemplo": "We need air conditioning because summer here is very hot.",
+      "pron": "er kon-DI-sha-ning",
+      "ipa": "/ˈer kənˌdɪʃ.ən.ɪŋ/",
+      "tambien": "AC"
+    },
+    {
+      "id": "a2-t08-013",
+      "es": "tomacorriente, enchufe de pared",
+      "texto": "outlet",
+      "ejemplo": "This wall outlet is not working, so I cannot charge my phone.",
+      "pron": "AUT-let",
+      "ipa": "/ˈaʊt.let/",
+      "tambien": "wall socket · plug"
+    },
+    {
+      "id": "a2-t08-014",
+      "es": "interruptor",
+      "texto": "switch",
+      "ejemplo": "The light switch is next to the bedroom door.",
+      "pron": "SUICH",
+      "ipa": "/swɪtʃ/"
+    },
+    {
+      "id": "a2-t08-015",
+      "es": "foco, bombilla",
+      "texto": "light bulb",
+      "ejemplo": "I have to buy a new light bulb for the hallway lamp.",
+      "pron": "LAIT balb",
+      "ipa": "/ˈlaɪt bʌlb/"
+    },
+    {
+      "id": "a2-t08-016",
+      "es": "cerradura",
+      "texto": "lock",
+      "ejemplo": "The front door lock is broken, so we have to replace it today.",
+      "pron": "LAK",
+      "ipa": "/lɑːk/"
+    },
+    {
+      "id": "a2-t08-017",
+      "es": "basura",
+      "texto": "garbage",
+      "ejemplo": "Tenants must put the garbage outside on Monday night.",
+      "pron": "GAR-biy",
+      "ipa": "/ˈɡɑːr.bɪdʒ/",
+      "tambien": "trash"
+    },
+    {
+      "id": "a2-t08-018",
+      "es": "herramienta",
+      "texto": "tool",
+      "ejemplo": "Paul brought the right tool to fix the loose chair.",
+      "pron": "TUL",
+      "ipa": "/tuːl/"
+    },
+    {
+      "id": "a2-t08-019",
+      "es": "roto, malogrado, dañado",
+      "texto": "broken",
+      "ejemplo": "The kitchen window is broken, and cold wind comes in.",
+      "pron": "BROU-ken",
+      "ipa": "/ˈbroʊ.kən/"
+    },
+    {
+      "id": "a2-t08-020",
+      "es": "atorado, obstruido",
+      "texto": "clogged",
+      "ejemplo": "The bathroom sink is clogged again.",
+      "pron": "KLAGD",
+      "ipa": "/klɑːɡd/"
+    },
+    {
+      "id": "a2-t08-021",
+      "es": "suelto, flojo",
+      "texto": "loose",
+      "ejemplo": "The kitchen lock on the door is loose.",
+      "pron": "LUS",
+      "ipa": "/luːs/",
+      "nota": "Se pronuncia con /s/ (LUS), a diferencia de lose (perder) que suena con /z/."
+    },
+    {
+      "id": "a2-t08-022",
+      "es": "urgente",
+      "texto": "urgent",
+      "ejemplo": "A big water leak is urgent, so call the landlord right away.",
+      "pron": "ER-yent",
+      "ipa": "/ˈɜːr.dʒənt/"
+    },
+    {
+      "id": "a2-t08-023",
+      "es": "correctamente, como se debe",
+      "texto": "properly",
+      "ejemplo": "The fridge is not closing properly.",
+      "pron": "PRA-per-li",
+      "ipa": "/ˈprɑː.pər.li/"
+    },
+    {
+      "id": "a2-t08-024",
+      "es": "arreglar, reparar",
+      "texto": "to fix",
+      "ejemplo": "The plumber fixed the bathroom faucet in twenty minutes.",
+      "pron": "tu FIKS",
+      "ipa": "/fɪks/",
+      "pasado": "fixed",
+      "participio": "fixed",
+      "nota": "En el habla diaria norteamericana fix es mucho más común que repair."
+    },
+    {
+      "id": "a2-t08-025",
+      "es": "reparar",
+      "texto": "to repair",
+      "ejemplo": "We need to repair the heater before winter.",
+      "pron": "tu ri-PER",
+      "ipa": "/rɪˈper/",
+      "pasado": "repaired",
+      "participio": "repaired"
+    },
+    {
+      "id": "a2-t08-026",
+      "es": "reemplazar, cambiar por uno nuevo",
+      "texto": "to replace",
+      "ejemplo": "We had to replace the broken light bulb in the kitchen.",
+      "pron": "tu ri-PLEIS",
+      "ipa": "/rɪˈpleɪs/",
+      "pasado": "replaced",
+      "participio": "replaced"
+    },
+    {
+      "id": "a2-t08-027",
+      "es": "desenchufar",
+      "texto": "to unplug",
+      "ejemplo": "You must unplug the lamp before you change the light bulb.",
+      "pron": "tu an-PLAG",
+      "ipa": "/ʌnˈplʌɡ/",
+      "pasado": "unplugged",
+      "participio": "unplugged"
+    },
+    {
+      "id": "a2-t08-028",
+      "es": "instalar",
+      "texto": "to install",
+      "ejemplo": "The technician installed a new lock on our front door.",
+      "pron": "tu in-STOL",
+      "ipa": "/ɪnˈstɔːl/",
+      "pasado": "installed",
+      "participio": "installed"
+    },
+    {
+      "id": "a2-t08-029",
+      "es": "inspeccionar, revisar",
+      "texto": "to inspect",
+      "ejemplo": "The electrician inspected every outlet in the house.",
+      "pron": "tu in-SPEKT",
+      "ipa": "/ɪnˈspekt/",
+      "pasado": "inspected",
+      "participio": "inspected"
+    },
+    {
+      "id": "a2-t08-030",
+      "es": "revisar, echar un vistazo",
+      "texto": "to check out",
+      "literal": "revisar afuera",
+      "ejemplo": "Please check out the heater before winter.",
+      "pron": "tu chek AUT",
+      "ipa": "/tʃek aʊt/",
+      "pasado": "checked out",
+      "participio": "checked out",
+      "rapido": "che-KAUT"
+    },
+    {
+      "id": "a2-t08-031",
+      "es": "cortar, cerrar (agua, luz, gas)",
+      "texto": "to shut off",
+      "literal": "cerrar apagado",
+      "ejemplo": "You have to shut off the water before you fix the pipe.",
+      "pron": "tu shat OF",
+      "ipa": "/ʃʌt ɔːf/",
+      "pasado": "shut off",
+      "participio": "shut off",
+      "nota": "Igual que turn off, pero muy usado para cortar el agua, el gas o la electricidad de la casa."
+    },
+    {
+      "id": "a2-t08-032",
+      "es": "enchufar, conectar",
+      "texto": "to plug in",
+      "literal": "tapón adentro",
+      "ejemplo": "Did you plug in the fridge after cleaning the floor?",
+      "pron": "tu plag IN",
+      "ipa": "/plʌɡ ɪn/",
+      "pasado": "plugged in",
+      "participio": "plugged in",
+      "rapido": "pla-GUIN"
+    },
+    {
+      "id": "a2-t08-033",
+      "es": "malograrse, dejar de funcionar",
+      "texto": "to break down",
+      "literal": "romper abajo",
+      "ejemplo": "Please check out the broken lock in the kitchen.",
+      "pron": "tu breik DAUN",
+      "ipa": "/breɪk daʊn/",
+      "pasado": "broke down",
+      "participio": "broken down"
+    },
+    {
+      "id": "a2-t08-034",
+      "es": "sacar la basura",
+      "texto": "to take out the garbage",
+      "ejemplo": "Ben has to take out the garbage every Tuesday evening.",
+      "pron": "tu teik aut da GAR-biy",
+      "ipa": "/teɪk aʊt ðə ˈɡɑːr.bɪdʒ/",
+      "pasado": "took out the garbage",
+      "participio": "taken out the garbage",
+      "tambien": "to take out the trash"
+    },
+    {
+      "id": "a2-t08-035",
+      "es": "tener que",
+      "texto": "have to",
+      "ejemplo": "I have to wait at home for the plumber this morning.",
+      "pron": "JAF tu",
+      "ipa": "/ˈhæf.tə/",
+      "rapido": "JAF-ta — la v suena f al pegarse con to",
+      "nota": "Expresa obligación externa o necesidad práctica."
+    },
+    {
+      "id": "a2-t08-036",
+      "es": "no tener que, no hace falta",
+      "texto": "don't have to",
+      "ejemplo": "You don't have to pay for the repair; the landlord pays for it.",
+      "pron": "dount JAF tu",
+      "ipa": "/doʊnt ˈhæf.tə/",
+      "rapido": "doun JAF-ta",
+      "nota": "No significa prohibición, sino que algo no es obligatorio."
+    },
+    {
+      "id": "a2-t08-037",
+      "es": "fuera de servicio, malogrado",
+      "texto": "out of order",
+      "literal": "fuera de orden",
+      "ejemplo": "The elevator is out of order today.",
+      "pron": "aut ov OR-der",
+      "ipa": "/aʊt ʌv ˈɔːr.dər/",
+      "rapido": "au-da OR-der"
+    },
+    {
+      "id": "a2-t08-038",
+      "texto": "outside",
+      "es": "afuera / exterior",
+      "pron": "aut-SAID",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "ejemplo": "Take the garbage outside before night."
+    },
+    {
+      "id": "a2-t08-039",
+      "es": "lo antes posible",
+      "texto": "as soon as possible",
+      "ejemplo": "Please send a technician as soon as possible.",
+      "pron": "as SUN as PA-si-bol",
+      "ipa": "/æz suːn æz ˈpɑː.sə.bəl/",
+      "tambien": "ASAP · right away"
+    },
+    {
+      "id": "a2-t08-040",
+      "es": "no está funcionando",
+      "texto": "it's not working",
+      "ejemplo": "I turned on the air conditioning, but it's not working.",
+      "pron": "its nat UER-king",
+      "ipa": "/ɪts nɑːt ˈwɜːr.kɪŋ/",
+      "tambien": "it doesn't work"
+    },
+    {
+      "id": "a2-t08-041",
+      "es": "hacer un desorden / desastre",
+      "texto": "to make a mess",
+      "ejemplo": "The water leak made a mess on the kitchen floor.",
+      "pron": "tu meik a MES",
+      "ipa": "/meɪk ə mes/",
+      "pasado": "made a mess",
+      "participio": "made a mess"
+    },
+    {
+      "id": "a2-t08-042",
+      "es": "echar un vistazo",
+      "texto": "to take a look",
+      "literal": "tomar una mirada",
+      "ejemplo": "Can maintenance take a look at the bathroom drain?",
+      "pron": "tu teik a LUK",
+      "ipa": "/teɪk ə lʊk/",
+      "pasado": "took a look",
+      "participio": "taken a look",
+      "rapido": "tei-ka LUK"
+    }
+  ]
+}

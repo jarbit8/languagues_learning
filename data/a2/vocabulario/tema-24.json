@@ -1,0 +1,352 @@
+{
+  "tema": 24,
+  "titulo": "Metas personales y profesionales",
+  "conceptos": [
+    {
+      "id": "a2-t24-001",
+      "es": "residencia",
+      "texto": "residency",
+      "ejemplo": "Joel is preparing every document for Canadian residency.",
+      "pron": "RE-zi-den-si",
+      "ipa": "/ˈrezɪdənsi/"
+    },
+    {
+      "id": "a2-t24-002",
+      "es": "título de bachiller, licenciatura",
+      "texto": "bachelor's degree",
+      "ejemplo": "I'm going to finish my bachelor's degree in computer science.",
+      "pron": "BA-che-lers di-GRI",
+      "ipa": "/ˈbætʃələrz dɪˈɡriː/"
+    },
+    {
+      "id": "a2-t24-003",
+      "texto": "clear",
+      "es": "claro / clara",
+      "pron": "klir",
+      "ipa": "/klɪr/",
+      "ejemplo": "Having a clear plan helps you stay focused."
+    },
+    {
+      "id": "a2-t24-004",
+      "texto": "natural",
+      "es": "natural",
+      "pron": "NA-che-rel",
+      "ipa": "/ˈnætʃrəl/",
+      "ejemplo": "With practice, your English will sound natural."
+    },
+    {
+      "id": "a2-t24-005",
+      "texto": "official",
+      "es": "oficial",
+      "pron": "e-FI-shel",
+      "ipa": "/əˈfɪʃəl/",
+      "ejemplo": "I will take the official English test next year."
+    },
+    {
+      "id": "a2-t24-006",
+      "es": "fluidez",
+      "texto": "fluency",
+      "ejemplo": "Consistent practice will help you reach real fluency.",
+      "pron": "FLU-en-si",
+      "ipa": "/ˈfluːənsi/"
+    },
+    {
+      "id": "a2-t24-007",
+      "texto": "steady",
+      "es": "constante / estable",
+      "pron": "STE-di",
+      "ipa": "/ˈstedi/",
+      "ejemplo": "Steady daily study helps you learn fast."
+    },
+    {
+      "id": "a2-t24-008",
+      "es": "decidido, determinado",
+      "texto": "determined",
+      "ejemplo": "Maria is determined to pass her language test this year.",
+      "pron": "di-TER-mind",
+      "ipa": "/dɪˈtɜːrmɪnd/"
+    },
+    {
+      "id": "a2-t24-009",
+      "es": "certificación",
+      "texto": "certification",
+      "ejemplo": "She needs an English certification before she graduates.",
+      "pron": "ser-ti-fi-KEI-shon",
+      "ipa": "/ˌsɜːrtɪfɪˈkeɪʃən/"
+    },
+    {
+      "id": "a2-t24-010",
+      "texto": "improvement",
+      "es": "mejora / avance",
+      "pron": "im-PRUUV-ment",
+      "ipa": "/ɪmˈpruːvmənt/",
+      "ejemplo": "I can hear real improvement in my English."
+    },
+    {
+      "id": "a2-t24-011",
+      "texto": "career path",
+      "es": "camino profesional",
+      "pron": "ke-RIR paz",
+      "ejemplo": "Computer science is an exciting career path."
+    },
+    {
+      "id": "a2-t24-012",
+      "texto": "discipline",
+      "es": "disciplina",
+      "pron": "DI-se-plin",
+      "ipa": "/ˈdɪsəplɪn/",
+      "ejemplo": "Daily discipline is the key to fluency."
+    },
+    {
+      "id": "a2-t24-013",
+      "texto": "consistency",
+      "es": "constancia",
+      "pron": "ken-SIS-ten-si",
+      "ipa": "/kənˈsɪstənsi/",
+      "ejemplo": "Consistency helped me finish A1 and A2."
+    },
+    {
+      "id": "a2-t24-014",
+      "texto": "dedication",
+      "es": "dedicación",
+      "pron": "de-di-KEI-shen",
+      "ipa": "/ˌdedɪˈkeɪʃən/",
+      "ejemplo": "With daily dedication, you will reach your goal."
+    },
+    {
+      "id": "a2-t24-015",
+      "es": "motivación",
+      "texto": "motivation",
+      "ejemplo": "My family is my biggest motivation every day.",
+      "pron": "mou-ti-VEI-shon",
+      "ipa": "/ˌmoʊtɪˈveɪʃən/",
+      "rapido": "mou-de-VEI-shon"
+    },
+    {
+      "id": "a2-t24-016",
+      "es": "mentalidad",
+      "texto": "mindset",
+      "ejemplo": "With a good mindset, you won't give up easily.",
+      "pron": "MAIND-set",
+      "ipa": "/ˈmaɪndset/"
+    },
+    {
+      "id": "a2-t24-017",
+      "texto": "next chapter",
+      "es": "próxima etapa / nuevo capítulo",
+      "pron": "nekst CHAP-ter",
+      "ejemplo": "Moving to Canada will be an exciting next chapter."
+    },
+    {
+      "id": "a2-t24-018",
+      "es": "permiso de trabajo",
+      "texto": "work permit",
+      "ejemplo": "Emma got a work permit for two years in Canada.",
+      "pron": "uerk PER-mit",
+      "ipa": "/wɜːrk ˈpɜːrmɪt/"
+    },
+    {
+      "id": "a2-t24-019",
+      "es": "examen de idioma",
+      "texto": "language test",
+      "ejemplo": "I'm going to take an official language test next fall.",
+      "pron": "LANG-guich test",
+      "ipa": "/ˈlæŋɡwɪdʒ test/"
+    },
+    {
+      "id": "a2-t24-020",
+      "es": "constante, consistente",
+      "texto": "consistent",
+      "ejemplo": "If you stay consistent, you'll achieve your dream.",
+      "pron": "kon-SIS-tent",
+      "ipa": "/kənˈsɪstənt/"
+    },
+    {
+      "id": "a2-t24-021",
+      "es": "ambicioso",
+      "texto": "ambitious",
+      "ejemplo": "My goals are ambitious, so I prepare every single day.",
+      "pron": "am-BI-shos",
+      "ipa": "/æmˈbɪʃəs/"
+    },
+    {
+      "id": "a2-t24-022",
+      "texto": "ready for",
+      "es": "listo para",
+      "pron": "RE-di for",
+      "ejemplo": "I feel ready for my next English exam."
+    },
+    {
+      "id": "a2-t24-023",
+      "es": "constantemente, de forma sostenida",
+      "texto": "steadily",
+      "ejemplo": "My listening has grown steadily this semester.",
+      "pron": "STE-di-li",
+      "ipa": "/ˈstedəli/"
+    },
+    {
+      "id": "a2-t24-024",
+      "es": "alcanzar, llegar a",
+      "texto": "to reach",
+      "ejemplo": "I will reach my English goal before I move abroad.",
+      "pron": "tu RICH",
+      "ipa": "/riːtʃ/",
+      "pasado": "reached",
+      "participio": "reached",
+      "nota": "Vocal larga /iː/ (distinta de rich /rɪtʃ/, rico)."
+    },
+    {
+      "id": "a2-t24-025",
+      "es": "preparar, prepararse",
+      "texto": "to prepare",
+      "ejemplo": "I'm preparing carefully for my job interview next week.",
+      "pron": "tu pri-PER",
+      "ipa": "/prɪˈper/",
+      "pasado": "prepared",
+      "participio": "prepared"
+    },
+    {
+      "id": "a2-t24-026",
+      "es": "enfocarse, concentrarse",
+      "texto": "to focus",
+      "ejemplo": "This month I'm going to focus on speaking and listening.",
+      "pron": "tu FOU-kas",
+      "ipa": "/ˈfoʊkəs/",
+      "pasado": "focused",
+      "participio": "focused",
+      "nota": "Siempre va con 'on': focus ON your goal."
+    },
+    {
+      "id": "a2-t24-027",
+      "es": "mantenerse fiel a, seguir firme con",
+      "texto": "to stick to",
+      "literal": "pegarse a",
+      "ejemplo": "I've stuck to my daily English routine for three months.",
+      "pron": "tu stik tu",
+      "ipa": "/stɪk tuː/",
+      "pasado": "stuck to",
+      "participio": "stuck to"
+    },
+    {
+      "id": "a2-t24-028",
+      "texto": "to keep going",
+      "es": "seguir adelante",
+      "pron": "tu kiip GOU-ing",
+      "ipa": "/kiːp ˈɡoʊɪŋ/",
+      "pasado": "kept going",
+      "participio": "kept going",
+      "ejemplo": "When study gets hard, just keep going."
+    },
+    {
+      "id": "a2-t24-029",
+      "texto": "to succeed in",
+      "es": "tener éxito en",
+      "pron": "tu sek-SIID in",
+      "ipa": "/səkˈsiːd ɪn/",
+      "pasado": "succeeded in",
+      "participio": "succeeded in",
+      "ejemplo": "She worked hard and succeeded in her exam."
+    },
+    {
+      "id": "a2-t24-030",
+      "texto": "day by day",
+      "es": "día a día",
+      "pron": "dei bai dei",
+      "ejemplo": "My listening gets better day by day."
+    },
+    {
+      "id": "a2-t24-031",
+      "es": "a largo plazo",
+      "texto": "in the long run",
+      "literal": "en la corrida larga",
+      "ejemplo": "Studying every day will help you in the long run.",
+      "pron": "in de long RAN"
+    },
+    {
+      "id": "a2-t24-032",
+      "texto": "from now on",
+      "es": "de ahora en adelante",
+      "pron": "from nau on",
+      "ejemplo": "From now on, I will read tech books in English."
+    },
+    {
+      "id": "a2-t24-033",
+      "es": "el esfuerzo da frutos",
+      "texto": "hard work pays off",
+      "literal": "el trabajo duro paga afuera",
+      "ejemplo": "Paul passed the exam—hard work pays off!",
+      "pron": "jard uerk peis OF",
+      "rapido": "jard uerk pei-ZOF"
+    },
+    {
+      "id": "a2-t24-034",
+      "es": "por buen camino",
+      "texto": "on the right track",
+      "literal": "en la vía correcta",
+      "ejemplo": "You're making steady progress; you're on the right track.",
+      "pron": "an de rait TRAK",
+      "ipa": "/ɑːn ðə raɪt træk/"
+    },
+    {
+      "id": "a2-t24-035",
+      "texto": "over time",
+      "es": "con el tiempo",
+      "pron": "OU-ver taim",
+      "ejemplo": "Over time, speaking English feels easy."
+    },
+    {
+      "id": "a2-t24-036",
+      "es": "fijar una meta",
+      "texto": "set a goal",
+      "ejemplo": "Set a clear goal and stick to your habit every week.",
+      "pron": "set a GOUL",
+      "rapido": "se-da GOUL"
+    },
+    {
+      "id": "a2-t24-037",
+      "es": "progresar, avanzar",
+      "texto": "make progress",
+      "literal": "hacer progreso",
+      "ejemplo": "If you practice every morning, you'll make progress fast.",
+      "pron": "meik PRA-gres"
+    },
+    {
+      "id": "a2-t24-038",
+      "es": "sigue adelante, no te detengas",
+      "texto": "keep going",
+      "literal": "mantén yendo",
+      "ejemplo": "Some days are hard, so just keep going!",
+      "pron": "kip GOU-ing",
+      "rapido": "kip GOU-in"
+    },
+    {
+      "id": "a2-t24-039",
+      "es": "a mi propio ritmo",
+      "texto": "at my own pace",
+      "ejemplo": "I'm learning English at my own pace without rushing.",
+      "pron": "at mai oun PEIS",
+      "ipa": "/æt maɪ oʊn peɪs/"
+    },
+    {
+      "id": "a2-t24-040",
+      "texto": "it pays off",
+      "es": "vale la pena / da frutos",
+      "pron": "it peiz of",
+      "ejemplo": "Studying every morning really pays off."
+    },
+    {
+      "id": "a2-t24-041",
+      "es": "soñar en grande",
+      "texto": "dream big",
+      "ejemplo": "Dream big and work step by step toward your future.",
+      "pron": "drim BIG"
+    },
+    {
+      "id": "a2-t24-042",
+      "es": "nunca es demasiado tarde",
+      "texto": "never too late",
+      "ejemplo": "It's never too late to start a new career path.",
+      "pron": "NE-ver tu LEIT"
+    }
+  ]
+}

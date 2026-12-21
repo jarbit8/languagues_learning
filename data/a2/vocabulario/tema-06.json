@@ -1,0 +1,368 @@
+{
+  "tema": 6,
+  "titulo": "Celebraciones y acontecimientos",
+  "conceptos": [
+    {
+      "id": "a2-t06-001",
+      "es": "celebración / festejo",
+      "texto": "celebration",
+      "ejemplo": "Our family had a big celebration on Saturday night.",
+      "pron": "se-le-BREI-shon",
+      "ipa": "/ˌseləˈbreɪʃən/"
+    },
+    {
+      "id": "a2-t06-002",
+      "es": "evento / acontecimiento",
+      "texto": "event",
+      "ejemplo": "The graduation was an important event for our family.",
+      "pron": "i-VENT",
+      "ipa": "/ɪˈvent/"
+    },
+    {
+      "id": "a2-t06-003",
+      "es": "boda / matrimonio",
+      "texto": "wedding",
+      "ejemplo": "Maria and Carlos had a beautiful wedding in June.",
+      "pron": "UE-ding",
+      "ipa": "/ˈwedɪŋ/"
+    },
+    {
+      "id": "a2-t06-004",
+      "es": "novia (el día de la boda)",
+      "texto": "bride",
+      "ejemplo": "The bride wore a long white dress.",
+      "pron": "BRAID",
+      "ipa": "/braɪd/"
+    },
+    {
+      "id": "a2-t06-005",
+      "es": "novio (el día de la boda)",
+      "texto": "groom",
+      "ejemplo": "The groom looked nervous at first, then very happy.",
+      "pron": "GRUM",
+      "ipa": "/ɡruːm/"
+    },
+    {
+      "id": "a2-t06-006",
+      "es": "graduación",
+      "texto": "graduation",
+      "ejemplo": "First we went to the graduation, then we had dinner.",
+      "pron": "gra-yu-EI-shon",
+      "ipa": "/ˌɡrædʒuˈeɪʃən/"
+    },
+    {
+      "id": "a2-t06-007",
+      "es": "aniversario",
+      "texto": "anniversary",
+      "ejemplo": "My parents celebrated their twentieth anniversary last week.",
+      "pron": "a-ni-VER-sa-ri",
+      "ipa": "/ˌænɪˈvɜːrsəri/"
+    },
+    {
+      "id": "a2-t06-008",
+      "es": "festival / fiesta popular",
+      "texto": "festival",
+      "ejemplo": "There was a big music festival downtown last weekend.",
+      "pron": "FES-ti-val",
+      "ipa": "/ˈfestɪvəl/"
+    },
+    {
+      "id": "a2-t06-009",
+      "es": "desfile / pasacalle",
+      "texto": "parade",
+      "ejemplo": "We watched the big parade from the sidewalk.",
+      "pron": "pa-REID",
+      "ipa": "/pəˈreɪd/"
+    },
+    {
+      "id": "a2-t06-010",
+      "es": "fuegos artificiales",
+      "texto": "fireworks",
+      "ejemplo": "After dinner, we watched the fireworks in the night sky.",
+      "pron": "FAI-er-uerks",
+      "ipa": "/ˈfaɪərwɜːrks/",
+      "nota": "Casi siempre se usa en plural."
+    },
+    {
+      "id": "a2-t06-011",
+      "es": "invitado / huésped",
+      "texto": "guest",
+      "ejemplo": "About fifty guests came to the wedding.",
+      "pron": "GUEST",
+      "ipa": "/ɡest/",
+      "nota": "La 'u' es muda: GUEST."
+    },
+    {
+      "id": "a2-t06-012",
+      "es": "anfitrión",
+      "texto": "host",
+      "ejemplo": "Ana was a great host and cooked delicious food.",
+      "pron": "JOUST",
+      "ipa": "/hoʊst/"
+    },
+    {
+      "id": "a2-t06-013",
+      "es": "invitación",
+      "texto": "invitation",
+      "ejemplo": "We sent every invitation two weeks ago.",
+      "pron": "in-vi-TEI-shon",
+      "ipa": "/ˌɪnvɪˈteɪʃən/"
+    },
+    {
+      "id": "a2-t06-014",
+      "es": "regalo",
+      "texto": "gift",
+      "ejemplo": "Paul opened his birthday gifts after lunch.",
+      "pron": "GIFT",
+      "tambien": "present"
+    },
+    {
+      "id": "a2-t06-015",
+      "es": "torta / pastel",
+      "texto": "cake",
+      "ejemplo": "First we ate dinner, and after that we had birthday cake.",
+      "pron": "KEIK"
+    },
+    {
+      "id": "a2-t06-016",
+      "es": "vela",
+      "texto": "candle",
+      "ejemplo": "There were twenty candles on Emma's birthday cake.",
+      "pron": "KAN-del",
+      "ipa": "/ˈkændəl/"
+    },
+    {
+      "id": "a2-t06-017",
+      "es": "globo",
+      "texto": "balloon",
+      "ejemplo": "The kids decorated the living room with red and blue balloons.",
+      "pron": "ba-LUN",
+      "ipa": "/bəˈluːn/"
+    },
+    {
+      "id": "a2-t06-018",
+      "es": "brindis (y pan tostado)",
+      "texto": "toast",
+      "ejemplo": "My uncle made a funny toast at the wedding.",
+      "pron": "TOUST",
+      "ipa": "/toʊst/",
+      "nota": "En una fiesta va con make: make a toast (hacer un brindis)."
+    },
+    {
+      "id": "a2-t06-019",
+      "es": "discurso",
+      "texto": "speech",
+      "ejemplo": "Everyone clapped after Laura's graduation speech.",
+      "pron": "SPICH",
+      "ipa": "/spiːtʃ/"
+    },
+    {
+      "id": "a2-t06-020",
+      "es": "tradición",
+      "texto": "tradition",
+      "ejemplo": "Eating together on New Year's Eve is our family tradition.",
+      "pron": "tra-DI-shon",
+      "ipa": "/trəˈdɪʃən/"
+    },
+    {
+      "id": "a2-t06-021",
+      "es": "ceremonia",
+      "texto": "ceremony",
+      "ejemplo": "The wedding ceremony started at four o'clock.",
+      "pron": "SE-re-mou-ni",
+      "ipa": "/ˈserəmoʊni/"
+    },
+    {
+      "id": "a2-t06-022",
+      "es": "especial",
+      "texto": "special",
+      "ejemplo": "Today is a very special day for our family.",
+      "pron": "SPE-shol",
+      "ipa": "/ˈspeʃəl/"
+    },
+    {
+      "id": "a2-t06-023",
+      "es": "tradicional",
+      "texto": "traditional",
+      "ejemplo": "We danced to traditional Peruvian music at the festival.",
+      "pron": "tra-DI-sho-nal",
+      "ipa": "/trəˈdɪʃənəl/"
+    },
+    {
+      "id": "a2-t06-024",
+      "es": "celebrar / festejar",
+      "texto": "to celebrate",
+      "ejemplo": "We celebrated Joel's birthday at a restaurant downtown.",
+      "pron": "tu SE-le-breit",
+      "ipa": "/ˈseləbreɪt/",
+      "pasado": "celebrated",
+      "participio": "celebrated"
+    },
+    {
+      "id": "a2-t06-025",
+      "es": "invitar",
+      "texto": "to invite",
+      "ejemplo": "Sofia invited all her classmates to her party.",
+      "pron": "tu in-VAIT",
+      "ipa": "/ɪnˈvaɪt/",
+      "pasado": "invited",
+      "participio": "invited"
+    },
+    {
+      "id": "a2-t06-026",
+      "es": "decorar",
+      "texto": "to decorate",
+      "ejemplo": "First we cleaned the house, then we decorated the backyard.",
+      "pron": "tu DE-ko-reit",
+      "ipa": "/ˈdekəreɪt/",
+      "pasado": "decorated",
+      "participio": "decorated"
+    },
+    {
+      "id": "a2-t06-027",
+      "es": "apagar soplando (velas)",
+      "texto": "to blow out",
+      "literal": "soplar hacia afuera",
+      "ejemplo": "Ben made a wish and blew out all the candles.",
+      "pron": "tu blou AUT",
+      "ipa": "/bloʊ aʊt/",
+      "pasado": "blew out",
+      "participio": "blown out",
+      "rapido": "blou-AUT"
+    },
+    {
+      "id": "a2-t06-028",
+      "es": "reunirse / juntarse",
+      "texto": "to gather",
+      "ejemplo": "Our big family gathered at my grandmother's house.",
+      "pron": "tu GA-der",
+      "ipa": "/ˈɡæðər/",
+      "pasado": "gathered",
+      "participio": "gathered"
+    },
+    {
+      "id": "a2-t06-029",
+      "es": "aplaudir",
+      "texto": "to clap",
+      "ejemplo": "The guests clapped when the bride and groom danced.",
+      "pron": "tu KLAP",
+      "ipa": "/klæp/",
+      "pasado": "clapped",
+      "participio": "clapped",
+      "tambien": "to applaud"
+    },
+    {
+      "id": "a2-t06-030",
+      "es": "después de eso",
+      "texto": "after that",
+      "ejemplo": "First we had dinner, and after that we watched the fireworks.",
+      "pron": "AF-ter dat",
+      "rapido": "af-ter-DAT"
+    },
+    {
+      "id": "a2-t06-031",
+      "es": "al principio",
+      "texto": "at first",
+      "ejemplo": "At first I was shy, but then I talked with everyone.",
+      "pron": "at FERST",
+      "nota": "Ideal para contrastar el inicio de un evento con el cierre (in the end)."
+    },
+    {
+      "id": "a2-t06-032",
+      "es": "al final / finalmente",
+      "texto": "in the end",
+      "ejemplo": "We got lost on the way, but in the end we arrived on time.",
+      "pron": "in di END",
+      "rapido": "in-di-END"
+    },
+    {
+      "id": "a2-t06-033",
+      "es": "justo después (de)",
+      "texto": "right after",
+      "ejemplo": "Right after the ceremony, we took family pictures.",
+      "pron": "rait AF-ter",
+      "rapido": "rai-DAF-ter"
+    },
+    {
+      "id": "a2-t06-034",
+      "es": "¡feliz cumpleaños!",
+      "texto": "Happy Birthday!",
+      "ejemplo": "Happy Birthday, Lucas! Have a great day!",
+      "pron": "JA-pi BERZ-dei",
+      "rapido": "ja-pi BERZ-dei"
+    },
+    {
+      "id": "a2-t06-035",
+      "es": "¡felicitaciones! / ¡enhorabuena!",
+      "texto": "Congratulations!",
+      "ejemplo": "Congratulations! You passed the exam and got your degree!",
+      "pron": "ken-gra-chu-LEI-shonz",
+      "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+      "tambien": "Congrats! (muy usado en EE.UU. y Canadá)"
+    },
+    {
+      "id": "a2-t06-036",
+      "es": "pedir un deseo",
+      "texto": "make a wish",
+      "literal": "hacer un deseo",
+      "ejemplo": "Close your eyes, make a wish, and blow out the candles.",
+      "pron": "meik a UISH",
+      "rapido": "mei-ka UISH",
+      "nota": "En inglés los deseos se 'hacen' (make), nunca se 'piden' (ask)."
+    },
+    {
+      "id": "a2-t06-037",
+      "es": "hacer un brindis",
+      "texto": "make a toast",
+      "literal": "hacer un pan tostado",
+      "ejemplo": "Let's make a toast to the bride and groom!",
+      "pron": "meik a TOUST",
+      "rapido": "mei-ka TOUST"
+    },
+    {
+      "id": "a2-t06-038",
+      "es": "organizar / dar una fiesta",
+      "texto": "throw a party",
+      "literal": "lanzar una fiesta",
+      "ejemplo": "We threw a surprise party for Ana last Saturday.",
+      "pron": "zrou a PAR-ti",
+      "nota": "En pasado cambia a threw a party."
+    },
+    {
+      "id": "a2-t06-039",
+      "es": "casarse",
+      "texto": "get married",
+      "literal": "ponerse casado",
+      "ejemplo": "My cousin got married in Vancouver last summer.",
+      "pron": "guet MA-rid",
+      "rapido": "ge-MA-rid",
+      "nota": "En pasado: got married. Para decir con quién, usa 'to': got married to Carlos."
+    },
+    {
+      "id": "a2-t06-040",
+      "es": "víspera de Año Nuevo (31 de diciembre)",
+      "texto": "New Year's Eve",
+      "ejemplo": "On New Year's Eve, we watched fireworks at midnight.",
+      "pron": "nu yirz IV",
+      "ipa": "/nuː jɪrz iːv/",
+      "nota": "El 1 de enero es New Year's Day."
+    },
+    {
+      "id": "a2-t06-041",
+      "es": "Día de Acción de Gracias",
+      "texto": "Thanksgiving",
+      "ejemplo": "In Canada, families gather for Thanksgiving in October.",
+      "pron": "zanks-GUI-ving",
+      "ipa": "/ˌθæŋksˈɡɪvɪŋ/",
+      "nota": "Se celebra en octubre en Canadá y en noviembre en EE.UU."
+    },
+    {
+      "id": "a2-t06-042",
+      "es": "¡salud! (al brindar)",
+      "texto": "Cheers!",
+      "ejemplo": "Everyone held up a glass and said: Cheers!",
+      "pron": "CHIRZ",
+      "ipa": "/tʃɪrz/"
+    }
+  ]
+}

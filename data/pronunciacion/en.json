@@ -1423,6 +1423,1152 @@
     }
    ],
    "pares": []
+  },
+  {
+   "id": "ed-pasado-a2",
+   "titulo": "A2 · Terminación -ed en pasado y participios (/t/, /d/, /ɪd/)",
+   "dificultad": "La -e- casi nunca suena y distingue presente de pasado",
+   "explicacion": "En A2 usas pasado simple, Present Perfect y adjetivos en -ed en casi todas las frases (worked, played, wanted, decided, tired). La regla real depende de si tu garganta vibra al cerrar el verbo: tras consonante sorda (/p, k, f, s, ʃ, tʃ/) suena /t/ seco sin vocal (worked, watched); tras vocal o consonante sonora suena /d/ vibrante (played, lived, called); y SOLO tras sonido T o D se añade una sílaba /ɪd/ (wanted, needed, decided). Si metes una 'e' donde no va o te comes el cierre final, suena a presente.",
+   "truco": "Tócate la garganta con el verbo base. Si NO vibra (work, stop, watch) pega una /t/ seca sin vocal. Si SÍ vibra (play, live, clean) pega una /d/. Solo si el verbo ya termina en sonido T o D (want, need, decide) agrega la sílaba '-id'.",
+   "ejemplos": [
+    {
+     "palabra": "worked",
+     "pron": "UERKT [wɜːrkt] (final /t/ seco, sin 'e')",
+     "es": "trabajó / trabajado"
+    },
+    {
+     "palabra": "watched",
+     "pron": "UACHT [wɑːtʃt] (final /t/ seco)",
+     "es": "vio / miró"
+    },
+    {
+     "palabra": "played",
+     "pron": "PLEID [pleɪd] (final /d/ vibrante)",
+     "es": "jugó / tocó"
+    },
+    {
+     "palabra": "wanted",
+     "pron": "UAN-tid [ˈwɑːntɪd] (sílaba extra /ɪd/)",
+     "es": "quiso / querido"
+    },
+    {
+     "palabra": "decided",
+     "pron": "di-SAI-did [dɪˈsaɪdɪd] (sílaba extra /ɪd/)",
+     "es": "decidió / decidido"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "work",
+      "es": "trabajar (presente)"
+     },
+     "b": {
+      "palabra": "worked",
+      "es": "trabajó (pasado con /t/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "play",
+      "es": "jugar (presente)"
+     },
+     "b": {
+      "palabra": "played",
+      "es": "jugó (pasado con /d/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "want",
+      "es": "querer (presente)"
+     },
+     "b": {
+      "palabra": "wanted",
+      "es": "quiso (pasado con /ɪd/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "need",
+      "es": "necesitar (presente)"
+     },
+     "b": {
+      "palabra": "needed",
+      "es": "necesitó (pasado con /ɪd/)"
+     }
+    }
+   ],
+   "prioridad": 13,
+   "patron": "^(worked|watched|helped|stopped|finished|washed|looked|talked|walked|asked|liked|cooked|played|cleaned|called|lived|loved|moved|stayed|planned|tried|studied|arrived|opened|closed|changed|happened|wanted|needed|started|waited|visited|decided|ended|rented|invited|excited|interested|crowded|tired|married|worried)$"
+  },
+  {
+   "id": "flap-t-a2",
+   "titulo": "A2 · Flap T norteamericana entre vocales (/ɾ/)",
+   "dificultad": "La T entre vocales suena como nuestra R suave de 'pero'",
+   "explicacion": "En EE.UU. y Canadá, cuando una T o TT queda entre dos vocales y la segunda sílaba NO lleva el acento fuerte, se convierte en un toque rapidísimo de la lengua contra el paladar: la Flap T /ɾ/. Es exactamente el mismo sonido que la R suave del español en 'pero' o 'cara'. También aparece tras R (party, forty) y al unir palabras (get it, a lot of). Por eso 'water' suena 'UA-rer', 'better' suena 'BE-rer', 'city' suena 'SI-ri', 'little' suena 'LI-rel' y 'meeting' suena 'MII-ring'.",
+   "truco": "No sueltes explosión de aire en la T de water, better, city, little o meeting. Da un golpecito relámpago con la punta de la lengua, como diciendo 'uárer', 'bérer', 'síri', 'lírel', 'míring'. Si la sílaba siguiente SÍ lleva acento (hotel, return), la T vuelve a ser fuerte.",
+   "ejemplos": [
+    {
+     "palabra": "water",
+     "pron": "UA-rer [ˈwɑːɾər] (T como r suave)",
+     "es": "agua"
+    },
+    {
+     "palabra": "better",
+     "pron": "BE-rer [ˈbeɾər] (TT como r suave)",
+     "es": "mejor"
+    },
+    {
+     "palabra": "city",
+     "pron": "SI-ri [ˈsɪɾi] (T como r suave)",
+     "es": "ciudad"
+    },
+    {
+     "palabra": "little",
+     "pron": "LI-rel [ˈlɪɾəl] (T suave + L oscura)",
+     "es": "pequeño, poco"
+    },
+    {
+     "palabra": "meeting",
+     "pron": "MII-ring [ˈmiːɾɪŋ] (T suave antes de -ing)",
+     "es": "reunión"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "later",
+      "es": "más tarde (/eɪ/ + Flap T)"
+     },
+     "b": {
+      "palabra": "letter",
+      "es": "carta o letra (/e/ + Flap T)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "waiting",
+      "es": "esperando (Flap T)"
+     },
+     "b": {
+      "palabra": "wedding",
+      "es": "boda (vocal corta /e/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "better",
+      "es": "mejor (/e/ + Flap T)"
+     },
+     "b": {
+      "palabra": "bitter",
+      "es": "amargo (/ɪ/ + Flap T)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "water",
+      "es": "agua (/ɑː/ + Flap T)"
+     },
+     "b": {
+      "palabra": "waiter",
+      "es": "mesero (/eɪ/ + Flap T)"
+     }
+    }
+   ],
+   "prioridad": 14,
+   "patron": "^(better|city|little|meeting|matter|letter|butter|bottle|party|forty|thirty|dirty|pretty|saturday|later|waiter|bitter|sweater|daughter|quarter|notice|waiting|getting|sitting|eating|writing|beautiful)$"
+  },
+  {
+   "id": "t-muda-nt",
+   "titulo": "A2 · La T que desaparece tras N en EE.UU. y Canadá",
+   "dificultad": "En habla natural 'internet' suena 'inernet' y 'twenty' suena 'tueni'",
+   "explicacion": "En inglés norteamericano, cuando N y T van juntas y la vocal siguiente NO está acentuada, la T suele desaparecer por completo: 'internet' suena 'I-ner-net', 'twenty' suena 'TUE-ni', 'interview' suena 'I-ner-viu' y 'center' suena 'SE-ner'. No es descuido ni jerga: es la pronunciación estándar de noticieros, oficinas y audios reales de CELPIP e IELTS en Norteamérica.",
+   "truco": "Si escuchas 'tueni', 'sener' o 'inerviu' en un audio, tu oído debe reconstruir la NT al instante. Al hablar puedes suavizar o soltar esa T después de N siempre que la sílaba siguiente sea átona; mantenla clara cuando el acento viene justo después (in-TER-nal, con-TAIN).",
+   "ejemplos": [
+    {
+     "palabra": "internet",
+     "pron": "I-ner-net [ˈɪnərnet] (T casi muda tras N)",
+     "es": "internet"
+    },
+    {
+     "palabra": "twenty",
+     "pron": "TUE-ni [ˈtweni] (sin T marcada)",
+     "es": "veinte"
+    },
+    {
+     "palabra": "interview",
+     "pron": "I-ner-viu [ˈɪnərvjuː] (NT pasa a N)",
+     "es": "entrevista"
+    },
+    {
+     "palabra": "center",
+     "pron": "SE-ner [ˈsenər] (NT pasa a N)",
+     "es": "centro"
+    },
+    {
+     "palabra": "international",
+     "pron": "i-ner-NAE-she-nel [ˌɪnərˈnæʃənəl]",
+     "es": "internacional"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "twenty",
+      "es": "veinte"
+     },
+     "b": {
+      "palabra": "plenty",
+      "es": "mucho, de sobra"
+     }
+    },
+    {
+     "a": {
+      "palabra": "center",
+      "es": "centro"
+     },
+     "b": {
+      "palabra": "enter",
+      "es": "entrar"
+     }
+    },
+    {
+     "a": {
+      "palabra": "dentist",
+      "es": "dentista"
+     },
+     "b": {
+      "palabra": "tennis",
+      "es": "tenis"
+     }
+    },
+    {
+     "a": {
+      "palabra": "interview",
+      "es": "entrevista"
+     },
+     "b": {
+      "palabra": "review",
+      "es": "reseña, repaso"
+     }
+    }
+   ],
+   "prioridad": 13,
+   "patron": "^(twenty|interview|center|international|dentist|winter|printer|advantage|enter|plenty|painter|counter|percentage|toronto|entertainment|disappointed|accountant)$"
+  },
+  {
+   "id": "glottal-t",
+   "titulo": "A2 · La T glotal antes de N (/ʔn/)",
+   "dificultad": "La T se corta en la garganta antes de soltar la N",
+   "explicacion": "En Norteamérica, cuando una T aparece antes de una N final (como en mountain, button, important, written, gotten o certain), casi nadie pronuncia una T explosiva ni una Flap T. En su lugar hacen una T glotal /ʔ/: frenan el aire un instante en la garganta —el mismo corte seco que haces en medio de 'uh-oh'— y sueltan la N directamente por la nariz sin meter vocal en medio.",
+   "truco": "Di 'uh-oh' y siente el freno seco en la garganta. Repite ese mismo freno justo antes de la N final: 'MAUN-ʔn', 'BA-ʔn', 'im-POR-ʔnt', 'RI-ʔn', 'GA-ʔn'. Evita decir 'maun-TEIN' o 'ba-TON', que suenan antinaturales.",
+   "ejemplos": [
+    {
+     "palabra": "mountain",
+     "pron": "MAUN-ʔn [ˈmaʊnʔn] (corte seco + N)",
+     "es": "montaña"
+    },
+    {
+     "palabra": "button",
+     "pron": "BA-ʔn [ˈbʌʔn] (freno en garganta + N)",
+     "es": "botón"
+    },
+    {
+     "palabra": "important",
+     "pron": "im-POR-ʔnt [ɪmˈpɔːrʔnt]",
+     "es": "importante"
+    },
+    {
+     "palabra": "written",
+     "pron": "RI-ʔn [ˈrɪʔn] (participio de write)",
+     "es": "escrito"
+    },
+    {
+     "palabra": "gotten",
+     "pron": "GA-ʔn [ˈɡɑːʔn] (participio norteamericano de get)",
+     "es": "conseguido, obtenido"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "written",
+      "es": "escrito (T glotal /rɪʔn/)"
+     },
+     "b": {
+      "palabra": "ridden",
+      "es": "montado, conducido (/rɪdn/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "button",
+      "es": "botón (T glotal /bʌʔn/)"
+     },
+     "b": {
+      "palabra": "bottom",
+      "es": "fondo, parte inferior (/bɑːɾəm/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "cotton",
+      "es": "algodón (/kɑːʔn/)"
+     },
+     "b": {
+      "palabra": "gotten",
+      "es": "obtenido (/ɡɑːʔn/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "certain",
+      "es": "seguro, cierto (/sɜːrʔn/)"
+     },
+     "b": {
+      "palabra": "curtain",
+      "es": "cortina (/kɜːrʔn/)"
+     }
+    }
+   ],
+   "prioridad": 13,
+   "patron": "^(mountain|button|written|gotten|kitten|cotton|certain|curtain|fountain|forgotten|eaten|beaten|bitten|partner|fitness|witness|apartment|department|environment|treatment)$"
+  },
+  {
+   "id": "vocales-cortas-largas-i",
+   "titulo": "A2 · Contraste /ɪ/ relajada vs. /iː/ tensa (live / leave)",
+   "dificultad": "No es solo duración: /ɪ/ suena entre I y E con boca relajada",
+   "explicacion": "Muchos hispanohablantes intentan distinguir 'live' y 'leave' diciendo la misma 'i' española más corta o más larga, pero al oído nativo siguen sonando igual. La diferencia real es la TENSIÓN muscular: /iː/ (leave, sheep, seat, feel) estira los labios como una sonrisa tensa y dura más; /ɪ/ (live, ship, sit, fill) relaja por completo labios y lengua, produciendo un sonido breve a medio camino entre nuestra 'i' y nuestra 'e'.",
+   "truco": "Para /iː/ (leave, seat, feel) sonríe con tensión y alarga: 'liiiv'. Para /ɪ/ (live, sit, fill) deja la boca suelta y piensa en una 'i' muy floja casi rozando la 'e': un golpe corto y relajado.",
+   "ejemplos": [
+    {
+     "palabra": "live",
+     "pron": "LIV [lɪv] (corta, boca relajada)",
+     "es": "vivir"
+    },
+    {
+     "palabra": "leave",
+     "pron": "LIIV [liːv] (larga, labios tensos)",
+     "es": "irse, salir, dejar"
+    },
+    {
+     "palabra": "sit",
+     "pron": "SIT [sɪt] (corta y relajada)",
+     "es": "sentarse"
+    },
+    {
+     "palabra": "seat",
+     "pron": "SIIT [siːt] (larga y tensa)",
+     "es": "asiento"
+    },
+    {
+     "palabra": "feel",
+     "pron": "FIIL [fiːl] (larga y tensa)",
+     "es": "sentir"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "live",
+      "es": "vivir (/ɪ/ relajada)"
+     },
+     "b": {
+      "palabra": "leave",
+      "es": "irse, dejar (/iː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "ship",
+      "es": "barco (/ɪ/ relajada)"
+     },
+     "b": {
+      "palabra": "sheep",
+      "es": "oveja (/iː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "sit",
+      "es": "sentarse (/ɪ/ relajada)"
+     },
+     "b": {
+      "palabra": "seat",
+      "es": "asiento (/iː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "fill",
+      "es": "llenar (/ɪ/ relajada)"
+     },
+     "b": {
+      "palabra": "feel",
+      "es": "sentir (/iː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "slip",
+      "es": "resbalar (/ɪ/ relajada)"
+     },
+     "b": {
+      "palabra": "sleep",
+      "es": "dormir (/iː/ tensa)"
+     }
+    }
+   ],
+   "prioridad": 15,
+   "patron": "^(live|leave|ship|sheep|sit|seat|fill|feel|slip|sleep|hit|heat|bit|beat|fit|feet|rich|reach|still|steal|cheap|chip|cheek|chick|pitch|peach|bin|bean|grin|green|pick|peak)$"
+  },
+  {
+   "id": "vocales-cortas-largas-u",
+   "titulo": "A2 · Contraste /ʊ/ relajada vs. /uː/ tensa (pull / pool)",
+   "dificultad": "La U corta de 'pull', 'look' y 'foot' no es la U cerrada del español",
+   "explicacion": "Igual que ocurre con la I, el inglés tiene dos sonidos de U. La /uː/ tensa (pool, fool, Luke, food, soon) se parece a nuestra 'u', pero más larga y con labios bien redondeados hacia adelante. La /ʊ/ relajada (pull, full, look, foot, good, book, could) NO existe en español: se hace con los labios flojos y suena entre 'u' y 'o'. Confundirlas cambia 'pull' (jalar) por 'pool' (piscina) o 'full' (lleno) por 'fool' (tonto).",
+   "truco": "Para /uː/ (pool, food) haz boca de beso firme y alarga: 'puuul'. Para /ʊ/ (pull, foot, look) relaja los labios sin proyectarlos hacia afuera, como una 'u' perezosa y breve que roza la 'o'.",
+   "ejemplos": [
+    {
+     "palabra": "pull",
+     "pron": "PUL [pʊl] (U relajada y corta)",
+     "es": "jalar, tirar"
+    },
+    {
+     "palabra": "pool",
+     "pron": "PUUL [puːl] (U tensa y larga)",
+     "es": "piscina"
+    },
+    {
+     "palabra": "full",
+     "pron": "FUL [fʊl] (U relajada)",
+     "es": "lleno"
+    },
+    {
+     "palabra": "foot",
+     "pron": "FUT [fʊt] (U relajada)",
+     "es": "pie"
+    },
+    {
+     "palabra": "food",
+     "pron": "FUUD [fuːd] (U tensa y larga)",
+     "es": "comida"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "pull",
+      "es": "jalar (/ʊ/ relajada)"
+     },
+     "b": {
+      "palabra": "pool",
+      "es": "piscina (/uː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "full",
+      "es": "lleno (/ʊ/ relajada)"
+     },
+     "b": {
+      "palabra": "fool",
+      "es": "tonto (/uː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "look",
+      "es": "mirar (/ʊ/ relajada)"
+     },
+     "b": {
+      "palabra": "Luke",
+      "es": "Lucas (/uː/ tensa)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "foot",
+      "es": "pie (/ʊ/ relajada)"
+     },
+     "b": {
+      "palabra": "food",
+      "es": "comida (/uː/ tensa)"
+     }
+    }
+   ],
+   "prioridad": 16,
+   "patron": "^(pull|pool|full|fool|look|luke|foot|food|good|book|cook|wood|stood|push|bush|put|sugar|wolf|cool|tool|room|soon|moon|noon|soup|group|true|blue|choose|loose|shoe|move|prove|improve|suit|fruit|juice)$"
+  },
+  {
+   "id": "vocal-ae-vs-e",
+   "titulo": "A2 · Contraste /æ/ abierta vs. /e/ corta (bad / bed)",
+   "dificultad": "Sin bajar la mandíbula, 'man' suena igual que 'men' y 'sat' que 'set'",
+   "explicacion": "Al avanzar a A2 aparecen muchos pares donde solo cambia /æ/ frente a /e/: bad/bed, man/men, sat/set, bag/beg, pan/pen, salary/celery. En inglés norteamericano /æ/ exige bajar bastante la mandíbula con la lengua plana y las comisuras estiradas hacia los lados, mientras que /e/ (en IPA /ɛ/) se parece a la 'e' corta del español con la boca a media altura.",
+   "truco": "Mírate al espejo: en /æ/ (bad, man, sat, bag) abre la mandíbula hasta que quepan casi dos dedos entre los dientes; en /e/ (bed, men, set, beg) abre solo a la mitad y suelta un golpe seco.",
+   "ejemplos": [
+    {
+     "palabra": "bad",
+     "pron": "BAED [bæd] (mandíbula bien abajo)",
+     "es": "malo"
+    },
+    {
+     "palabra": "bed",
+     "pron": "BED [bed] (boca a media altura)",
+     "es": "cama"
+    },
+    {
+     "palabra": "man",
+     "pron": "MAEN [mæn] (vocal ancha y abierta)",
+     "es": "hombre"
+    },
+    {
+     "palabra": "men",
+     "pron": "MEN [men] (e corta)",
+     "es": "hombres"
+    },
+    {
+     "palabra": "bag",
+     "pron": "BAEG [bæɡ] (mandíbula abajo)",
+     "es": "bolsa, mochila"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "bad",
+      "es": "malo (/æ/ abierta)"
+     },
+     "b": {
+      "palabra": "bed",
+      "es": "cama (/e/ media)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "man",
+      "es": "hombre (/æ/ abierta)"
+     },
+     "b": {
+      "palabra": "men",
+      "es": "hombres (/e/ media)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "sat",
+      "es": "se sentó (/æ/ abierta)"
+     },
+     "b": {
+      "palabra": "set",
+      "es": "colocar, juego (/e/ media)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "bag",
+      "es": "bolsa (/æ/ abierta)"
+     },
+     "b": {
+      "palabra": "beg",
+      "es": "rogar, suplicar (/e/ media)"
+     }
+    }
+   ],
+   "prioridad": 17,
+   "patron": "^(bad|bed|man|men|sat|set|bag|beg|sad|said|pan|pen|land|lend|band|bend|sand|send|gas|guess|laugh|left|flash|flesh|salary|celery|snack|neck|track|pack|match|met|plan|chat|check|cancel|cash|crash|traffic|habit|jacket|laptop|manager|passenger|practice|relax|staff|travel)$"
+  },
+  {
+   "id": "vocal-a-vs-o",
+   "titulo": "A2 · Cot-caught y la vocal abierta /ɑː/ norteamericana",
+   "dificultad": "En EE.UU. y Canadá muchas O, AW y AL suenan como una A abierta",
+   "explicacion": "En gran parte de EE.UU. y en casi todo Canadá se da la fusión 'cot-caught': las vocales de 'hot', 'job', 'stop', 'coffee', 'talk', 'bought' y 'caught' se pronuncian con la misma vocal abierta /ɑː/ sin redondear los labios. Por eso un canadiense dice 'TAK' para 'talk', 'KA-fi' para 'coffee' y pronuncia 'cot' (catre) y 'caught' (atrapó) prácticamente iguales. En cambio, las palabras con O larga /oʊ/ como 'coat' o 'won't' SÍ redondean los labios.",
+   "truco": "Baja la lengua al fondo y abre la boca como cuando el médico dice 'di aaaa': JAT (hot), YAB (job), STAP (stop), KA-fi (coffee), TAK (talk). Reserva los labios redondos solo para /oʊ/ (coat, note, won't).",
+   "ejemplos": [
+    {
+     "palabra": "hot",
+     "pron": "JAT [hɑːt] (A abierta al fondo)",
+     "es": "caliente"
+    },
+    {
+     "palabra": "job",
+     "pron": "YAB [dʒɑːb] (A abierta, sin redondear)",
+     "es": "trabajo"
+    },
+    {
+     "palabra": "stop",
+     "pron": "STAP [stɑːp] (A abierta)",
+     "es": "parar, parada"
+    },
+    {
+     "palabra": "coffee",
+     "pron": "KA-fi [ˈkɑːfi] (A abierta)",
+     "es": "café"
+    },
+    {
+     "palabra": "talk",
+     "pron": "TAK [tɑːk] (L muda + A abierta)",
+     "es": "hablar"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "cot",
+      "es": "catre (/ɑː/ abierta)"
+     },
+     "b": {
+      "palabra": "coat",
+      "es": "abrigo (/oʊ/ cerrada)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "caught",
+      "es": "atrapó (/ɑː/ abierta)"
+     },
+     "b": {
+      "palabra": "coat",
+      "es": "abrigo (/oʊ/ cerrada)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "not",
+      "es": "no (/ɑː/ abierta)"
+     },
+     "b": {
+      "palabra": "note",
+      "es": "nota (/oʊ/ cerrada)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "want",
+      "es": "querer (/ɑː/ abierta)"
+     },
+     "b": {
+      "palabra": "won't",
+      "es": "no lo hará (/oʊ/ cerrada)"
+     }
+    }
+   ],
+   "prioridad": 18,
+   "patron": "^(cot|caught|talk|walk|call|mall|fall|hall|tall|wall|small|all|ball|law|raw|draw|saw|awful|awesome|author|august|bought|brought|thought|fought|taught|laundry|cause|because|pause|sauce|fault|office|offer|lost|soft|cross|across|fog|frog|drop|top|pop|box|fox|block|rock|shock|knock|modern|option|possible|positive|problem|promise|probably|product|college|concert|contact|copy|common|comment|bottom|follow|borrow|tomorrow|wallet|watch|wash|want|quality)$"
+  },
+  {
+   "id": "diptongo-ou",
+   "titulo": "A2 · La O larga norteamericana (/oʊ/): un deslizamiento a U",
+   "dificultad": "En español la O es fija; en inglés siempre se cierra hacia una U",
+   "explicacion": "La O larga de 'go', 'home', 'phone', 'cold', 'know' y 'show' NO es una vocal plana como en español ('go', 'fon'). Es el diptongo /oʊ/: empieza en O y termina cerrando los labios hacia una U suave ('gou', 'joum', 'foun'). Si dejas los labios quietos en una O española, el acento se nota de inmediato y pares como 'boat' vs. 'bought' o 'so' vs. 'saw' se confunden.",
+   "truco": "Exagera el movimiento al ensayar: empieza en O y cierra en boca de beso (U): GOU, JOUM, FOUN, KOULD, NOU, SHOU. Si tus labios no se movieron al final de la vocal, te faltó la segunda mitad del sonido.",
+   "ejemplos": [
+    {
+     "palabra": "go",
+     "pron": "GOU [ɡoʊ] (cierra en U)",
+     "es": "ir"
+    },
+    {
+     "palabra": "home",
+     "pron": "JOUM [hoʊm] (cierra en U antes de M)",
+     "es": "casa, hogar"
+    },
+    {
+     "palabra": "phone",
+     "pron": "FOUN [foʊn]",
+     "es": "teléfono"
+    },
+    {
+     "palabra": "cold",
+     "pron": "KOULD [koʊld]",
+     "es": "frío, resfriado"
+    },
+    {
+     "palabra": "know",
+     "pron": "NOU [noʊ] (K muda + cierre en U)",
+     "es": "saber, conocer"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "coat",
+      "es": "abrigo (/oʊ/ con cierre a U)"
+     },
+     "b": {
+      "palabra": "caught",
+      "es": "atrapó (/ɑː/ abierta)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "boat",
+      "es": "bote, barco (/oʊ/)"
+     },
+     "b": {
+      "palabra": "bought",
+      "es": "compró (/ɑː/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "so",
+      "es": "entonces, tan (/oʊ/)"
+     },
+     "b": {
+      "palabra": "saw",
+      "es": "vio (/ɑː/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "low",
+      "es": "bajo (/oʊ/)"
+     },
+     "b": {
+      "palabra": "law",
+      "es": "ley (/ɑː/)"
+     }
+    }
+   ],
+   "prioridad": 19,
+   "patron": "^(go|home|phone|cold|know|show|slow|snow|grow|throw|blow|flow|low|own|bowl|goal|coat|boat|road|load|soap|toast|coast|roast|float|throat|hope|rope|note|vote|quote|joke|smoke|broke|spoke|woke|close|chose|nose|rose|those|hold|gold|old|sold|told|fold|most|post|host|ghost|almost|open|over|only|ocean|local|total|social|focus|alone|ago|window|yellow|pillow|below|although|though|shoulder|soul|roll|control|whole|hole|role|zone|tone|bone|stone)$"
+  },
+  {
+   "id": "diptongo-ei",
+   "titulo": "A2 · La A larga norteamericana (/eɪ/): deslizamiento a I",
+   "dificultad": "Si la cortas en E plana, 'late' suena a 'let' y 'wait' a 'wet'",
+   "explicacion": "La A larga del inglés (make, late, rain, day, wait, pay, station) nunca suena como una 'e' seca ni como nuestra 'a'. Es el diptongo /eɪ/: arranca en una E clara y sube suavemente hacia una I. Cuando la acortamos a una E plana ('let', 'wet', 'pen'), un nativo escucha otra palabra: 'late' se confunde con 'let', 'wait' con 'wet' y 'pain' con 'pen'.",
+   "truco": "Dibuja dos pasos dentro de la misma sílaba: E → I. Alarga un poco y cierra hacia la I: MEIK, LEIT, REIN, DEI, UEIT, PEI. La boca sube ligeramente al final, como iniciando una sonrisa pequeña.",
+   "ejemplos": [
+    {
+     "palabra": "make",
+     "pron": "MEIK [meɪk] (E que sube a I)",
+     "es": "hacer, fabricar"
+    },
+    {
+     "palabra": "late",
+     "pron": "LEIT [leɪt]",
+     "es": "tarde"
+    },
+    {
+     "palabra": "rain",
+     "pron": "REIN [reɪn]",
+     "es": "lluvia, llover"
+    },
+    {
+     "palabra": "wait",
+     "pron": "UEIT [weɪt]",
+     "es": "esperar"
+    },
+    {
+     "palabra": "pay",
+     "pron": "PEI [peɪ]",
+     "es": "pagar"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "late",
+      "es": "tarde (/eɪ/ diptongo)"
+     },
+     "b": {
+      "palabra": "let",
+      "es": "dejar, permitir (/e/ corta)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "wait",
+      "es": "esperar (/eɪ/ diptongo)"
+     },
+     "b": {
+      "palabra": "wet",
+      "es": "mojado (/e/ corta)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "pain",
+      "es": "dolor (/eɪ/ diptongo)"
+     },
+     "b": {
+      "palabra": "pen",
+      "es": "bolígrafo (/e/ corta)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "taste",
+      "es": "sabor, probar (/eɪ/ diptongo)"
+     },
+     "b": {
+      "palabra": "test",
+      "es": "examen, prueba (/e/ corta)"
+     }
+    }
+   ],
+   "prioridad": 20,
+   "patron": "^(make|late|rain|day|wait|pay|say|way|may|play|stay|gray|tray|away|today|okay|delay|display|birthday|friday|monday|tuesday|name|same|game|came|blame|frame|take|cake|bake|lake|wake|shake|mistake|break|steak|great|date|gate|hate|mate|rate|state|plate|create|weight|eight|straight|face|place|race|space|case|base|chase|taste|waste|safe|save|wave|gave|brave|page|stage|age|cage|wage|change|strange|range|arrange|train|brain|chain|main|pain|plain|explain|complain|remain|contain|obtain|mail|email|fail|nail|rail|sail|tail|detail|daily|paid|afraid|paper|table|able|cable|label|baby|lady|lazy|crazy|maybe|vacation|nation|education|situation|conversation|invitation|reservation|celebration|explanation|presentation|application|communication|relationship|neighbor|neighborhood|available|dangerous|famous|patient|basic|stadium|major|nature)$"
+  },
+  {
+   "id": "formas-debiles",
+   "titulo": "A2 · Formas débiles en frases rápidas (to, for, of, can, have, been)",
+   "dificultad": "Las palabras pequeñas se comprimen a schwa (/ə/) y casi desaparecen",
+   "explicacion": "Cuando pronuncias palabras sueltas dices 'tu', 'for', 'of', 'kaen', 'jaev', 'biin'. Pero en habla real norteamericana las palabras funcionales pierden su vocal fuerte y caen a una schwa ultracorta (/ə/): 'to' suena /tə/, 'for' suena /fər/, 'of' suena /əv/ (o solo /ə/ en 'cup of coffee'), 'can' suena /kən/ (en contraste con 'can't' que siempre es fuerte), 'have' auxiliar suena /əv/ y 'been' suena /bɪn/. Dominar esto destraba el listening de golpe.",
+   "truco": "No marques con vocal fuerte las preposiciones ni los auxiliares afirmativos: pégalos bajito a la palabra clave siguiente ('tə-UERK', 'fər-MI', 'kən-JELP', 'aiv-BIN'). Guarda la vocal fuerte SOLO para negar o enfatizar ('I CAN'T go').",
+   "ejemplos": [
+    {
+     "palabra": "go to work",
+     "pron": "GOU tə UERK [ɡoʊ tə wɜːrk]",
+     "es": "ir al trabajo"
+    },
+    {
+     "palabra": "wait for me",
+     "pron": "UEIT fər MI [weɪt fər miː]",
+     "es": "espérame"
+    },
+    {
+     "palabra": "a cup of coffee",
+     "pron": "ə KAP əv KA-fi [ə kʌp əv ˈkɑːfi]",
+     "es": "una taza de café"
+    },
+    {
+     "palabra": "I can help",
+     "pron": "ai kən JELP [aɪ kən help]",
+     "es": "puedo ayudar"
+    },
+    {
+     "palabra": "I've been busy",
+     "pron": "aiv bɪn BI-si [aɪv bɪn ˈbɪzi]",
+     "es": "he estado ocupado"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "I can go",
+      "es": "puedo ir (can débil /kən/)"
+     },
+     "b": {
+      "palabra": "I can't go",
+      "es": "no puedo ir (can't fuerte /kænt/)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "for you",
+      "es": "para ti (/fər/ débil)"
+     },
+     "b": {
+      "palabra": "four",
+      "es": "cuatro (/fɔːr/ fuerte)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "been",
+      "es": "estado (participio corto /bɪn/)"
+     },
+     "b": {
+      "palabra": "bean",
+      "es": "frijol (largo /biːn/)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reducciones-modales",
+   "titulo": "A2 · Reducciones de modales y auxiliares (shoulda, hafta, didja)",
+   "dificultad": "En el listening real los modales se funden con 'have', 'to' y 'you'",
+   "explicacion": "En A2 aparecen modales y auxiliares en cada conversación: 'could have', 'should have', 'have to', 'need to', 'did you' y 'would you'. En habla norteamericana natural casi nunca suenan separados: 'have' se encoge a '-a' ('coulda', 'shoulda'), 'have to' suena 'JAF-ta', 'need to' suaviza la T a Flap ('NII-ra'), y la D + Y de 'did you' / 'would you' se funden en una 'y' fuerte ('DI-ya', 'UU-ya'). Jamás se escriben así en exámenes, pero tienes que reconocerlas al vuelo.",
+   "truco": "Traduce de oído al instante: 'KU-da / SHU-da' = could have / should have; 'JAF-ta / JAS-ta' = have to / has to; 'NII-ra' = need to; 'DI-ya / UU-ya' = did you / would you. Al escribir usa siempre la forma completa.",
+   "ejemplos": [
+    {
+     "palabra": "I could have gone.",
+     "pron": "ai KU-da GAN [aɪ ˈkʊdə ɡɑːn]",
+     "es": "Pude haber ido."
+    },
+    {
+     "palabra": "You should have called.",
+     "pron": "yu SHU-da KALD [ju ˈʃʊdə kɑːld]",
+     "es": "Debiste haber llamado."
+    },
+    {
+     "palabra": "I have to leave now.",
+     "pron": "ai JAF-ta LIIV nau [aɪ ˈhæftə liːv naʊ]",
+     "es": "Tengo que irme ahora."
+    },
+    {
+     "palabra": "We need to talk.",
+     "pron": "ui NII-ra TAK [wi ˈniːɾə tɑːk]",
+     "es": "Necesitamos hablar."
+    },
+    {
+     "palabra": "Did you see that?",
+     "pron": "DI-ya SII daet? [ˈdɪdʒə siː ðæt]",
+     "es": "¿Viste eso?"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "Did you call?",
+      "es": "¿Llamaste? (suena 'DI-ya')"
+     },
+     "b": {
+      "palabra": "Would you call?",
+      "es": "¿Llamarías? (suena 'UU-ya')"
+     }
+    },
+    {
+     "a": {
+      "palabra": "I should have gone",
+      "es": "Debí haber ido ('SHU-da')"
+     },
+     "b": {
+      "palabra": "I could have gone",
+      "es": "Pude haber ido ('KU-da')"
+     }
+    },
+    {
+     "a": {
+      "palabra": "I have to go",
+      "es": "Tengo que irme ('JAF-ta')"
+     },
+     "b": {
+      "palabra": "I need to go",
+      "es": "Necesito irme ('NII-ra')"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ritmo-acento-frase",
+   "titulo": "A2 · Ritmo y acento de frase: contenido fuerte vs. función débil",
+   "dificultad": "En frases largas de A2, el acento marca qué es nuevo o negativo",
+   "explicacion": "El ritmo del inglés no depende de cuántas sílabas tiene una frase, sino de cuántas palabras de CONTENIDO lleva (sustantivos, verbos principales, adjetivos, adverbios y negaciones como didn't, haven't, won't). Las palabras de FUNCIÓN (a, the, to, for, in, she, have, was) se comprimen entre los golpes fuertes. Además, en A2 el acento sirve para contrastar información ('I wanted the BLUE shirt, not the RED one').",
+   "truco": "Elige 2 o 3 palabras clave por cláusula —más cualquier negación— y pronúncialas más largas, más claras y un poco más altas. Pasa todo lo demás rápido y relajado entre un golpe y otro.",
+   "ejemplos": [
+    {
+     "palabra": "She's NEVER BEEN to Canada.",
+     "pron": "shiz NE-ver BIN tə KAE-nə-də",
+     "es": "Ella nunca ha estado en Canadá."
+    },
+    {
+     "palabra": "I DIDN'T SEE the email.",
+     "pron": "ai DI-dnt SII di II-meil",
+     "es": "No vi el correo."
+    },
+    {
+     "palabra": "We're GOING to MOVE next MONTH.",
+     "pron": "uir GOU-ing tə MUUV nekst MANZ",
+     "es": "Vamos a mudarnos el próximo mes."
+    },
+    {
+     "palabra": "He's BEEN WORKING here for YEARS.",
+     "pron": "jiz bin UER-king jir fər YIRZ",
+     "es": "Él lleva trabajando aquí años."
+    },
+    {
+     "palabra": "I wanted the BLUE shirt, not the RED one.",
+     "pron": "ai UA-nid de BLUU shert, nat de RED uan",
+     "es": "Quería la camisa azul, no la roja."
+    }
+   ],
+   "pares": []
+  },
+  {
+   "id": "entonacion-preguntas",
+   "titulo": "A2 · Entonación: Yes/No (↗), Wh- (↘) y preguntas indirectas",
+   "dificultad": "Subir el tono en todas las preguntas suena antinatural en inglés",
+   "explicacion": "En inglés la melodía sigue reglas muy distintas al español: las preguntas de Sí/No SUBEN al final ('Have you ever been to Canada? ↗'), las preguntas abiertas con Wh- BAJAN al final ('How long have you lived here? ↘'), y las preguntas de dos opciones suben en la primera y bajan en la segunda ('coffee ↗ or tea ↘?'). En las preguntas indirectas de A2 ('Could you tell me where the bank is?'), la voz suele subir suavemente por cortesía porque arrancan con estructura de Sí/No.",
+   "truco": "Acompaña la voz con la mano al ensayar: mano arriba (↗) en preguntas de Sí/No e indirectas corteses ('Did you...?', 'Have you...?', 'Could you tell me...?'); mano abajo (↘) en preguntas de información ('How long...?', 'Where did you...?').",
+   "ejemplos": [
+    {
+     "palabra": "Have you ever been to Canada?",
+     "pron": "jaev yu E-ver bin tə KAE-nə-də ↗",
+     "es": "¿Alguna vez has estado en Canadá?"
+    },
+    {
+     "palabra": "How long have you lived here?",
+     "pron": "jau LANG jaev yu LIVD jir ↘",
+     "es": "¿Cuánto tiempo llevas viviendo aquí?"
+    },
+    {
+     "palabra": "Did you finish the project?",
+     "pron": "DI-ya FI-nish de PRA-yekt ↗",
+     "es": "¿Terminaste el proyecto?"
+    },
+    {
+     "palabra": "Could you tell me where the bank is?",
+     "pron": "kud yu TEL mi uer de BAENGK iz ↗",
+     "es": "¿Podría decirme dónde está el banco?"
+    },
+    {
+     "palabra": "Would you like coffee or tea?",
+     "pron": "UU-ya laik KA-fi ↗ or TII ↘",
+     "es": "¿Quieres café o té?"
+    }
+   ],
+   "pares": []
+  },
+  {
+   "id": "consonante-v-vs-b",
+   "titulo": "A2 · V labiodental vs. B bilabial en inicio y final de palabra",
+   "dificultad": "En A2 abundan verbos y pares con V al inicio, en medio y al final",
+   "explicacion": "En español B y V suenan iguales, pero en inglés separan palabras enteras: la B junta los dos labios con un toque explosivo (/b/: berry, boat, ban, best), mientras que la V apoya los dientes superiores sobre el labio inferior dejando pasar aire vibrante (/v/: very, vote, van, vest). En A2 necesitas controlarla no solo al principio, sino al final de verbos clave como 'have', 'live', 'leave', 'save' y 'move'.",
+   "truco": "Para toda V, muerde suavemente el labio inferior con los dientes de arriba y hazlo vibrar ('vvvv-ote', 'sei-vvvv'). Para la B, jamás toques el labio con los dientes: junta los dos labios y suelta ('b-oat', 'b-est').",
+   "ejemplos": [
+    {
+     "palabra": "very",
+     "pron": "VE-ri [ˈveri] (dientes en el labio)",
+     "es": "muy"
+    },
+    {
+     "palabra": "vote",
+     "pron": "VOUT [voʊt] (dientes en el labio)",
+     "es": "votar, voto"
+    },
+    {
+     "palabra": "van",
+     "pron": "VAEN [væn] (dientes en el labio)",
+     "es": "camioneta, furgoneta"
+    },
+    {
+     "palabra": "vest",
+     "pron": "VEST [vest] (dientes en el labio)",
+     "es": "chaleco"
+    },
+    {
+     "palabra": "save",
+     "pron": "SEIV [seɪv] (cierra vibrando en el labio)",
+     "es": "ahorrar, guardar"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "very",
+      "es": "muy (/v/ labiodental)"
+     },
+     "b": {
+      "palabra": "berry",
+      "es": "baya, fruto rojo (/b/ bilabial)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "vote",
+      "es": "votar (/v/ labiodental)"
+     },
+     "b": {
+      "palabra": "boat",
+      "es": "bote, barco (/b/ bilabial)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "van",
+      "es": "camioneta (/v/ labiodental)"
+     },
+     "b": {
+      "palabra": "ban",
+      "es": "prohibir (/b/ bilabial)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "vest",
+      "es": "chaleco (/v/ labiodental)"
+     },
+     "b": {
+      "palabra": "best",
+      "es": "el mejor (/b/ bilabial)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s-z-final",
+   "titulo": "A2 · S sorda (/s/) vs. Z vibrante (/z/) en plurales y 3.ª persona",
+   "dificultad": "La -s final cambia la vibración y alarga la vocal anterior",
+   "explicacion": "En plurales, verbos en tercera persona y posesivos, la -s suena sorda /s/ tras sonidos que no vibran (/p, t, k, f/: works, stops, books) y suena vibrante /z/ tras vocal o consonante sonora (plays, lives, bags, days). Además, en inglés norteamericano la vocal ANTES de una /z/ final se alarga un poco más que antes de una /s/. Por eso 'plays' y 'place' o 'prize' y 'price' suenan claramente distintos.",
+   "truco": "Si el final de la palabra hace vibrar tu garganta (play, live, bag, day), la -s también vibra (/z/) y alargas levemente la vocal. Si no vibra (work, stop, book), suelta una /s/ corta y seca.",
+   "ejemplos": [
+    {
+     "palabra": "plays",
+     "pron": "PLEIZ [pleɪz] (zumbando + vocal larga)",
+     "es": "juega, obras"
+    },
+    {
+     "palabra": "lives",
+     "pron": "LIVZ [lɪvz] (zumbando)",
+     "es": "vive"
+    },
+    {
+     "palabra": "bags",
+     "pron": "BAEGZ [bæɡz] (zumbando)",
+     "es": "bolsas"
+    },
+    {
+     "palabra": "days",
+     "pron": "DEIZ [deɪz] (zumbando)",
+     "es": "días"
+    },
+    {
+     "palabra": "works",
+     "pron": "UERKS [wɜːrks] (/s/ sorda y seca)",
+     "es": "trabaja"
+    }
+   ],
+   "pares": [
+    {
+     "a": {
+      "palabra": "plays",
+      "es": "juega (/z/ vibrante)"
+     },
+     "b": {
+      "palabra": "place",
+      "es": "lugar (/s/ sorda)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "prize",
+      "es": "premio (/z/ vibrante)"
+     },
+     "b": {
+      "palabra": "price",
+      "es": "precio (/s/ sorda)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "lose",
+      "es": "perder (/z/ vibrante)"
+     },
+     "b": {
+      "palabra": "loose",
+      "es": "suelto, flojo (/s/ sorda)"
+     }
+    },
+    {
+     "a": {
+      "palabra": "knees",
+      "es": "rodillas (/z/ vibrante)"
+     },
+     "b": {
+      "palabra": "niece",
+      "es": "sobrina (/s/ sorda)"
+     }
+    }
+   ],
+   "prioridad": 21,
+   "patron": "^(plays|lives|bags|days|works|stops|takes|makes|looks|books|weeks|months|friends|plans|hands|rooms|games|names|times|things|calls|tells|feels|needs|reads|sends|finds|gives|comes|goes|does|says|stays|buys|pays|tries|studies|watches|washes|finishes|fixes|changes|uses|closes|misses|passes|classes|boxes|buses|places|prices|pages|languages|messages|packages|glasses|dishes)$"
   }
  ]
 }

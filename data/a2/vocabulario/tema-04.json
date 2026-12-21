@@ -1,0 +1,371 @@
+{
+  "tema": 4,
+  "titulo": "Accidentes e imprevistos",
+  "conceptos": [
+    {
+      "id": "a2-t04-001",
+      "es": "accidente",
+      "texto": "accident",
+      "ejemplo": "There was a small car accident on the highway.",
+      "pron": "AK-si-dent",
+      "ipa": "/ˈæksɪdənt/"
+    },
+    {
+      "id": "a2-t04-002",
+      "es": "choque / colisión",
+      "texto": "crash",
+      "ejemplo": "Paul saw a bike crash near the park.",
+      "pron": "KRASH",
+      "ipa": "/kræʃ/"
+    },
+    {
+      "id": "a2-t04-003",
+      "es": "lesión / herida",
+      "texto": "injury",
+      "ejemplo": "She fell, but she didn't have a serious injury.",
+      "pron": "IN-ye-ri",
+      "ipa": "/ˈɪndʒəri/"
+    },
+    {
+      "id": "a2-t04-004",
+      "es": "curita / venda",
+      "texto": "bandage",
+      "ejemplo": "Ana cut her finger and put a bandage on it.",
+      "pron": "BAN-dich",
+      "ipa": "/ˈbændɪdʒ/",
+      "tambien": "Band-Aid (marca que casi todos usan en EE.UU. y Canadá)"
+    },
+    {
+      "id": "a2-t04-005",
+      "es": "moretón",
+      "texto": "bruise",
+      "ejemplo": "I hit my leg on the table and got a bruise.",
+      "pron": "BRUZ",
+      "ipa": "/bruːz/"
+    },
+    {
+      "id": "a2-t04-006",
+      "es": "quemadura",
+      "texto": "burn",
+      "ejemplo": "He was cooking soup and got a small burn on his hand.",
+      "pron": "BERN",
+      "ipa": "/bɜːrn/"
+    },
+    {
+      "id": "a2-t04-007",
+      "es": "sangre",
+      "texto": "blood",
+      "ejemplo": "There was a little blood on his finger.",
+      "pron": "BLAD",
+      "ipa": "/blʌd/",
+      "nota": "Suena con 'a' corta /ʌ/ (BLAD), nunca 'blud'."
+    },
+    {
+      "id": "a2-t04-008",
+      "es": "tobillo",
+      "texto": "ankle",
+      "ejemplo": "Lucas fell while running and hurt his ankle.",
+      "pron": "ANG-kel",
+      "ipa": "/ˈæŋkəl/"
+    },
+    {
+      "id": "a2-t04-009",
+      "es": "muñeca (de la mano)",
+      "texto": "wrist",
+      "ejemplo": "Emma was riding her bike when she hurt her wrist.",
+      "pron": "RIST",
+      "ipa": "/rɪst/",
+      "nota": "La 'w' inicial es muda: RIST."
+    },
+    {
+      "id": "a2-t04-010",
+      "es": "codo",
+      "texto": "elbow",
+      "ejemplo": "Ben hit his elbow on the kitchen door.",
+      "pron": "EL-bou",
+      "ipa": "/ˈelboʊ/"
+    },
+    {
+      "id": "a2-t04-011",
+      "es": "emergencia",
+      "texto": "emergency",
+      "ejemplo": "In an emergency, call 911 right away.",
+      "pron": "i-MER-yen-si",
+      "ipa": "/ɪˈmɜːrdʒənsi/"
+    },
+    {
+      "id": "a2-t04-012",
+      "es": "tráfico / tránsito",
+      "texto": "traffic",
+      "ejemplo": "We were driving home in bad traffic.",
+      "pron": "TRA-fik",
+      "ipa": "/ˈtræfɪk/"
+    },
+    {
+      "id": "a2-t04-013",
+      "es": "llanta ponchada / neumático pinchado",
+      "texto": "flat tire",
+      "ejemplo": "We were driving on the highway when we got a flat tire.",
+      "pron": "flat TAI-er",
+      "tambien": "a flat · en Reino Unido se escribe 'tyre'"
+    },
+    {
+      "id": "a2-t04-014",
+      "es": "gasolinera / grifo",
+      "texto": "gas station",
+      "ejemplo": "Paul stopped at a gas station near the highway.",
+      "pron": "GAS STEI-shon",
+      "tambien": "en Reino Unido dicen 'petrol station'"
+    },
+    {
+      "id": "a2-t04-015",
+      "es": "mecánico",
+      "texto": "mechanic",
+      "ejemplo": "The mechanic helped us with the flat tire.",
+      "pron": "me-KA-nik",
+      "ipa": "/məˈkænɪk/",
+      "nota": "La 'ch' suena /k/: me-KA-nik."
+    },
+    {
+      "id": "a2-t04-016",
+      "es": "desastre / reguero",
+      "texto": "mess",
+      "ejemplo": "I spilled milk and made a big mess in the kitchen.",
+      "pron": "MES"
+    },
+    {
+      "id": "a2-t04-017",
+      "es": "mancha",
+      "texto": "stain",
+      "ejemplo": "Maria spilled coffee and left a dark stain on her white shirt.",
+      "pron": "STEIN",
+      "ipa": "/steɪn/"
+    },
+    {
+      "id": "a2-t04-018",
+      "es": "error / equivocación",
+      "texto": "mistake",
+      "ejemplo": "I sent the email to the wrong address by mistake.",
+      "pron": "mi-STEIK",
+      "ipa": "/mɪˈsteɪk/"
+    },
+    {
+      "id": "a2-t04-019",
+      "es": "resbaloso / resbaladizo",
+      "texto": "slippery",
+      "ejemplo": "The sidewalk was very slippery because of the ice.",
+      "pron": "SLI-pe-ri",
+      "ipa": "/ˈslɪpəri/"
+    },
+    {
+      "id": "a2-t04-020",
+      "es": "torpe",
+      "texto": "clumsy",
+      "ejemplo": "I was feeling clumsy and broke two glasses.",
+      "pron": "KLAM-zi",
+      "ipa": "/ˈklʌmzi/"
+    },
+    {
+      "id": "a2-t04-021",
+      "es": "cuidadoso",
+      "texto": "careful",
+      "ejemplo": "Be careful! The floor is slippery.",
+      "pron": "KER-ful",
+      "ipa": "/ˈkerfəl/"
+    },
+    {
+      "id": "a2-t04-022",
+      "es": "descuidado",
+      "texto": "careless",
+      "ejemplo": "That driver was careless at the traffic light.",
+      "pron": "KER-les",
+      "ipa": "/ˈkerləs/"
+    },
+    {
+      "id": "a2-t04-023",
+      "es": "de repente / repentinamente",
+      "texto": "suddenly",
+      "ejemplo": "We were walking to the park when it suddenly started to rain.",
+      "pron": "SA-den-li",
+      "ipa": "/ˈsʌdənli/"
+    },
+    {
+      "id": "a2-t04-024",
+      "es": "caerse",
+      "texto": "to fall",
+      "ejemplo": "Sofia was running on the sidewalk when she fell.",
+      "pron": "tu FOL",
+      "ipa": "/fɔːl/",
+      "pasado": "fell",
+      "participio": "fallen",
+      "nota": "Como sustantivo es 'otoño' (A1); como verbo irregular es 'caerse' (fell / fallen)."
+    },
+    {
+      "id": "a2-t04-025",
+      "es": "romper / romperse",
+      "texto": "to break",
+      "ejemplo": "I was cleaning the kitchen and broke a plate.",
+      "pron": "tu BREIK",
+      "ipa": "/breɪk/",
+      "pasado": "broke",
+      "participio": "broken"
+    },
+    {
+      "id": "a2-t04-026",
+      "es": "lastimarse / salir herido",
+      "texto": "to get hurt",
+      "literal": "ponerse herido",
+      "ejemplo": "Paul fell off his bike, but he didn't get hurt.",
+      "pron": "tu guet JERT",
+      "ipa": "/ɡet hɜːrt/",
+      "pasado": "got hurt",
+      "participio": "gotten hurt"
+    },
+    {
+      "id": "a2-t04-027",
+      "es": "golpear / chocar contra",
+      "texto": "to hit",
+      "ejemplo": "The ball hit the living room window.",
+      "pron": "tu JIT",
+      "ipa": "/hɪt/",
+      "pasado": "hit",
+      "participio": "hit",
+      "nota": "Las tres formas son idénticas: hit – hit – hit."
+    },
+    {
+      "id": "a2-t04-028",
+      "es": "cortar / cortarse",
+      "texto": "to cut",
+      "ejemplo": "Laura was cooking dinner when she cut her finger.",
+      "pron": "tu KAT",
+      "ipa": "/kʌt/",
+      "pasado": "cut",
+      "participio": "cut",
+      "nota": "Las tres formas son idénticas: cut – cut – cut."
+    },
+    {
+      "id": "a2-t04-029",
+      "es": "derramar / regar (líquido)",
+      "texto": "to spill",
+      "ejemplo": "Joel was texting and spilled juice on his notebook.",
+      "pron": "tu SPIL",
+      "ipa": "/spɪl/",
+      "pasado": "spilled",
+      "participio": "spilled",
+      "tambien": "en Reino Unido también se usa 'spilt'"
+    },
+    {
+      "id": "a2-t04-030",
+      "es": "no fue mi intención / no quise hacerlo",
+      "texto": "I didn't mean to",
+      "literal": "no signifiqué",
+      "ejemplo": "Sorry! I didn't mean to break your cup.",
+      "pron": "ai DI-dent min tu",
+      "rapido": "ai di-den MIN-tu"
+    },
+    {
+      "id": "a2-t04-031",
+      "es": "¡cuidado! / ¡ojo!",
+      "texto": "Watch out!",
+      "literal": "mira afuera",
+      "ejemplo": "Watch out! The stairs are slippery.",
+      "pron": "uach AUT",
+      "rapido": "wa-CHAUT",
+      "tambien": "Look out! · Be careful!"
+    },
+    {
+      "id": "a2-t04-032",
+      "es": "¿estás bien?",
+      "texto": "Are you okay?",
+      "ejemplo": "You fell on the ice! Are you okay?",
+      "pron": "ar yu ou-KEI",
+      "rapido": "ar-yu-ou-KEI",
+      "tambien": "Are you all right? · You okay?"
+    },
+    {
+      "id": "a2-t04-033",
+      "es": "mala mía / culpa mía",
+      "texto": "My bad",
+      "literal": "mi malo",
+      "ejemplo": "Oh, I spilled water on your bag. My bad!",
+      "pron": "mai BAD",
+      "nota": "Disculpa informal súper común en EE.UU. y Canadá por un error pequeño."
+    },
+    {
+      "id": "a2-t04-034",
+      "es": "quedarse sin (gasolina, batería, tiempo)",
+      "texto": "run out of",
+      "literal": "correr fuera de",
+      "ejemplo": "We were driving to the lake when we ran out of gas.",
+      "pron": "ran AUT ov",
+      "rapido": "ra-NAU-tov"
+    },
+    {
+      "id": "a2-t04-035",
+      "es": "malograrse / averiarse (auto o máquina)",
+      "texto": "break down",
+      "literal": "romper abajo",
+      "ejemplo": "Our car broke down in the middle of the highway.",
+      "pron": "breik DAUN"
+    },
+    {
+      "id": "a2-t04-036",
+      "es": "llamar a emergencias (911)",
+      "texto": "call 911",
+      "ejemplo": "After the car crash, someone called 911.",
+      "pron": "kol nain uan UAN",
+      "nota": "En EE.UU. y Canadá siempre se dice dígito por dígito: nine-one-one."
+    },
+    {
+      "id": "a2-t04-037",
+      "es": "apagón / corte de luz",
+      "texto": "power outage",
+      "ejemplo": "We were watching a movie when a power outage happened.",
+      "pron": "PAU-er AU-tich",
+      "ipa": "/ˈpaʊər ˈaʊtɪdʒ/",
+      "tambien": "blackout · en Reino Unido dicen 'power cut'"
+    },
+    {
+      "id": "a2-t04-038",
+      "es": "embotellamiento / tráfico pesado",
+      "texto": "traffic jam",
+      "literal": "mermelada de tráfico",
+      "ejemplo": "I was late for work because of a big traffic jam.",
+      "pron": "TRA-fik yam"
+    },
+    {
+      "id": "a2-t04-039",
+      "es": "a último minuto",
+      "texto": "at the last minute",
+      "ejemplo": "We caught the flight at the last minute.",
+      "pron": "at da last MI-nit",
+      "rapido": "at-da-las-MI-nit"
+    },
+    {
+      "id": "a2-t04-040",
+      "es": "de la nada / sin aviso",
+      "texto": "out of nowhere",
+      "literal": "fuera de ningún lugar",
+      "ejemplo": "A storm started out of nowhere while we were hiking.",
+      "pron": "aut ov NOU-uer",
+      "rapido": "au-tov NOU-wer"
+    },
+    {
+      "id": "a2-t04-041",
+      "es": "¿qué pasó?",
+      "texto": "What happened?",
+      "ejemplo": "Your phone screen is broken! What happened?",
+      "pron": "uat JA-pend",
+      "rapido": "wat JA-pend"
+    },
+    {
+      "id": "a2-t04-042",
+      "es": "¡menos mal! / ¡qué alivio!",
+      "texto": "Thank goodness!",
+      "literal": "gracias bondad",
+      "ejemplo": "Everyone was safe after the crash. Thank goodness!",
+      "pron": "zank GUD-nes",
+      "tambien": "Thank God!"
+    }
+  ]
+}

@@ -19,10 +19,10 @@ const FUNCION = new Set(`
 a an the i you he she it we they me him her us them my your his its our their mine yours hers theirs
 myself yourself himself herself itself ourselves themselves
 this that these those there here am is are was were be been being do does did done have has had having
-will would shall should can could may might must going gonna let lets not no nor
+will would shall should can could may might must going gonna let lets not no nor cannot
 and or but so because if when while where what who whom whose which why how than then also too very
 much many more most less least all any some none each every both either neither other another same
-to of in on at for with from by about as into onto up down out off over under again only just still yet
+to of in on at for with from by about as into onto up down out off over under during within toward again only just still yet
 ever never always sorry ok okay oh ah well hmm please yes hello hi bye
 one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen
 seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million
@@ -66,7 +66,9 @@ const IRREGULARES = {
   lent: 'lend', meant: 'mean', put: 'put', read: 'read', rode: 'ride', ridden: 'ride', rang: 'ring', rung: 'ring',
   sat: 'sit', stood: 'stand', stole: 'steal', stolen: 'steal', threw: 'throw', thrown: 'throw',
   woke: 'wake', woken: 'wake', became: 'become', become: 'become',
-  better: 'good', best: 'good', worse: 'bad', worst: 'bad', farther: 'far', further: 'far'
+  better: 'good', best: 'good', worse: 'bad', worst: 'bad', farther: 'far', further: 'far',
+  bigger: 'big', biggest: 'big', hotter: 'hot', hottest: 'hot', thinner: 'thin', thinnest: 'thin',
+  sadder: 'sad', saddest: 'sad', wetter: 'wet', wettest: 'wet'
 }
 
 const CONTRACCIONES = {

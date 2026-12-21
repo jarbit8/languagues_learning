@@ -1,0 +1,371 @@
+{
+  "tema": 5,
+  "titulo": "Anécdotas y emociones",
+  "conceptos": [
+    {
+      "id": "a2-t05-001",
+      "es": "anécdota",
+      "texto": "anecdote",
+      "ejemplo": "My uncle told a funny anecdote at dinner.",
+      "pron": "A-nek-dout",
+      "ipa": "/ˈænɪkdoʊt/"
+    },
+    {
+      "id": "a2-t05-002",
+      "es": "sorpresa",
+      "texto": "surprise",
+      "ejemplo": "What a nice surprise to see you here!",
+      "pron": "ser-PRAIZ",
+      "ipa": "/sərˈpraɪz/"
+    },
+    {
+      "id": "a2-t05-003",
+      "es": "chiste / broma",
+      "texto": "joke",
+      "ejemplo": "Everyone laughed while Paul was telling a joke.",
+      "pron": "YOUK",
+      "ipa": "/dʒoʊk/"
+    },
+    {
+      "id": "a2-t05-004",
+      "es": "secreto",
+      "texto": "secret",
+      "ejemplo": "Can you keep a secret?",
+      "pron": "SI-kret",
+      "ipa": "/ˈsiːkrət/"
+    },
+    {
+      "id": "a2-t05-005",
+      "es": "rumor / chisme",
+      "texto": "rumor",
+      "ejemplo": "We heard a funny rumor at school yesterday.",
+      "pron": "RU-mer",
+      "ipa": "/ˈruːmər/",
+      "tambien": "en Reino Unido se escribe 'rumour'"
+    },
+    {
+      "id": "a2-t05-006",
+      "es": "reacción",
+      "texto": "reaction",
+      "ejemplo": "Her reaction was awesome when she saw the photo.",
+      "pron": "ri-AK-shon",
+      "ipa": "/riˈækʃən/"
+    },
+    {
+      "id": "a2-t05-007",
+      "es": "sentimiento / emoción",
+      "texto": "feeling",
+      "ejemplo": "It was a great feeling to finish the exam.",
+      "pron": "FI-ling",
+      "ipa": "/ˈfiːlɪŋ/"
+    },
+    {
+      "id": "a2-t05-008",
+      "es": "desconocido / extraño",
+      "texto": "stranger",
+      "ejemplo": "A friendly stranger helped me when I got lost.",
+      "pron": "STREIN-yer",
+      "ipa": "/ˈstreɪndʒər/"
+    },
+    {
+      "id": "a2-t05-009",
+      "es": "voz",
+      "texto": "voice",
+      "ejemplo": "I heard Ana's voice while I was waiting at the door.",
+      "pron": "VOIS",
+      "ipa": "/vɔɪs/"
+    },
+    {
+      "id": "a2-t05-010",
+      "es": "lágrima",
+      "texto": "tear",
+      "ejemplo": "She laughed so hard that she had tears in her eyes.",
+      "pron": "TIR",
+      "ipa": "/tɪr/",
+      "nota": "Como sustantivo (lágrima) se lee TIR; como verbo (rasgar) se lee TER."
+    },
+    {
+      "id": "a2-t05-011",
+      "es": "sonrisa",
+      "texto": "smile",
+      "ejemplo": "Ben had a big smile when he passed the exam.",
+      "pron": "SMAIL",
+      "ipa": "/smaɪl/"
+    },
+    {
+      "id": "a2-t05-012",
+      "es": "emocionado / entusiasmado",
+      "texto": "excited",
+      "ejemplo": "We were very excited about our trip to Canada.",
+      "pron": "ik-SAI-tid",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "nota": "Falso amigo: significa 'emocionado' o 'ilusionado', no tiene sentido sexual."
+    },
+    {
+      "id": "a2-t05-013",
+      "es": "nervioso",
+      "texto": "nervous",
+      "ejemplo": "Laura felt nervous before her math exam.",
+      "pron": "NER-ves",
+      "ipa": "/ˈnɜːrvəs/"
+    },
+    {
+      "id": "a2-t05-014",
+      "es": "avergonzado",
+      "texto": "embarrassed",
+      "ejemplo": "I felt embarrassed when I spilled coffee on my boss.",
+      "pron": "im-BA-rest",
+      "ipa": "/ɪmˈbærəst/",
+      "nota": "Falso amigo: NO es 'embarazada' (eso es pregnant), sino 'avergonzado'."
+    },
+    {
+      "id": "a2-t05-015",
+      "es": "sorprendido",
+      "texto": "surprised",
+      "ejemplo": "Joel was surprised when his old friend called him.",
+      "pron": "ser-PRAIZD",
+      "ipa": "/sərˈpraɪzd/"
+    },
+    {
+      "id": "a2-t05-016",
+      "es": "asustado",
+      "texto": "scared",
+      "ejemplo": "The kids were scared because of the big storm.",
+      "pron": "SKERD",
+      "ipa": "/skerd/",
+      "tambien": "afraid · frightened"
+    },
+    {
+      "id": "a2-t05-017",
+      "es": "impactado / en shock",
+      "texto": "shocked",
+      "ejemplo": "We were shocked when the power outage happened.",
+      "pron": "SHAKT",
+      "ipa": "/ʃɑːkt/"
+    },
+    {
+      "id": "a2-t05-018",
+      "es": "aliviado",
+      "texto": "relieved",
+      "ejemplo": "Sofia felt relieved when she found her lost wallet.",
+      "pron": "ri-LIVD",
+      "ipa": "/rɪˈliːvd/"
+    },
+    {
+      "id": "a2-t05-019",
+      "es": "preocupado",
+      "texto": "worried",
+      "ejemplo": "My mom was worried because I got back late.",
+      "pron": "UER-id",
+      "ipa": "/ˈwɜːrid/"
+    },
+    {
+      "id": "a2-t05-020",
+      "es": "confundido",
+      "texto": "confused",
+      "ejemplo": "I was confused while reading the street map.",
+      "pron": "ken-FIUZD",
+      "ipa": "/kənˈfjuːzd/"
+    },
+    {
+      "id": "a2-t05-021",
+      "es": "decepcionado",
+      "texto": "disappointed",
+      "ejemplo": "They were disappointed when their team lost the game.",
+      "pron": "di-sa-POIN-tid",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/"
+    },
+    {
+      "id": "a2-t05-022",
+      "es": "incómodo (situación)",
+      "texto": "awkward",
+      "ejemplo": "It was really awkward when I forgot my boss's name.",
+      "pron": "OK-uerd",
+      "ipa": "/ˈɔːkwərd/"
+    },
+    {
+      "id": "a2-t05-023",
+      "es": "orgulloso",
+      "texto": "proud",
+      "ejemplo": "My parents were proud when I graduated from university.",
+      "pron": "PRAUD",
+      "ipa": "/praʊd/"
+    },
+    {
+      "id": "a2-t05-024",
+      "es": "sonar (teléfono, timbre)",
+      "texto": "to ring",
+      "ejemplo": "My phone rang while I was taking a nap.",
+      "pron": "tu RING",
+      "ipa": "/rɪŋ/",
+      "pasado": "rang",
+      "participio": "rung"
+    },
+    {
+      "id": "a2-t05-025",
+      "es": "lanzar / tirar",
+      "texto": "to throw",
+      "ejemplo": "Lucas threw the ball and hit the garage door.",
+      "pron": "tu ZROU",
+      "ipa": "/θroʊ/",
+      "pasado": "threw",
+      "participio": "thrown"
+    },
+    {
+      "id": "a2-t05-026",
+      "es": "sostener / agarrar",
+      "texto": "to hold",
+      "ejemplo": "Maria was holding a hot cup when the phone rang.",
+      "pron": "tu JOULD",
+      "ipa": "/hoʊld/",
+      "pasado": "held",
+      "participio": "held"
+    },
+    {
+      "id": "a2-t05-027",
+      "es": "reír / reírse",
+      "texto": "to laugh",
+      "ejemplo": "We laughed a lot when Ben told that funny story.",
+      "pron": "tu LAF",
+      "ipa": "/læf/",
+      "pasado": "laughed",
+      "participio": "laughed",
+      "nota": "La 'gh' suena /f/: LAF."
+    },
+    {
+      "id": "a2-t05-028",
+      "es": "llorar",
+      "texto": "to cry",
+      "ejemplo": "Emma cried while she was watching the sad movie.",
+      "pron": "tu KRAI",
+      "ipa": "/kraɪ/",
+      "pasado": "cried",
+      "participio": "cried"
+    },
+    {
+      "id": "a2-t05-029",
+      "es": "entrar en pánico",
+      "texto": "to panic",
+      "ejemplo": "I panicked when I couldn't find my passport at the airport.",
+      "pron": "tu PA-nik",
+      "ipa": "/ˈpænɪk/",
+      "pasado": "panicked",
+      "participio": "panicked",
+      "nota": "En pasado suma una 'k' antes de -ed: panicked."
+    },
+    {
+      "id": "a2-t05-030",
+      "es": "por accidente / sin querer",
+      "texto": "by accident",
+      "ejemplo": "I sent that message to my teacher by accident.",
+      "pron": "bai AK-si-dent",
+      "tambien": "by mistake"
+    },
+    {
+      "id": "a2-t05-031",
+      "es": "a propósito / adrede",
+      "texto": "on purpose",
+      "ejemplo": "Don't be angry; he didn't break the glass on purpose.",
+      "pron": "on PER-pes",
+      "ipa": "/ɑːn ˈpɜːrpəs/",
+      "nota": "Lo opuesto de by accident."
+    },
+    {
+      "id": "a2-t05-032",
+      "es": "¡no puede ser! / ¡de ninguna manera!",
+      "texto": "No way!",
+      "literal": "ningún camino",
+      "ejemplo": "I met our old teacher in Toronto yesterday. No way!",
+      "pron": "nou UEI",
+      "nota": "Reacción de sorpresa muy común en EE.UU. y Canadá."
+    },
+    {
+      "id": "a2-t05-033",
+      "es": "¡estás bromeando! / ¡no me digas!",
+      "texto": "You're kidding!",
+      "ejemplo": "We won free concert tickets! You're kidding!",
+      "pron": "yor KI-ding",
+      "rapido": "yer KI-ding — la d suena suave",
+      "tambien": "Are you kidding me? · No kidding!"
+    },
+    {
+      "id": "a2-t05-034",
+      "es": "lo creas o no",
+      "texto": "Believe it or not",
+      "ejemplo": "Believe it or not, I found my wallet on the bus.",
+      "pron": "bi-LIV it or NAT",
+      "rapido": "bi-LI-vi-tor-NAT"
+    },
+    {
+      "id": "a2-t05-035",
+      "es": "¿adivina qué?",
+      "texto": "Guess what?",
+      "ejemplo": "Guess what? Ana got a scholarship in Canada!",
+      "pron": "gues UAT",
+      "rapido": "ges-UAT",
+      "nota": "Frase clásica para empezar a contar una noticia o anécdota."
+    },
+    {
+      "id": "a2-t05-036",
+      "es": "de pronto / de un momento a otro",
+      "texto": "all of a sudden",
+      "literal": "todo de un repentino",
+      "ejemplo": "We were talking quietly when, all of a sudden, the dog ran in.",
+      "pron": "ol ov a SA-den",
+      "rapido": "o-lo-va SA-den",
+      "tambien": "suddenly"
+    },
+    {
+      "id": "a2-t05-037",
+      "es": "al mismo tiempo",
+      "texto": "at the same time",
+      "ejemplo": "Paul and I said the same word at the same time.",
+      "pron": "at da seim TAIM",
+      "rapido": "at-da-seim-TAIM"
+    },
+    {
+      "id": "a2-t05-038",
+      "es": "estallar en risas / morirse de risa",
+      "texto": "burst out laughing",
+      "literal": "explotar afuera riendo",
+      "ejemplo": "When the cat sat on his keyboard, everyone burst out laughing.",
+      "pron": "berst aut LA-fing",
+      "nota": "En pasado burst no cambia: everyone burst out laughing."
+    },
+    {
+      "id": "a2-t05-039",
+      "es": "calmarse / tranquilizarse",
+      "texto": "calm down",
+      "ejemplo": "Calm down, everything is going to be fine.",
+      "pron": "kam DAUN",
+      "nota": "La 'l' de calm es muda: KAM daun."
+    },
+    {
+      "id": "a2-t05-040",
+      "es": "alterarse / entrar en pánico (informal)",
+      "texto": "freak out",
+      "literal": "enloquecer afuera",
+      "ejemplo": "I freaked out when my computer screen went black.",
+      "pron": "frik AUT",
+      "rapido": "fri-KAUT",
+      "nota": "Muy norteamericano e informal; sirve para pánico o emoción extrema."
+    },
+    {
+      "id": "a2-t05-041",
+      "es": "¡qué alivio!",
+      "texto": "What a relief!",
+      "ejemplo": "I found my keys in my backpack. What a relief!",
+      "pron": "uat a ri-LIF",
+      "ipa": "/wʌt ə rɪˈliːf/",
+      "rapido": "wa-da ri-LIF"
+    },
+    {
+      "id": "a2-t05-042",
+      "es": "de buen humor",
+      "texto": "in a good mood",
+      "ejemplo": "After the sunny picnic, everyone was in a good mood.",
+      "pron": "in a gud MUD",
+      "nota": "Lo contrario es in a bad mood (de mal humor)."
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "tema": 1,
+  "titulo": "Fin de semana y actividades",
+  "conceptos": [
+    {
+      "id": "a2-t01-001",
+      "es": "actividad",
+      "texto": "activity",
+      "ejemplo": "We did a fun activity on Saturday.",
+      "pron": "ak-TI-vi-ti",
+      "ipa": "/ækˈtɪvəti/"
+    },
+    {
+      "id": "a2-t01-002",
+      "es": "concierto",
+      "texto": "concert",
+      "ejemplo": "Did you go to the concert last night?",
+      "pron": "KAN-sert",
+      "ipa": "/ˈkɑːnsərt/"
+    },
+    {
+      "id": "a2-t01-003",
+      "es": "parrillada / asado",
+      "texto": "barbecue",
+      "ejemplo": "We had a barbecue in the backyard on Sunday.",
+      "pron": "BAR-bi-kiu",
+      "ipa": "/ˈbɑːrbɪkjuː/",
+      "tambien": "BBQ (bi-bi-KIU) · cookout (muy común en EE.UU.)"
+    },
+    {
+      "id": "a2-t01-004",
+      "es": "pícnic",
+      "texto": "picnic",
+      "ejemplo": "Ana and Paul had a picnic in the park.",
+      "pron": "PIK-nik"
+    },
+    {
+      "id": "a2-t01-005",
+      "es": "centro comercial",
+      "texto": "mall",
+      "ejemplo": "Laura bought new sneakers at the mall.",
+      "pron": "MOL",
+      "ipa": "/mɔːl/",
+      "tambien": "shopping mall · shopping center"
+    },
+    {
+      "id": "a2-t01-006",
+      "es": "el centro (de la ciudad)",
+      "texto": "downtown",
+      "ejemplo": "We went downtown on Saturday evening.",
+      "pron": "daun-TAUN",
+      "nota": "No lleva 'to' ni 'the' antes: We went downtown (nunca 'to the downtown')."
+    },
+    {
+      "id": "a2-t01-007",
+      "es": "boliche / bolos",
+      "texto": "bowling",
+      "ejemplo": "My friends went bowling after dinner.",
+      "pron": "BOU-ling",
+      "ipa": "/ˈboʊlɪŋ/"
+    },
+    {
+      "id": "a2-t01-008",
+      "es": "piscina / alberca",
+      "texto": "pool",
+      "ejemplo": "The children swam in the pool on Sunday.",
+      "pron": "PUL",
+      "ipa": "/puːl/",
+      "tambien": "swimming pool"
+    },
+    {
+      "id": "a2-t01-009",
+      "es": "patio trasero",
+      "texto": "backyard",
+      "ejemplo": "We cooked chicken in the backyard.",
+      "pron": "bak-YARD",
+      "nota": "En EE.UU. y Canadá se dice backyard; en Reino Unido suelen decir back garden."
+    },
+    {
+      "id": "a2-t01-010",
+      "es": "sofá / sillón",
+      "texto": "couch",
+      "ejemplo": "Ben sat on the couch and watched a movie.",
+      "pron": "KAUCH",
+      "ipa": "/kaʊtʃ/",
+      "tambien": "sofa (couch es la forma más cotidiana en EE.UU. y Canadá)"
+    },
+    {
+      "id": "a2-t01-011",
+      "es": "bocadillo / piqueo",
+      "texto": "snack",
+      "ejemplo": "I ate a small snack before the movie.",
+      "pron": "SNAK"
+    },
+    {
+      "id": "a2-t01-012",
+      "es": "palomitas de maíz / canchita",
+      "texto": "popcorn",
+      "ejemplo": "We bought popcorn at the movie theater.",
+      "pron": "PAP-korn"
+    },
+    {
+      "id": "a2-t01-013",
+      "es": "pizza",
+      "texto": "pizza",
+      "ejemplo": "Maria ordered pizza on Friday night.",
+      "pron": "PIT-sa",
+      "ipa": "/ˈpiːtsə/"
+    },
+    {
+      "id": "a2-t01-014",
+      "es": "tarea doméstica / quehacer",
+      "texto": "chore",
+      "ejemplo": "I did my chores on Saturday morning.",
+      "pron": "CHOR",
+      "ipa": "/tʃɔːr/",
+      "nota": "Casi siempre se usa en plural con do: do chores."
+    },
+    {
+      "id": "a2-t01-015",
+      "es": "diligencia / mandado",
+      "texto": "errand",
+      "ejemplo": "Mom had a lot of errands on Friday.",
+      "pron": "E-rand",
+      "ipa": "/ˈerənd/",
+      "nota": "En EE.UU. y Canadá va con el verbo run: run errands."
+    },
+    {
+      "id": "a2-t01-016",
+      "es": "horario / agenda",
+      "texto": "schedule",
+      "ejemplo": "My weekend schedule was very busy.",
+      "pron": "SKE-yul",
+      "ipa": "/ˈskedʒuːl/",
+      "nota": "En EE.UU. y Canadá empieza con /sk/ (SKE-yul), a diferencia del británico /ʃ/."
+    },
+    {
+      "id": "a2-t01-017",
+      "es": "multitud / gentío",
+      "texto": "crowd",
+      "ejemplo": "There was a big crowd at the concert.",
+      "pron": "KRAUD",
+      "ipa": "/kraʊd/"
+    },
+    {
+      "id": "a2-t01-018",
+      "es": "lleno de gente / abarrotado",
+      "texto": "crowded",
+      "ejemplo": "The mall was very crowded on Saturday.",
+      "pron": "KRAU-did",
+      "ipa": "/ˈkraʊdɪd/"
+    },
+    {
+      "id": "a2-t01-019",
+      "es": "genial / increíble",
+      "texto": "awesome",
+      "ejemplo": "The concert was awesome!",
+      "pron": "A-sem",
+      "ipa": "/ˈɔːsəm/",
+      "tambien": "amazing · cool · fantastic"
+    },
+    {
+      "id": "a2-t01-020",
+      "es": "relajante",
+      "texto": "relaxing",
+      "ejemplo": "We had a very relaxing weekend.",
+      "pron": "ri-LAK-sing",
+      "ipa": "/rɪˈlæksɪŋ/"
+    },
+    {
+      "id": "a2-t01-021",
+      "es": "agotado / exhausto",
+      "texto": "exhausted",
+      "ejemplo": "Joel was exhausted after the soccer game.",
+      "pron": "ig-ZOS-tid",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "nota": "La 'h' es muda: ig-ZOS-tid."
+    },
+    {
+      "id": "a2-t01-022",
+      "es": "al aire libre",
+      "texto": "outdoors",
+      "ejemplo": "We spent all afternoon outdoors.",
+      "pron": "aut-DORZ",
+      "ipa": "/ˌaʊtˈdɔːrz/"
+    },
+    {
+      "id": "a2-t01-023",
+      "es": "en cambio / en su lugar",
+      "texto": "instead",
+      "ejemplo": "It rained, so we watched a movie instead.",
+      "pron": "in-STED",
+      "ipa": "/ɪnˈsted/"
+    },
+    {
+      "id": "a2-t01-024",
+      "es": "pasar el rato",
+      "texto": "to hang out",
+      "literal": "colgar afuera",
+      "ejemplo": "I hung out with Emma on Saturday.",
+      "pron": "tu jang AUT",
+      "ipa": "/hæŋ aʊt/",
+      "pasado": "hung out",
+      "participio": "hung out",
+      "rapido": "jang-AUT"
+    },
+    {
+      "id": "a2-t01-025",
+      "es": "relajarse",
+      "texto": "to relax",
+      "ejemplo": "I relaxed at home on Sunday.",
+      "pron": "tu ri-LAKS",
+      "ipa": "/rɪˈlæks/",
+      "pasado": "relaxed",
+      "participio": "relaxed",
+      "tambien": "to chill (informal)"
+    },
+    {
+      "id": "a2-t01-026",
+      "es": "juntarse / quedar con alguien",
+      "texto": "to meet up",
+      "literal": "encontrarse arriba",
+      "ejemplo": "We met up at a restaurant downtown.",
+      "pron": "tu mit AP",
+      "ipa": "/miːt ʌp/",
+      "pasado": "met up",
+      "participio": "met up",
+      "rapido": "mi-DAP — la t suena como d suave"
+    },
+    {
+      "id": "a2-t01-027",
+      "es": "regresar / volver",
+      "texto": "to get back",
+      "literal": "conseguir atrás",
+      "ejemplo": "Paul got back home late last night.",
+      "pron": "tu guet BAK",
+      "ipa": "/ɡet bæk/",
+      "pasado": "got back",
+      "participio": "gotten back",
+      "nota": "En inglés norteamericano el participio es gotten back."
+    },
+    {
+      "id": "a2-t01-028",
+      "es": "quedarse en casa",
+      "texto": "to stay in",
+      "literal": "quedarse adentro",
+      "ejemplo": "It was cold, so we stayed in and cooked pasta.",
+      "pron": "tu stei IN",
+      "ipa": "/steɪ ɪn/",
+      "pasado": "stayed in",
+      "participio": "stayed in",
+      "nota": "Lo opuesto de to go out (salir)."
+    },
+    {
+      "id": "a2-t01-029",
+      "es": "dormir hasta tarde",
+      "texto": "to sleep in",
+      "literal": "dormir adentro",
+      "ejemplo": "I slept in on Saturday morning.",
+      "pron": "tu slip IN",
+      "ipa": "/sliːp ɪn/",
+      "pasado": "slept in",
+      "participio": "slept in",
+      "rapido": "sli-PIN"
+    },
+    {
+      "id": "a2-t01-030",
+      "es": "el fin de semana",
+      "texto": "on the weekend",
+      "ejemplo": "What did you do on the weekend?",
+      "pron": "on da UI-kend",
+      "rapido": "on-da-UI-kend",
+      "tambien": "on weekends (los fines de semana) · en Reino Unido dicen 'at the weekend'"
+    },
+    {
+      "id": "a2-t01-031",
+      "es": "¿cómo te fue? / ¿cómo salió?",
+      "texto": "How did it go?",
+      "literal": "¿cómo hizo eso ir?",
+      "ejemplo": "You had a basketball game yesterday. How did it go?",
+      "pron": "jau did it GOU",
+      "rapido": "jau-di-dit-GOU — la t suena suave como d",
+      "tambien": "How was it?"
+    },
+    {
+      "id": "a2-t01-032",
+      "es": "suena bien / me parece bien",
+      "texto": "That sounds good",
+      "ejemplo": "Let's eat pizza on Friday. That sounds good!",
+      "pron": "dat saundz GUD",
+      "rapido": "dat saunz GUD — la d de sounds casi desaparece",
+      "tambien": "Sounds good! · Sounds great!"
+    },
+    {
+      "id": "a2-t01-033",
+      "es": "el fin de semana pasado",
+      "texto": "last weekend",
+      "ejemplo": "Did you visit your grandparents last weekend?",
+      "pron": "last UI-kend",
+      "nota": "Nunca lleva 'the' delante: last weekend (no 'the last weekend')."
+    },
+    {
+      "id": "a2-t01-034",
+      "es": "nada especial / no mucho",
+      "texto": "Nothing much",
+      "literal": "nada mucho",
+      "ejemplo": "What did you do on Sunday? Nothing much.",
+      "pron": "NA-zing mach",
+      "rapido": "NA-zin mach",
+      "tambien": "Not much"
+    },
+    {
+      "id": "a2-t01-035",
+      "es": "pasarla bien",
+      "texto": "have a good time",
+      "literal": "tener un buen tiempo",
+      "ejemplo": "Did you have a good time at the concert?",
+      "pron": "jav a gud TAIM",
+      "rapido": "ja-va gud TAIM",
+      "tambien": "have a great time · have fun"
+    },
+    {
+      "id": "a2-t01-036",
+      "es": "hacer diligencias / mandados",
+      "texto": "run errands",
+      "literal": "correr mandados",
+      "ejemplo": "Maria ran errands downtown on Saturday morning.",
+      "pron": "ran E-randz",
+      "nota": "En pasado cambia a ran errands."
+    },
+    {
+      "id": "a2-t01-037",
+      "es": "tomárselo con calma / descansar",
+      "texto": "take it easy",
+      "literal": "tomarlo fácil",
+      "ejemplo": "I didn't go out; I just took it easy at home.",
+      "pron": "teik it I-zi",
+      "rapido": "tei-ki-TI-zi"
+    },
+    {
+      "id": "a2-t01-038",
+      "es": "comer algo rápido",
+      "texto": "grab a bite",
+      "literal": "agarrar una mordida",
+      "ejemplo": "We grabbed a bite before the movie.",
+      "pron": "grab a BAIT",
+      "rapido": "gra-ba BAIT",
+      "tambien": "grab a bite to eat · grab some food"
+    },
+    {
+      "id": "a2-t01-039",
+      "es": "¿qué hiciste?",
+      "texto": "What did you do?",
+      "ejemplo": "Hi, Lucas! What did you do last weekend?",
+      "pron": "uat did yu DU",
+      "rapido": "wa-di-ya-DU / wa-ju-DU — did+you se pega en 'yu' o 'ju'"
+    },
+    {
+      "id": "a2-t01-040",
+      "es": "no tenía ganas",
+      "texto": "I didn't feel like it",
+      "literal": "no me sentí como eso",
+      "ejemplo": "Did you go to the gym? No, I didn't feel like it.",
+      "pron": "ai DI-dent fil lai-kit",
+      "rapido": "ai di-den FIL lai-kit",
+      "nota": "Muy útil para explicar sin sonar brusco por qué no hiciste un plan."
+    },
+    {
+      "id": "a2-t01-041",
+      "es": "salir a caminar / dar un paseo",
+      "texto": "go for a walk",
+      "literal": "ir por una caminata",
+      "ejemplo": "Ana and Sofia went for a walk in the park.",
+      "pron": "gou for a UOK",
+      "rapido": "gou fer a UOK",
+      "tambien": "take a walk"
+    },
+    {
+      "id": "a2-t01-042",
+      "es": "pasar tiempo con",
+      "texto": "spend time with",
+      "literal": "gastar tiempo con",
+      "ejemplo": "I spent time with my family on the weekend.",
+      "pron": "spend TAIM uiz",
+      "nota": "En inglés el tiempo se 'gasta' (spend), no se 'pasa' (pass)."
+    }
+  ]
+}

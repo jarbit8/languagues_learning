@@ -1,0 +1,387 @@
+{
+  "tema": 10,
+  "titulo": "Dinero y operaciones cotidianas",
+  "conceptos": [
+    {
+      "id": "a2-t10-001",
+      "es": "presupuesto",
+      "texto": "budget",
+      "ejemplo": "We made a monthly budget so we do not spend too much money.",
+      "pron": "BA-yet",
+      "ipa": "/ˈbʌdʒ.ɪt/"
+    },
+    {
+      "id": "a2-t10-002",
+      "es": "ahorros",
+      "texto": "savings",
+      "ejemplo": "I put some money into savings every month.",
+      "pron": "SEI-vings",
+      "ipa": "/ˈseɪ.vɪŋz/"
+    },
+    {
+      "id": "a2-t10-003",
+      "es": "préstamo",
+      "texto": "loan",
+      "ejemplo": "Paul asked the bank for a small loan to buy a car.",
+      "pron": "LOUN",
+      "ipa": "/loʊn/"
+    },
+    {
+      "id": "a2-t10-004",
+      "es": "deuda",
+      "texto": "debt",
+      "ejemplo": "Too much credit card debt can make you feel stressed.",
+      "pron": "DET",
+      "ipa": "/det/",
+      "nota": "La b es completamente muda: DET."
+    },
+    {
+      "id": "a2-t10-005",
+      "es": "comisión, tarifa",
+      "texto": "fee",
+      "ejemplo": "This ATM has a three-dollar fee for other banks.",
+      "pron": "FI",
+      "ipa": "/fiː/"
+    },
+    {
+      "id": "a2-t10-006",
+      "es": "impuesto",
+      "texto": "tax",
+      "ejemplo": "In Canada, the store price often does not show the tax.",
+      "pron": "TAKS",
+      "ipa": "/tæks/",
+      "nota": "En EE.UU. y Canadá el impuesto de venta (sales tax) se suma al pagar en caja."
+    },
+    {
+      "id": "a2-t10-007",
+      "es": "cajero automático",
+      "texto": "ATM",
+      "ejemplo": "Is there an ATM near the supermarket?",
+      "pron": "ei-ti-EM",
+      "ipa": "/ˌeɪ.tiːˈem/",
+      "tambien": "bank machine (muy común en Canadá)"
+    },
+    {
+      "id": "a2-t10-008",
+      "es": "cuenta (bancaria)",
+      "texto": "account",
+      "ejemplo": "Joel opened a new bank account in Toronto last week.",
+      "pron": "a-KAUNT",
+      "ipa": "/əˈkaʊnt/"
+    },
+    {
+      "id": "a2-t10-009",
+      "es": "saldo",
+      "texto": "balance",
+      "ejemplo": "I always check my balance on the banking app before I buy something.",
+      "pron": "BA-lans",
+      "ipa": "/ˈbæl.əns/"
+    },
+    {
+      "id": "a2-t10-010",
+      "es": "ingreso, ingresos",
+      "texto": "income",
+      "ejemplo": "Our income is enough for rent, food, and utilities.",
+      "pron": "IN-kam",
+      "ipa": "/ˈɪn.kʌm/"
+    },
+    {
+      "id": "a2-t10-011",
+      "es": "gasto",
+      "texto": "expense",
+      "ejemplo": "Rent is my biggest monthly expense.",
+      "pron": "iks-PENS",
+      "ipa": "/ɪkˈspens/"
+    },
+    {
+      "id": "a2-t10-012",
+      "es": "interés (bancario)",
+      "texto": "interest",
+      "ejemplo": "That bank loan has very high interest.",
+      "pron": "IN-trest",
+      "ipa": "/ˈɪn.trəst/",
+      "rapido": "IN-trest — en inglés norteamericano suena en 2 sílabas"
+    },
+    {
+      "id": "a2-t10-013",
+      "es": "reembolso, devolución de dinero",
+      "texto": "refund",
+      "ejemplo": "The lamp was broken, so the store gave me a full refund.",
+      "pron": "RI-fand",
+      "ipa": "/ˈriː.fʌnd/"
+    },
+    {
+      "id": "a2-t10-014",
+      "es": "moneda, divisa",
+      "texto": "currency",
+      "ejemplo": "The Canadian dollar is the currency of Canada.",
+      "pron": "KE-ren-si",
+      "ipa": "/ˈkɜːr.ən.si/"
+    },
+    {
+      "id": "a2-t10-015",
+      "es": "cajero, cajera",
+      "texto": "cashier",
+      "ejemplo": "The cashier gave me my receipt and my change.",
+      "pron": "ka-SHIR",
+      "ipa": "/kæˈʃɪr/"
+    },
+    {
+      "id": "a2-t10-016",
+      "es": "pago",
+      "texto": "payment",
+      "ejemplo": "You have to make your rent payment on the first day of the month.",
+      "pron": "PEI-ment",
+      "ipa": "/ˈpeɪ.mənt/"
+    },
+    {
+      "id": "a2-t10-017",
+      "es": "transferencia",
+      "texto": "transfer",
+      "ejemplo": "I sent the rent by bank transfer this morning.",
+      "pron": "TRANS-fer",
+      "ipa": "/ˈtræns.fɜːr/",
+      "tambien": "e-Transfer (muy usado en Canadá)"
+    },
+    {
+      "id": "a2-t10-018",
+      "es": "accesible, económico",
+      "texto": "affordable",
+      "ejemplo": "This café is more affordable than the restaurant across the street.",
+      "pron": "a-FOR-da-bol",
+      "ipa": "/əˈfɔːr.də.bəl/"
+    },
+    {
+      "id": "a2-t10-019",
+      "es": "sin dinero, quebrado (informal)",
+      "texto": "broke",
+      "ejemplo": "I am broke today, so I cannot buy dinner.",
+      "pron": "BROUK",
+      "ipa": "/broʊk/",
+      "nota": "Como adjetivo informal significa sin dinero; también es el pasado de break."
+    },
+    {
+      "id": "a2-t10-020",
+      "es": "adinerado, rico",
+      "texto": "wealthy",
+      "ejemplo": "Many wealthy families live in that quiet neighborhood.",
+      "pron": "UEL-zi",
+      "ipa": "/ˈwel.θi/",
+      "tambien": "rich"
+    },
+    {
+      "id": "a2-t10-021",
+      "es": "razonable, justo (precio)",
+      "texto": "reasonable",
+      "ejemplo": "The plumber asked for a reasonable price to fix the sink.",
+      "pron": "RI-so-na-bol",
+      "ipa": "/ˈriː.zən.ə.bəl/"
+    },
+    {
+      "id": "a2-t10-022",
+      "es": "suficiente, bastante",
+      "texto": "enough",
+      "ejemplo": "Do we have enough cash to pay for the taxi?",
+      "pron": "i-NAF",
+      "ipa": "/ɪˈnʌf/",
+      "nota": "Va ANTES de sustantivos (enough money) y DESPUÉS de adjetivos (cheap enough)."
+    },
+    {
+      "id": "a2-t10-023",
+      "es": "adicional, extra",
+      "texto": "extra",
+      "ejemplo": "I always keep a few extra dollars in my wallet.",
+      "pron": "EKS-tra",
+      "ipa": "/ˈek.strə/"
+    },
+    {
+      "id": "a2-t10-024",
+      "es": "prestar (dar prestado)",
+      "texto": "to lend",
+      "ejemplo": "Could you lend me twenty dollars until tomorrow?",
+      "pron": "tu LEND",
+      "ipa": "/lend/",
+      "pasado": "lent",
+      "participio": "lent",
+      "nota": "Lend es DAR prestado; borrow es PEDIR prestado."
+    },
+    {
+      "id": "a2-t10-025",
+      "es": "pedir prestado",
+      "texto": "to borrow",
+      "ejemplo": "Ben borrowed fifty dollars from his brother last week.",
+      "pron": "tu BA-rou",
+      "ipa": "/ˈbɑːr.oʊ/",
+      "pasado": "borrowed",
+      "participio": "borrowed",
+      "nota": "Se usa con from: borrow money from someone."
+    },
+    {
+      "id": "a2-t10-026",
+      "es": "deber (dinero)",
+      "texto": "to owe",
+      "ejemplo": "I still owe Maria ten dollars for lunch yesterday.",
+      "pron": "tu OU",
+      "ipa": "/oʊ/",
+      "pasado": "owed",
+      "participio": "owed"
+    },
+    {
+      "id": "a2-t10-027",
+      "es": "retirar (dinero)",
+      "texto": "to withdraw",
+      "ejemplo": "Laura withdrew one hundred dollars from the ATM.",
+      "pron": "tu uid-DRO",
+      "ipa": "/wɪðˈdrɔː/",
+      "pasado": "withdrew",
+      "participio": "withdrawn",
+      "tambien": "take out money"
+    },
+    {
+      "id": "a2-t10-028",
+      "es": "ganar (dinero trabajando)",
+      "texto": "to earn",
+      "ejemplo": "She earns enough money to save a little every month.",
+      "pron": "tu ERN",
+      "ipa": "/ɜːrn/",
+      "pasado": "earned",
+      "participio": "earned",
+      "nota": "Para dinero trabajado se usa earn (o make), nunca win."
+    },
+    {
+      "id": "a2-t10-029",
+      "es": "desperdiciar, malgastar",
+      "texto": "to waste",
+      "ejemplo": "You shouldn't waste too much money on coffee every day.",
+      "pron": "tu UEIST",
+      "ipa": "/weɪst/",
+      "pasado": "wasted",
+      "participio": "wasted"
+    },
+    {
+      "id": "a2-t10-030",
+      "es": "dividir la cuenta",
+      "texto": "to split the bill",
+      "ejemplo": "At the restaurant, we decided to split the bill.",
+      "pron": "tu split da BIL",
+      "ipa": "/splɪt ðə bɪl/",
+      "pasado": "split the bill",
+      "participio": "split the bill",
+      "tambien": "split the check · go Dutch"
+    },
+    {
+      "id": "a2-t10-031",
+      "es": "depende",
+      "texto": "it depends",
+      "ejemplo": "Can we buy a new sofa this month? It depends on our budget.",
+      "pron": "it di-PENDS",
+      "ipa": "/ɪt dɪˈpendz/",
+      "nota": "Se dice it depends ON (no of)."
+    },
+    {
+      "id": "a2-t10-032",
+      "es": "demasiado (incontables)",
+      "texto": "too much",
+      "ejemplo": "I spent too much money at the supermarket today.",
+      "pron": "tu MACH",
+      "ipa": "/tuː mʌtʃ/",
+      "nota": "Se usa solo con incontables: too much money, too much time."
+    },
+    {
+      "id": "a2-t10-033",
+      "es": "demasiados (contables)",
+      "texto": "too many",
+      "ejemplo": "There are too many small fees on this credit card.",
+      "pron": "tu ME-ni",
+      "ipa": "/tuː ˈmen.i/",
+      "nota": "Se usa solo con contables en plural: too many coins, too many bills."
+    },
+    {
+      "id": "a2-t10-034",
+      "es": "unos pocos, algunos (contables)",
+      "texto": "a few",
+      "ejemplo": "I only have a few coins in my bag.",
+      "pron": "a FIU",
+      "ipa": "/ə fjuː/",
+      "nota": "A few es para contables (a few dollars); a little es para incontables (a little cash)."
+    },
+    {
+      "id": "a2-t10-035",
+      "es": "tarjeta de crédito",
+      "texto": "credit card",
+      "ejemplo": "I pay my credit card balance in full every month.",
+      "pron": "KRE-dit kard",
+      "ipa": "/ˈkred.ɪt kɑːrd/",
+      "rapido": "KRE-did kard"
+    },
+    {
+      "id": "a2-t10-036",
+      "es": "tarjeta de débito",
+      "texto": "debit card",
+      "ejemplo": "Can I pay with my debit card here?",
+      "pron": "DE-bit kard",
+      "ipa": "/ˈdeb.ɪt kɑːrd/"
+    },
+    {
+      "id": "a2-t10-037",
+      "es": "cuenta corriente",
+      "texto": "checking account",
+      "ejemplo": "My salary goes straight into my checking account.",
+      "pron": "CHE-king a-KAUNT",
+      "ipa": "/ˈtʃek.ɪŋ əˈkaʊnt/",
+      "tambien": "chequing account (ortografía en Canadá)"
+    },
+    {
+      "id": "a2-t10-038",
+      "es": "tipo de cambio",
+      "texto": "exchange rate",
+      "ejemplo": "Check the exchange rate before you change dollars to euros.",
+      "pron": "iks-CHEINCH reit",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/"
+    },
+    {
+      "id": "a2-t10-039",
+      "es": "devolver dinero, pagar lo prestado",
+      "texto": "to pay back",
+      "literal": "pagar atrás",
+      "ejemplo": "Lucas paid back the loan two months early.",
+      "pron": "tu pei BAK",
+      "ipa": "/peɪ bæk/",
+      "pasado": "paid back",
+      "participio": "paid back"
+    },
+    {
+      "id": "a2-t10-040",
+      "es": "ahorrar dinero",
+      "texto": "to save money",
+      "ejemplo": "Cooking at home helps us save money every week.",
+      "pron": "tu seiv MA-ni",
+      "ipa": "/seɪv ˈmʌn.i/",
+      "pasado": "saved money",
+      "participio": "saved money"
+    },
+    {
+      "id": "a2-t10-041",
+      "es": "dejar propina",
+      "texto": "to leave a tip",
+      "ejemplo": "In the United States and Canada, people usually leave a tip at restaurants.",
+      "pron": "tu liv a TIP",
+      "ipa": "/liːv ə tɪp/",
+      "pasado": "left a tip",
+      "participio": "left a tip",
+      "nota": "En EE.UU. y Canadá la propina normal en restaurantes es entre 15% y 20%."
+    },
+    {
+      "id": "a2-t10-042",
+      "es": "quedarse sin",
+      "texto": "to run out of",
+      "literal": "correr afuera de",
+      "ejemplo": "We ran out of cash, so we had to find an ATM.",
+      "pron": "tu ran AUT ov",
+      "ipa": "/rʌn aʊt ʌv/",
+      "pasado": "ran out of",
+      "participio": "run out of",
+      "rapido": "ra-NAU-dov"
+    }
+  ]
+}

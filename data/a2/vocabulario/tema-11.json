@@ -1,0 +1,390 @@
+{
+  "tema": 11,
+  "titulo": "Trabajo y entrevistas",
+  "conceptos": [
+    {
+      "id": "a2-t11-001",
+      "es": "currículum, hoja de vida",
+      "texto": "resume",
+      "ejemplo": "I wrote a new resume for a computer job.",
+      "pron": "RE-su-mei",
+      "ipa": "/ˈrez.ə.meɪ/",
+      "tambien": "CV (más usado en Reino Unido o en academia)",
+      "nota": "También se escribe résumé, pero en Norteamérica suele ir sin tildes."
+    },
+    {
+      "id": "a2-t11-002",
+      "es": "entrevista",
+      "texto": "interview",
+      "ejemplo": "Ana has a job interview at ten o'clock tomorrow.",
+      "pron": "IN-ter-viu",
+      "ipa": "/ˈɪn.tər.vjuː/",
+      "rapido": "IN-er-viu — la t suele suavizarse"
+    },
+    {
+      "id": "a2-t11-003",
+      "es": "gerente, jefe de área",
+      "texto": "manager",
+      "ejemplo": "Could I speak with the store manager, please?",
+      "pron": "MA-ne-yer",
+      "ipa": "/ˈmæn.ɪ.dʒər/"
+    },
+    {
+      "id": "a2-t11-004",
+      "es": "compañero de trabajo",
+      "texto": "coworker",
+      "ejemplo": "My coworker Paul can help you with the computer.",
+      "pron": "kou-UER-ker",
+      "ipa": "/ˈkoʊ.wɜːr.kər/",
+      "tambien": "colleague"
+    },
+    {
+      "id": "a2-t11-005",
+      "es": "empleado, empleada",
+      "texto": "employee",
+      "ejemplo": "Every new employee gets a week of training.",
+      "pron": "im-ploi-I",
+      "ipa": "/ɪmˈplɔɪ.iː/"
+    },
+    {
+      "id": "a2-t11-006",
+      "es": "empleador",
+      "texto": "employer",
+      "ejemplo": "Her employer pays for her health insurance.",
+      "pron": "im-PLOI-er",
+      "ipa": "/ɪmˈplɔɪ.ər/"
+    },
+    {
+      "id": "a2-t11-007",
+      "es": "practicante, pasante",
+      "texto": "intern",
+      "ejemplo": "Lucas started as an intern and now works full-time.",
+      "pron": "IN-tern",
+      "ipa": "/ˈɪn.tɜːrn/"
+    },
+    {
+      "id": "a2-t11-008",
+      "es": "cliente (de servicios o empresa)",
+      "texto": "client",
+      "ejemplo": "She can speak English and Spanish with every client.",
+      "pron": "KLAI-ent",
+      "ipa": "/ˈklaɪ.ənt/",
+      "nota": "En tiendas y restaurantes se usa customer; en empresas y servicios profesionales, client."
+    },
+    {
+      "id": "a2-t11-009",
+      "es": "turno (de trabajo)",
+      "texto": "shift",
+      "ejemplo": "Ben works the morning shift from seven to three.",
+      "pron": "SHIFT",
+      "ipa": "/ʃɪft/"
+    },
+    {
+      "id": "a2-t11-010",
+      "texto": "promotion",
+      "es": "ascenso laboral",
+      "pron": "pro-MOU-shen",
+      "ipa": "/prəˈmoʊʃən/",
+      "ejemplo": "Ana got a promotion at her company."
+    },
+    {
+      "id": "a2-t11-011",
+      "es": "reunión",
+      "texto": "meeting",
+      "ejemplo": "We have a short team meeting every Monday at nine.",
+      "pron": "MI-ting",
+      "ipa": "/ˈmiː.tɪŋ/",
+      "rapido": "MI-ding"
+    },
+    {
+      "id": "a2-t11-012",
+      "es": "fecha límite, plazo",
+      "texto": "deadline",
+      "ejemplo": "We can finish the project before the Friday deadline.",
+      "pron": "DED-lain",
+      "ipa": "/ˈded.laɪn/"
+    },
+    {
+      "id": "a2-t11-013",
+      "es": "experiencia",
+      "texto": "experience",
+      "ejemplo": "Do you have enough experience for this manager job?",
+      "pron": "iks-PI-ri-ens",
+      "ipa": "/ɪkˈspɪr.i.əns/"
+    },
+    {
+      "id": "a2-t11-014",
+      "es": "habilidad, destreza",
+      "texto": "skill",
+      "ejemplo": "Good English is a very important skill in Canada.",
+      "pron": "SKIL",
+      "ipa": "/skɪl/"
+    },
+    {
+      "id": "a2-t11-015",
+      "es": "fortaleza, punto fuerte",
+      "texto": "strength",
+      "ejemplo": "My biggest strength is working well in a team.",
+      "pron": "STRENGZ",
+      "ipa": "/streŋθ/"
+    },
+    {
+      "id": "a2-t11-016",
+      "es": "debilidad, punto débil",
+      "texto": "weakness",
+      "ejemplo": "My big weakness is speaking fast in interviews.",
+      "pron": "UIK-nes",
+      "ipa": "/ˈwiːk.nəs/"
+    },
+    {
+      "id": "a2-t11-017",
+      "es": "cheque de pago, sueldo recibido",
+      "texto": "paycheck",
+      "ejemplo": "Employees get their paycheck every two weeks.",
+      "pron": "PEI-chek",
+      "ipa": "/ˈpeɪ.tʃek/"
+    },
+    {
+      "id": "a2-t11-018",
+      "es": "aumento de sueldo",
+      "texto": "raise",
+      "ejemplo": "Sofia worked very hard and got a raise last month.",
+      "pron": "REIS",
+      "ipa": "/reɪz/",
+      "tambien": "pay raise"
+    },
+    {
+      "id": "a2-t11-019",
+      "es": "beneficios laborales (seguro, vacaciones)",
+      "texto": "benefits",
+      "ejemplo": "This full-time job has a good salary and great benefits.",
+      "pron": "BE-ne-fits",
+      "ipa": "/ˈben.ə.fɪts/"
+    },
+    {
+      "id": "a2-t11-020",
+      "es": "puntual",
+      "texto": "punctual",
+      "ejemplo": "You should always be punctual for a job interview.",
+      "pron": "PANK-chu-al",
+      "ipa": "/ˈpʌŋk.tʃu.əl/"
+    },
+    {
+      "id": "a2-t11-021",
+      "es": "confiable, responsable",
+      "texto": "reliable",
+      "ejemplo": "Emma is a reliable coworker who always finishes on time.",
+      "pron": "ri-LAI-a-bol",
+      "ipa": "/rɪˈlaɪ.ə.bəl/"
+    },
+    {
+      "id": "a2-t11-022",
+      "es": "organizado",
+      "texto": "organized",
+      "ejemplo": "An organized worker finishes work on time.",
+      "pron": "OR-ga-naisd",
+      "ipa": "/ˈɔːr.ɡə.naɪzd/",
+      "nota": "Ortografía norteamericana con z: organized."
+    },
+    {
+      "id": "a2-t11-023",
+      "es": "fluido (en un idioma)",
+      "texto": "fluent",
+      "ejemplo": "Laura is fluent in Spanish and can speak French too.",
+      "pron": "FLU-ent",
+      "ipa": "/ˈfluː.ənt/"
+    },
+    {
+      "id": "a2-t11-024",
+      "es": "contratar",
+      "texto": "to hire",
+      "ejemplo": "The company hired two new programmers in April.",
+      "pron": "tu JAI-er",
+      "ipa": "/ˈhaɪ.ər/",
+      "pasado": "hired",
+      "participio": "hired"
+    },
+    {
+      "id": "a2-t11-025",
+      "es": "gestionar, dirigir, manejar",
+      "texto": "to manage",
+      "ejemplo": "Mr. Lee manages a team of ten engineers.",
+      "pron": "tu MA-niy",
+      "ipa": "/ˈmæn.ɪdʒ/",
+      "pasado": "managed",
+      "participio": "managed"
+    },
+    {
+      "id": "a2-t11-026",
+      "es": "liderar, guiar",
+      "texto": "to lead",
+      "ejemplo": "Maria led our project meeting yesterday morning.",
+      "pron": "tu LID",
+      "ipa": "/liːd/",
+      "pasado": "led",
+      "participio": "led",
+      "nota": "Verbo irregular: lead (LID) → led (LED)."
+    },
+    {
+      "id": "a2-t11-027",
+      "es": "manejar, encargarse de",
+      "texto": "to handle",
+      "ejemplo": "Could you handle this client email before noon?",
+      "pron": "tu JAN-del",
+      "ipa": "/ˈhæn.dəl/",
+      "pasado": "handled",
+      "participio": "handled"
+    },
+    {
+      "id": "a2-t11-028",
+      "es": "renunciar, dejar un trabajo",
+      "texto": "to quit",
+      "ejemplo": "Paul quit his old job because the schedule was too hard.",
+      "pron": "tu KUIT",
+      "ipa": "/kwɪt/",
+      "pasado": "quit",
+      "participio": "quit",
+      "nota": "En inglés norteamericano las tres formas son iguales: quit – quit – quit."
+    },
+    {
+      "id": "a2-t11-029",
+      "es": "capacitar, entrenar",
+      "texto": "to train",
+      "ejemplo": "The manager will train the new team on Monday.",
+      "pron": "tu TREIN",
+      "ipa": "/treɪn/",
+      "pasado": "trained",
+      "participio": "trained"
+    },
+    {
+      "id": "a2-t11-030",
+      "es": "a cargo de",
+      "texto": "in charge of",
+      "literal": "en cargo de",
+      "ejemplo": "Ana is in charge of the office budget.",
+      "pron": "in CHARY ov",
+      "ipa": "/ɪn tʃɑːrdʒ ʌv/"
+    },
+    {
+      "id": "a2-t11-031",
+      "es": "avísame, házmelo saber",
+      "texto": "Let me know",
+      "literal": "déjame saber",
+      "ejemplo": "Let me know if you can start on Monday.",
+      "pron": "let mi NOU",
+      "ipa": "/let miː noʊ/",
+      "rapido": "LE-mi NOU — se juntan let y me",
+      "tambien": "keep me posted"
+    },
+    {
+      "id": "a2-t11-032",
+      "es": "postular a un trabajo",
+      "texto": "to apply for a job",
+      "ejemplo": "Joel applied for a job as a programmer in Vancouver.",
+      "pron": "tu a-PLAI for a YAB",
+      "ipa": "/əˈplaɪ fɔːr ə dʒɑːb/",
+      "pasado": "applied for a job",
+      "participio": "applied for a job",
+      "nota": "Siempre se usa con la preposición FOR: apply for a job."
+    },
+    {
+      "id": "a2-t11-033",
+      "es": "a tiempo completo",
+      "texto": "full-time",
+      "ejemplo": "She works full-time at a hospital in Toronto.",
+      "pron": "ful-TAIM",
+      "ipa": "/ˌfʊlˈtaɪm/"
+    },
+    {
+      "id": "a2-t11-034",
+      "es": "a medio tiempo",
+      "texto": "part-time",
+      "ejemplo": "Many university students have a part-time job on the weekend.",
+      "pron": "part-TAIM",
+      "ipa": "/ˌpɑːrtˈtaɪm/"
+    },
+    {
+      "id": "a2-t11-035",
+      "es": "trabajo remoto",
+      "texto": "remote work",
+      "ejemplo": "Remote work helps me save time and money every day.",
+      "pron": "ri-MOUT uerk",
+      "ipa": "/rɪˈmoʊt wɜːrk/",
+      "tambien": "working from home · WFH"
+    },
+    {
+      "id": "a2-t11-036",
+      "es": "ser bueno en (algo)",
+      "texto": "to be good at",
+      "ejemplo": "I am good at math and computer science.",
+      "pron": "tu bi GUD at",
+      "ipa": "/biː ɡʊd æt/",
+      "pasado": "was good at",
+      "participio": "been good at",
+      "nota": "Con plural se usa were good at. Si sigue un verbo, va en -ing: good at speaking."
+    },
+    {
+      "id": "a2-t11-037",
+      "es": "ser capaz de, poder",
+      "texto": "to be able to",
+      "ejemplo": "Will you be able to come to the interview on Thursday?",
+      "pron": "tu bi EI-bol tu",
+      "ipa": "/biː ˈeɪ.bəl tuː/",
+      "pasado": "was able to",
+      "participio": "been able to",
+      "nota": "Sirve para expresar habilidad en futuro o pasado donde can no entra."
+    },
+    {
+      "id": "a2-t11-038",
+      "es": "¿podrías...? / ¿podría usted...?",
+      "texto": "could you",
+      "ejemplo": "Could you tell me more about your work experience?",
+      "pron": "KUD yu",
+      "ipa": "/kʊd juː/",
+      "rapido": "KU-yu — la d y la y se fusionan",
+      "nota": "Más cortés que can you en entrevistas y en la oficina."
+    },
+    {
+      "id": "a2-t11-039",
+      "es": "ser ascendido",
+      "texto": "to get promoted",
+      "ejemplo": "Ben worked hard for two years and got promoted to manager.",
+      "pron": "tu guet pro-MOU-ted",
+      "ipa": "/ɡet prəˈmoʊ.tɪd/",
+      "pasado": "got promoted",
+      "participio": "gotten promoted"
+    },
+    {
+      "id": "a2-t11-040",
+      "es": "hacer horas extra",
+      "texto": "to work overtime",
+      "ejemplo": "We had to work overtime to finish before the deadline.",
+      "pron": "tu uerk OU-ver-taim",
+      "ipa": "/wɜːrk ˈoʊ.vər.taɪm/",
+      "pasado": "worked overtime",
+      "participio": "worked overtime"
+    },
+    {
+      "id": "a2-t11-041",
+      "es": "el candidato ideal, una excelente opción",
+      "texto": "a great fit",
+      "literal": "un gran ajuste",
+      "ejemplo": "With your skills and experience, you are a great fit for our team.",
+      "pron": "a greit FIT",
+      "ipa": "/ə ɡreɪt fɪt/",
+      "nota": "Frase clásica de reclutadores en EE.UU. y Canadá."
+    },
+    {
+      "id": "a2-t11-042",
+      "es": "esperar con gusto / con ilusión",
+      "texto": "to look forward to",
+      "literal": "mirar adelante a",
+      "ejemplo": "I look forward to hearing from you soon.",
+      "pron": "tu luk FOR-uerd tu",
+      "ipa": "/lʊk ˈfɔːr.wərd tuː/",
+      "pasado": "looked forward to",
+      "participio": "looked forward to",
+      "nota": "Después de to va un sustantivo o verbo en -ing: look forward to meeting you."
+    }
+  ]
+}

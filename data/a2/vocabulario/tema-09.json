@@ -1,0 +1,376 @@
+{
+  "tema": 9,
+  "titulo": "Salud y citas médicas",
+  "conceptos": [
+    {
+      "id": "a2-t09-001",
+      "es": "clínica, centro médico",
+      "texto": "clinic",
+      "ejemplo": "You should go to the clinic near our neighborhood.",
+      "pron": "KLI-nik",
+      "ipa": "/ˈklɪn.ɪk/",
+      "tambien": "walk-in clinic (muy común en Canadá y EE.UU.)"
+    },
+    {
+      "id": "a2-t09-002",
+      "es": "cita (médica o profesional)",
+      "texto": "appointment",
+      "ejemplo": "Maria has a doctor's appointment at ten thirty.",
+      "pron": "a-POINT-ment",
+      "ipa": "/əˈpɔɪnt.mənt/"
+    },
+    {
+      "id": "a2-t09-003",
+      "es": "paciente",
+      "texto": "patient",
+      "ejemplo": "The nurse asked the patient about his symptoms.",
+      "pron": "PEI-shent",
+      "ipa": "/ˈpeɪ.ʃənt/"
+    },
+    {
+      "id": "a2-t09-004",
+      "es": "síntoma",
+      "texto": "symptom",
+      "ejemplo": "A cough is a bad symptom of a cold.",
+      "pron": "SIMP-tom",
+      "ipa": "/ˈsɪmp.təm/"
+    },
+    {
+      "id": "a2-t09-005",
+      "es": "receta médica",
+      "texto": "prescription",
+      "ejemplo": "You need a prescription to buy this medicine at the pharmacy.",
+      "pron": "pri-SKRIP-shan",
+      "ipa": "/prɪˈskrɪp.ʃən/"
+    },
+    {
+      "id": "a2-t09-006",
+      "es": "pastilla",
+      "texto": "pill",
+      "ejemplo": "Take one pill after breakfast and one after dinner.",
+      "pron": "PIL",
+      "ipa": "/pɪl/"
+    },
+    {
+      "id": "a2-t09-007",
+      "es": "jarabe",
+      "texto": "syrup",
+      "ejemplo": "The doctor gave me cough syrup for my throat.",
+      "pron": "SI-rap",
+      "ipa": "/ˈsɪr.əp/"
+    },
+    {
+      "id": "a2-t09-008",
+      "texto": "lemon",
+      "es": "limón",
+      "pron": "LE-men",
+      "ipa": "/ˈlemən/",
+      "ejemplo": "Hot tea with lemon helps a sore throat."
+    },
+    {
+      "id": "a2-t09-009",
+      "es": "chequeo médico",
+      "texto": "checkup",
+      "ejemplo": "You should get a doctor checkup every year.",
+      "pron": "CHEK-ap",
+      "ipa": "/ˈtʃek.ʌp/"
+    },
+    {
+      "id": "a2-t09-010",
+      "es": "gripe",
+      "texto": "flu",
+      "ejemplo": "Ana has the flu, so she shouldn't go to work today.",
+      "pron": "FLU",
+      "ipa": "/fluː/"
+    },
+    {
+      "id": "a2-t09-011",
+      "es": "infección",
+      "texto": "infection",
+      "ejemplo": "The doctor gave Paul medicine for an ear infection.",
+      "pron": "in-FEK-shan",
+      "ipa": "/ɪnˈfek.ʃən/"
+    },
+    {
+      "id": "a2-t09-012",
+      "texto": "injured",
+      "es": "herido / lesionado",
+      "pron": "IN-yerd",
+      "ipa": "/ˈɪndʒərd/",
+      "ejemplo": "The injured player went to the clinic."
+    },
+    {
+      "id": "a2-t09-013",
+      "es": "farmacéutico, farmacéutica",
+      "texto": "pharmacist",
+      "ejemplo": "Could you ask the pharmacist about this medicine?",
+      "pron": "FAR-ma-sist",
+      "ipa": "/ˈfɑːr.mə.sɪst/"
+    },
+    {
+      "id": "a2-t09-014",
+      "es": "temperatura",
+      "texto": "temperature",
+      "ejemplo": "The nurse checked my temperature and said I had a fever.",
+      "pron": "TEM-pre-cher",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "rapido": "TEM-pre-cher — en habla normal suena en 3 sílabas"
+    },
+    {
+      "id": "a2-t09-015",
+      "es": "músculo",
+      "texto": "muscle",
+      "ejemplo": "My back muscle hurts after running yesterday.",
+      "pron": "MA-sol",
+      "ipa": "/ˈmʌs.əl/",
+      "nota": "La c es muda: MA-sol."
+    },
+    {
+      "id": "a2-t09-016",
+      "es": "pecho",
+      "texto": "chest",
+      "ejemplo": "If you have chest pain, you must go to the emergency room.",
+      "pron": "CHEST",
+      "ipa": "/tʃest/"
+    },
+    {
+      "id": "a2-t09-017",
+      "es": "mareado",
+      "texto": "dizzy",
+      "ejemplo": "I feel dizzy, so I should sit down and drink water.",
+      "pron": "DI-si",
+      "ipa": "/ˈdɪz.i/"
+    },
+    {
+      "id": "a2-t09-018",
+      "es": "con náuseas",
+      "texto": "nauseous",
+      "ejemplo": "Emma felt nauseous after dinner last night.",
+      "pron": "NO-shas",
+      "ipa": "/ˈnɔː.ʃəs/"
+    },
+    {
+      "id": "a2-t09-019",
+      "es": "alérgico",
+      "texto": "allergic",
+      "ejemplo": "Joel is allergic to cats and dogs.",
+      "pron": "a-LER-yik",
+      "ipa": "/əˈlɜːr.dʒɪk/"
+    },
+    {
+      "id": "a2-t09-020",
+      "es": "hinchado",
+      "texto": "swollen",
+      "ejemplo": "His knee is swollen, so he shouldn't walk far.",
+      "pron": "SUOU-len",
+      "ipa": "/ˈswoʊ.lən/"
+    },
+    {
+      "id": "a2-t09-021",
+      "texto": "weak",
+      "es": "débil",
+      "pron": "uiik",
+      "ipa": "/wiːk/",
+      "ejemplo": "I felt weak after my fever."
+    },
+    {
+      "id": "a2-t09-022",
+      "es": "estresado",
+      "texto": "stressed",
+      "ejemplo": "I feel stressed this week, so I need to rest.",
+      "pron": "STREST",
+      "ipa": "/strest/",
+      "tambien": "stressed out"
+    },
+    {
+      "id": "a2-t09-023",
+      "texto": "sore",
+      "es": "adolorido / inflamado",
+      "pron": "sor",
+      "ipa": "/sɔːr/",
+      "ejemplo": "My legs are sore after walking all day."
+    },
+    {
+      "id": "a2-t09-024",
+      "es": "recuperarse",
+      "texto": "to recover",
+      "ejemplo": "She will recover in three days with rest.",
+      "pron": "tu ri-KA-ver",
+      "ipa": "/rɪˈkʌv.ər/",
+      "pasado": "recovered",
+      "participio": "recovered"
+    },
+    {
+      "id": "a2-t09-025",
+      "es": "recetar",
+      "texto": "to prescribe",
+      "ejemplo": "The doctor prescribed some pills for my infection.",
+      "pron": "tu pri-SKRAIB",
+      "ipa": "/prɪˈskraɪb/",
+      "pasado": "prescribed",
+      "participio": "prescribed"
+    },
+    {
+      "id": "a2-t09-026",
+      "es": "estornudar",
+      "texto": "to sneeze",
+      "ejemplo": "I sneeze a lot in spring because of my allergy.",
+      "pron": "tu SNIS",
+      "ipa": "/sniːz/",
+      "pasado": "sneezed",
+      "participio": "sneezed"
+    },
+    {
+      "id": "a2-t09-027",
+      "es": "respirar",
+      "texto": "to breathe",
+      "ejemplo": "Breathe slowly and tell the doctor where it hurts.",
+      "pron": "tu BRID",
+      "ipa": "/briːð/",
+      "pasado": "breathed",
+      "participio": "breathed",
+      "nota": "Verbo con vocal larga /iː/ y final sonoro /ð/."
+    },
+    {
+      "id": "a2-t09-028",
+      "es": "tragar",
+      "texto": "to swallow",
+      "ejemplo": "It hurts to swallow when I have a sore throat.",
+      "pron": "tu SUA-lou",
+      "ipa": "/ˈswɑː.loʊ/",
+      "pasado": "swallowed",
+      "participio": "swallowed"
+    },
+    {
+      "id": "a2-t09-029",
+      "es": "sanar, cicatrizar",
+      "texto": "to heal",
+      "ejemplo": "Your leg injury should heal in two weeks.",
+      "pron": "tu JIL",
+      "ipa": "/hiːl/",
+      "pasado": "healed",
+      "participio": "healed"
+    },
+    {
+      "id": "a2-t09-030",
+      "es": "dolor de garganta",
+      "texto": "sore throat",
+      "ejemplo": "Drink warm tea with lemon if you have a sore throat.",
+      "pron": "sor ZROUT",
+      "ipa": "/sɔːr θroʊt/"
+    },
+    {
+      "id": "a2-t09-031",
+      "es": "secreción nasal, nariz que gotea",
+      "texto": "runny nose",
+      "literal": "nariz que corre",
+      "ejemplo": "Ben has a cold with a cough and a runny nose.",
+      "pron": "RA-ni NOUS",
+      "ipa": "/ˈrʌn.i noʊz/"
+    },
+    {
+      "id": "a2-t09-032",
+      "es": "nariz tapada",
+      "texto": "stuffy nose",
+      "ejemplo": "It is hard to sleep at night with a stuffy nose.",
+      "pron": "STA-fi NOUS",
+      "ipa": "/ˈstʌf.i noʊz/"
+    },
+    {
+      "id": "a2-t09-033",
+      "es": "cuidar de, encargarse de",
+      "texto": "to take care of",
+      "literal": "tomar cuidado de",
+      "ejemplo": "You should take care of your health and sleep eight hours.",
+      "pron": "tu teik KER ov",
+      "ipa": "/teɪk ker ʌv/",
+      "pasado": "took care of",
+      "participio": "taken care of",
+      "rapido": "teik KER-ov"
+    },
+    {
+      "id": "a2-t09-034",
+      "es": "que te mejores pronto",
+      "texto": "get well soon",
+      "ejemplo": "I am sorry you have the flu! Get well soon, Sofia.",
+      "pron": "guet uel SUN",
+      "ipa": "/ɡet wel suːn/",
+      "tambien": "feel better soon"
+    },
+    {
+      "id": "a2-t09-035",
+      "es": "sacar una cita",
+      "texto": "to make an appointment",
+      "literal": "hacer una cita",
+      "ejemplo": "Could I make an appointment with Dr. Lee for Friday?",
+      "pron": "tu meik an a-POINT-ment",
+      "ipa": "/meɪk ən əˈpɔɪnt.mənt/",
+      "pasado": "made an appointment",
+      "participio": "made an appointment"
+    },
+    {
+      "id": "a2-t09-036",
+      "es": "descansar un poco",
+      "texto": "to get some rest",
+      "literal": "conseguir algo de descanso",
+      "ejemplo": "You shouldn't study tonight; go to bed and get some rest.",
+      "pron": "tu guet sam REST",
+      "ipa": "/ɡet sʌm rest/",
+      "pasado": "got some rest",
+      "participio": "gotten some rest"
+    },
+    {
+      "id": "a2-t09-037",
+      "es": "indispuesto, un poco mal de salud",
+      "texto": "under the weather",
+      "literal": "debajo del clima",
+      "ejemplo": "Laura is feeling under the weather, so she stayed home.",
+      "pron": "AN-der da UE-der",
+      "ipa": "/ˈʌn.dər ðə ˈweð.ər/"
+    },
+    {
+      "id": "a2-t09-038",
+      "es": "sala de emergencias",
+      "texto": "emergency room",
+      "ejemplo": "The ambulance took the injured man to the emergency room.",
+      "pron": "i-MER-yen-si RUM",
+      "ipa": "/ɪˈmɜːr.dʒən.si ruːm/",
+      "tambien": "the ER"
+    },
+    {
+      "id": "a2-t09-039",
+      "es": "análisis de sangre",
+      "texto": "blood test",
+      "ejemplo": "The doctor wants a blood test before my next checkup.",
+      "pron": "BLAD test",
+      "ipa": "/ˈblʌd test/",
+      "nota": "blood suena BLAD (con sonido /ʌ/, no U)."
+    },
+    {
+      "id": "a2-t09-040",
+      "es": "seguro de salud",
+      "texto": "health insurance",
+      "ejemplo": "You should bring your health insurance card to the clinic.",
+      "pron": "JELZ in-SHU-rans",
+      "ipa": "/helθ ɪnˈʃʊr.əns/"
+    },
+    {
+      "id": "a2-t09-041",
+      "es": "deberías",
+      "texto": "you should",
+      "ejemplo": "You should drink warm water and rest today.",
+      "pron": "yu SHUD",
+      "ipa": "/juː ʃʊd/",
+      "nota": "La l de should es muda: SHUD. Se usa para dar consejos."
+    },
+    {
+      "id": "a2-t09-042",
+      "es": "no deberías",
+      "texto": "you shouldn't",
+      "ejemplo": "You shouldn't go out in the cold rain with a fever.",
+      "pron": "yu SHU-dent",
+      "ipa": "/juː ˈʃʊd.ənt/",
+      "rapido": "yu SHU-dnt"
+    }
+  ]
+}

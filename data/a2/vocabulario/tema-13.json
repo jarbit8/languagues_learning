@@ -1,0 +1,362 @@
+{
+  "tema": 13,
+  "titulo": "Experiencias personales",
+  "conceptos": [
+    {
+      "id": "a2-t13-001",
+      "texto": "bucket list",
+      "es": "lista de metas por cumplir en la vida",
+      "pron": "BA-ket list",
+      "ejemplo": "Visiting Canada is on my bucket list."
+    },
+    {
+      "id": "a2-t13-002",
+      "texto": "journey",
+      "es": "travesía / viaje largo",
+      "pron": "YER-ni",
+      "ipa": "/ˈdʒɜːrni/",
+      "ejemplo": "Learning English is a long journey."
+    },
+    {
+      "id": "a2-t13-003",
+      "es": "logro",
+      "texto": "achievement",
+      "ejemplo": "Learning English is a big achievement for me.",
+      "pron": "a-CHIV-ment",
+      "ipa": "/əˈtʃiːvmənt/"
+    },
+    {
+      "id": "a2-t13-004",
+      "texto": "carnival",
+      "es": "carnaval / feria",
+      "pron": "KAR-ni-vel",
+      "ipa": "/ˈkɑːrnɪvəl/",
+      "ejemplo": "We went to a fun carnival last summer."
+    },
+    {
+      "id": "a2-t13-005",
+      "es": "maratón",
+      "texto": "marathon",
+      "ejemplo": "Paul has run a marathon in Lima.",
+      "pron": "MA-ra-zan",
+      "ipa": "/ˈmærəθɑːn/"
+    },
+    {
+      "id": "a2-t13-006",
+      "es": "voluntario",
+      "texto": "volunteer",
+      "ejemplo": "Ana has worked as a volunteer at a hospital.",
+      "pron": "va-len-TIR",
+      "ipa": "/ˌvɑːlənˈtɪr/"
+    },
+    {
+      "id": "a2-t13-007",
+      "texto": "talent",
+      "es": "talento",
+      "pron": "TA-lent",
+      "ipa": "/ˈtælɪnt/",
+      "ejemplo": "She has a great talent for music."
+    },
+    {
+      "id": "a2-t13-008",
+      "es": "reto / desafío",
+      "texto": "challenge",
+      "ejemplo": "Moving to a new city has been a real challenge.",
+      "pron": "CHA-lench",
+      "ipa": "/ˈtʃælɪndʒ/"
+    },
+    {
+      "id": "a2-t13-009",
+      "texto": "moment",
+      "es": "momento",
+      "pron": "MOU-ment",
+      "ipa": "/ˈmoʊmənt/",
+      "ejemplo": "That was the best moment of my year."
+    },
+    {
+      "id": "a2-t13-010",
+      "es": "premio",
+      "texto": "award",
+      "ejemplo": "Sofia has won an award for her science project.",
+      "pron": "a-UORD",
+      "ipa": "/əˈwɔːrd/"
+    },
+    {
+      "id": "a2-t13-011",
+      "es": "escenario",
+      "texto": "stage",
+      "ejemplo": "Emma has sung on a big stage at school.",
+      "pron": "STEICH",
+      "ipa": "/steɪdʒ/"
+    },
+    {
+      "id": "a2-t13-012",
+      "texto": "audience",
+      "es": "público / audiencia",
+      "pron": "O-di-ens",
+      "ipa": "/ˈɔːdiəns/",
+      "ejemplo": "The audience clapped after the talk."
+    },
+    {
+      "id": "a2-t13-013",
+      "es": "éxito",
+      "texto": "success",
+      "ejemplo": "Her first project has been a great success.",
+      "pron": "sek-SES",
+      "ipa": "/səkˈses/",
+      "nota": "Falso amigo: no significa 'suceso', significa éxito."
+    },
+    {
+      "id": "a2-t13-014",
+      "es": "fracaso",
+      "texto": "failure",
+      "ejemplo": "We can learn a lot from failure.",
+      "pron": "FEIL-yer",
+      "ipa": "/ˈfeɪljər/"
+    },
+    {
+      "id": "a2-t13-015",
+      "es": "esfuerzo",
+      "texto": "effort",
+      "ejemplo": "Laura has put a lot of effort into her studies.",
+      "pron": "E-fert",
+      "ipa": "/ˈefərt/"
+    },
+    {
+      "id": "a2-t13-016",
+      "texto": "risk",
+      "es": "riesgo",
+      "pron": "risk",
+      "ipa": "/rɪsk/",
+      "ejemplo": "Starting a new job is a big risk."
+    },
+    {
+      "id": "a2-t13-017",
+      "es": "lección",
+      "texto": "lesson",
+      "ejemplo": "I have learned an important lesson from that trip.",
+      "pron": "LE-sen",
+      "ipa": "/ˈlesn/"
+    },
+    {
+      "id": "a2-t13-018",
+      "texto": "bold",
+      "es": "audaz / atrevido",
+      "pron": "bould",
+      "ipa": "/boʊld/",
+      "ejemplo": "Starting a new career was a bold step."
+    },
+    {
+      "id": "a2-t13-019",
+      "texto": "amazing",
+      "es": "asombroso / increíble",
+      "pron": "a-MEI-zing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "ejemplo": "We have had an amazing year together."
+    },
+    {
+      "id": "a2-t13-020",
+      "texto": "memorable",
+      "es": "memorable / inolvidable",
+      "pron": "ME-me-re-bel",
+      "ipa": "/ˈmemərəbəl/",
+      "ejemplo": "Our trip to Toronto was very memorable."
+    },
+    {
+      "id": "a2-t13-021",
+      "texto": "thrilled",
+      "es": "encantado / súper emocionado",
+      "pron": "zrild",
+      "ipa": "/θrɪld/",
+      "ejemplo": "She was thrilled when she passed the test."
+    },
+    {
+      "id": "a2-t13-022",
+      "es": "seguro de sí mismo",
+      "texto": "confident",
+      "ejemplo": "Maria feels more confident in English now.",
+      "pron": "KAN-fi-dent",
+      "ipa": "/ˈkɑːnfɪdənt/"
+    },
+    {
+      "id": "a2-t13-023",
+      "es": "recientemente",
+      "texto": "recently",
+      "ejemplo": "I have started a new job recently.",
+      "pron": "RI-sent-li",
+      "ipa": "/ˈriːsntli/",
+      "rapido": "RI-sen-li — la t casi desaparece"
+    },
+    {
+      "id": "a2-t13-024",
+      "es": "lograr",
+      "texto": "to achieve",
+      "ejemplo": "She has achieved her goal after two years.",
+      "pron": "tu a-CHIV",
+      "ipa": "/əˈtʃiːv/",
+      "pasado": "achieved",
+      "participio": "achieved"
+    },
+    {
+      "id": "a2-t13-025",
+      "es": "probar (algo nuevo)",
+      "texto": "to try out",
+      "literal": "intentar afuera",
+      "ejemplo": "We have tried out a new sport at the gym.",
+      "pron": "tu trai AUT",
+      "ipa": "/traɪ aʊt/",
+      "pasado": "tried out",
+      "participio": "tried out",
+      "nota": "Se usa para probar una actividad, app o deporte; para ropa es 'to try on'."
+    },
+    {
+      "id": "a2-t13-026",
+      "es": "tener éxito / lograrlo",
+      "texto": "to succeed",
+      "ejemplo": "Paul studied hard and succeeded in his career.",
+      "pron": "tu sek-SID",
+      "ipa": "/səkˈsiːd/",
+      "pasado": "succeeded",
+      "participio": "succeeded",
+      "nota": "Falso amigo: no significa 'suceder', significa tener éxito."
+    },
+    {
+      "id": "a2-t13-027",
+      "es": "superar",
+      "texto": "to overcome",
+      "literal": "sobrevenir",
+      "ejemplo": "Ana has overcome a very difficult challenge.",
+      "pron": "tu ou-ver-KAM",
+      "ipa": "/ˌoʊvərˈkʌm/",
+      "pasado": "overcame",
+      "participio": "overcome"
+    },
+    {
+      "id": "a2-t13-028",
+      "es": "cumplir / alcanzar (una meta)",
+      "texto": "to accomplish",
+      "ejemplo": "Our team has accomplished a lot this semester.",
+      "pron": "tu a-KAM-plish",
+      "ipa": "/əˈkɑːmplɪʃ/",
+      "pasado": "accomplished",
+      "participio": "accomplished"
+    },
+    {
+      "id": "a2-t13-029",
+      "es": "rendirse",
+      "texto": "to give up",
+      "literal": "dar arriba",
+      "ejemplo": "Joel has never given up on his dream.",
+      "pron": "tu guiv AP",
+      "ipa": "/ɡɪv ʌp/",
+      "pasado": "gave up",
+      "participio": "given up",
+      "rapido": "gui-VAP — se pegan las dos palabras"
+    },
+    {
+      "id": "a2-t13-030",
+      "es": "hasta ahora",
+      "texto": "so far",
+      "literal": "tan lejos",
+      "ejemplo": "We have learned many new words so far.",
+      "pron": "sou FAR",
+      "ipa": "/soʊ fɑːr/",
+      "nota": "Muy común con Present Perfect para contar lo logrado hasta el momento."
+    },
+    {
+      "id": "a2-t13-031",
+      "es": "en mi vida",
+      "texto": "in my life",
+      "ejemplo": "I have met many kind people in my life.",
+      "pron": "in mai LAIF"
+    },
+    {
+      "id": "a2-t13-032",
+      "es": "por primera vez",
+      "texto": "for the first time",
+      "ejemplo": "Lee has seen snow for the first time in Vancouver.",
+      "pron": "for de FERST taim",
+      "rapido": "fer-da-FERST-taim"
+    },
+    {
+      "id": "a2-t13-033",
+      "es": "unas cuantas veces",
+      "texto": "a few times",
+      "ejemplo": "I have visited Lima a few times.",
+      "pron": "a FIU taims",
+      "ipa": "/ə fjuː taɪmz/",
+      "tambien": "a couple of times"
+    },
+    {
+      "id": "a2-t13-034",
+      "es": "varias veces",
+      "texto": "several times",
+      "ejemplo": "Maria has practiced this song several times.",
+      "pron": "SE-vral taims",
+      "ipa": "/ˈsevrəl taɪmz/"
+    },
+    {
+      "id": "a2-t13-035",
+      "es": "al menos una vez",
+      "texto": "at least once",
+      "ejemplo": "Everyone should try a new hobby at least once.",
+      "pron": "at LIST uans",
+      "ipa": "/æt liːst wʌns/"
+    },
+    {
+      "id": "a2-t13-036",
+      "es": "orgulloso de",
+      "texto": "proud of",
+      "ejemplo": "I am very proud of my sister.",
+      "pron": "PRAUD ov",
+      "rapido": "PRAU-dav"
+    },
+    {
+      "id": "a2-t13-037",
+      "es": "algo muy importante / gran cosa",
+      "texto": "a big deal",
+      "literal": "un gran trato",
+      "ejemplo": "Winning that scholarship was a big deal for Ben.",
+      "pron": "a big DIL",
+      "ipa": "/ə bɪɡ diːl/",
+      "tambien": "no big deal (no pasa nada)"
+    },
+    {
+      "id": "a2-t13-038",
+      "es": "un sueño hecho realidad",
+      "texto": "a dream come true",
+      "ejemplo": "Getting a job in Canada is a dream come true.",
+      "pron": "a DRIM kam TRU"
+    },
+    {
+      "id": "a2-t13-039",
+      "es": "vale la pena el esfuerzo",
+      "texto": "worth the effort",
+      "ejemplo": "Studying every day is hard, but it is worth the effort.",
+      "pron": "UERZ di E-fert",
+      "ipa": "/wɜːrθ ði ˈefərt/"
+    },
+    {
+      "id": "a2-t13-040",
+      "es": "trabajo duro / esfuerzo constante",
+      "texto": "hard work",
+      "ejemplo": "Her success comes from years of hard work.",
+      "pron": "JARD uerk"
+    },
+    {
+      "id": "a2-t13-041",
+      "es": "paso a paso",
+      "texto": "step by step",
+      "ejemplo": "We have built this skill step by step.",
+      "pron": "STEP bai STEP"
+    },
+    {
+      "id": "a2-t13-042",
+      "es": "a lo largo de los años",
+      "texto": "over the years",
+      "literal": "sobre los años",
+      "ejemplo": "My city has changed a lot over the years.",
+      "pron": "OU-ver de YIRS"
+    }
+  ]
+}

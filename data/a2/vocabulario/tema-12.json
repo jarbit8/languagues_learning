@@ -1,0 +1,397 @@
+{
+  "tema": 12,
+  "titulo": "Universidad y aprendizaje",
+  "conceptos": [
+    {
+      "id": "a2-t12-001",
+      "es": "tarea asignada, trabajo académico",
+      "texto": "assignment",
+      "ejemplo": "I need to finish my math assignment before Friday.",
+      "pron": "a-SAIN-ment",
+      "ipa": "/əˈsaɪn.mənt/",
+      "nota": "La g es muda: a-SAIN-ment."
+    },
+    {
+      "id": "a2-t12-002",
+      "es": "clase magistral, ponencia",
+      "texto": "lecture",
+      "ejemplo": "Professor Lee gave an interesting lecture on computer science.",
+      "pron": "LEK-cher",
+      "ipa": "/ˈlek.tʃər/"
+    },
+    {
+      "id": "a2-t12-003",
+      "es": "investigación",
+      "texto": "research",
+      "ejemplo": "Joel enjoys doing research in the university library.",
+      "pron": "RI-serch",
+      "ipa": "/ˈriː.sɜːrtʃ/",
+      "nota": "Es incontable en inglés: no se dice researches."
+    },
+    {
+      "id": "a2-t12-004",
+      "es": "tutor, profesor particular",
+      "texto": "tutor",
+      "ejemplo": "Emma decided to find a tutor to improve her English.",
+      "pron": "TU-ter",
+      "ipa": "/ˈtuː.tər/",
+      "rapido": "TU-der"
+    },
+    {
+      "id": "a2-t12-005",
+      "es": "catedrático, profesor universitario",
+      "texto": "professor",
+      "ejemplo": "The professor promised to review our essays this week.",
+      "pron": "pro-FE-ser",
+      "ipa": "/prəˈfes.ər/",
+      "tambien": "prof (informal en campus)"
+    },
+    {
+      "id": "a2-t12-006",
+      "es": "asesor académico",
+      "texto": "advisor",
+      "ejemplo": "I have an appointment with my advisor to plan next semester.",
+      "pron": "ad-VAI-ser",
+      "ipa": "/ædˈvaɪ.zər/"
+    },
+    {
+      "id": "a2-t12-007",
+      "es": "carrera principal, especialidad",
+      "texto": "major",
+      "ejemplo": "My major is computer science, and I really enjoy studying it.",
+      "pron": "MEI-yer",
+      "ipa": "/ˈmeɪ.dʒər/",
+      "nota": "Término estándar en universidades de EE.UU. y Canadá para tu carrera principal."
+    },
+    {
+      "id": "a2-t12-008",
+      "es": "matrícula, pensión universitaria",
+      "texto": "tuition",
+      "ejemplo": "Ana won a scholarship that helps pay her tuition.",
+      "pron": "tu-I-shan",
+      "ipa": "/tuˈɪʃ.ən/"
+    },
+    {
+      "id": "a2-t12-009",
+      "es": "sílabo, programa del curso",
+      "texto": "syllabus",
+      "ejemplo": "Check the syllabus to see every exam date and deadline.",
+      "pron": "SI-la-bas",
+      "ipa": "/ˈsɪl.ə.bəs/"
+    },
+    {
+      "id": "a2-t12-010",
+      "es": "ensayo",
+      "texto": "essay",
+      "ejemplo": "Paul finished writing his history essay late last night.",
+      "pron": "E-sei",
+      "ipa": "/ˈes.eɪ/"
+    },
+    {
+      "id": "a2-t12-011",
+      "es": "prueba corta, examen rápido",
+      "texto": "quiz",
+      "ejemplo": "We have a short English quiz every Wednesday morning.",
+      "pron": "KUIS",
+      "ipa": "/kwɪz/"
+    },
+    {
+      "id": "a2-t12-012",
+      "es": "examen parcial",
+      "texto": "midterm",
+      "ejemplo": "I plan to review all my notes before the midterm.",
+      "pron": "MID-term",
+      "ipa": "/ˈmɪd.tɜːrm/"
+    },
+    {
+      "id": "a2-t12-013",
+      "es": "tesis",
+      "texto": "thesis",
+      "ejemplo": "Laura wants to finish her thesis before she graduates.",
+      "pron": "ZI-sis",
+      "ipa": "/ˈθiː.sɪs/"
+    },
+    {
+      "id": "a2-t12-014",
+      "es": "presentación, exposición",
+      "texto": "presentation",
+      "ejemplo": "Lucas practiced giving his presentation in front of our study group.",
+      "pron": "pre-sen-TEI-shan",
+      "ipa": "/ˌprez.ənˈteɪ.ʃən/"
+    },
+    {
+      "id": "a2-t12-015",
+      "es": "laboratorio",
+      "texto": "lab",
+      "ejemplo": "We have a science lab on Thursday afternoon.",
+      "pron": "LAB",
+      "ipa": "/læb/",
+      "tambien": "laboratory"
+    },
+    {
+      "id": "a2-t12-016",
+      "es": "tarjeta de estudio",
+      "texto": "flashcard",
+      "ejemplo": "Using flashcards every day helps me remember new words.",
+      "pron": "FLASH-kard",
+      "ipa": "/ˈflæʃ.kɑːrd/"
+    },
+    {
+      "id": "a2-t12-017",
+      "es": "conocimiento",
+      "texto": "knowledge",
+      "ejemplo": "Reading every day is a great way to build your knowledge.",
+      "pron": "NA-liy",
+      "ipa": "/ˈnɑː.lɪdʒ/",
+      "nota": "La k inicial es muda: NA-liy. Además es incontable."
+    },
+    {
+      "id": "a2-t12-018",
+      "es": "progreso, avance",
+      "texto": "progress",
+      "ejemplo": "If you keep practicing, you will see real progress soon.",
+      "pron": "PRA-gres",
+      "ipa": "/ˈprɑː.ɡres/",
+      "nota": "Se dice MAKE progress (no do progress) y es incontable."
+    },
+    {
+      "id": "a2-t12-019",
+      "es": "enfoque, concentración",
+      "texto": "focus",
+      "ejemplo": "Turn off your phone to keep your focus while studying.",
+      "pron": "FOU-kas",
+      "ipa": "/ˈfoʊ.kəs/"
+    },
+    {
+      "id": "a2-t12-020",
+      "es": "hábito",
+      "texto": "habit",
+      "ejemplo": "Reviewing notes after class is a very good study habit.",
+      "pron": "JA-bit",
+      "ipa": "/ˈhæb.ɪt/"
+    },
+    {
+      "id": "a2-t12-021",
+      "es": "motivado",
+      "texto": "motivated",
+      "ejemplo": "Maria feels motivated to graduate with high grades.",
+      "pron": "MOU-ti-vei-ted",
+      "ipa": "/ˈmoʊ.tə.veɪ.tɪd/"
+    },
+    {
+      "id": "a2-t12-022",
+      "texto": "real",
+      "es": "real / verdadero",
+      "pron": "riil",
+      "ipa": "/riːl/",
+      "ejemplo": "Daily practice brings real progress."
+    },
+    {
+      "id": "a2-t12-023",
+      "es": "desafiante, retador",
+      "texto": "challenging",
+      "ejemplo": "This math class is challenging, but I enjoy learning new things.",
+      "pron": "CHA-len-ying",
+      "ipa": "/ˈtʃæl.ɪn.dʒɪŋ/"
+    },
+    {
+      "id": "a2-t12-024",
+      "es": "mejorar",
+      "texto": "to improve",
+      "ejemplo": "I want to improve my English before moving to Canada.",
+      "pron": "tu im-PRUV",
+      "ipa": "/ɪmˈpruːv/",
+      "pasado": "improved",
+      "participio": "improved"
+    },
+    {
+      "id": "a2-t12-025",
+      "es": "repasar, revisar",
+      "texto": "to review",
+      "ejemplo": "You should review your flashcards for twenty minutes every evening.",
+      "pron": "tu ri-VIU",
+      "ipa": "/rɪˈvjuː/",
+      "pasado": "reviewed",
+      "participio": "reviewed"
+    },
+    {
+      "id": "a2-t12-026",
+      "es": "evitar",
+      "texto": "to avoid",
+      "ejemplo": "Try to avoid studying late at night when you are exhausted.",
+      "pron": "tu a-VOID",
+      "ipa": "/əˈvɔɪd/",
+      "pasado": "avoided",
+      "participio": "avoided",
+      "nota": "Siempre va seguido de gerundio (-ing): avoid making mistakes."
+    },
+    {
+      "id": "a2-t12-027",
+      "es": "prometer",
+      "texto": "to promise",
+      "ejemplo": "Ben promised to submit his assignment before the deadline.",
+      "pron": "tu PRA-mis",
+      "ipa": "/ˈprɑː.mɪs/",
+      "pasado": "promised",
+      "participio": "promised",
+      "nota": "Va seguido de infinitivo (to + verbo): promise to study."
+    },
+    {
+      "id": "a2-t12-028",
+      "es": "asistir a (una clase o evento)",
+      "texto": "to attend",
+      "ejemplo": "Students have to attend every lab to pass the class.",
+      "pron": "tu a-TEND",
+      "ipa": "/əˈtend/",
+      "pasado": "attended",
+      "participio": "attended",
+      "nota": "No lleva preposición to después: attend class (no attend to class)."
+    },
+    {
+      "id": "a2-t12-029",
+      "es": "entregar, enviar (un trabajo)",
+      "texto": "to submit",
+      "ejemplo": "Remember to submit your essay online before midnight.",
+      "pron": "tu sab-MIT",
+      "ipa": "/səbˈmɪt/",
+      "pasado": "submitted",
+      "participio": "submitted"
+    },
+    {
+      "id": "a2-t12-030",
+      "es": "seguir practicando",
+      "texto": "to keep practicing",
+      "ejemplo": "I pay attention in class and take good notes.",
+      "pron": "tu kip PRAK-ti-sing",
+      "ipa": "/kiːp ˈpræktɪsɪŋ/",
+      "pasado": "kept practicing",
+      "participio": "kept practicing",
+      "nota": "Keep + verbo en -ing significa seguir haciendo algo."
+    },
+    {
+      "id": "a2-t12-031",
+      "es": "tomar apuntes",
+      "texto": "to take notes",
+      "ejemplo": "I pay attention to every word in class.",
+      "pron": "tu teik NOUTS",
+      "ipa": "/teɪk noʊts/",
+      "pasado": "took notes",
+      "participio": "taken notes"
+    },
+    {
+      "id": "a2-t12-032",
+      "es": "entregar (una tarea)",
+      "texto": "to hand in",
+      "literal": "mano adentro",
+      "ejemplo": "We have to hand in our research project on Monday.",
+      "pron": "tu jand IN",
+      "ipa": "/hænd ɪn/",
+      "pasado": "handed in",
+      "participio": "handed in",
+      "tambien": "to turn in"
+    },
+    {
+      "id": "a2-t12-033",
+      "es": "atrasarse (en los estudios)",
+      "texto": "to fall behind",
+      "literal": "caer atrás",
+      "ejemplo": "Avoid missing too many lectures, or you will fall behind.",
+      "pron": "tu fol bi-JAIND",
+      "ipa": "/fɔːl bɪˈhaɪnd/",
+      "pasado": "fell behind",
+      "participio": "fallen behind"
+    },
+    {
+      "id": "a2-t12-034",
+      "es": "ponerse al día",
+      "texto": "to catch up",
+      "literal": "atrapar arriba",
+      "ejemplo": "After being sick, Joel studied all weekend to catch up.",
+      "pron": "tu kach AP",
+      "ipa": "/kætʃ ʌp/",
+      "pasado": "caught up",
+      "participio": "caught up",
+      "rapido": "ka-CHAP"
+    },
+    {
+      "id": "a2-t12-035",
+      "es": "descifrar, entender cómo resolver",
+      "texto": "to figure out",
+      "literal": "figurar afuera",
+      "ejemplo": "We worked together to figure out the hardest math question.",
+      "pron": "tu FI-guer aut",
+      "ipa": "/ˈfɪɡ.jər aʊt/",
+      "pasado": "figured out",
+      "participio": "figured out",
+      "rapido": "FI-gue-raut"
+    },
+    {
+      "id": "a2-t12-036",
+      "es": "prestar atención",
+      "texto": "to pay attention",
+      "literal": "pagar atención",
+      "ejemplo": "I pay attention in class and take good notes.",
+      "pron": "tu pei a-TEN-shan",
+      "ipa": "/peɪ əˈten.ʃən/",
+      "pasado": "paid attention",
+      "participio": "paid attention"
+    },
+    {
+      "id": "a2-t12-037",
+      "es": "cometer un error",
+      "texto": "to make a mistake",
+      "ejemplo": "Do not be shy; making a mistake helps you learn faster.",
+      "pron": "tu meik a mis-TEIK",
+      "ipa": "/meɪk ə mɪˈsteɪk/",
+      "pasado": "made a mistake",
+      "participio": "made a mistake",
+      "nota": "En inglés siempre se dice MAKE a mistake, nunca do a mistake."
+    },
+    {
+      "id": "a2-t12-038",
+      "es": "grupo de estudio",
+      "texto": "study group",
+      "ejemplo": "Our study group meets at the library every Tuesday afternoon.",
+      "pron": "STA-di grup",
+      "ipa": "/ˈstʌd.i ɡruːp/"
+    },
+    {
+      "id": "a2-t12-039",
+      "es": "examen final",
+      "texto": "final exam",
+      "ejemplo": "Everyone hopes to pass the final exam with a good grade.",
+      "pron": "FAI-nal ig-SAM",
+      "ipa": "/ˈfaɪ.nəl ɪɡˈzæm/",
+      "tambien": "finals"
+    },
+    {
+      "id": "a2-t12-040",
+      "es": "de memoria",
+      "texto": "by heart",
+      "literal": "por corazón",
+      "ejemplo": "You do not have to learn every sentence by heart; just practice speaking.",
+      "pron": "bai JART",
+      "ipa": "/baɪ hɑːrt/"
+    },
+    {
+      "id": "a2-t12-041",
+      "es": "poco a poco",
+      "texto": "little by little",
+      "ejemplo": "My English is improving little by little every semester.",
+      "pron": "LI-tol bai LI-tol",
+      "ipa": "/ˈlɪt.əl baɪ ˈlɪt.əl/",
+      "rapido": "LI-dol bai LI-dol",
+      "tambien": "step by step · bit by bit"
+    },
+    {
+      "id": "a2-t12-042",
+      "es": "vale la pena",
+      "texto": "it's worth it",
+      "literal": "es valor ello",
+      "ejemplo": "Studying hard is tiring, but getting your degree is worth it.",
+      "pron": "its UERZ it",
+      "ipa": "/ɪts wɜːrθ ɪt/",
+      "rapido": "its UER-zit"
+    }
+  ]
+}

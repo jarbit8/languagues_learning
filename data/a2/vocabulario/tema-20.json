@@ -1,0 +1,376 @@
+{
+  "tema": 20,
+  "titulo": "Predicciones y decisiones",
+  "conceptos": [
+    {
+      "id": "a2-t20-001",
+      "es": "predicción",
+      "texto": "prediction",
+      "ejemplo": "My prediction is that remote work will grow fast.",
+      "pron": "pri-DIK-shon",
+      "ipa": "/prɪˈdɪkʃən/"
+    },
+    {
+      "id": "a2-t20-002",
+      "es": "tendencia",
+      "texto": "trend",
+      "ejemplo": "Online classes are a big trend this year.",
+      "pron": "TREND",
+      "ipa": "/trend/"
+    },
+    {
+      "id": "a2-t20-003",
+      "texto": "to worry",
+      "es": "preocuparse",
+      "pron": "tu UER-i",
+      "ipa": "/ˈwɜːri/",
+      "pasado": "worried",
+      "participio": "worried",
+      "ejemplo": "Do not worry; I will help you tomorrow."
+    },
+    {
+      "id": "a2-t20-004",
+      "texto": "weather forecast",
+      "es": "pronóstico del clima",
+      "pron": "UE-der FOR-kast",
+      "ejemplo": "The weather forecast says it might rain."
+    },
+    {
+      "id": "a2-t20-005",
+      "es": "clima (a largo plazo)",
+      "texto": "climate",
+      "ejemplo": "The climate in Canada is cold in winter.",
+      "pron": "KLAI-met",
+      "ipa": "/ˈklaɪmət/",
+      "nota": "Climate es el patrón de años; el tiempo de hoy es weather."
+    },
+    {
+      "id": "a2-t20-006",
+      "es": "pronóstico",
+      "texto": "forecast",
+      "ejemplo": "The weather forecast says it might snow tomorrow.",
+      "pron": "FOR-kast",
+      "ipa": "/ˈfɔːrkæst/"
+    },
+    {
+      "id": "a2-t20-007",
+      "es": "posibilidad",
+      "texto": "possibility",
+      "ejemplo": "There is a good possibility that we'll move to Canada.",
+      "pron": "pa-si-BI-li-ti",
+      "ipa": "/ˌpɑːsəˈbɪləti/"
+    },
+    {
+      "id": "a2-t20-008",
+      "es": "decisión",
+      "texto": "decision",
+      "ejemplo": "Ana will make an important decision next week.",
+      "pron": "di-SI-zhon",
+      "ipa": "/dɪˈsɪʒən/",
+      "nota": "En inglés se dice 'make a decision', nunca 'do a decision'."
+    },
+    {
+      "id": "a2-t20-009",
+      "es": "resultado, desenlace",
+      "texto": "outcome",
+      "ejemplo": "We expect a good outcome from our project.",
+      "pron": "AUT-kam",
+      "ipa": "/ˈaʊtkʌm/"
+    },
+    {
+      "id": "a2-t20-010",
+      "es": "automatización",
+      "texto": "automation",
+      "ejemplo": "Automation will change many office jobs.",
+      "pron": "o-to-MEI-shon",
+      "ipa": "/ˌɔːtəˈmeɪʃən/"
+    },
+    {
+      "id": "a2-t20-011",
+      "es": "energía",
+      "texto": "energy",
+      "ejemplo": "Cities will use more clean energy in the future.",
+      "pron": "E-ner-yi",
+      "ipa": "/ˈenərdʒi/"
+    },
+    {
+      "id": "a2-t20-012",
+      "es": "economía",
+      "texto": "economy",
+      "ejemplo": "The economy might grow faster next year.",
+      "pron": "i-KA-no-mi",
+      "ipa": "/ɪˈkɑːnəmi/"
+    },
+    {
+      "id": "a2-t20-013",
+      "es": "población",
+      "texto": "population",
+      "ejemplo": "Toronto's population will definitely keep growing.",
+      "pron": "pa-piu-LEI-shon",
+      "ipa": "/ˌpɑːpjəˈleɪʃən/"
+    },
+    {
+      "id": "a2-t20-014",
+      "es": "crecimiento",
+      "texto": "growth",
+      "ejemplo": "We expect strong growth in online work.",
+      "pron": "GROUZ",
+      "ipa": "/ɡroʊθ/"
+    },
+    {
+      "id": "a2-t20-015",
+      "es": "favor",
+      "texto": "favor",
+      "ejemplo": "Can I ask you a quick favor? I'll handle dinner.",
+      "pron": "FEI-ver",
+      "ipa": "/ˈfeɪvər/",
+      "nota": "Ortografía estadounidense sin U (favor); en Reino Unido y a veces en Canadá verás favour."
+    },
+    {
+      "id": "a2-t20-016",
+      "es": "probablemente",
+      "texto": "probably",
+      "ejemplo": "Paul will probably take the train because of traffic.",
+      "pron": "PRA-ba-bli",
+      "ipa": "/ˈprɑːbəbli/",
+      "rapido": "PRA-bli — al hablar rápido cae la sílaba del medio",
+      "nota": "Va DESPUÉS de will (will probably) y ANTES de won't (probably won't)."
+    },
+    {
+      "id": "a2-t20-017",
+      "es": "definitivamente, sin duda",
+      "texto": "definitely",
+      "ejemplo": "I'll definitely call you when I arrive.",
+      "pron": "DE-fi-net-li",
+      "ipa": "/ˈdefənətli/",
+      "rapido": "DEF-net-li"
+    },
+    {
+      "id": "a2-t20-018",
+      "es": "posiblemente",
+      "texto": "possibly",
+      "ejemplo": "It will possibly rain this afternoon.",
+      "pron": "PA-si-bli",
+      "ipa": "/ˈpɑːsəbli/"
+    },
+    {
+      "id": "a2-t20-019",
+      "es": "quizás, tal vez",
+      "texto": "perhaps",
+      "ejemplo": "Perhaps Laura will visit us in July.",
+      "pron": "per-JAPS",
+      "ipa": "/pərˈhæps/",
+      "tambien": "maybe (más informal)"
+    },
+    {
+      "id": "a2-t20-020",
+      "es": "probable",
+      "texto": "likely",
+      "ejemplo": "A snow storm is likely this weekend.",
+      "pron": "LAIK-li",
+      "ipa": "/ˈlaɪkli/"
+    },
+    {
+      "id": "a2-t20-021",
+      "es": "poco probable",
+      "texto": "unlikely",
+      "ejemplo": "It's unlikely that the flight will leave early.",
+      "pron": "an-LAIK-li",
+      "ipa": "/ʌnˈlaɪkli/"
+    },
+    {
+      "id": "a2-t20-022",
+      "es": "incierto",
+      "texto": "uncertain",
+      "ejemplo": "Our summer trip is still uncertain.",
+      "pron": "an-SER-ten",
+      "ipa": "/ʌnˈsɜːrtən/",
+      "rapido": "an-SER-tn"
+    },
+    {
+      "id": "a2-t20-023",
+      "es": "espontáneo",
+      "texto": "spontaneous",
+      "ejemplo": "We made a spontaneous decision to go to the beach.",
+      "pron": "span-TEI-ni-as",
+      "ipa": "/spɑːnˈteɪniəs/"
+    },
+    {
+      "id": "a2-t20-024",
+      "es": "predecir",
+      "texto": "to predict",
+      "ejemplo": "It's hard to predict the weather in spring.",
+      "pron": "tu pri-DIKT",
+      "ipa": "/prɪˈdɪkt/",
+      "pasado": "predicted",
+      "participio": "predicted"
+    },
+    {
+      "id": "a2-t20-025",
+      "es": "esperar, prever",
+      "texto": "to expect",
+      "ejemplo": "We expect twenty guests at the event.",
+      "pron": "tu ik-SPEKT",
+      "ipa": "/ɪkˈspekt/",
+      "pasado": "expected",
+      "participio": "expected",
+      "nota": "Expect es prever algo probable; wait es esperar tiempo; hope es desear."
+    },
+    {
+      "id": "a2-t20-026",
+      "es": "ofrecer",
+      "texto": "to offer",
+      "ejemplo": "The company will offer remote work next year.",
+      "pron": "tu O-fer",
+      "ipa": "/ˈɔːfər/",
+      "pasado": "offered",
+      "participio": "offered"
+    },
+    {
+      "id": "a2-t20-027",
+      "texto": "to decide on",
+      "es": "decidirse por",
+      "pron": "tu di-SAID on",
+      "ipa": "/dɪˈsaɪd ɑːn/",
+      "pasado": "decided on",
+      "participio": "decided on",
+      "ejemplo": "We will decide on the restaurant tonight."
+    },
+    {
+      "id": "a2-t20-028",
+      "texto": "to guess",
+      "es": "adivinar / suponer",
+      "pron": "tu ges",
+      "ipa": "/ɡes/",
+      "pasado": "guessed",
+      "participio": "guessed",
+      "ejemplo": "I guess it will take thirty minutes."
+    },
+    {
+      "id": "a2-t20-029",
+      "texto": "to doubt",
+      "es": "dudar",
+      "pron": "tu daut",
+      "ipa": "/daʊt/",
+      "pasado": "doubted",
+      "participio": "doubted",
+      "ejemplo": "I doubt it will snow in April."
+    },
+    {
+      "id": "a2-t20-030",
+      "es": "no te preocupes, tranquilo",
+      "texto": "no worries",
+      "literal": "sin preocupaciones",
+      "ejemplo": "You're running late? No worries, I'll wait here.",
+      "pron": "nou UER-is",
+      "ipa": "/noʊ ˈwɜːriz/",
+      "tambien": "no problem · don't worry about it",
+      "nota": "Súper común en Canadá y EE.UU. tanto para responder a 'thanks' como a 'sorry'."
+    },
+    {
+      "id": "a2-t20-031",
+      "es": "yo me encargo",
+      "texto": "I'll take care of it",
+      "literal": "yo tomaré cuidado de eso",
+      "ejemplo": "You look tired. I'll take care of it right away.",
+      "pron": "ail teik KER ov it",
+      "rapido": "al teik KE-ra-vit"
+    },
+    {
+      "id": "a2-t20-032",
+      "es": "te aviso",
+      "texto": "I'll let you know",
+      "literal": "te dejaré saber",
+      "ejemplo": "I'll check my calendar and I'll let you know.",
+      "pron": "ail let yu NOU",
+      "rapido": "al le-cha NOU"
+    },
+    {
+      "id": "a2-t20-033",
+      "es": "en el futuro cercano",
+      "texto": "in the near future",
+      "ejemplo": "Joel might visit Vancouver in the near future.",
+      "pron": "in de nir FIU-cher"
+    },
+    {
+      "id": "a2-t20-034",
+      "es": "apuesto a que",
+      "texto": "I bet",
+      "literal": "yo apuesto",
+      "ejemplo": "I bet traffic will be slow after five.",
+      "pron": "ai BET",
+      "ipa": "/aɪ bet/"
+    },
+    {
+      "id": "a2-t20-035",
+      "es": "lo dudo",
+      "texto": "I doubt it",
+      "ejemplo": "Will it snow in August? I doubt it.",
+      "pron": "ai DAUT it",
+      "ipa": "/aɪ daʊt ɪt/",
+      "rapido": "ai DAU-dit",
+      "nota": "La B en doubt es completamente muda."
+    },
+    {
+      "id": "a2-t20-036",
+      "es": "lo más probable es que",
+      "texto": "chances are",
+      "literal": "las probabilidades son",
+      "ejemplo": "Chances are we'll finish the project on Friday.",
+      "pron": "CHAN-ses ar",
+      "ipa": "/ˈtʃænsɪz ɑːr/"
+    },
+    {
+      "id": "a2-t20-037",
+      "es": "nunca se sabe",
+      "texto": "you never know",
+      "ejemplo": "Bring an umbrella today; you never know.",
+      "pron": "yu NE-ver nou",
+      "rapido": "ya NE-ver nou"
+    },
+    {
+      "id": "a2-t20-038",
+      "es": "yo lo agarro, yo voy por eso",
+      "texto": "I'll grab it",
+      "literal": "yo lo agarraré",
+      "ejemplo": "The phone is ringing? I'll grab it!",
+      "pron": "ail GRAB it",
+      "ipa": "/aɪl ɡræb ɪt/",
+      "rapido": "al GRA-bit",
+      "nota": "En EE.UU. y Canadá, grab se usa para contestar el teléfono, comprar un café o pagar la cuenta."
+    },
+    {
+      "id": "a2-t20-039",
+      "es": "te respondo luego",
+      "texto": "I'll get back to you",
+      "literal": "volveré atrás hacia ti",
+      "ejemplo": "I'm busy now, but I'll get back to you this afternoon.",
+      "pron": "ail guet BAK tu yu",
+      "rapido": "al ge-BAK ta-ya"
+    },
+    {
+      "id": "a2-t20-040",
+      "texto": "probably not",
+      "es": "probablemente no",
+      "pron": "PRA-be-bli nat",
+      "ejemplo": "Will it rain? Probably not."
+    },
+    {
+      "id": "a2-t20-041",
+      "es": "tarde o temprano",
+      "texto": "sooner or later",
+      "literal": "más pronto o más tarde",
+      "ejemplo": "Sooner or later, we will find a good answer.",
+      "pron": "SU-ner or LEI-ter",
+      "rapido": "SU-ner or LEI-der"
+    },
+    {
+      "id": "a2-t20-042",
+      "es": "no estoy tan seguro",
+      "texto": "I'm not so sure",
+      "ejemplo": "I'm not so sure he'll show up on time.",
+      "pron": "aim nat sou SHUR",
+      "tambien": "I'm not really sure"
+    }
+  ]
+}

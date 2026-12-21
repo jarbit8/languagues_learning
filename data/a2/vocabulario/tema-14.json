@@ -1,0 +1,362 @@
+{
+  "tema": 14,
+  "titulo": "Lugares y viajes realizados",
+  "conceptos": [
+    {
+      "id": "a2-t14-001",
+      "es": "destino (de viaje)",
+      "texto": "destination",
+      "ejemplo": "Vancouver is a popular destination in summer.",
+      "pron": "des-ti-NEI-shon",
+      "ipa": "/ˌdestɪˈneɪʃn/"
+    },
+    {
+      "id": "a2-t14-002",
+      "es": "lugar emblemático / punto de referencia",
+      "texto": "landmark",
+      "ejemplo": "We visited a famous landmark in Toronto.",
+      "pron": "LAND-mark",
+      "ipa": "/ˈlændmɑːrk/"
+    },
+    {
+      "id": "a2-t14-003",
+      "es": "monumento",
+      "texto": "monument",
+      "ejemplo": "Ana has taken photos near the old monument.",
+      "pron": "MA-niu-ment",
+      "ipa": "/ˈmɑːnjumənt/"
+    },
+    {
+      "id": "a2-t14-004",
+      "texto": "alone",
+      "es": "solo / a solas",
+      "pron": "a-LOUN",
+      "ipa": "/əˈloʊn/",
+      "ejemplo": "I have never traveled alone before."
+    },
+    {
+      "id": "a2-t14-005",
+      "texto": "popular",
+      "es": "popular",
+      "pron": "PA-piu-ler",
+      "ipa": "/ˈpɑːpjələr/",
+      "ejemplo": "Toronto is a very popular city."
+    },
+    {
+      "id": "a2-t14-006",
+      "es": "paisaje",
+      "texto": "scenery",
+      "ejemplo": "The mountain scenery in Canada is unforgettable.",
+      "pron": "SI-ne-ri",
+      "ipa": "/ˈsiːnəri/",
+      "nota": "Es incontable en inglés: no se dice 'sceneries'."
+    },
+    {
+      "id": "a2-t14-007",
+      "texto": "twice",
+      "es": "dos veces",
+      "pron": "tuais",
+      "ipa": "/twaɪs/",
+      "ejemplo": "I have been to Vancouver twice."
+    },
+    {
+      "id": "a2-t14-008",
+      "texto": "overseas",
+      "es": "en el extranjero / ultramar",
+      "pron": "ou-ver-SIIZ",
+      "ipa": "/ˌoʊvərˈsiːz/",
+      "ejemplo": "Have you ever traveled overseas?"
+    },
+    {
+      "id": "a2-t14-009",
+      "es": "ruinas",
+      "texto": "ruins",
+      "ejemplo": "Many tourists have explored the old ruins in Peru.",
+      "pron": "RU-ins",
+      "ipa": "/ˈruːɪnz/"
+    },
+    {
+      "id": "a2-t14-010",
+      "es": "puerto / bahía",
+      "texto": "harbor",
+      "ejemplo": "Boats arrive at the harbor every morning.",
+      "pron": "JAR-ber",
+      "ipa": "/ˈhɑːrbər/",
+      "nota": "En EE.UU. se escribe 'harbor'; en Canadá y Reino Unido también se ve 'harbour'."
+    },
+    {
+      "id": "a2-t14-011",
+      "texto": "bay",
+      "es": "bahía",
+      "pron": "bei",
+      "ipa": "/beɪ/",
+      "ejemplo": "We saw boats across the quiet bay."
+    },
+    {
+      "id": "a2-t14-012",
+      "texto": "district",
+      "es": "distrito / zona",
+      "pron": "DIS-trikt",
+      "ipa": "/ˈdɪstrɪkt/",
+      "ejemplo": "This old district has many museums."
+    },
+    {
+      "id": "a2-t14-013",
+      "texto": "landscape",
+      "es": "paisaje",
+      "pron": "LAND-skeip",
+      "ipa": "/ˈlændskeɪp/",
+      "ejemplo": "Canada has a beautiful winter landscape."
+    },
+    {
+      "id": "a2-t14-014",
+      "es": "itinerario",
+      "texto": "itinerary",
+      "ejemplo": "Laura has written our travel itinerary in a notebook.",
+      "pron": "ai-TI-ne-re-ri",
+      "ipa": "/aɪˈtɪnəreri/"
+    },
+    {
+      "id": "a2-t14-015",
+      "es": "equipaje de mano",
+      "texto": "carry-on",
+      "literal": "llevar encima",
+      "ejemplo": "I have traveled to Mexico with only a carry-on.",
+      "pron": "KE-ri-an",
+      "ipa": "/ˈkæri ɑːn/",
+      "tambien": "carry-on bag"
+    },
+    {
+      "id": "a2-t14-016",
+      "texto": "travel bag",
+      "es": "bolso de viaje",
+      "pron": "TRA-vel bag",
+      "ejemplo": "I packed two sweaters in my travel bag."
+    },
+    {
+      "id": "a2-t14-017",
+      "texto": "guidebook",
+      "es": "guía de viaje (libro)",
+      "pron": "GAID-buk",
+      "ipa": "/ˈɡaɪdbʊk/",
+      "ejemplo": "This guidebook lists the best parks in Quebec."
+    },
+    {
+      "id": "a2-t14-018",
+      "es": "local / del lugar",
+      "texto": "local",
+      "ejemplo": "We have eaten delicious local food at the market.",
+      "pron": "LOU-kal",
+      "ipa": "/ˈloʊkl/"
+    },
+    {
+      "id": "a2-t14-019",
+      "es": "histórico",
+      "texto": "historic",
+      "ejemplo": "Arequipa has many historic streets and squares.",
+      "pron": "jis-TO-rik",
+      "ipa": "/hɪˈstɔːrɪk/"
+    },
+    {
+      "id": "a2-t14-020",
+      "texto": "famous",
+      "es": "famoso / famosa",
+      "pron": "FEI-mes",
+      "ipa": "/ˈfeɪməs/",
+      "ejemplo": "That monument is famous around the world."
+    },
+    {
+      "id": "a2-t14-021",
+      "texto": "coastal",
+      "es": "costero / de la costa",
+      "pron": "KOUS-tel",
+      "ipa": "/ˈkoʊstəl/",
+      "ejemplo": "Vancouver is a beautiful coastal city."
+    },
+    {
+      "id": "a2-t14-022",
+      "es": "impresionante (que quita el aliento)",
+      "texto": "breathtaking",
+      "literal": "que toma el aliento",
+      "ejemplo": "The view from the mountain was breathtaking.",
+      "pron": "BREZ-tei-king",
+      "ipa": "/ˈbreθteɪkɪŋ/"
+    },
+    {
+      "id": "a2-t14-023",
+      "es": "alguna vez",
+      "texto": "ever",
+      "ejemplo": "Have you ever flown to Europe?",
+      "pron": "E-ver",
+      "ipa": "/ˈevər/",
+      "nota": "En Present Perfect se usa sobre todo en preguntas: 'Have you ever...?'."
+    },
+    {
+      "id": "a2-t14-024",
+      "texto": "to discover",
+      "es": "descubrir",
+      "pron": "tu dis-KA-ver",
+      "ipa": "/dɪˈskʌvər/",
+      "pasado": "discovered",
+      "participio": "discovered",
+      "ejemplo": "We discovered a quiet beach near the city."
+    },
+    {
+      "id": "a2-t14-025",
+      "es": "abordar / subir (al avión o tren)",
+      "texto": "to board",
+      "ejemplo": "The passengers have boarded the plane at gate five.",
+      "pron": "tu BORD",
+      "ipa": "/bɔːrd/",
+      "pasado": "boarded",
+      "participio": "boarded"
+    },
+    {
+      "id": "a2-t14-026",
+      "es": "registrarse (en hotel o aeropuerto)",
+      "texto": "to check in",
+      "literal": "revisar adentro",
+      "ejemplo": "We have checked in at the hotel downtown.",
+      "pron": "tu chek IN",
+      "ipa": "/tʃek ɪn/",
+      "pasado": "checked in",
+      "participio": "checked in"
+    },
+    {
+      "id": "a2-t14-027",
+      "es": "hacer senderismo / caminar por montañas",
+      "texto": "to hike",
+      "ejemplo": "Joel has hiked in the mountains near Arequipa.",
+      "pron": "tu JAIK",
+      "ipa": "/haɪk/",
+      "pasado": "hiked",
+      "participio": "hiked"
+    },
+    {
+      "id": "a2-t14-028",
+      "es": "desempacar",
+      "texto": "to unpack",
+      "ejemplo": "I have unpacked my suitcase in the bedroom.",
+      "pron": "tu an-PAK",
+      "ipa": "/ʌnˈpæk/",
+      "pasado": "unpacked",
+      "participio": "unpacked"
+    },
+    {
+      "id": "a2-t14-029",
+      "es": "pasear sin rumbo / recorrer caminando",
+      "texto": "to wander",
+      "ejemplo": "We wandered around the historic city center all afternoon.",
+      "pron": "tu UAN-der",
+      "ipa": "/ˈwɑːndər/",
+      "pasado": "wandered",
+      "participio": "wandered",
+      "nota": "No confundir 'wander' (pasear) con 'wonder' (preguntarse)."
+    },
+    {
+      "id": "a2-t14-030",
+      "es": "¿alguna vez has...?",
+      "texto": "have you ever...?",
+      "ejemplo": "Have you ever been to Canada?",
+      "pron": "jav yu E-ver",
+      "ipa": "/hæv ju ˈevər/",
+      "rapido": "jav-ya-E-ver"
+    },
+    {
+      "id": "a2-t14-031",
+      "es": "haber ido a (y ya haber vuelto)",
+      "texto": "have been to",
+      "literal": "haber estado a",
+      "ejemplo": "I have been to Montreal twice.",
+      "pron": "jav BIN tu",
+      "ipa": "/hæv bɪn tu/",
+      "nota": "Usa 'been to' cuando ya regresaste de ese lugar."
+    },
+    {
+      "id": "a2-t14-032",
+      "es": "haberse ido a (y seguir allá)",
+      "texto": "has gone to",
+      "ejemplo": "Emma has gone to Spain for two weeks.",
+      "pron": "jas GON tu",
+      "ipa": "/hæz ɡɔːn tu/",
+      "nota": "Usa 'gone to' cuando la persona todavía está allá o en camino."
+    },
+    {
+      "id": "a2-t14-033",
+      "es": "nunca antes",
+      "texto": "never before",
+      "ejemplo": "I have never before traveled alone by plane.",
+      "pron": "NE-ver bi-FOR"
+    },
+    {
+      "id": "a2-t14-034",
+      "es": "viaje de ida y vuelta",
+      "texto": "round trip",
+      "literal": "viaje redondo",
+      "ejemplo": "Ben bought a round trip ticket to Ottawa.",
+      "pron": "RAUND trip",
+      "tambien": "return ticket (Reino Unido)"
+    },
+    {
+      "id": "a2-t14-035",
+      "texto": "direct flight",
+      "es": "vuelo directo",
+      "pron": "di-REKT flait",
+      "ejemplo": "We found a direct flight to Vancouver."
+    },
+    {
+      "id": "a2-t14-036",
+      "texto": "guided tour",
+      "es": "recorrido guiado",
+      "pron": "GAI-ded tur",
+      "ejemplo": "We took a guided tour of the museum."
+    },
+    {
+      "id": "a2-t14-037",
+      "es": "cruce fronterizo",
+      "texto": "border crossing",
+      "ejemplo": "The border crossing into Canada was fast.",
+      "pron": "BOR-der KRA-sing",
+      "ipa": "/ˈbɔːrdər ˈkrɔːsɪŋ/"
+    },
+    {
+      "id": "a2-t14-038",
+      "es": "maleta documentada / facturada",
+      "texto": "checked bag",
+      "ejemplo": "We waited twenty minutes for our checked bag at the airport.",
+      "pron": "CHEKT bag",
+      "tambien": "checked luggage"
+    },
+    {
+      "id": "a2-t14-039",
+      "es": "lugar turístico",
+      "texto": "tourist spot",
+      "ejemplo": "That bridge is a popular tourist spot.",
+      "pron": "TU-rist spat",
+      "ipa": "/ˈtʊrɪst spɑːt/"
+    },
+    {
+      "id": "a2-t14-040",
+      "es": "fuera de lo común / poco turístico",
+      "texto": "off the beaten path",
+      "literal": "fuera del camino pisado",
+      "ejemplo": "We love small towns off the beaten path.",
+      "pron": "af de BI-ten paz",
+      "ipa": "/ɔːf ðə ˈbiːtn pæθ/"
+    },
+    {
+      "id": "a2-t14-041",
+      "es": "por todo el mundo",
+      "texto": "all around the world",
+      "ejemplo": "Tourists come to Peru from all around the world.",
+      "pron": "ol a-RAUND de UERLD"
+    },
+    {
+      "id": "a2-t14-042",
+      "es": "de vuelta en casa",
+      "texto": "back home",
+      "ejemplo": "Lee has been to Japan, and now he is back home.",
+      "pron": "BAK joum"
+    }
+  ]
+}
