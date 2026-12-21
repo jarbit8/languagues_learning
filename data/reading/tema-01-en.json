@@ -1,656 +1,656 @@
 {
- "tema": 1,
- "textos": [
-  {
-   "titulo": "El primer día",
-   "texto": "Good morning! My name is Ana. Nice to meet you. Hi, Ana! My name is Paul. Nice to meet you too. How are you, Paul? I am fine, thank you. And you? Very well, thanks! Excuse me, is Mr. Lee here? Yes, Mr. Lee is here. Good afternoon, Mr. Lee! Good afternoon, Ana. Welcome! Thank you very much. You're welcome. And Mrs. Lee? Sorry, no. Mrs. Lee is not here. No problem! Miss Sofia is here. Good afternoon, Miss Sofia. See you later, Ana. Bye, Paul! Have a nice day! See you tomorrow, Ana. Take care!",
-   "preguntas": [
+  "tema": 1,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo se llama la mujer que se presenta primero?",
-     "opciones": [
-      "Ana",
-      "Laura",
-      "Sofia"
-     ],
-     "respuesta": "Ana"
+      "titulo": "El primer día",
+      "texto": "Good morning! My name is Ana. Nice to meet you. Hi, Ana! My name is Paul. Nice to meet you too. How are you, Paul? I am fine, thank you. And you? Very well, thanks! Excuse me, is Mr. Lee here? Yes, Mr. Lee is here. Good afternoon, Mr. Lee! Good afternoon, Ana. Welcome! Thank you very much. You're welcome. And Mrs. Lee? Sorry, no. Mrs. Lee is not here. No problem! Miss Sofia is here. Good afternoon, Miss Sofia. See you later, Ana. Bye, Paul! Have a nice day! See you tomorrow, Ana. Take care!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo se llama la mujer que se presenta primero?",
+          "opciones": [
+            "Ana",
+            "Laura",
+            "Sofia"
+          ],
+          "respuesta": "Ana"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul dice que está mal.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mr. Lee es el profesor de Ana.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién no está?",
+          "opciones": [
+            "Mr. Lee",
+            "Mrs. Lee",
+            "Miss Sofia"
+          ],
+          "respuesta": "Mrs. Lee"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué le desea Paul a Ana al despedirse?",
+          "respuesta": "have a nice day",
+          "aceptadas": [
+            "a nice day",
+            "nice day"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana y Paul se conocen por primera vez.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo se despide Paul de Ana al final?",
+          "opciones": [
+            "See you soon, Ana",
+            "Good night, Ana",
+            "See you tomorrow"
+          ],
+          "respuesta": "See you tomorrow"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Ana",
+          "texto": "Good morning! My name is Ana. Nice to meet you."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Hi, Ana! My name is Paul. Nice to meet you too."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "How are you, Paul?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "I am fine, thank you. And you?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Very well, thanks! Excuse me, is Mr. Lee here?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, Mr. Lee is here."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Good afternoon, Mr. Lee!"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Good afternoon, Ana. Welcome!"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Thank you very much."
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "You're welcome."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "And Mrs. Lee?"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Sorry, no. Mrs. Lee is not here."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "No problem!"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Miss Sofia is here."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Good afternoon, Miss Sofia."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "See you later, Ana."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Bye, Paul!"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Have a nice day! See you tomorrow, Ana."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Take care!"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Paul dice que está mal.",
-     "respuesta": "falso"
+      "titulo": "La noche de la bienvenida",
+      "texto": "Good evening! Hello, my name is Laura. Hey, Laura! I am Marc. Nice to meet you. Sorry, what is your name, please? My name is Marc. No problem! How are you, Marc? Fine, thanks. And you? Very well! Welcome, Marc. Thank you very much. You're welcome. Excuse me, is Miss Ana here? Yes! Hello, Ana! Hello, Laura! Good evening, Marc. Nice to meet you. Nice to meet you too. Have a nice evening! Thank you, Ana. See you soon! Goodbye, Laura. Good night! Good night, Marc. Take care! Bye!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo se llama el hombre?",
+          "opciones": [
+            "Marc",
+            "Paul",
+            "Lee"
+          ],
+          "respuesta": "Marc"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura y Marc ya se conocían de antes.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Con qué palabra muy informal saluda Marc a Laura?",
+          "respuesta": "hey",
+          "aceptadas": [
+            "Hey"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La fiesta es en la casa de Ana.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién más está en la fiesta?",
+          "opciones": [
+            "Mr. Lee",
+            "Ana",
+            "Sofia"
+          ],
+          "respuesta": "Ana"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién pide que le repitan el nombre?",
+          "opciones": [
+            "Marc",
+            "Ana",
+            "Laura"
+          ],
+          "respuesta": "Laura"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué le desea Ana a Marc para la noche?",
+          "respuesta": "have a nice evening",
+          "aceptadas": [
+            "a nice evening",
+            "nice evening"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Laura",
+          "texto": "Good evening! Hello, my name is Laura."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Hey, Laura! I am Marc. Nice to meet you."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Sorry, what is your name, please?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "My name is Marc."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "No problem! How are you, Marc?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Fine, thanks. And you?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Very well! Welcome, Marc."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Thank you very much."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "You're welcome."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Excuse me, is Miss Ana here?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Yes! Hello, Ana!"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Hello, Laura! Good evening, Marc. Nice to meet you."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Nice to meet you too."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Have a nice evening!"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Thank you, Ana. See you soon! Goodbye, Laura. Good night!"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Good night, Marc. Take care! Bye!"
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Mr. Lee es el profesor de Ana.",
-     "respuesta": "no dice"
+      "titulo": "En la puerta de la oficina",
+      "texto": "Good morning! Excuse me, is Mr. Lee here? Yes! My name is Sofia. Nice to meet you. Nice to meet you too, Sofia. How are you? I am very well, thank you. And you? Fine, thanks. Please, welcome. Thank you very much! You're welcome. Excuse me, and Mrs. Lee? Sorry, no. No problem. Have a nice day! Thank you, and you. See you later! Goodbye!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿A quién busca Sofia?",
+          "opciones": [
+            "Mr. Lee",
+            "Paul",
+            "Marc"
+          ],
+          "respuesta": "Mr. Lee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mrs. Lee está en la oficina.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo se llama la mujer?",
+          "respuesta": "Sofia"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué le contestan a Sofia cuando ella da las gracias?",
+          "opciones": [
+            "No problem, Sofia",
+            "You're welcome",
+            "Take care, Sofia"
+          ],
+          "respuesta": "You're welcome"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia conoce a Mrs. Lee.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Se despiden con 'see you later'.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué le desea la persona a Sofia?",
+          "respuesta": "have a nice day",
+          "aceptadas": [
+            "a nice day",
+            "nice day"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Sofia",
+          "texto": "Good morning! Excuse me, is Mr. Lee here?"
+        },
+        {
+          "hablante": "A",
+          "texto": "Yes!"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "My name is Sofia. Nice to meet you."
+        },
+        {
+          "hablante": "A",
+          "texto": "Nice to meet you too, Sofia. How are you?"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "I am very well, thank you. And you?"
+        },
+        {
+          "hablante": "A",
+          "texto": "Fine, thanks. Please, welcome."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Thank you very much!"
+        },
+        {
+          "hablante": "A",
+          "texto": "You're welcome."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Excuse me, and Mrs. Lee?"
+        },
+        {
+          "hablante": "A",
+          "texto": "Sorry, no."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "No problem."
+        },
+        {
+          "hablante": "A",
+          "texto": "Have a nice day!"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Thank you, and you. See you later!"
+        },
+        {
+          "hablante": "A",
+          "texto": "Goodbye!"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién no está?",
-     "opciones": [
-      "Mr. Lee",
-      "Mrs. Lee",
-      "Miss Sofia"
-     ],
-     "respuesta": "Mrs. Lee"
+      "titulo": "Hola y adiós",
+      "texto": "Hey! Hello, Marc! How are you? I am fine, thanks. And you? Very well! Nice to meet you, Laura. Nice to meet you too. Excuse me, what is your name again? Sorry! My name is Laura. No problem, Laura! Welcome. Thank you. Please, my name is Marc. Yes, Marc! Good. Good evening! Good evening! Have a nice evening, Marc. Thank you! Good night. Good night, Laura! Take care. Bye! See you soon!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién no entiende el nombre?",
+          "opciones": [
+            "Laura",
+            "Ana",
+            "Marc"
+          ],
+          "respuesta": "Marc"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Se conocen por primera vez.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Con qué palabra muy informal empieza el saludo?",
+          "respuesta": "hey"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué se desean al final?",
+          "opciones": [
+            "good night",
+            "good morning",
+            "good afternoon"
+          ],
+          "respuesta": "good night"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc y Laura son compañeros de trabajo.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "En el texto se dan las buenas noches.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo se despide Marc al final?",
+          "respuesta": "bye",
+          "aceptadas": [
+            "see you soon"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Marc",
+          "texto": "Hey!"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Hello, Marc! How are you?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "I am fine, thanks. And you?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Very well!"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Nice to meet you, Laura."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Nice to meet you too."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Excuse me, what is your name again?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Sorry! My name is Laura."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "No problem, Laura! Welcome."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Thank you."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Please, my name is Marc."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Yes, Marc! Good."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Good evening!"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Good evening! Have a nice evening, Marc."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Thank you!"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Good night."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Good night, Laura! Take care. Bye! See you soon!"
+        }
+      ]
     },
     {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué le desea Paul a Ana al despedirse?",
-     "respuesta": "have a nice day",
-     "aceptadas": [
-      "a nice day",
-      "nice day"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana y Paul se conocen por primera vez.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo se despide Paul de Ana al final?",
-     "opciones": [
-      "See you soon, Ana",
-      "Good night, Ana",
-      "See you tomorrow"
-     ],
-     "respuesta": "See you tomorrow"
+      "titulo": "Examen · Un día de saludos",
+      "texto": "Good morning, Mr. Lee! Good morning, Marie. How are you? I am very well, thank you. And you? Fine, thanks. Welcome! Thank you very much. You're welcome. Excuse me, is Miss Sofia here? Sorry, no. No problem! Good afternoon, Paul. Hi! Nice to meet you. Nice to meet you too. Have a nice day! Thank you. Good evening, Marie. Good evening! Have a nice evening. See you tomorrow. Good night! Take care. Bye!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿A quién saluda Marie primero?",
+          "opciones": [
+            "Miss Sofia",
+            "Mr. Lee",
+            "Paul"
+          ],
+          "respuesta": "Mr. Lee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Miss Sofia está.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué dice Marie cuando le dan las gracias?",
+          "respuesta": "you're welcome",
+          "aceptadas": [
+            "youre welcome"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con quién se dice 'nice to meet you'?",
+          "opciones": [
+            "Miss Sofia",
+            "Mr. Lee",
+            "Paul"
+          ],
+          "respuesta": "Paul"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie trabaja con Paul.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Se despiden con 'good night'.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué le desean a Marie por la tarde?",
+          "respuesta": "have a nice evening",
+          "aceptadas": [
+            "a nice evening"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Marie",
+          "texto": "Good morning, Mr. Lee!"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Good morning, Marie. How are you?"
+        },
+        {
+          "hablante": "Marie",
+          "texto": "I am very well, thank you. And you?"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Fine, thanks."
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Welcome!"
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Thank you very much."
+        },
+        {
+          "hablante": "Marie",
+          "texto": "You're welcome."
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "Excuse me, is Miss Sofia here?"
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Sorry, no."
+        },
+        {
+          "hablante": "Mr. Lee",
+          "texto": "No problem!"
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Good afternoon, Paul."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Hi! Nice to meet you."
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Nice to meet you too."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Have a nice day!"
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Thank you."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Good evening, Marie."
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Good evening!"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Have a nice evening."
+        },
+        {
+          "hablante": "Marie",
+          "texto": "See you tomorrow."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Good night!"
+        },
+        {
+          "hablante": "Marie",
+          "texto": "Take care."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Bye!"
+        }
+      ]
     }
-   ],
-   "lineas": [
-    {
-     "hablante": "Ana",
-     "texto": "Good morning! My name is Ana. Nice to meet you."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Hi, Ana! My name is Paul. Nice to meet you too."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "How are you, Paul?"
-    },
-    {
-     "hablante": "Paul",
-     "texto": "I am fine, thank you. And you?"
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Very well, thanks! Excuse me, is Mr. Lee here?"
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Yes, Mr. Lee is here."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Good afternoon, Mr. Lee!"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Good afternoon, Ana. Welcome!"
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Thank you very much."
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "You're welcome."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "And Mrs. Lee?"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Sorry, no. Mrs. Lee is not here."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "No problem!"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Miss Sofia is here."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Good afternoon, Miss Sofia."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "See you later, Ana."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Bye, Paul!"
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Have a nice day! See you tomorrow, Ana."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Take care!"
-    }
-   ]
-  },
-  {
-   "titulo": "La noche de la bienvenida",
-   "texto": "Good evening! Hello, my name is Laura. Hey, Laura! I am Marc. Nice to meet you. Sorry, what is your name, please? My name is Marc. No problem! How are you, Marc? Fine, thanks. And you? Very well! Welcome, Marc. Thank you very much. You're welcome. Excuse me, is Miss Ana here? Yes! Hello, Ana! Hello, Laura! Good evening, Marc. Nice to meet you. Nice to meet you too. Have a nice evening! Thank you, Ana. See you soon! Goodbye, Laura. Good night! Good night, Marc. Take care! Bye!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo se llama el hombre?",
-     "opciones": [
-      "Marc",
-      "Paul",
-      "Lee"
-     ],
-     "respuesta": "Marc"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Laura y Marc ya se conocían de antes.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Con qué palabra muy informal saluda Marc a Laura?",
-     "respuesta": "hey",
-     "aceptadas": [
-      "Hey"
-     ]
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "La fiesta es en la casa de Ana.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién más está en la fiesta?",
-     "opciones": [
-      "Mr. Lee",
-      "Ana",
-      "Sofia"
-     ],
-     "respuesta": "Ana"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién pide que le repitan el nombre?",
-     "opciones": [
-      "Marc",
-      "Ana",
-      "Laura"
-     ],
-     "respuesta": "Laura"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué le desea Ana a Marc para la noche?",
-     "respuesta": "have a nice evening",
-     "aceptadas": [
-      "a nice evening",
-      "nice evening"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "Laura",
-     "texto": "Good evening! Hello, my name is Laura."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Hey, Laura! I am Marc. Nice to meet you."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Sorry, what is your name, please?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "My name is Marc."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "No problem! How are you, Marc?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Fine, thanks. And you?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Very well! Welcome, Marc."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Thank you very much."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "You're welcome."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Excuse me, is Miss Ana here?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Yes! Hello, Ana!"
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Hello, Laura! Good evening, Marc. Nice to meet you."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Nice to meet you too."
-    },
-    {
-     "hablante": "Ana",
-     "texto": "Have a nice evening!"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Thank you, Ana. See you soon! Goodbye, Laura. Good night!"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Good night, Marc. Take care! Bye!"
-    }
-   ]
-  },
-  {
-   "titulo": "En la puerta de la oficina",
-   "texto": "Good morning! Excuse me, is Mr. Lee here? Yes! My name is Sofia. Nice to meet you. Nice to meet you too, Sofia. How are you? I am very well, thank you. And you? Fine, thanks. Please, welcome. Thank you very much! You're welcome. Excuse me, and Mrs. Lee? Sorry, no. No problem. Have a nice day! Thank you, and you. See you later! Goodbye!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿A quién busca Sofia?",
-     "opciones": [
-      "Mr. Lee",
-      "Paul",
-      "Marc"
-     ],
-     "respuesta": "Mr. Lee"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Mrs. Lee está en la oficina.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo se llama la mujer?",
-     "respuesta": "Sofia"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué le contestan a Sofia cuando ella da las gracias?",
-     "opciones": [
-      "No problem, Sofia",
-      "You're welcome",
-      "Take care, Sofia"
-     ],
-     "respuesta": "You're welcome"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Sofia conoce a Mrs. Lee.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Se despiden con 'see you later'.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué le desea la persona a Sofia?",
-     "respuesta": "have a nice day",
-     "aceptadas": [
-      "a nice day",
-      "nice day"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "Sofia",
-     "texto": "Good morning! Excuse me, is Mr. Lee here?"
-    },
-    {
-     "hablante": "A",
-     "texto": "Yes!"
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "My name is Sofia. Nice to meet you."
-    },
-    {
-     "hablante": "A",
-     "texto": "Nice to meet you too, Sofia. How are you?"
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "I am very well, thank you. And you?"
-    },
-    {
-     "hablante": "A",
-     "texto": "Fine, thanks. Please, welcome."
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "Thank you very much!"
-    },
-    {
-     "hablante": "A",
-     "texto": "You're welcome."
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "Excuse me, and Mrs. Lee?"
-    },
-    {
-     "hablante": "A",
-     "texto": "Sorry, no."
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "No problem."
-    },
-    {
-     "hablante": "A",
-     "texto": "Have a nice day!"
-    },
-    {
-     "hablante": "Sofia",
-     "texto": "Thank you, and you. See you later!"
-    },
-    {
-     "hablante": "A",
-     "texto": "Goodbye!"
-    }
-   ]
-  },
-  {
-   "titulo": "Hola y adiós",
-   "texto": "Hey! Hello, Marc! How are you? I am fine, thanks. And you? Very well! Nice to meet you, Laura. Nice to meet you too. Excuse me, what is your name again? Sorry! My name is Laura. No problem, Laura! Welcome. Thank you. Please, my name is Marc. Yes, Marc! Good. Good evening! Good evening! Have a nice evening, Marc. Thank you! Good night. Good night, Laura! Take care. Bye! See you soon!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién no entiende el nombre?",
-     "opciones": [
-      "Laura",
-      "Ana",
-      "Marc"
-     ],
-     "respuesta": "Marc"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Se conocen por primera vez.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Con qué palabra muy informal empieza el saludo?",
-     "respuesta": "hey"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué se desean al final?",
-     "opciones": [
-      "good night",
-      "good morning",
-      "good afternoon"
-     ],
-     "respuesta": "good night"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marc y Laura son compañeros de trabajo.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "En el texto se dan las buenas noches.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo se despide Marc al final?",
-     "respuesta": "bye",
-     "aceptadas": [
-      "see you soon"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "Marc",
-     "texto": "Hey!"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Hello, Marc! How are you?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "I am fine, thanks. And you?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Very well!"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Nice to meet you, Laura."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Nice to meet you too."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Excuse me, what is your name again?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Sorry! My name is Laura."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "No problem, Laura! Welcome."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Thank you."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Please, my name is Marc."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Yes, Marc! Good."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Good evening!"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Good evening! Have a nice evening, Marc."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Thank you!"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Good night."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Good night, Laura! Take care. Bye! See you soon!"
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · Un día de saludos",
-   "texto": "Good morning, Mr. Lee! Good morning, Marie. How are you? I am very well, thank you. And you? Fine, thanks. Welcome! Thank you very much. You're welcome. Excuse me, is Miss Sofia here? Sorry, no. No problem! Good afternoon, Paul. Hi! Nice to meet you. Nice to meet you too. Have a nice day! Thank you. Good evening, Marie. Good evening! Have a nice evening. See you tomorrow. Good night! Take care. Bye!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿A quién saluda Marie primero?",
-     "opciones": [
-      "Miss Sofia",
-      "Mr. Lee",
-      "Paul"
-     ],
-     "respuesta": "Mr. Lee"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Miss Sofia está.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué dice Marie cuando le dan las gracias?",
-     "respuesta": "you're welcome",
-     "aceptadas": [
-      "youre welcome"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con quién se dice 'nice to meet you'?",
-     "opciones": [
-      "Miss Sofia",
-      "Mr. Lee",
-      "Paul"
-     ],
-     "respuesta": "Paul"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie trabaja con Paul.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Se despiden con 'good night'.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué le desean a Marie por la tarde?",
-     "respuesta": "have a nice evening",
-     "aceptadas": [
-      "a nice evening"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "Marie",
-     "texto": "Good morning, Mr. Lee!"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Good morning, Marie. How are you?"
-    },
-    {
-     "hablante": "Marie",
-     "texto": "I am very well, thank you. And you?"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Fine, thanks."
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Welcome!"
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Thank you very much."
-    },
-    {
-     "hablante": "Marie",
-     "texto": "You're welcome."
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "Excuse me, is Miss Sofia here?"
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Sorry, no."
-    },
-    {
-     "hablante": "Mr. Lee",
-     "texto": "No problem!"
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Good afternoon, Paul."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Hi! Nice to meet you."
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Nice to meet you too."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Have a nice day!"
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Thank you."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Good evening, Marie."
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Good evening!"
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Have a nice evening."
-    },
-    {
-     "hablante": "Marie",
-     "texto": "See you tomorrow."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Good night!"
-    },
-    {
-     "hablante": "Marie",
-     "texto": "Take care."
-    },
-    {
-     "hablante": "Paul",
-     "texto": "Bye!"
-    }
-   ]
-  }
- ]
+  ]
 }

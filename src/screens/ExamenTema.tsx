@@ -1,8 +1,10 @@
 import { useMemo, useState } from 'react'
-import type { NotasBloque } from '../types'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../db'
+import type { NivelCurso, NotasBloque } from '../types'
 import { construirExamenTema } from '../lib/examenTema'
 import { listeningDeTema, readingDeTema, consignaDeTema, promptHablarExamen } from '../lib/examenHabilidades'
-import { registrarExamenTema } from '../lib/progreso'
+import { evaluarTema, registrarExamenTema } from '../lib/progreso'
 import { reproducirDialogo, detener } from '../lib/listening'
 import ExamRunner from '../components/ExamRunner'
 import CopiarPrompt from '../components/CopiarPrompt'
@@ -10,11 +12,6 @@ import Autoevaluacion from '../components/Autoevaluacion'
 import { EscribirConsigna } from '../components/PasoWriting'
 import TextoLeible from '../components/TextoLeible'
 
-// Examen de tema COMPLETO (2026-08-29, "un examen general que involucre todo todo"). Antes
-// solo medía vocabulario y gramática, así que se podía desbloquear el tema siguiente sin haber
-// escuchado, leído, escrito ni hablado nada de ese tema.
-// Es la puerta de progresión; las mismas destrezas sueltas están en Practicar sin nota.
-// Desde el 2026-09-13 son CINCO: el vocabulario salió (va por el examen diario y el de bloque).
 type Paso = 'gramatica' | 'listening' | 'reading' | 'writing' | 'speaking' | 'resultado'
 
 const SIGUIENTE: Record<Exclude<Paso, 'resultado'>, Paso> = {
@@ -28,21 +25,30 @@ const SIGUIENTE: Record<Exclude<Paso, 'resultado'>, Paso> = {
 const CHECKLIST_HABLAR = [
   'Respondí a lo que me preguntaba, sin irme por las ramas',
   'Hablé en frases completas, no en palabras sueltas',
-  'Usé el vocabulario de este tema',
+  'Usé el vocabulario y la gramática de este tema',
   'Hablé todo el rato en inglés, sin cambiar al español',
   'La IA me dio el veredicto LISTO ✅'
 ]
 
-export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: () => void }) {
+export default function ExamenTema({
+  tema,
+  nivel = 'A1',
+  onSalir
+}: {
+  tema: number
+  nivel?: NivelCurso
+  onSalir: () => void
+}) {
   const [paso, setPaso] = useState<Paso>('gramatica')
   const [notas, setNotas] = useState<NotasBloque>({})
   const [enPreguntas, setEnPreguntas] = useState(false)
   const [aprobado, setAprobado] = useState(false)
+  const errores = useLiveQuery(() => db.erroresPropios.orderBy('fecha').reverse().toArray(), [], [])
 
-  const examen = useMemo(() => construirExamenTema(tema), [tema])
-  const listening = useMemo(() => listeningDeTema(tema), [tema])
-  const reading = useMemo(() => readingDeTema(tema), [tema])
-  const consigna = useMemo(() => consignaDeTema(tema), [tema])
+  const examen = useMemo(() => construirExamenTema(tema, nivel), [tema, nivel])
+  const listening = useMemo(() => listeningDeTema(tema, nivel), [tema, nivel])
+  const reading = useMemo(() => readingDeTema(tema, nivel), [tema, nivel])
+  const consigna = useMemo(() => consignaDeTema(tema, nivel), [tema, nivel])
 
   async function guardarNota(seccion: Exclude<Paso, 'resultado'>, nota: number) {
     const nuevas = { ...notas, [seccion]: nota }
@@ -50,7 +56,7 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
     setEnPreguntas(false)
     detener()
     if (seccion === 'speaking') {
-      setAprobado(await registrarExamenTema(tema, nuevas))
+      setAprobado(await registrarExamenTema(tema, nuevas, nivel))
       setPaso('resultado')
       return
     }
@@ -62,8 +68,9 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
       <ExamRunner
         key={paso}
         preguntas={examen.gramatica}
-        etiqueta={`Tema ${tema} · Gramática`}
+        etiqueta={`${nivel} · Tema ${tema} · Gramática`}
         tiempoSegundos={examen.gramatica.length * 30}
+        ocultarPistas
         onFinish={(aciertos, total) => guardarNota('gramatica', Math.round((aciertos / total) * 100))}
       />
     )
@@ -76,21 +83,22 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
         <ExamRunner
           key="listening"
           preguntas={listening.preguntas}
-          etiqueta={`Tema ${tema} · Listening`}
+          etiqueta={`${nivel} · Tema ${tema} · Listening`}
           tiempoSegundos={listening.preguntas.length * 30}
+          ocultarPistas
           onFinish={(aciertos, total) => guardarNota('listening', Math.round((aciertos / total) * 100))}
         />
       )
     }
     return (
       <div className="flex flex-col gap-4">
-        <h1 className="text-2xl font-extrabold tracking-tight">Tema {tema} · Listening</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          {nivel} · Tema {tema} · Listening
+        </h1>
         <div className="tarjeta flex flex-col gap-3">
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            {/* Antes encadenaba los diálogos del tema y aquí se leía "1 diálogos seguidos"; desde que el
-                examen usa su propia pieza siempre es uno solo, y el que no se practicó. */}
-            Un diálogo que no has practicado. En el examen no hay transcripción: escucha las veces que
-            necesites y luego responde.
+            Un diálogo que no has practicado. En el examen no hay transcripción: escucha las veces que necesites y luego
+            responde.
           </p>
           <button onClick={() => reproducirDialogo(listening.lineas, tema, {})} className="btn-primary self-start">
             🔊 Escuchar el audio
@@ -105,8 +113,6 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
 
   if (paso === 'reading') {
     if (!reading) return <Saltar seccion="reading" onSaltar={() => guardarNota('reading', 0)} />
-    // El texto sigue a la vista mientras responde, como en Practicar: antes desaparecía al pasar
-    // a las preguntas. Y por turnos si es una conversación.
     const texto = (
       <div className="tarjeta flex flex-col gap-2">
         <h3 className="font-bold">{reading.texto.titulo}</h3>
@@ -120,8 +126,9 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
           <ExamRunner
             key="reading"
             preguntas={reading.preguntas}
-            etiqueta={`Tema ${tema} · Reading`}
+            etiqueta={`${nivel} · Tema ${tema} · Reading`}
             tiempoSegundos={reading.preguntas.length * 40}
+            ocultarPistas
             onFinish={(aciertos, total) => guardarNota('reading', Math.round((aciertos / total) * 100))}
           />
         </div>
@@ -129,7 +136,9 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
     }
     return (
       <div className="flex flex-col gap-4">
-        <h1 className="text-2xl font-extrabold tracking-tight">Tema {tema} · Reading</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          {nivel} · Tema {tema} · Reading
+        </h1>
         {texto}
         <button onClick={() => setEnPreguntas(true)} className="btn-primary">
           Responder preguntas ({reading.preguntas.length})
@@ -142,12 +151,15 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
     if (!consigna) return <Saltar seccion="writing" onSaltar={() => guardarNota('writing', 0)} />
     return (
       <div className="flex flex-col gap-4">
-        <h1 className="text-2xl font-extrabold tracking-tight">Tema {tema} · Writing</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          {nivel} · Tema {tema} · Writing
+        </h1>
         <EscribirConsigna
           pack={consigna}
           tema={tema}
           dia={2}
-          meta={`si ya domina escribiendo el tema ${tema}, o si necesita practicarlo más antes de darlo por visto`}
+          nivel={nivel}
+          meta={`si ya domina escribiendo el tema ${tema} (${nivel}), o si necesita practicarlo más`}
           onDone={(nota) => guardarNota('writing', nota)}
         />
       </div>
@@ -157,33 +169,32 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
   if (paso === 'speaking') {
     return (
       <div className="flex flex-col gap-4">
-        <h1 className="text-2xl font-extrabold tracking-tight">Tema {tema} · Speaking</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          {nivel} · Tema {tema} · Speaking
+        </h1>
         <CopiarPrompt
-          prompt={promptHablarExamen(tema)}
-          descripcion="Pega esto en una IA con voz (ChatGPT, Gemini…) y habla con ella del tema. Al final te dirá VEREDICTO: LISTO ✅ o AÚN NO ⏳."
+          prompt={promptHablarExamen(tema, nivel, errores)}
+          descripcion="Pega esto en una IA con voz (ChatGPT voz, Gemini Live…) y habla con ella del tema. Al final te dirá VEREDICTO: LISTO ✅ o AÚN NO ⏳."
         />
         <Autoevaluacion checklist={CHECKLIST_HABLAR} onDone={(nota) => guardarNota('speaking', nota)} />
       </div>
     )
   }
 
-  // resultado
-  const habilidades = [notas.listening, notas.reading, notas.writing, notas.speaking].filter(
-    (n): n is number => n !== undefined
-  )
-  const promedioHab = habilidades.length
-    ? Math.round(habilidades.reduce((a, b) => a + b, 0) / habilidades.length)
-    : 0
+  // resultado: usa exactamente la misma evaluación que se guardó en DB
+  const { promedioHabilidades } = evaluarTema(notas)
   const FILAS: [string, number | undefined, number][] = [
     ['Gramática (mín. 80%)', notas.gramatica, 80],
     ['Listening (mín. 60%)', notas.listening, 60],
     ['Reading (mín. 60%)', notas.reading, 60],
-    ['Writing', notas.writing, 75],
-    ['Speaking', notas.speaking, 75]
+    ['Writing (mín. 60%)', notas.writing, 60],
+    ['Speaking (mín. 60%)', notas.speaking, 60]
   ]
   return (
     <div className="flex flex-col gap-4">
-      <h1 className="text-2xl font-extrabold tracking-tight">Examen del tema {tema}</h1>
+      <h1 className="text-2xl font-extrabold tracking-tight">
+        Examen del tema {tema} ({nivel})
+      </h1>
       <div className="tarjeta flex flex-col items-center gap-2 py-8">
         <span className={`text-5xl font-black ${aprobado ? 'text-emerald-500' : 'text-rose-500'}`}>
           {aprobado ? '¡Aprobado! 🎉' : 'Aún no'}
@@ -191,7 +202,7 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
         <span className="text-center text-sm text-slate-500 dark:text-slate-400">
           {aprobado
             ? 'Tema siguiente desbloqueado'
-            : 'Necesitas 80% en gramática, 75% de promedio en destrezas y mínimo 60% en Listening y Reading'}
+            : 'Necesitas 80% en gramática, mínimo 60% en cada destreza y 75% de promedio en destrezas'}
         </span>
       </div>
       <div className="tarjeta grid grid-cols-2 gap-3 text-center text-sm">
@@ -204,7 +215,7 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
           </div>
         ))}
       </div>
-      <p className="text-center text-xs text-slate-400">Promedio de destrezas: {promedioHab}%</p>
+      <p className="text-center text-xs text-slate-400">Promedio de destrezas: {promedioHabilidades}% (mín. 75%)</p>
       {!aprobado && (
         <p className="text-center text-sm text-slate-500 dark:text-slate-400">Puedes repetirlo cuando quieras.</p>
       )}
@@ -215,7 +226,6 @@ export default function ExamenTema({ tema, onSalir }: { tema: number; onSalir: (
   )
 }
 
-// Un tema sin pack de alguna destreza no puede bloquear el examen entero.
 function Saltar({ seccion, onSaltar }: { seccion: string; onSaltar: () => void }) {
   return (
     <div className="flex flex-col gap-4">

@@ -15,8 +15,8 @@ import type {
 // Base local del progreso. Sin backend ni auth: todo vive en el dispositivo.
 export class IdiomasDB extends Dexie {
   palabras!: Table<PalabraEstado, string>
-  progresoTema!: Table<ProgresoTema, number>
-  progresoBloque!: Table<ProgresoBloque, number>
+  progresoTema!: Table<ProgresoTema, number | string>
+  progresoBloque!: Table<ProgresoBloque, number | string>
   progresoNivel!: Table<ProgresoNivel, string>
   historialExamenes!: Table<HistorialExamen, number>
   practicaPron!: Table<PracticaPron, string>
@@ -264,6 +264,36 @@ export class IdiomasDB extends Dexie {
       hojasVocab: 'id',
       erroresPropios: 'id, fecha'
     })
+    // v12: motor multinivel (A1 + A2). Conserva intactas las claves numéricas de A1 (1..24 / 1..4)
+    // para que ningún progreso previo ni sincronización existente pierda datos, y etiqueta las
+    // filas legadas con `nivel: 'A1'`. A2+ usa claves con prefijo ('A2:1'..'A2:24', 'A2:1'..'A2:4').
+    this.version(12)
+      .stores({
+        palabras: 'id, estado, proximoRepaso, fechaAprendida',
+        progresoTema: 'temaId, estado, nivel',
+        progresoBloque: 'bloqueId, estado, nivel',
+        progresoNivel: 'id, estado',
+        historialExamenes: '++id, tipo, fecha',
+        practicaPron: 'id',
+        plan: 'id',
+        abreviaciones: 'id',
+        hojasVocab: 'id',
+        erroresPropios: 'id, fecha'
+      })
+      .upgrade(async (tx) => {
+        await tx
+          .table('progresoTema')
+          .toCollection()
+          .modify((t: { temaId: number | string; nivel?: string }) => {
+            if (!t.nivel && typeof t.temaId === 'number') t.nivel = 'A1'
+          })
+        await tx
+          .table('progresoBloque')
+          .toCollection()
+          .modify((b: { bloqueId: number | string; nivel?: string }) => {
+            if (!b.nivel && typeof b.bloqueId === 'number') b.nivel = 'A1'
+          })
+      })
   }
 }
 

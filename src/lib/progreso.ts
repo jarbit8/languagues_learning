@@ -1,8 +1,8 @@
 import { db } from '../db'
 import { sincronizarPronto } from './autosync'
-import { vocabPacks, getVocabPack } from '../data/packs'
+import { vocabPacksPorNivel, getVocabPack, nivelTieneContenido } from '../data/packs'
 import { esHoy, inicioDeHoy, UN_DIA } from './fechas'
-import { temasDeBloque } from './curriculum'
+import { temasDeBloque, claveTema, claveBloque } from './curriculum'
 import type {
   ProgresoTema,
   ProgresoBloque,
@@ -10,21 +10,41 @@ import type {
   NotasBloque,
   EstadoTema,
   TipoExamenHistorial,
-  HistorialExamen
+  HistorialExamen,
+  NivelCurso
 } from '../types'
 
-// El "tema en curso" es el primer tema aún no aprobado (el orden codifica dependencias).
-export async function temaEnCurso(): Promise<number> {
-  const progresos = await db.progresoTema.toArray()
-  for (const p of vocabPacks) {
-    const pr = progresos.find((x) => x.temaId === p.tema)
-    if (!pr || pr.estado !== 'aprobado') return p.tema
-  }
-  return vocabPacks.at(-1)?.tema ?? 1
+// --- Puerta estricta de nivel (decisión 2026-12-20): A2 se desbloquea SOLO al aprobar Final A1 ---
+
+export async function nivelDesbloqueado(nivel: NivelCurso): Promise<boolean> {
+  if (nivel === 'A1') return true
+  if (!nivelTieneContenido(nivel)) return false
+  const a1 = await db.progresoNivel.get('A1')
+  return a1?.estado === 'aprobado'
 }
 
-export async function resumenVocabTema(tema: number) {
-  const pack = getVocabPack(tema)
+export async function nivelEnCurso(): Promise<NivelCurso> {
+  if (await nivelDesbloqueado('A2')) return 'A2'
+  return 'A1'
+}
+
+// El "tema en curso" de un nivel es el primer tema aún no aprobado (el orden codifica dependencias).
+export async function temaEnCurso(nivel?: NivelCurso): Promise<number> {
+  const n = nivel ?? (await nivelEnCurso())
+  const packs = vocabPacksPorNivel(n)
+  if (packs.length === 0) return 1
+  const claves = packs.map((p) => claveTema(n, p.tema))
+  const progresos = await db.progresoTema.bulkGet(claves)
+  for (let i = 0; i < packs.length; i++) {
+    const pr = progresos[i]
+    if (!pr || pr.estado !== 'aprobado') return packs[i].tema
+  }
+  return packs.at(-1)?.tema ?? 1
+}
+
+export async function resumenVocabTema(tema: number, nivel?: NivelCurso) {
+  const n = nivel ?? (await nivelEnCurso())
+  const pack = getVocabPack(tema, n)
   if (!pack) return { total: 0, aprendidas: 0, hoy: 0 }
   const ids = pack.conceptos.map((c) => c.id)
   const estados = await db.palabras.bulkGet(ids)
@@ -33,16 +53,19 @@ export async function resumenVocabTema(tema: number) {
   return { total: ids.length, aprendidas, hoy }
 }
 
-function baseProgreso(tema: number): ProgresoTema {
-  return { temaId: tema, estado: 'en_curso', intentos: 0 }
+function baseProgreso(tema: number, nivel: NivelCurso): ProgresoTema {
+  return { temaId: claveTema(nivel, tema), nivel, estado: 'en_curso', intentos: 0 }
 }
 
-export async function getProgresoTema(tema: number): Promise<ProgresoTema | undefined> {
-  return db.progresoTema.get(tema)
+export async function getProgresoTema(tema: number, nivel?: NivelCurso): Promise<ProgresoTema | undefined> {
+  const n = nivel ?? (await nivelEnCurso())
+  return db.progresoTema.get(claveTema(n, tema))
 }
 
-export async function marcarGramaticaCompletada(tema: number) {
-  const pr = (await db.progresoTema.get(tema)) ?? baseProgreso(tema)
+export async function marcarGramaticaCompletada(tema: number, nivel?: NivelCurso) {
+  const n = nivel ?? (await nivelEnCurso())
+  const pr = (await db.progresoTema.get(claveTema(n, tema))) ?? baseProgreso(tema, n)
+  pr.nivel = n
   pr.gramaticaCompletada = true
   await db.progresoTema.put(pr)
 }
@@ -55,12 +78,10 @@ export interface EstadoExamenTema {
   total: number
 }
 
-// Puerta de tema: la lección de gramática completada una vez. El vocabulario dejó de ser
-// requisito el 2026-09-13 (él: "el vocabulario es aparte... ya no entra al examen de temas,
-// entra nomás al examen del bloque"); `faltaVocab` queda siempre en false.
-export async function estadoExamenTema(tema: number): Promise<EstadoExamenTema> {
-  const resumen = await resumenVocabTema(tema)
-  const pr = await db.progresoTema.get(tema)
+export async function estadoExamenTema(tema: number, nivel?: NivelCurso): Promise<EstadoExamenTema> {
+  const n = nivel ?? (await nivelEnCurso())
+  const resumen = await resumenVocabTema(tema, n)
+  const pr = await db.progresoTema.get(claveTema(n, tema))
   const faltaGramatica = !pr?.gramaticaCompletada
   return {
     disponible: !faltaGramatica,
@@ -71,45 +92,113 @@ export async function estadoExamenTema(tema: number): Promise<EstadoExamenTema> 
   }
 }
 
-// Registra el resultado del examen de tema. Hay que aprobar LAS DOS secciones con ≥80%:
-// con una nota global se podía desbloquear el tema con la gramática floja, porque las 20
-// preguntas de vocabulario pesaban más que las de gramática.
-// El examen de tema pasó de 2 secciones a 6 (2026-08-29, pedido del usuario: "un examen
-// general que involucre todo todo"). El corte sigue siendo exigente donde ya lo era —80% en
-// vocabulario y 80% en gramática, que son lo medible objetivamente— y pide 75% de promedio
-// en las cuatro destrezas, el mismo listón que el examen de bloque, porque writing y speaking
-// se autocalifican y no sería justo exigirles 80.
-export async function registrarExamenTema(tema: number, notas: NotasBloque): Promise<boolean> {
-  const habilidades = [notas.listening, notas.reading, notas.writing, notas.speaking].filter(
-    (n): n is number => n !== undefined
-  )
-  const promedioHabilidades = habilidades.length
-    ? Math.round(habilidades.reduce((a, b) => a + b, 0) / habilidades.length)
-    : 0
-  const notaGramatica = notas.gramatica ?? 0
-  // SIN VOCABULARIO (2026-09-13). Piso mínimo objetivo: Listening y Reading ≥ 60% cada uno,
-  // para que dos 100% de autoevaluación en Writing/Speaking no aprueben un 50% de comprensión.
-  const minComprension = (notas.listening ?? 0) >= 60 && (notas.reading ?? 0) >= 60
-  const aprobado = notaGramatica >= 80 && promedioHabilidades >= 75 && minComprension
-  const todas = [notaGramatica, ...habilidades]
-  const nota = Math.round(todas.reduce((a, b) => a + b, 0) / todas.length)
-  const pr = (await db.progresoTema.get(tema)) ?? baseProgreso(tema)
+// --- Reglas únicas de calificación (usadas tanto en DB como en UI para 0 discrepancias) ---
+
+export function evaluarTema(notas: NotasBloque) {
+  const g = notas.gramatica
+  const l = notas.listening
+  const r = notas.reading
+  const w = notas.writing
+  const s = notas.speaking
+  const completas =
+    g !== undefined && l !== undefined && r !== undefined && w !== undefined && s !== undefined
+  const promedioHabilidades = completas ? Math.round((l + r + w + s) / 4) : 0
+  const nota = completas ? Math.round((g + l + r + w + s) / 5) : 0
+  const aprobado =
+    completas &&
+    g >= 80 &&
+    l >= 60 &&
+    r >= 60 &&
+    w >= 60 &&
+    s >= 60 &&
+    promedioHabilidades >= 75
+  return { completas, promedioHabilidades, nota, aprobado }
+}
+
+export function evaluarBloque(notas: NotasBloque) {
+  const v = notas.vocab
+  const g = notas.gramatica
+  const l = notas.listening
+  const r = notas.reading
+  const w = notas.writing
+  const s = notas.speaking
+  const completo =
+    v !== undefined &&
+    g !== undefined &&
+    l !== undefined &&
+    r !== undefined &&
+    w !== undefined &&
+    s !== undefined
+  const promedioHabilidades = completo ? Math.round((l + r + w + s) / 4) : 0
+  const promedio = completo ? Math.round((v + g + l + r + w + s) / 6) : 0
+  const aprobado =
+    completo &&
+    v >= 80 &&
+    g >= 80 &&
+    l >= 65 &&
+    r >= 65 &&
+    w >= 65 &&
+    s >= 65 &&
+    promedioHabilidades >= 75
+  return { completo, promedioHabilidades, promedio, aprobado }
+}
+
+export function evaluarFinal(
+  notaVocab: number,
+  notaGramatica: number,
+  notasHab: { listening?: number; reading?: number; writing?: number; speaking?: number }
+) {
+  const l = notasHab.listening
+  const r = notasHab.reading
+  const w = notasHab.writing
+  const s = notasHab.speaking
+  const completas = l !== undefined && r !== undefined && w !== undefined && s !== undefined
+  const promedioHabilidades = completas ? Math.round((l + r + w + s) / 4) : 0
+  const aprobado =
+    completas &&
+    notaVocab >= 85 &&
+    notaGramatica >= 80 &&
+    l >= 70 &&
+    r >= 70 &&
+    w >= 70 &&
+    s >= 70 &&
+    promedioHabilidades >= 80
+  return { completas, promedioHabilidades, aprobado }
+}
+
+// Registra el resultado del examen de tema con pisos mínimos individuales en TODAS las secciones.
+export async function registrarExamenTema(
+  tema: number,
+  notas: NotasBloque,
+  nivel?: NivelCurso
+): Promise<boolean> {
+  const n = nivel ?? (await nivelEnCurso())
+  const { nota, aprobado } = evaluarTema(notas)
+  const clave = claveTema(n, tema)
+  const pr = (await db.progresoTema.get(clave)) ?? baseProgreso(tema, n)
+  pr.nivel = n
   pr.intentos = (pr.intentos ?? 0) + 1
   pr.notaExamenTema = Math.max(pr.notaExamenTema ?? 0, nota)
   pr.notas = notas
   if (aprobado) pr.estado = 'aprobado'
   await db.progresoTema.put(pr)
-  await registrarHistorial('tema', tema, nota, aprobado)
+  await registrarHistorial('tema', clave, nota, aprobado)
   return aprobado
 }
 
 // --- Mapa de temas (Progreso) ---
 
-export async function mapaTemas(): Promise<{ tema: number; estado: EstadoTema }[]> {
-  const actual = await temaEnCurso()
-  const progresos = await db.progresoTema.toArray()
-  return vocabPacks.map((p) => {
-    const pr = progresos.find((x) => x.temaId === p.tema)
+export async function mapaTemas(nivel?: NivelCurso): Promise<{ tema: number; estado: EstadoTema }[]> {
+  const n = nivel ?? (await nivelEnCurso())
+  const packs = vocabPacksPorNivel(n)
+  const desbloqueado = await nivelDesbloqueado(n)
+  if (!desbloqueado) {
+    return packs.map((p) => ({ tema: p.tema, estado: 'bloqueado' as const }))
+  }
+  const actual = await temaEnCurso(n)
+  const progresos = await db.progresoTema.bulkGet(packs.map((p) => claveTema(n, p.tema)))
+  return packs.map((p, i) => {
+    const pr = progresos[i]
     if (pr?.estado === 'aprobado') return { tema: p.tema, estado: 'aprobado' as const }
     if (p.tema === actual) return { tema: p.tema, estado: 'en_curso' as const }
     if (p.tema < actual) return { tema: p.tema, estado: 'aprobado' as const }
@@ -124,102 +213,136 @@ export interface EstadoExamenBloque {
   temasFaltantes: number[]
 }
 
-// Puerta de bloque: los 6 temas del bloque deben estar aprobados.
-export async function estadoExamenBloque(bloque: number): Promise<EstadoExamenBloque> {
+export async function estadoExamenBloque(
+  bloque: number,
+  nivel?: NivelCurso
+): Promise<EstadoExamenBloque> {
+  const n = nivel ?? (await nivelEnCurso())
+  if (!(await nivelDesbloqueado(n))) {
+    return { disponible: false, temasFaltantes: temasDeBloque(bloque) }
+  }
   const temas = temasDeBloque(bloque)
-  const progresos = await db.progresoTema.bulkGet(temas)
-  const temasFaltantes = temas.filter((t, i) => progresos[i]?.estado !== 'aprobado')
+  const progresos = await db.progresoTema.bulkGet(temas.map((t) => claveTema(n, t)))
+  const temasFaltantes = temas.filter((_, i) => progresos[i]?.estado !== 'aprobado')
   return { disponible: temasFaltantes.length === 0, temasFaltantes }
 }
 
-function baseProgresoBloque(bloque: number): ProgresoBloque {
-  return { bloqueId: bloque, estado: 'en_curso', intentos: 0, notas: {} }
+function baseProgresoBloque(bloque: number, nivel: NivelCurso): ProgresoBloque {
+  return { bloqueId: claveBloque(nivel, bloque), nivel, estado: 'en_curso', intentos: 0, notas: {} }
 }
 
-export async function getProgresoBloque(bloque: number): Promise<ProgresoBloque | undefined> {
-  return db.progresoBloque.get(bloque)
+export async function getProgresoBloque(
+  bloque: number,
+  nivel?: NivelCurso
+): Promise<ProgresoBloque | undefined> {
+  const n = nivel ?? (await nivelEnCurso())
+  return db.progresoBloque.get(claveBloque(n, bloque))
 }
 
-export async function bloqueEnCurso(): Promise<number> {
-  const progresos = await db.progresoBloque.toArray()
+export async function bloqueEnCurso(nivel?: NivelCurso): Promise<number> {
+  const n = nivel ?? (await nivelEnCurso())
+  const claves = [1, 2, 3, 4].map((b) => claveBloque(n, b))
+  const progresos = await db.progresoBloque.bulkGet(claves)
   for (let b = 1; b <= 4; b++) {
-    const pr = progresos.find((x) => x.bloqueId === b)
+    const pr = progresos[b - 1]
     if (!pr || pr.estado !== 'aprobado') return b
   }
   return 4
 }
 
-// Guarda la nota de UNA habilidad. Cuando las 4 están, calcula el promedio (≥75% aprueba).
 export async function registrarNotaBloque(
   bloque: number,
   habilidad: keyof NotasBloque,
-  nota: number
+  nota: number,
+  nivel?: NivelCurso
 ): Promise<{ notas: NotasBloque; aprobado: boolean; completo: boolean }> {
-  const pr = (await db.progresoBloque.get(bloque)) ?? baseProgresoBloque(bloque)
+  const n = nivel ?? (await nivelEnCurso())
+  const clave = claveBloque(n, bloque)
+  const pr = (await db.progresoBloque.get(clave)) ?? baseProgresoBloque(bloque, n)
+  pr.nivel = n
   pr.notas = { ...(pr.notas ?? {}), [habilidad]: nota }
   const notas = pr.notas
-  // Las 6 secciones del bloque: vocabulario y gramática acumulados + las 4 destrezas.
-  const SECCIONES = ['vocab', 'gramatica', 'listening', 'reading', 'writing', 'speaking'] as const
-  const completo = SECCIONES.every((s) => notas[s] !== undefined)
-  let aprobado = false
+  const { completo, promedio, aprobado } = evaluarBloque(notas)
   if (completo) {
-    const promedio = SECCIONES.reduce((suma, s) => suma + (notas[s] ?? 0), 0) / SECCIONES.length
-    aprobado = promedio >= 75
     pr.intentos += 1
     if (aprobado) pr.estado = 'aprobado'
-    await registrarHistorial('bloque', bloque, Math.round(promedio), aprobado)
+    await registrarHistorial('bloque', clave, promedio, aprobado)
   }
   await db.progresoBloque.put(pr)
   return { notas, aprobado, completo }
 }
 
-export async function reiniciarNotasBloque(bloque: number) {
-  const pr = (await db.progresoBloque.get(bloque)) ?? baseProgresoBloque(bloque)
+export async function reiniciarNotasBloque(bloque: number, nivel?: NivelCurso) {
+  const n = nivel ?? (await nivelEnCurso())
+  const clave = claveBloque(n, bloque)
+  const pr = (await db.progresoBloque.get(clave)) ?? baseProgresoBloque(bloque, n)
+  pr.nivel = n
   pr.notas = {}
   await db.progresoBloque.put(pr)
 }
 
-// --- Examen final A1 ---
+// --- Examen final por nivel ---
 
-export async function estadoExamenFinal(): Promise<{ disponible: boolean; bloquesFaltantes: number[] }> {
+export async function estadoExamenFinal(
+  nivel?: NivelCurso
+): Promise<{ disponible: boolean; bloquesFaltantes: number[] }> {
+  const n = nivel ?? (await nivelEnCurso())
+  if (!(await nivelDesbloqueado(n))) return { disponible: false, bloquesFaltantes: [1, 2, 3, 4] }
   const bloques = [1, 2, 3, 4]
-  const progresos = await db.progresoBloque.bulkGet(bloques)
-  const bloquesFaltantes = bloques.filter((b, i) => progresos[i]?.estado !== 'aprobado')
+  const progresos = await db.progresoBloque.bulkGet(bloques.map((b) => claveBloque(n, b)))
+  const bloquesFaltantes = bloques.filter((_, i) => progresos[i]?.estado !== 'aprobado')
   return { disponible: bloquesFaltantes.length === 0, bloquesFaltantes }
 }
 
-function baseProgresoNivel(): ProgresoNivel {
-  return { id: 'A1', estado: 'en_curso', intentos: 0 }
+function baseProgresoNivel(nivel: NivelCurso): ProgresoNivel {
+  return { id: nivel, estado: 'en_curso', intentos: 0 }
 }
 
-export async function getProgresoNivel(): Promise<ProgresoNivel | undefined> {
-  return db.progresoNivel.get('A1')
+export async function getProgresoNivel(nivel?: NivelCurso): Promise<ProgresoNivel | undefined> {
+  const n = nivel ?? (await nivelEnCurso())
+  return db.progresoNivel.get(n)
 }
 
-// Gate: 85% vocabulario, 80% habilidades → nivel certificado.
+// Gate: 85% vocabulario, 80% gramática, ≥70% en cada destreza y ≥80% promedio habilidades.
 export async function registrarExamenFinal(
   notaVocab: number,
   notaGramatica: number,
-  notaHabilidades: number
+  notasHab: { listening?: number; reading?: number; writing?: number; speaking?: number },
+  nivel?: NivelCurso
 ): Promise<boolean> {
-  const aprobado = notaVocab >= 85 && notaGramatica >= 80 && notaHabilidades >= 80
-  const pr = (await db.progresoNivel.get('A1')) ?? baseProgresoNivel()
+  const n = nivel ?? (await nivelEnCurso())
+  const { promedioHabilidades, aprobado } = evaluarFinal(notaVocab, notaGramatica, notasHab)
+  const pr = (await db.progresoNivel.get(n)) ?? baseProgresoNivel(n)
   pr.intentos += 1
   pr.notaVocab = Math.max(pr.notaVocab ?? 0, notaVocab)
   pr.notaGramatica = Math.max(pr.notaGramatica ?? 0, notaGramatica)
-  pr.notaHabilidades = Math.max(pr.notaHabilidades ?? 0, notaHabilidades)
+  pr.notaHabilidades = Math.max(pr.notaHabilidades ?? 0, promedioHabilidades)
+  pr.notasHab = {
+    listening: Math.max(pr.notasHab?.listening ?? 0, notasHab.listening ?? 0),
+    reading: Math.max(pr.notasHab?.reading ?? 0, notasHab.reading ?? 0),
+    writing: Math.max(pr.notasHab?.writing ?? 0, notasHab.writing ?? 0),
+    speaking: Math.max(pr.notasHab?.speaking ?? 0, notasHab.speaking ?? 0)
+  }
   if (aprobado) pr.estado = 'aprobado'
   await db.progresoNivel.put(pr)
-  await registrarHistorial('final', 'A1', Math.round((notaVocab + notaGramatica + notaHabilidades) / 3), aprobado)
+  await registrarHistorial(
+    'final',
+    n,
+    Math.round((notaVocab + notaGramatica + promedioHabilidades) / 3),
+    aprobado
+  )
   return aprobado
 }
 
 // --- Historial y racha ---
 
-export async function registrarHistorial(tipo: TipoExamenHistorial, ref: number | string, nota: number, aprobado: boolean) {
+export async function registrarHistorial(
+  tipo: TipoExamenHistorial,
+  ref: number | string,
+  nota: number,
+  aprobado: boolean
+) {
   await db.historialExamenes.add({ tipo, ref, fecha: Date.now(), nota, aprobado })
-  // Todo examen pasa por aquí, así que es el sitio natural para subir el progreso a la
-  // cuenta. Si no hay sesión iniciada no hace nada.
   sincronizarPronto()
 }
 
@@ -237,8 +360,6 @@ export async function resumenPalabrasGlobal() {
   }
 }
 
-// Días consecutivos con actividad (palabra marcada o examen rendido), terminando hoy.
-// Motivacional, nunca culpa: si no hay racha, simplemente es 0.
 export async function calcularRacha(): Promise<number> {
   const [palabras, examenes] = await Promise.all([db.palabras.toArray(), db.historialExamenes.toArray()])
   const dias = new Set<number>()

@@ -1,360 +1,360 @@
 {
- "tema": 6,
- "textos": [
-  {
-   "titulo": "El trabajo de cada uno",
-   "texto": "Ana is a student. She studies and she works in an office in the city. Her boss is very kind. Her father is an engineer and he works in a big company in Peru. Her mother is a nurse. Ana has an uncle. He is a cook, and her aunt is a teacher. Laura is a programmer and her career is very good. Paul is a doctor. He is not a student. What do you do? Ana asks. I am a waiter, says her friend, but I study to be a lawyer. And my sister is a teacher too. Which job is good? A job with a good salary!",
-   "preguntas": [
+  "tema": 6,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué trabaja el padre de Ana?",
-     "opciones": [
-      "doctor",
-      "engineer",
-      "cook"
-     ],
-     "respuesta": "engineer"
+      "titulo": "El trabajo de cada uno",
+      "texto": "Ana is a student. She studies and she works in an office in the city. Her boss is very kind. Her father is an engineer and he works in a big company in Peru. Her mother is a nurse. Ana has an uncle. He is a cook, and her aunt is a teacher. Laura is a programmer and her career is very good. Paul is a doctor. He is not a student. What do you do? Ana asks. I am a waiter, says her friend, but I study to be a lawyer. And my sister is a teacher too. Which job is good? A job with a good salary!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué trabaja el padre de Ana?",
+          "opciones": [
+            "doctor",
+            "engineer",
+            "cook"
+          ],
+          "respuesta": "engineer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul es estudiante.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión de Laura?",
+          "respuesta": "programmer"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué quiere ser el amigo de Ana?",
+          "opciones": [
+            "waiter",
+            "nurse",
+            "lawyer"
+          ],
+          "respuesta": "lawyer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana gana un buen salario.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La madre de Ana es enfermera.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Dónde trabaja Ana?",
+          "respuesta": "in an office",
+          "aceptadas": [
+            "an office",
+            "office"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Paul es estudiante.",
-     "respuesta": "falso"
+      "titulo": "¿En qué trabajas?",
+      "texto": "Good morning! What do you do? I am a driver. And you? I work at an office: I am a secretary. My husband is a police officer and my sister is a firefighter. Who is the woman with the dog? She is a farmer. Her son is a dentist and her daughter is a salesperson. My cousin is an architect and my friend is an accountant. How is your job? It is very good, but my salary is not good. Is Marc a teacher? No, Marc is unemployed, but he studies and he has a career. He is not a salesperson. What is your job, Ana? I am a student and I work at an office.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué trabaja la persona que habla primero?",
+          "opciones": [
+            "driver",
+            "farmer",
+            "secretary"
+          ],
+          "respuesta": "driver"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El marido de la secretaria es policía.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión de la hermana de la secretaria?",
+          "respuesta": "firefighter"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué es la mujer del perro?",
+          "opciones": [
+            "dentist",
+            "farmer",
+            "salesperson"
+          ],
+          "respuesta": "farmer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc quiere ser vendedor.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc está sin trabajo.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Dónde trabaja la secretaria?",
+          "respuesta": "at an office",
+          "aceptadas": [
+            "an office",
+            "office"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "Good morning!"
+        },
+        {
+          "hablante": "B",
+          "texto": "What do you do?"
+        },
+        {
+          "hablante": "A",
+          "texto": "I am a driver. And you?"
+        },
+        {
+          "hablante": "B",
+          "texto": "I work at an office: I am a secretary. My husband is a police officer and my sister is a firefighter."
+        },
+        {
+          "hablante": "A",
+          "texto": "Who is the woman with the dog?"
+        },
+        {
+          "hablante": "B",
+          "texto": "She is a farmer. Her son is a dentist and her daughter is a salesperson. My cousin is an architect and my friend is an accountant."
+        },
+        {
+          "hablante": "A",
+          "texto": "How is your job?"
+        },
+        {
+          "hablante": "B",
+          "texto": "It is very good, but my salary is not good."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is Marc a teacher?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, Marc is unemployed, but he studies and he has a career. He is not a salesperson."
+        },
+        {
+          "hablante": "A",
+          "texto": "What is your job, Ana?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I am a student and I work at an office."
+        }
+      ]
     },
     {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión de Laura?",
-     "respuesta": "programmer"
+      "titulo": "Las profesiones de la familia",
+      "texto": "My father is a doctor and he works in a big company. My mother is a teacher and her office is in the city. My uncle is a driver and my aunt is a secretary. My cousin is a police officer and his wife is a nurse. My grandfather is a farmer. My brother is a cook and my sister is a dentist. And you? I am a student, but I work at a company. Is your job good? Yes, but my salary is not good. Who is the boss? Mr. Lee. He is an engineer. And Marc? Marc is unemployed, but he has a career.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué trabaja el padre?",
+          "opciones": [
+            "teacher",
+            "driver",
+            "doctor"
+          ],
+          "respuesta": "doctor"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La madre es profesora.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión del abuelo?",
+          "respuesta": "farmer"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién es el jefe?",
+          "opciones": [
+            "Mr. Lee",
+            "the father",
+            "Marc"
+          ],
+          "respuesta": "Mr. Lee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc busca trabajo de cocinero.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El salario de la persona que habla es bueno.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión de la hermana?",
+          "respuesta": "dentist"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué quiere ser el amigo de Ana?",
-     "opciones": [
-      "waiter",
-      "nurse",
-      "lawyer"
-     ],
-     "respuesta": "lawyer"
+      "titulo": "Una entrevista de trabajo",
+      "texto": "Good morning! What do you do? I am an architect, but I am unemployed. And what is your career? I study and I work. Which job is good for you here? A job in an office. How is your English? Very good. My friend is an accountant and she works at a big company. Her boss is a lawyer. My sister is a firefighter and my brother is a waiter. My mother is a salesperson and my father is a programmer. Is the salary good? The salary is very good. Welcome to the company! Thank you very much!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuál es la profesión de la persona?",
+          "opciones": [
+            "lawyer",
+            "architect",
+            "accountant"
+          ],
+          "respuesta": "architect"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La persona tiene trabajo ahora.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué trabaja la amiga?",
+          "respuesta": "accountant"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué trabaja el hermano?",
+          "opciones": [
+            "firefighter",
+            "salesperson",
+            "waiter"
+          ],
+          "respuesta": "waiter"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La persona vive cerca de la empresa.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El salario es bueno.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión del padre?",
+          "respuesta": "programmer"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "Good morning! What do you do?"
+        },
+        {
+          "hablante": "B",
+          "texto": "I am an architect, but I am unemployed."
+        },
+        {
+          "hablante": "A",
+          "texto": "And what is your career?"
+        },
+        {
+          "hablante": "B",
+          "texto": "I study and I work."
+        },
+        {
+          "hablante": "A",
+          "texto": "Which job is good for you here?"
+        },
+        {
+          "hablante": "B",
+          "texto": "A job in an office."
+        },
+        {
+          "hablante": "A",
+          "texto": "How is your English?"
+        },
+        {
+          "hablante": "B",
+          "texto": "Very good. My friend is an accountant and she works at a big company. Her boss is a lawyer. My sister is a firefighter and my brother is a waiter. My mother is a salesperson and my father is a programmer. Is the salary good?"
+        },
+        {
+          "hablante": "A",
+          "texto": "The salary is very good. Welcome to the company!"
+        },
+        {
+          "hablante": "B",
+          "texto": "Thank you very much!"
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Ana gana un buen salario.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La madre de Ana es enfermera.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Dónde trabaja Ana?",
-     "respuesta": "in an office",
-     "aceptadas": [
-      "an office",
-      "office"
-     ]
+      "titulo": "Examen · Quién trabaja en qué",
+      "texto": "Marie is a dentist and she works in an office. Her husband is a farmer. Her father is a doctor and her mother is a teacher. Her brother is a police officer and his wife is a nurse. Her sister is unemployed, but she studies and she has a career. Her uncle is a driver and her aunt is a secretary. Her cousin is an architect and her friend is an accountant. Who is the boss? Mr. Lee. He is an engineer in a big company. Is the salary good? Yes, the salary is very good. And Marc? Marc is a cook and Sofia is a salesperson. What do you do?",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuál es la profesión de Marie?",
+          "opciones": [
+            "dentist",
+            "teacher",
+            "nurse"
+          ],
+          "respuesta": "dentist"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La hermana tiene trabajo.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué trabaja el marido?",
+          "respuesta": "farmer"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién es el jefe?",
+          "opciones": [
+            "Marc",
+            "Mr. Lee",
+            "her father"
+          ],
+          "respuesta": "Mr. Lee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie trabaja con su hermano.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El salario es bueno.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la profesión de la tía?",
+          "respuesta": "secretary"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "¿En qué trabajas?",
-   "texto": "Good morning! What do you do? I am a driver. And you? I work at an office: I am a secretary. My husband is a police officer and my sister is a firefighter. Who is the woman with the dog? She is a farmer. Her son is a dentist and her daughter is a salesperson. My cousin is an architect and my friend is an accountant. How is your job? It is very good, but my salary is not good. Is Marc a teacher? No, Marc is unemployed, but he studies and he has a career. He is not a salesperson. What is your job, Ana? I am a student and I work at an office.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué trabaja la persona que habla primero?",
-     "opciones": [
-      "driver",
-      "farmer",
-      "secretary"
-     ],
-     "respuesta": "driver"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El marido de la secretaria es policía.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión de la hermana de la secretaria?",
-     "respuesta": "firefighter"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué es la mujer del perro?",
-     "opciones": [
-      "dentist",
-      "farmer",
-      "salesperson"
-     ],
-     "respuesta": "farmer"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marc quiere ser vendedor.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marc está sin trabajo.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Dónde trabaja la secretaria?",
-     "respuesta": "at an office",
-     "aceptadas": [
-      "an office",
-      "office"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "Good morning!"
-    },
-    {
-     "hablante": "B",
-     "texto": "What do you do?"
-    },
-    {
-     "hablante": "A",
-     "texto": "I am a driver. And you?"
-    },
-    {
-     "hablante": "B",
-     "texto": "I work at an office: I am a secretary. My husband is a police officer and my sister is a firefighter."
-    },
-    {
-     "hablante": "A",
-     "texto": "Who is the woman with the dog?"
-    },
-    {
-     "hablante": "B",
-     "texto": "She is a farmer. Her son is a dentist and her daughter is a salesperson. My cousin is an architect and my friend is an accountant."
-    },
-    {
-     "hablante": "A",
-     "texto": "How is your job?"
-    },
-    {
-     "hablante": "B",
-     "texto": "It is very good, but my salary is not good."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is Marc a teacher?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, Marc is unemployed, but he studies and he has a career. He is not a salesperson."
-    },
-    {
-     "hablante": "A",
-     "texto": "What is your job, Ana?"
-    },
-    {
-     "hablante": "Ana",
-     "texto": "I am a student and I work at an office."
-    }
-   ]
-  },
-  {
-   "titulo": "Las profesiones de la familia",
-   "texto": "My father is a doctor and he works in a big company. My mother is a teacher and her office is in the city. My uncle is a driver and my aunt is a secretary. My cousin is a police officer and his wife is a nurse. My grandfather is a farmer. My brother is a cook and my sister is a dentist. And you? I am a student, but I work at a company. Is your job good? Yes, but my salary is not good. Who is the boss? Mr. Lee. He is an engineer. And Marc? Marc is unemployed, but he has a career.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué trabaja el padre?",
-     "opciones": [
-      "teacher",
-      "driver",
-      "doctor"
-     ],
-     "respuesta": "doctor"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La madre es profesora.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión del abuelo?",
-     "respuesta": "farmer"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién es el jefe?",
-     "opciones": [
-      "Mr. Lee",
-      "the father",
-      "Marc"
-     ],
-     "respuesta": "Mr. Lee"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marc busca trabajo de cocinero.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El salario de la persona que habla es bueno.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión de la hermana?",
-     "respuesta": "dentist"
-    }
-   ]
-  },
-  {
-   "titulo": "Una entrevista de trabajo",
-   "texto": "Good morning! What do you do? I am an architect, but I am unemployed. And what is your career? I study and I work. Which job is good for you here? A job in an office. How is your English? Very good. My friend is an accountant and she works at a big company. Her boss is a lawyer. My sister is a firefighter and my brother is a waiter. My mother is a salesperson and my father is a programmer. Is the salary good? The salary is very good. Welcome to the company! Thank you very much!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cuál es la profesión de la persona?",
-     "opciones": [
-      "lawyer",
-      "architect",
-      "accountant"
-     ],
-     "respuesta": "architect"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La persona tiene trabajo ahora.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué trabaja la amiga?",
-     "respuesta": "accountant"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué trabaja el hermano?",
-     "opciones": [
-      "firefighter",
-      "salesperson",
-      "waiter"
-     ],
-     "respuesta": "waiter"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "La persona vive cerca de la empresa.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El salario es bueno.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión del padre?",
-     "respuesta": "programmer"
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "Good morning! What do you do?"
-    },
-    {
-     "hablante": "B",
-     "texto": "I am an architect, but I am unemployed."
-    },
-    {
-     "hablante": "A",
-     "texto": "And what is your career?"
-    },
-    {
-     "hablante": "B",
-     "texto": "I study and I work."
-    },
-    {
-     "hablante": "A",
-     "texto": "Which job is good for you here?"
-    },
-    {
-     "hablante": "B",
-     "texto": "A job in an office."
-    },
-    {
-     "hablante": "A",
-     "texto": "How is your English?"
-    },
-    {
-     "hablante": "B",
-     "texto": "Very good. My friend is an accountant and she works at a big company. Her boss is a lawyer. My sister is a firefighter and my brother is a waiter. My mother is a salesperson and my father is a programmer. Is the salary good?"
-    },
-    {
-     "hablante": "A",
-     "texto": "The salary is very good. Welcome to the company!"
-    },
-    {
-     "hablante": "B",
-     "texto": "Thank you very much!"
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · Quién trabaja en qué",
-   "texto": "Marie is a dentist and she works in an office. Her husband is a farmer. Her father is a doctor and her mother is a teacher. Her brother is a police officer and his wife is a nurse. Her sister is unemployed, but she studies and she has a career. Her uncle is a driver and her aunt is a secretary. Her cousin is an architect and her friend is an accountant. Who is the boss? Mr. Lee. He is an engineer in a big company. Is the salary good? Yes, the salary is very good. And Marc? Marc is a cook and Sofia is a salesperson. What do you do?",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cuál es la profesión de Marie?",
-     "opciones": [
-      "dentist",
-      "teacher",
-      "nurse"
-     ],
-     "respuesta": "dentist"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La hermana tiene trabajo.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué trabaja el marido?",
-     "respuesta": "farmer"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Quién es el jefe?",
-     "opciones": [
-      "Marc",
-      "Mr. Lee",
-      "her father"
-     ],
-     "respuesta": "Mr. Lee"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie trabaja con su hermano.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El salario es bueno.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuál es la profesión de la tía?",
-     "respuesta": "secretary"
-    }
-   ]
-  }
- ]
+  ]
 }

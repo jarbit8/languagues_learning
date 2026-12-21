@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { temaEnCurso } from '../lib/progreso'
+import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
+import type { NivelCurso } from '../types'
 import { getListening, getReading, getVocabPack } from '../data/packs'
 import { porDia } from '../lib/porDia'
 import TextoLeible from '../components/TextoLeible'
@@ -36,14 +37,17 @@ function Pregunta({ n, enunciado, opciones }: { n: number; enunciado: string; op
 }
 
 export default function HojaDePractica() {
-  const temaActual = useLiveQuery(() => temaEnCurso(), [], 1) ?? 1
-  // Solo lo del día 1: el día 2 del tema es el examen (2026-09-13).
+  const actual = useLiveQuery(async () => {
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
+    return { nivel, tema }
+  }, [], { nivel: 'A1' as NivelCurso, tema: 1 })
+  const { nivel, tema: t } = actual
   const dia = 1
-  const t = temaActual
 
-  const pack = getVocabPack(t)
-  const listening = getListening(t)
-  const reading = getReading(t)
+  const pack = getVocabPack(t, nivel)
+  const listening = getListening(t, nivel)
+  const reading = getReading(t, nivel)
 
   const etiquetas = (tipo: string, opciones?: string[]) =>
     tipo === 'vf' ? ['Verdadero', 'Falso'] : tipo === 'vfnd' ? ['Verdadero', 'Falso', 'No dice'] : opciones
@@ -74,7 +78,7 @@ export default function HojaDePractica() {
           porque lo corrige la IA.
         </p>
         <p className="text-sm font-semibold">
-          Tema {t} — {pack?.titulo}
+          {nivel} · Tema {t} — {pack?.titulo}
         </p>
         <button onClick={() => window.print()} className="btn-primary">
           🖨️ Imprimir
@@ -85,7 +89,7 @@ export default function HojaDePractica() {
       <div className="hoja bg-white p-6 text-slate-900 print:p-0">
         <div className="border-b-2 border-slate-900 pb-2">
           <h2 className="text-lg font-black">
-            Tema {t} — {pack?.titulo}
+            {nivel} · Tema {t} — {pack?.titulo}
           </h2>
           <p className="text-xs text-slate-500">Name: ________________________ Date: ____ / ____ / ______</p>
         </div>

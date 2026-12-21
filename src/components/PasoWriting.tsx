@@ -1,51 +1,100 @@
 import { useState } from 'react'
-import type { ConsignaWriting } from '../types'
+import type { ConsignaWriting, NivelCurso } from '../types'
 import { consignaSinUsar } from '../lib/examenHabilidades'
-import { construirPromptCorreccion } from '../lib/escritura'
+import { construirPromptCorreccion, parsearEvaluacionEscritura } from '../lib/escritura'
+import { guardarErroresImportados } from '../lib/errores'
 import CopiarPrompt from './CopiarPrompt'
 
 function contarPalabras(texto: string): number {
   return texto.trim().split(/\s+/).filter(Boolean).length
 }
 
-// Escribir UNA consigna: textarea + contador + CORRECCIÓN POR IA con veredicto.
-// Reutilizado por el examen (PasoWriting) y por la pantalla de práctica libre (Escribir).
-//
-// El 2026-09-08 se cambió el cierre: antes salía la respuesta modelo y un checklist que marcaba
-// él (se autocalificaba), y ahora su propio texto va dentro de un prompt copiable y quien decide
-// es la IA, con el mismo LISTO/AÚN NO de hablar. `onDone` recibe además si lo aprobó: la nota es
-// para los exámenes y el aprobado es lo que marca el módulo como hecho en la práctica libre.
-//
-// LISTO = 100 y AÚN NO = 50 a propósito, sin escalas intermedias: pedirle que transcriba un
-// número que le dio la IA es un dato más que puede copiar mal, y él ya dejó claro con el examen
-// de vocabulario que prefiere lo simple y predecible sobre lo fino.
+// Escribir UNA consigna: textarea + contador + CORRECCIÓN POR IA con rúbrica numérica (0-100)
+// y pegado rápido de la respuesta de la IA para extraer puntaje e importar ERRORES_PARA_GUARDAR
+// automáticamente al cuaderno personal de errores.
 export function EscribirConsigna({
   pack,
   tema,
   dia = 1,
   meta,
+  nivel = 'A1',
   onDone
 }: {
   pack: ConsignaWriting
-  /** Tema del que se saca el vocabulario y la gramática con la que la IA corrige. */
   tema: number
   dia?: 1 | 2
-  /** Qué se decide con esto; va dentro del prompt para que la IA sepa qué está firmando. */
   meta: string
+  nivel?: NivelCurso
   onDone: (nota: number, aprobado: boolean) => void
 }) {
   const [texto, setTexto] = useState('')
   const [enviado, setEnviado] = useState(false)
+  const [respuestaIA, setRespuestaIA] = useState('')
+  const [puntajeManual, setPuntajeManual] = useState<string>('')
+  const [avisoImport, setAvisoImport] = useState<string | null>(null)
 
   const palabras = contarPalabras(texto)
+
+  async function aplicarRespuestaIA() {
+    const { puntaje, aprobado } = parsearEvaluacionEscritura(respuestaIA)
+    const guardados = await guardarErroresImportados(respuestaIA)
+    if (puntaje !== undefined) setPuntajeManual(String(puntaje))
+    const partes: string[] = []
+    if (puntaje !== undefined) partes.push(`Puntaje detectado: ${puntaje}%`)
+    if (aprobado !== undefined) partes.push(aprobado ? 'LISTO ✅' : 'AÚN NO ⏳')
+    if (guardados > 0) partes.push(`${guardados} ${guardados === 1 ? 'error guardado' : 'errores guardados'} en tu cuaderno`)
+    setAvisoImport(partes.length ? partes.join(' · ') : 'No detecté PUNTAJE ni ERRORES_PARA_GUARDAR; elige abajo manualmente.')
+  }
+
+  async function concluir(notaBase: number, aprobado: boolean) {
+    if (respuestaIA.trim()) await guardarErroresImportados(respuestaIA)
+    const parsed = Number(puntajeManual)
+    const nota = puntajeManual.trim() !== '' && Number.isFinite(parsed)
+      ? Math.min(100, Math.max(0, Math.round(parsed)))
+      : notaBase
+    onDone(nota, aprobado)
+  }
 
   if (enviado) {
     return (
       <div className="flex flex-col gap-3">
         <CopiarPrompt
-          prompt={construirPromptCorreccion(pack, tema, dia, texto, meta)}
-          descripcion="Tu texto ya va dentro. Pega esto en cualquier chat de IA (Claude, ChatGPT...): te corrige error por error, te lo reescribe bien y cierra diciendo si estás LISTO ✅ o AÚN NO ⏳."
+          prompt={construirPromptCorreccion(pack, tema, dia, texto, meta, nivel)}
+          descripcion="Tu texto ya va dentro con rúbrica 0–100 (gramática 30%, vocabulario 25%, consigna 20%, coherencia 15%, ortografía 10%). Pega esto en tu IA y vuelve con su respuesta."
         />
+
+        <div className="tarjeta flex flex-col gap-2 text-sm">
+          <p className="font-semibold">Pegar respuesta de la IA (opcional · importa errores y puntaje)</p>
+          <textarea
+            value={respuestaIA}
+            onChange={(e) => setRespuestaIA(e.target.value)}
+            rows={4}
+            placeholder="Pega aquí la corrección de la IA para guardar tus errores automáticamente y leer tu puntaje…"
+            className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
+          />
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => void aplicarRespuestaIA()}
+              disabled={!respuestaIA.trim()}
+              className="rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white disabled:opacity-40"
+            >
+              📥 Leer puntaje y guardar errores
+            </button>
+            <label className="ml-auto flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+              <span>Puntaje:</span>
+              <input
+                type="number"
+                min={0}
+                max={100}
+                value={puntajeManual}
+                onChange={(e) => setPuntajeManual(e.target.value)}
+                placeholder="0-100"
+                className="w-16 rounded-lg border border-slate-300 bg-white px-2 py-1 text-center text-xs font-bold dark:border-slate-600 dark:bg-slate-900"
+              />
+            </label>
+          </div>
+          {avisoImport && <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">{avisoImport}</p>}
+        </div>
 
         <div className="tarjeta flex flex-col gap-2 text-sm">
           <p className="font-semibold">Respuesta modelo</p>
@@ -57,14 +106,14 @@ export function EscribirConsigna({
 
         <div className="tarjeta flex flex-col gap-2">
           <p className="text-sm font-semibold">¿Qué veredicto te dio la IA?</p>
-          <button onClick={() => onDone(100, true)} className="btn bg-emerald-500 text-white">
-            LISTO ✅ · me aprobó
+          <button onClick={() => void concluir(85, true)} className="btn bg-emerald-500 text-white">
+            LISTO ✅ · me aprobó {puntajeManual ? `(${puntajeManual}%)` : ''}
           </button>
           <button
-            onClick={() => onDone(50, false)}
+            onClick={() => void concluir(50, false)}
             className="btn bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200"
           >
-            AÚN NO ⏳ · lo vuelvo a escribir
+            AÚN NO ⏳ · lo vuelvo a escribir {puntajeManual ? `(${puntajeManual}%)` : ''}
           </button>
           <button
             onClick={() => setEnviado(false)}
@@ -107,16 +156,17 @@ export default function PasoWriting({
   temaConsigna,
   tema,
   meta,
+  nivel = 'A1',
   onDone
 }: {
-  /** De qué tema sale la consigna; puede no ser el tope de vocabulario (`tema`). */
   temaConsigna: number
   tema: number
   meta: string
+  nivel?: NivelCurso
   onDone: (nota: number, aprobado: boolean) => void
 }) {
-  const consigna = consignaSinUsar(temaConsigna)
+  const consigna = consignaSinUsar(temaConsigna, nivel)
   if (!consigna) return null
 
-  return <EscribirConsigna pack={consigna} tema={tema} dia={2} meta={meta} onDone={onDone} />
+  return <EscribirConsigna pack={consigna} tema={tema} dia={2} meta={meta} nivel={nivel} onDone={onDone} />
 }

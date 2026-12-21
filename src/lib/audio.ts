@@ -48,14 +48,24 @@ export function generoVoz(v: SpeechSynthesisVoice): 'f' | 'm' | '?' {
   return '?'
 }
 
-// El tercer escalón —'en' a secas— no es adorno: un aparato puede traer en-AU, en-IN o en-CA
-// y ninguna de las dos primeras. Sin él la utterance se quedaba sin voz asignada y la leía la
-// del sistema, en español, sin que nada lo indicara.
+// Prioridad estrictamente NORTEAMERICANA (EE.UU. y Canadá, meta IELTS GT / CELPIP).
+// Solo si el aparato no trae en-US ni en-CA cae a otra voz `en` (y AvisoVoz avisa al usuario).
 function elegirVoz(lang: string, fallback: string): SpeechSynthesisVoice | undefined {
   const norm = (s: string) => s.toLowerCase().replace('_', '-')
   const candidatas = (idiomaBuscado: string) =>
     voces.filter((v) => norm(v.lang).startsWith(norm(idiomaBuscado))).sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
   return candidatas(lang)[0] ?? candidatas(fallback)[0] ?? candidatas('en')[0]
+}
+
+function elegirVozNorteamericana(): SpeechSynthesisVoice | undefined {
+  const norm = (s: string) => s.toLowerCase().replace('_', '-')
+  const candidatas = voces
+    .filter((v) => {
+      const l = norm(v.lang)
+      return l.startsWith('en-us') || l.startsWith('en-ca')
+    })
+    .sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
+  return candidatas[0]
 }
 
 let velocidadGuardada = Number(localStorage.getItem('audio.rate') ?? '0.9') || 0.9
@@ -72,9 +82,9 @@ export function getVelocidad() {
 export function hablar(texto: string, rate = velocidadGuardada) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return
   const u = new SpeechSynthesisUtterance(texto)
-  const voz = elegirVoz('en-US', 'en-GB')
+  const voz = elegirVoz('en-US', 'en-CA')
   if (voz) u.voice = voz
-  u.lang = 'en-US'
+  u.lang = voz?.lang || 'en-US'
   u.rate = rate
   window.speechSynthesis.cancel()
   window.speechSynthesis.speak(u)
@@ -103,9 +113,9 @@ export function hablarYDespues(texto: string, alTerminar: () => void, rate = vel
   }
   const timer = window.setTimeout(cerrar, maxMs)
   const u = new SpeechSynthesisUtterance(texto)
-  const voz = elegirVoz('en-US', 'en-GB')
+  const voz = elegirVoz('en-US', 'en-CA')
   if (voz) u.voice = voz
-  u.lang = 'en-US'
+  u.lang = voz?.lang || 'en-US'
   u.rate = rate
   u.onend = cerrar
   u.onerror = cerrar
@@ -123,5 +133,9 @@ export function hablarYDespues(texto: string, alTerminar: () => void, rate = vel
 }
 
 export function estadoVoces() {
-  return { en: !!elegirVoz('en-US', 'en-GB'), total: voces.length }
+  return {
+    en: !!elegirVoz('en-US', 'en-CA'),
+    na: !!elegirVozNorteamericana(),
+    total: voces.length
+  }
 }

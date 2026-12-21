@@ -69,8 +69,8 @@ export default function Cuenta() {
         </button>
       </div>
       <p className="text-xs text-slate-400 dark:text-slate-500">
-        Se sincroniza sola al abrir la app y al terminar cada examen. Desconectar no borra nada: el progreso se queda
-        en este aparato y en tu cuenta.
+        Se sincroniza sola al abrir la app y al terminar cada examen. Si otra persona entra con otra cuenta de Google
+        en este mismo navegador, su progreso se aísla automáticamente sin mezclar cuentas.
       </p>
     </div>
   )

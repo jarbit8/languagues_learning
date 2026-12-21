@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { temaEnCurso } from '../lib/progreso'
+import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
+import { enunciadoReadingEnIngles } from '../lib/curriculum'
+import type { NivelCurso } from '../types'
 import { getReading, getVocabPack } from '../data/packs'
 import { preguntaDeListening } from '../lib/preguntas'
 import ExamRunner from '../components/ExamRunner'
@@ -10,17 +12,21 @@ import { porDia } from '../lib/porDia'
 import { marcarHecho, claveLeer } from '../lib/avance'
 
 export default function Reading() {
-  const temaActual = useLiveQuery(() => temaEnCurso(), [], 1) ?? 1
-  const [tema, setTema] = useState<number | null>(null)
-  // UN DÍA DE ESTUDIO Y OTRO DE EXAMEN (2026-09-13): se practica solo lo que traía el día 1.
+  const actual = useLiveQuery(async () => {
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
+    return { nivel, tema }
+  }, [], { nivel: 'A1' as NivelCurso, tema: 1 })
+  const { nivel, tema: temaActual } = actual
+  const [tema] = useState<number | null>(null)
   const dia = 1
   const [examen, setExamen] = useState<number | null>(null)
   const [resultado, setResultado] = useState<{ aciertos: number; total: number } | null>(null)
   const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
-  const pack = getReading(temaSel)
-  const temasDisponibles = Array.from({ length: temaActual }, (_, i) => i + 1)
+  const pack = getReading(temaSel, nivel)
+  const enIngles = enunciadoReadingEnIngles(nivel, temaSel)
 
   function reset() {
     setExamen(null)
@@ -47,7 +53,7 @@ export default function Reading() {
         </div>
       )
     }
-    const preguntas = texto.preguntas.map(preguntaDeListening)
+    const preguntas = texto.preguntas.map((q) => preguntaDeListening(q, enIngles))
     return (
       <div className="flex flex-col gap-4">
         <button onClick={reset} className="self-start text-sm text-slate-500 underline dark:text-slate-400">
@@ -62,7 +68,7 @@ export default function Reading() {
           etiqueta={`Lectura · ${texto.titulo}`}
           onFinish={async (aciertos, total) => {
             if (porDia(pack.textos, 1).includes(texto)) {
-              await marcarHecho(temaSel, claveLeer(examen))
+              await marcarHecho(temaSel, claveLeer(examen), nivel)
             }
             setResultado({ aciertos, total })
           }}
@@ -73,19 +79,16 @@ export default function Reading() {
 
   return (
     <div className="flex flex-col gap-4">
-      {/* SIN SELECTOR DE TEMA (2026-08-30): Practicar es siempre el tema EN CURSO. El selector
-          dejaba elegir temas pasados y era ruido: al aprobar el examen aparece el siguiente y
-          ya está. Para repasar lo anterior están Aprender → Aprendido y Exámenes → POR TEMA. */}
-      <p className="text-sm font-semibold">{`Tema ${temaSel} — ${getVocabPack(temaSel)?.titulo ?? ''}`}</p>
+      <p className="text-sm font-semibold">{`${nivel} · Tema ${temaSel} — ${getVocabPack(temaSel, nivel)?.titulo ?? ''}`}</p>
 
       <p className="text-sm text-slate-500 dark:text-slate-400">
-        Lee el texto y responde las preguntas de comprensión (formato IELTS/TOEFL). Solo usa vocabulario de temas que ya
-        viste. Desde el tema 9 las preguntas van en inglés, como en el examen real.
+        Lee el texto y responde las preguntas de comprensión (formato IELTS/CELPIP).{' '}
+        {nivel === 'A2'
+          ? 'En A2 las preguntas van en inglés desde el tema 1.'
+          : 'Desde el tema 9 las preguntas van en inglés, como en el examen real.'}
       </p>
 
-      {/* La chuleta se ofrece desde el tema 9, que es donde los enunciados dejan de estar en
-          español; antes solo sería ruido. */}
-      {temaSel >= 9 && <PalabrasDeExamen temaActual={temaActual} />}
+      {enIngles && <PalabrasDeExamen temaActual={temaActual} />}
 
       {!pack ? (
         <p className="tarjeta text-slate-500 dark:text-slate-400">

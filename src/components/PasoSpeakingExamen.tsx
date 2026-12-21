@@ -1,24 +1,23 @@
 import type { TareaSpeaking } from '../data/tareasSpeaking'
+import type { NivelCurso } from '../types'
 import { construirPromptTarea, vocabularioDesbloqueado } from '../lib/speaking'
 import CopiarPrompt from './CopiarPrompt'
 import Autoevaluacion from './Autoevaluacion'
 
-// Speaking de examen: plantea una tarea real estilo CELPIP con su prompt listo para pegar en
-// una IA con voz; luego el estudiante se autocalifica con un checklist específico de esa tarea.
-// La app nunca llama a ninguna IA por su cuenta — el prompt se copia y se pega fuera.
 export default function PasoSpeakingExamen({
   tarea,
   tema,
   meta,
+  nivel = 'A1',
   onDone
 }: {
   tarea: TareaSpeaking
   tema: number
-  /** Qué se decide con esta prueba; la IA cierra diciendo LISTO ✅ o AÚN NO ⏳. */
   meta: string
+  nivel?: NivelCurso
   onDone: (nota: number) => void
 }) {
-  const prompt = construirPromptTarea(tarea, vocabularioDesbloqueado(tema), meta)
+  const prompt = construirPromptTarea(tarea, vocabularioDesbloqueado(tema, nivel), meta, nivel)
 
   const checklist = [
     'Respondí a lo que pedía la tarea, sin irme por las ramas',

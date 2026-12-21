@@ -1,180 +1,180 @@
 {
- "tema": 7,
- "titulo": "Preposiciones de tiempo in/on/at y ordinales",
- "regla": "Preposiciones de tiempo: 'in' con meses y estaciones (in July, in summer), 'on' con días y fechas (on Monday, on May 3rd), 'at' con horas (at seven, at noon). El fin de semana va con 'on' en inglés americano (on the weekend); 'at the weekend' es británico. Para las fechas se usan ordinales: first, second, third… (en Norteamérica May 3rd se dice 'May third'; 'the third of May' es británico).",
- "pronunciacion": "Wednesday se pronuncia 'WENZ-day' — la primera 'd' es muda.",
- "trampa": "No uses 'in' con los días: es 'on Monday', nunca 'in Monday'.",
- "ejemplos": [
-  {
-   "frase": "I study on Monday.",
-   "traduccion": "Estudio el lunes.",
-   "comoSeLee": "ai stádi on mándei"
-  },
-  {
-   "frase": "My birthday is in July.",
-   "traduccion": "Mi cumpleaños es en julio.",
-   "comoSeLee": "mai bérzdei is in yulái"
-  },
-  {
-   "frase": "See you on the weekend.",
-   "traduccion": "Nos vemos el fin de semana.",
-   "comoSeLee": "sí iu on de uíkend"
-  }
- ],
- "ejercicios": [
-  {
-   "tipo": "hueco",
-   "enunciado": "My birthday is ___ January.",
-   "respuesta": "in"
-  },
-  {
-   "tipo": "hueco",
-   "enunciado": "I work ___ Monday.",
-   "respuesta": "on"
-  },
-  {
-   "tipo": "hueco",
-   "enunciado": "I am with my family ___ the weekend.",
-   "respuesta": "on"
-  },
-  {
-   "tipo": "hueco",
-   "enunciado": "My birthday is ___ March.",
-   "respuesta": "in"
-  },
-  {
-   "tipo": "opcion_multiple",
-   "enunciado": "See you ___ Friday.",
-   "opciones": [
-    "on",
-    "at",
-    "in"
-   ],
-   "respuesta": "on"
-  },
-  {
-   "tipo": "opcion_multiple",
-   "enunciado": "El ordinal de 3 es:",
-   "opciones": [
-    "threeth",
-    "third",
-    "three"
-   ],
-   "respuesta": "third"
-  },
-  {
-   "tipo": "opcion_multiple",
-   "enunciado": "I come to Canada ___ 2026.",
-   "opciones": [
-    "on",
-    "at",
-    "in"
-   ],
-   "respuesta": "in"
-  },
-  {
-   "tipo": "ordenar",
-   "enunciado": "Ordena: mi cumpleaños es en mayo.",
-   "opciones": [
-    "my",
-    "birthday",
-    "is",
-    "in",
-    "May"
-   ],
-   "respuesta": "my birthday is in May"
-  },
-  {
-   "tipo": "ordenar",
-   "enunciado": "Ordena: nos vemos el lunes.",
-   "opciones": [
-    "see",
-    "you",
-    "on",
-    "Monday"
-   ],
-   "respuesta": "see you on Monday"
-  },
-  {
-   "tipo": "ordenar",
-   "enunciado": "Ordena: trabajo el fin de semana.",
-   "opciones": [
-    "I",
-    "work",
-    "on",
-    "the",
-    "weekend"
-   ],
-   "respuesta": "I work on the weekend"
-  },
-  {
-   "tipo": "corregir_error",
-   "enunciado": "I work in Monday.",
-   "respuesta": "I work on Monday."
-  },
-  {
-   "tipo": "corregir_error",
-   "enunciado": "My birthday is on July.",
-   "respuesta": "My birthday is in July."
-  },
-  {
-   "tipo": "corregir_error",
-   "enunciado": "See you at Friday.",
-   "respuesta": "See you on Friday."
-  },
-  {
-   "tipo": "traducir",
-   "enunciado": "Nos vemos el lunes.",
-   "respuesta": "See you on Monday.",
-   "aceptadas": [
-    "see you on monday"
-   ]
-  },
-  {
-   "tipo": "traducir",
-   "enunciado": "Mi cumpleaños es en mayo.",
-   "respuesta": "My birthday is in May.",
-   "aceptadas": [
-    "my birthday is in may"
-   ]
-  }
- ],
- "dias": [
-  {
-   "titulo": "in, on y at con el tiempo",
-   "regla": "'in' con meses, estaciones y años (in July, in summer, in 2026); 'on' con días y fechas (on Monday, on May 3rd); 'at' con horas (at seven, at noon). Es una de las cosas que más se equivoca al principio, así que va de memoria.",
-   "trampa": "'in Monday' y 'on July' están al revés: el día lleva ON y el mes lleva IN.",
-   "ejemplos": [
-    0,
-    1
-   ],
-   "ejercicios": [
-    0,
-    1,
-    3,
-    4,
-    7,
-    8,
-    10,
-    11
-   ]
-  },
-  {
-   "titulo": "El fin de semana y los ordinales de las fechas",
-   "regla": "El fin de semana va con 'on' en inglés americano: 'on the weekend' ('at the weekend' es británico). Y las fechas se dicen con ORDINALES, no con números normales: first, second, third, fourth… — May 3rd en EE.UU. y Canadá se lee 'May third' ('the third of May' es más británico).",
-   "trampa": "Tú vas a EE.UU. y Canadá: di 'on the weekend'. Y el día del mes es ordinal: 'May third', no 'May three'.",
-   "ejemplos": [
-    2
-   ],
-   "ejercicios": [
-    2,
-    5,
-    6,
-    9,
-    12,
-    13,
-    14
-   ]
-  }
- ]
+  "tema": 7,
+  "titulo": "Preposiciones de tiempo in/on/at y ordinales",
+  "regla": "Preposiciones de tiempo: 'in' con meses y estaciones (in July, in summer), 'on' con días y fechas (on Monday, on May 3rd), 'at' con horas (at seven, at noon). El fin de semana va con 'on' en inglés americano (on the weekend); 'at the weekend' es británico. Para las fechas se usan ordinales: first, second, third… (en Norteamérica May 3rd se dice 'May third'; 'the third of May' es británico).\n\n**Cómo se dicen los años:** se parten en dos mitades: **1998** = *nineteen ninety-eight*, **2026** = *twenty twenty-six* (del 2000 al 2009: *two thousand five*).",
+  "pronunciacion": "Wednesday se pronuncia 'WENZ-day' — la primera 'd' es muda.",
+  "trampa": "No uses 'in' con los días: es 'on Monday', nunca 'in Monday'.",
+  "ejemplos": [
+    {
+      "frase": "I study on Monday.",
+      "traduccion": "Estudio el lunes.",
+      "comoSeLee": "ai stádi on mándei"
+    },
+    {
+      "frase": "My birthday is in July.",
+      "traduccion": "Mi cumpleaños es en julio.",
+      "comoSeLee": "mai bérzdei is in yulái"
+    },
+    {
+      "frase": "See you on the weekend.",
+      "traduccion": "Nos vemos el fin de semana.",
+      "comoSeLee": "sí iu on de uíkend"
+    }
+  ],
+  "ejercicios": [
+    {
+      "tipo": "hueco",
+      "enunciado": "My birthday is ___ January.",
+      "respuesta": "in"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I work ___ Monday.",
+      "respuesta": "on"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "I am with my family ___ the weekend.",
+      "respuesta": "on"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My birthday is ___ March.",
+      "respuesta": "in"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "See you ___ Friday.",
+      "opciones": [
+        "on",
+        "at",
+        "in"
+      ],
+      "respuesta": "on"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "El ordinal de 3 es:",
+      "opciones": [
+        "threeth",
+        "third",
+        "three"
+      ],
+      "respuesta": "third"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I come to Canada ___ 2026.",
+      "opciones": [
+        "on",
+        "at",
+        "in"
+      ],
+      "respuesta": "in"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: mi cumpleaños es en mayo.",
+      "opciones": [
+        "my",
+        "birthday",
+        "is",
+        "in",
+        "May"
+      ],
+      "respuesta": "my birthday is in May"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: nos vemos el lunes.",
+      "opciones": [
+        "see",
+        "you",
+        "on",
+        "Monday"
+      ],
+      "respuesta": "see you on Monday"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: trabajo el fin de semana.",
+      "opciones": [
+        "I",
+        "work",
+        "on",
+        "the",
+        "weekend"
+      ],
+      "respuesta": "I work on the weekend"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "I work in Monday.",
+      "respuesta": "I work on Monday."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My birthday is on July.",
+      "respuesta": "My birthday is in July."
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "See you at Friday.",
+      "respuesta": "See you on Friday."
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Nos vemos el lunes.",
+      "respuesta": "See you on Monday.",
+      "aceptadas": [
+        "see you on monday"
+      ]
+    },
+    {
+      "tipo": "traducir",
+      "enunciado": "Mi cumpleaños es en mayo.",
+      "respuesta": "My birthday is in May.",
+      "aceptadas": [
+        "my birthday is in may"
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "titulo": "in, on y at con el tiempo",
+      "regla": "'in' con meses, estaciones y años (in July, in summer, in 2026); 'on' con días y fechas (on Monday, on May 3rd); 'at' con horas (at seven, at noon). Es una de las cosas que más se equivoca al principio, así que va de memoria.",
+      "trampa": "'in Monday' y 'on July' están al revés: el día lleva ON y el mes lleva IN.",
+      "ejemplos": [
+        0,
+        1
+      ],
+      "ejercicios": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "titulo": "El fin de semana y los ordinales de las fechas",
+      "regla": "El fin de semana va con 'on' en inglés americano: 'on the weekend' ('at the weekend' es británico). Y las fechas se dicen con ORDINALES, no con números normales: first, second, third, fourth… — May 3rd en EE.UU. y Canadá se lee 'May third' ('the third of May' es más británico).",
+      "trampa": "Tú vas a EE.UU. y Canadá: di 'on the weekend'. Y el día del mes es ordinal: 'May third', no 'May three'.",
+      "ejemplos": [
+        2
+      ],
+      "ejercicios": [
+        2,
+        5,
+        6,
+        9,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
 }

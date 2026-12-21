@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
-import { vocabPacks, getVocabPack, abreviacionesPack, existeConcepto, conceptoPorId } from '../data/packs'
+import { todosLosVocabPacks, getVocabPack, abreviacionesPack, existeConcepto, conceptoPorId } from '../data/packs'
 import { hablar } from '../lib/audio'
 import { baraja, preguntaProduccionActiva } from '../lib/preguntas'
 import { guardarErroresImportados, toggleErrorDominado, borrarErrorPropio } from '../lib/errores'
@@ -45,7 +45,7 @@ export default function Aprendidas() {
   const erroresTodos = useLiveQuery(() => db.erroresPropios.orderBy('fecha').reverse().toArray(), [], [])
   const errores = erroresTodos.filter((e) => !e.descartado)
 
-  const [abierto, setAbierto] = useState<number | null>(null)
+  const [abierto, setAbierto] = useState<string | null>(null)
   const [tandaProduccion, setTandaProduccion] = useState<Pregunta[] | null>(null)
   const [resProduccion, setResProduccion] = useState<{ aciertos: number; total: number } | null>(null)
   const [textoErrores, setTextoErrores] = useState('')
@@ -58,8 +58,10 @@ export default function Aprendidas() {
   )
 
   const porId = new Map(palabras.map((p) => [p.id, p]))
-  const temas = vocabPacks
-    .map((pack) => ({
+  const temas = todosLosVocabPacks
+    .map(({ nivel, pack }) => ({
+      clave: `${nivel}-${pack.tema}`,
+      nivel,
       tema: pack.tema,
       titulo: pack.titulo,
       conceptos: pack.conceptos.filter((c) => porId.has(c.id))
@@ -279,21 +281,24 @@ export default function Aprendidas() {
           </p>
 
           {temas.map((t) => (
-            <div key={t.tema} className="tarjeta">
+            <div key={t.clave} className="tarjeta">
               <button
-                onClick={() => setAbierto(abierto === t.tema ? null : t.tema)}
+                onClick={() => setAbierto(abierto === t.clave ? null : t.clave)}
                 className="flex w-full items-center gap-2 text-left"
               >
+                <span className="rounded-full bg-indigo-100 px-1.5 py-0.5 text-[10px] font-extrabold text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-200">
+                  {t.nivel}
+                </span>
                 <span className="text-sm font-bold">
                   Tema {t.tema} — {t.titulo}
                 </span>
                 <span className="ml-auto text-xs text-slate-400">
-                  {t.conceptos.length}/{getVocabPack(t.tema)?.conceptos.length}
+                  {t.conceptos.length}/{getVocabPack(t.tema, t.nivel)?.conceptos.length}
                 </span>
-                <span className="text-slate-400">{abierto === t.tema ? '▲' : '▼'}</span>
+                <span className="text-slate-400">{abierto === t.clave ? '▲' : '▼'}</span>
               </button>
 
-              {abierto === t.tema && (
+              {abierto === t.clave && (
                 <div className="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-3 dark:border-slate-700">
                   {t.conceptos.map((c) => {
                     const est = porId.get(c.id)!

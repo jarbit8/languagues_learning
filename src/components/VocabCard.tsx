@@ -42,10 +42,42 @@ export default function VocabCard({
                 🔊
               </button>
             </div>
-            {concepto.pron && (
+            {(concepto.pron || concepto.ipa) && (
               <span className="text-xs tracking-wide text-slate-400 dark:text-slate-500">
-                / {concepto.pron} /
+                {concepto.pron && `/ ${concepto.pron} /`}
+                {concepto.pron && concepto.ipa ? ' · ' : ''}
+                {concepto.ipa && <span className="font-mono text-indigo-500 dark:text-indigo-300">{concepto.ipa}</span>}
               </span>
+            )}
+            {(concepto.pasado || concepto.participio) && (
+              <div className="mt-1 flex flex-wrap items-center gap-2 rounded-lg bg-violet-50 px-2.5 py-1.5 text-xs dark:bg-violet-950/40">
+                <span className="font-semibold text-violet-800 dark:text-violet-200">
+                  {concepto.pasado && (
+                    <>
+                      Pasado: <b className="font-bold">{concepto.pasado}</b>
+                    </>
+                  )}
+                  {concepto.pasado && concepto.participio ? ' · ' : ''}
+                  {concepto.participio && (
+                    <>
+                      Participio: <b className="font-bold">{concepto.participio}</b>
+                    </>
+                  )}
+                </span>
+                <button
+                  onClick={() =>
+                    hablar(
+                      [concepto.texto.replace(/^to\s+/i, ''), concepto.pasado, concepto.participio]
+                        .filter(Boolean)
+                        .join(', ')
+                    )
+                  }
+                  aria-label="Escuchar formas del verbo"
+                  className="ml-auto text-sm"
+                >
+                  🔊
+                </button>
+              </div>
             )}
             {/* Buena parte de estas tarjetas son frases hechas y traducirlas palabra por
                 palabra da otra cosa (you're welcome = "eres bienvenido"). Se enseña el

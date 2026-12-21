@@ -1,339 +1,339 @@
 {
- "tema": 17,
- "textos": [
-  {
-   "titulo": "Cómo llega Ana al trabajo",
-   "texto": "Ana works in a school far from her house, so she never goes on foot. Every morning she takes the bus at the stop near the park. The bus is slow, but the ticket is cheap. She reads a book on the bus. When there is a lot of traffic she prefers the subway: it is very fast. The subway station is near the square, next to the traffic light. Paul has a car and he drives very well, but the road is very slow in the morning. Laura has a bike and she goes to the library on it. In summer Ana takes her bike too, because the road near the park is beautiful. She always has a map of the city in her bag: when she needs a street, she reads the map. On Saturday she takes a taxi with Laura, and on Sunday they walk: the stores are near and you can cross the square on foot.",
-   "preguntas": [
+  "tema": 17,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "How does Ana go to work every morning?",
-     "opciones": [
-      "by car",
-      "on foot",
-      "by bus"
-     ],
-     "respuesta": "by bus"
+      "titulo": "Cómo llega Ana al trabajo",
+      "texto": "Ana works in a school far from her house, so she never goes on foot. Every morning she takes the bus at the stop near the park. The bus is slow, but the ticket is cheap. She reads a book on the bus. When there is a lot of traffic she prefers the subway: it is very fast. The subway station is near the square, next to the traffic light. Paul has a car and he drives very well, but the road is very slow in the morning. Laura has a bike and she goes to the library on it. In summer Ana takes her bike too, because the road near the park is beautiful. She always has a map of the city in her bag: when she needs a street, she reads the map. On Saturday she takes a taxi with Laura, and on Sunday they walk: the stores are near and you can cross the square on foot.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Ana go to work every morning?",
+          "opciones": [
+            "by car",
+            "on foot",
+            "by bus"
+          ],
+          "respuesta": "by bus"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The bus ticket is expensive.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Ana take when there is a lot of traffic?",
+          "respuesta": "the subway",
+          "aceptadas": [
+            "subway"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who drives a car?",
+          "opciones": [
+            "Paul",
+            "Ana",
+            "Laura"
+          ],
+          "respuesta": "Paul"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura's bike is new.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana has a map of the city in her bag.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Ana take her bike in summer?",
+          "opciones": [
+            "the bus ticket is very expensive",
+            "the road near the park is beautiful",
+            "the subway station is very far"
+          ],
+          "respuesta": "the road near the park is beautiful"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "On Sunday Ana and Laura take a taxi.",
+          "respuesta": "falso"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "The bus ticket is expensive.",
-     "respuesta": "falso"
+      "titulo": "Del centro a la estación",
+      "texto": "Paul is in the city center and he wants to go to the station. Where is the station? It is not far: you can go on foot in fifteen minutes. From the square Paul goes straight and he crosses the street at the traffic light. Then he turns left at the corner of the bank. He continues straight on the sidewalk for five minutes, and after the church he turns right. The station is next to the park. There Paul buys a ticket for the train. The train is fast: it goes to the airport in twenty minutes. On the road there are many cars, a bus and two motorcycles, so a taxi is very slow today. Paul prefers the train. His friend Lee takes the subway, because the subway stop is near his house. In this city you can go from one place to another place by bus, by train, by subway, by taxi or on foot.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many minutes on foot is the station?",
+          "respuesta": "fifteen",
+          "aceptadas": [
+            "15",
+            "fifteen minutes"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does Paul turn left?",
+          "opciones": [
+            "at the corner of the church",
+            "at the corner of the station",
+            "at the corner of the bank"
+          ],
+          "respuesta": "at the corner of the bank"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The station is next to the park.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why is a taxi slow today?",
+          "opciones": [
+            "there are many cars on the road",
+            "the road to the station is closed",
+            "the taxi stop is very far from here"
+          ],
+          "respuesta": "there are many cars on the road"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The train goes to the airport in twenty minutes.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The ticket for the train is expensive.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Lee take?",
+          "respuesta": "the subway",
+          "aceptadas": [
+            "subway"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Paul prefer?",
+          "opciones": [
+            "the taxi",
+            "the train",
+            "the bus"
+          ],
+          "respuesta": "the train"
+        }
+      ]
     },
     {
-     "tipo": "completar_dato",
-     "enunciado": "What does Ana take when there is a lot of traffic?",
-     "respuesta": "the subway",
-     "aceptadas": [
-      "subway"
-     ]
+      "titulo": "En bicicleta por la ciudad",
+      "texto": "Laura has a red bike and she goes to all the places on it. She never takes the bus, because the ticket is expensive and the bus is very slow. Every morning she goes out at seven. From her house she turns right and she continues straight for ten minutes. At the corner of the pharmacy there is a traffic light: she stops there and she crosses the street. Then she turns left and she goes to the school on the road near the park. It is not good to go by bike on the sidewalk, so Laura is always on the road. She goes fast, but the cars go faster. On Sunday she takes her bike to the zoo with Ana. Ana does not have a bike: she takes a taxi or she goes on foot. In winter Laura takes the subway, because the road is not good for a bike.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Laura not take the bus?",
+          "opciones": [
+            "she does not have money for the bus ticket",
+            "the bus stop is very far from her house",
+            "the ticket is expensive and the bus is slow"
+          ],
+          "respuesta": "the ticket is expensive and the bus is slow"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does Laura go out?",
+          "respuesta": "at seven",
+          "aceptadas": [
+            "seven",
+            "7"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura goes by bike on the sidewalk.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is at the corner of the pharmacy?",
+          "opciones": [
+            "a traffic light",
+            "a bus stop and a bank",
+            "Laura's school"
+          ],
+          "respuesta": "a traffic light"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana has a bike too.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura's bike is expensive.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Laura take in winter?",
+          "opciones": [
+            "a taxi",
+            "the subway",
+            "the bus"
+          ],
+          "respuesta": "the subway"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The cars go faster than Laura's bike.",
+          "respuesta": "verdadero"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "Who drives a car?",
-     "opciones": [
-      "Paul",
-      "Ana",
-      "Laura"
-     ],
-     "respuesta": "Paul"
+      "titulo": "Un viaje corto",
+      "texto": "On Saturday Ana and Paul go to another city, two hours from here. First they take the subway to the station: the subway is fast and the ticket is not expensive. At the station they buy two tickets for the train at nine. The train is slow, but you can read and eat on it. In the other city they do not take a bus: they have a map and they go on foot. From the station they turn right, they cross a big square and they continue straight. At the corner of the museum they turn left. There is a hotel near the church and a café next to it. After lunch they take a boat for one hour. The boat is very slow, but the city is beautiful from it. At six they take the train again. Paul wants to come back by plane, but the plane is very expensive.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How do they go to the station?",
+          "opciones": [
+            "on foot",
+            "by bus",
+            "by subway"
+          ],
+          "respuesta": "by subway"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time is the train?",
+          "respuesta": "at nine",
+          "aceptadas": [
+            "nine",
+            "9"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "In the other city they take a bus.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where do they turn left?",
+          "opciones": [
+            "at the corner of the museum",
+            "at the corner of the church",
+            "at the corner of the station"
+          ],
+          "respuesta": "at the corner of the museum"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The boat is fast.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "They eat in the café next to the hotel.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long is the boat?",
+          "respuesta": "one hour",
+          "aceptadas": [
+            "an hour",
+            "one hour"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do they not come back by plane?",
+          "opciones": [
+            "it is very slow",
+            "it is very expensive",
+            "there is no plane"
+          ],
+          "respuesta": "it is very expensive"
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Laura's bike is new.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana has a map of the city in her bag.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why does Ana take her bike in summer?",
-     "opciones": [
-      "the bus ticket is very expensive",
-      "the road near the park is beautiful",
-      "the subway station is very far"
-     ],
-     "respuesta": "the road near the park is beautiful"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "On Sunday Ana and Laura take a taxi.",
-     "respuesta": "falso"
+      "titulo": "Examen · Cómo se mueve Marie",
+      "texto": "Marie works in a hospital far from her house. She does not have a car and she does not drive, so every morning she takes the bus at the stop near her street. The bus is slow, but the ticket is cheap. When she is late she prefers the subway: it is very fast. From the subway stop she goes straight for five minutes, she crosses the street at the traffic light and she turns right at the corner of the pharmacy. The hospital is next to the park. On Saturday Marie takes her bike: on the road near the park there are not many cars. She never goes on the sidewalk with the bike. On Sunday she goes to another city by train, and she always has a map in her bag. Marie does not take a taxi: it is very expensive.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Marie go to work every morning?",
+          "opciones": [
+            "by car",
+            "by bike",
+            "by bus"
+          ],
+          "respuesta": "by bus"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie drives a car.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Marie take when she is late?",
+          "respuesta": "the subway",
+          "aceptadas": [
+            "subway"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does Marie turn right?",
+          "opciones": [
+            "at the corner of the pharmacy",
+            "at the traffic light in her street",
+            "at the corner of the hospital"
+          ],
+          "respuesta": "at the corner of the pharmacy"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The hospital is next to the park.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie's bike is red.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How does Marie go to another city on Sunday?",
+          "respuesta": "by train",
+          "aceptadas": [
+            "train",
+            "the train"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Marie not take a taxi?",
+          "opciones": [
+            "she prefers the bike",
+            "it is very expensive",
+            "it is very slow"
+          ],
+          "respuesta": "it is very expensive"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "Del centro a la estación",
-   "texto": "Paul is in the city center and he wants to go to the station. Where is the station? It is not far: you can go on foot in fifteen minutes. From the square Paul goes straight and he crosses the street at the traffic light. Then he turns left at the corner of the bank. He continues straight on the sidewalk for five minutes, and after the church he turns right. The station is next to the park. There Paul buys a ticket for the train. The train is fast: it goes to the airport in twenty minutes. On the road there are many cars, a bus and two motorcycles, so a taxi is very slow today. Paul prefers the train. His friend Lee takes the subway, because the subway stop is near his house. In this city you can go from one place to another place by bus, by train, by subway, by taxi or on foot.",
-   "preguntas": [
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How many minutes on foot is the station?",
-     "respuesta": "fifteen",
-     "aceptadas": [
-      "15",
-      "fifteen minutes"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where does Paul turn left?",
-     "opciones": [
-      "at the corner of the church",
-      "at the corner of the station",
-      "at the corner of the bank"
-     ],
-     "respuesta": "at the corner of the bank"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "The station is next to the park.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why is a taxi slow today?",
-     "opciones": [
-      "there are many cars on the road",
-      "the road to the station is closed",
-      "the taxi stop is very far from here"
-     ],
-     "respuesta": "there are many cars on the road"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "The train goes to the airport in twenty minutes.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "The ticket for the train is expensive.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What does Lee take?",
-     "respuesta": "the subway",
-     "aceptadas": [
-      "subway"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does Paul prefer?",
-     "opciones": [
-      "the taxi",
-      "the train",
-      "the bus"
-     ],
-     "respuesta": "the train"
-    }
-   ]
-  },
-  {
-   "titulo": "En bicicleta por la ciudad",
-   "texto": "Laura has a red bike and she goes to all the places on it. She never takes the bus, because the ticket is expensive and the bus is very slow. Every morning she goes out at seven. From her house she turns right and she continues straight for ten minutes. At the corner of the pharmacy there is a traffic light: she stops there and she crosses the street. Then she turns left and she goes to the school on the road near the park. It is not good to go by bike on the sidewalk, so Laura is always on the road. She goes fast, but the cars go faster. On Sunday she takes her bike to the zoo with Ana. Ana does not have a bike: she takes a taxi or she goes on foot. In winter Laura takes the subway, because the road is not good for a bike.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why does Laura not take the bus?",
-     "opciones": [
-      "she does not have money for the bus ticket",
-      "the bus stop is very far from her house",
-      "the ticket is expensive and the bus is slow"
-     ],
-     "respuesta": "the ticket is expensive and the bus is slow"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What time does Laura go out?",
-     "respuesta": "at seven",
-     "aceptadas": [
-      "seven",
-      "7"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Laura goes by bike on the sidewalk.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What is at the corner of the pharmacy?",
-     "opciones": [
-      "a traffic light",
-      "a bus stop and a bank",
-      "Laura's school"
-     ],
-     "respuesta": "a traffic light"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana has a bike too.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Laura's bike is expensive.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does Laura take in winter?",
-     "opciones": [
-      "a taxi",
-      "the subway",
-      "the bus"
-     ],
-     "respuesta": "the subway"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "The cars go faster than Laura's bike.",
-     "respuesta": "verdadero"
-    }
-   ]
-  },
-  {
-   "titulo": "Un viaje corto",
-   "texto": "On Saturday Ana and Paul go to another city, two hours from here. First they take the subway to the station: the subway is fast and the ticket is not expensive. At the station they buy two tickets for the train at nine. The train is slow, but you can read and eat on it. In the other city they do not take a bus: they have a map and they go on foot. From the station they turn right, they cross a big square and they continue straight. At the corner of the museum they turn left. There is a hotel near the church and a café next to it. After lunch they take a boat for one hour. The boat is very slow, but the city is beautiful from it. At six they take the train again. Paul wants to come back by plane, but the plane is very expensive.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "How do they go to the station?",
-     "opciones": [
-      "on foot",
-      "by bus",
-      "by subway"
-     ],
-     "respuesta": "by subway"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What time is the train?",
-     "respuesta": "at nine",
-     "aceptadas": [
-      "nine",
-      "9"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "In the other city they take a bus.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where do they turn left?",
-     "opciones": [
-      "at the corner of the museum",
-      "at the corner of the church",
-      "at the corner of the station"
-     ],
-     "respuesta": "at the corner of the museum"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "The boat is fast.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "They eat in the café next to the hotel.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How long is the boat?",
-     "respuesta": "one hour",
-     "aceptadas": [
-      "an hour",
-      "one hour"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why do they not come back by plane?",
-     "opciones": [
-      "it is very slow",
-      "it is very expensive",
-      "there is no plane"
-     ],
-     "respuesta": "it is very expensive"
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · Cómo se mueve Marie",
-   "texto": "Marie works in a hospital far from her house. She does not have a car and she does not drive, so every morning she takes the bus at the stop near her street. The bus is slow, but the ticket is cheap. When she is late she prefers the subway: it is very fast. From the subway stop she goes straight for five minutes, she crosses the street at the traffic light and she turns right at the corner of the pharmacy. The hospital is next to the park. On Saturday Marie takes her bike: on the road near the park there are not many cars. She never goes on the sidewalk with the bike. On Sunday she goes to another city by train, and she always has a map in her bag. Marie does not take a taxi: it is very expensive.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "How does Marie go to work every morning?",
-     "opciones": [
-      "by car",
-      "by bike",
-      "by bus"
-     ],
-     "respuesta": "by bus"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie drives a car.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What does Marie take when she is late?",
-     "respuesta": "the subway",
-     "aceptadas": [
-      "subway"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where does Marie turn right?",
-     "opciones": [
-      "at the corner of the pharmacy",
-      "at the traffic light in her street",
-      "at the corner of the hospital"
-     ],
-     "respuesta": "at the corner of the pharmacy"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "The hospital is next to the park.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie's bike is red.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How does Marie go to another city on Sunday?",
-     "respuesta": "by train",
-     "aceptadas": [
-      "train",
-      "the train"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why does Marie not take a taxi?",
-     "opciones": [
-      "she prefers the bike",
-      "it is very expensive",
-      "it is very slow"
-     ],
-     "respuesta": "it is very expensive"
-    }
-   ]
-  }
- ]
+  ]
 }

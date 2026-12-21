@@ -1,25 +1,13 @@
-import type { ConsignaWriting } from '../types'
+import type { ConsignaWriting, NivelCurso } from '../types'
 import { gramaticaDelTema, vocabularioDesbloqueado } from './speaking'
 
-// CORRECCIÓN DE ESCRITURA POR IA (2026-09-08, él: "lo de escribir corrige, y ese texto te lo
-// voy a pasar a ti y tú calificarás qué tal lo hice; tú me debes decir si marco la casilla, ya
-// que la IA me aprobó que está bien mi texto. Así como el de hablar").
-//
-// Antes escribía, veía la respuesta modelo y se autocalificaba con un checklist: era él
-// puntuándose a sí mismo, que es justo lo que no sirve para detectar un error que no sabes que
-// tienes. Ahora su texto entra dentro de un prompt copiable y quien decide es la IA, con el
-// mismo veredicto LISTO/AÚN NO que ya usa hablar. La app sigue sin llamar a ninguna IA: el
-// prompt se copia y se pega fuera.
-//
-// LA CORRECCIÓN VA EN ESPAÑOL, al revés que el tutor de hablar, que es inmersión total. No es
-// una incoherencia: con las 34 palabras que conoce en el tema 1 no se puede explicar en inglés
-// por qué falta el sujeto de una oración. Corregir es metalenguaje, como el veredicto.
+// CORRECCIÓN DE ESCRITURA POR IA CON RÚBRICA NUMÉRICA (actualizado 2026-12-20):
+// Evalúa con 5 criterios ponderados (Gramática 30%, Vocabulario 25%, Consigna 20%,
+// Coherencia 15%, Ortografía/puntuación 10%) para devolver un PUNTAJE real de 0 a 100,
+// el bloque ERRORES_PARA_GUARDAR (que la app importa automáticamente) y el VEREDICTO.
 
-// El checklist de la consigna deja de ser una casilla que marca él y pasa a ser el criterio
-// con el que corrige la IA: son las condiciones escritas para ESA consigna, así que sirven
-// mejor ahí que como autoevaluación.
 function bloqueVeredictoEscritura(meta: string): string {
-  return `\n\nDECISIÓN FINAL — es la parte más importante: esto decide ${meta}. Cierra SIEMPRE con el veredicto, en este formato exacto:\nVEREDICTO: LISTO ✅   (o bien)   VEREDICTO: AÚN NO ⏳\ny debajo UNA sola frase: si es LISTO, qué es lo que ya domina; si es AÚN NO, exactamente qué tiene que arreglar antes de volver a escribirlo.\nDi LISTO solo si cumple casi todo esto: hace lo que la consigna pide, está dentro del límite de palabras, se entiende de principio a fin, usa la gramática del tema sin errores graves, y no hay palabras en español ni inventadas. Una falta de ortografía suelta no lo tumba; un verbo mal conjugado, una frase sin sujeto o no responder a lo que se pedía, sí.\nSé honesto y exigente: si todavía no está, dile AÚN NO. Aprobarlo antes de tiempo no le hace ningún favor, porque se va a encontrar el problema más adelante.`
+  return `\n\nDECISIÓN FINAL — es la parte más importante: esto decide ${meta}. Cierra SIEMPRE con estas dos líneas exactas al final:\nPUNTAJE: [número entero 0-100]/100\nVEREDICTO: LISTO ✅   (si puntaje ≥ 75 y cumple la consigna)   o bien   VEREDICTO: AÚN NO ⏳\ny debajo UNA sola frase en español: si es LISTO, qué es lo que ya domina; si es AÚN NO, exactamente qué tiene que arreglar antes de volver a escribirlo.\nSé honesto y exigente: un verbo mal conjugado grave, una frase sin sujeto o no responder lo pedido bajan el puntaje; una tilde o falta menor aislada no lo tumba.`
 }
 
 export function construirPromptCorreccion(
@@ -27,15 +15,16 @@ export function construirPromptCorreccion(
   tema: number,
   dia: 1 | 2,
   texto: string,
-  meta: string
+  meta: string,
+  nivel: NivelCurso = 'A1'
 ): string {
-  const gramatica = gramaticaDelTema(tema, dia)
-  return `Eres un corrector de inglés escrito de nivel A1, con el criterio de un examinador de IELTS/TOEFL. Te paso una consigna y el texto que escribió el estudiante, y lo corriges tú: no le pidas que lo reescriba antes de corregirlo.
+  const gramatica = gramaticaDelTema(tema, dia, nivel)
+  return `Eres un corrector de inglés escrito norteamericano (EE.UU./Canadá) de nivel ${nivel}, con criterio de examinador de CELPIP-General / IELTS General Training. Te paso una consigna y el texto que escribió el estudiante; corrígelo directamente sin pedirle que lo reescriba antes.
 
 LA CONSIGNA: ${consigna.consigna}
 LÍMITE: entre ${consigna.minPalabras} y ${consigna.maxPalabras} palabras.
 LO QUE EL TEXTO TIENE QUE CUMPLIR: ${consigna.checklist.join(' · ')}
-${gramatica ? `GRAMÁTICA QUE ESTÁ PRACTICANDO: ${gramatica}\n` : ''}EL ESTUDIANTE SOLO CONOCE ESTAS PALABRAS, así que no le corrijas metiéndole otras: ${vocabularioDesbloqueado(tema)}
+${gramatica ? `GRAMÁTICA QUE ESTÁ PRACTICANDO: ${gramatica}\n` : ''}CONTEXTO DE VOCABULARIO DEL ESTUDIANTE: ${vocabularioDesbloqueado(tema, nivel)}
 
 SU TEXTO:
 """
@@ -44,10 +33,29 @@ ${texto.trim()}
 
 Contéstame en ESPAÑOL (esto es corrección, no práctica del idioma) y en este orden:
 1) UNA cosa concreta que hizo bien.
-2) LOS ERRORES, máximo 6, uno por línea, con esta forma: lo que escribió → cómo se dice bien → por qué, en una frase corta. Di de cada uno si es de gramática, de vocabulario o de ortografía. Si no hay errores, dilo claramente en vez de inventarte alguno.
-3) SU TEXTO REESCRITO BIEN en inglés norteamericano natural, sin salirte de las palabras que él conoce, para que compare línea a línea.
-4) Cuántas palabras tiene su texto y si entra en el límite.
-5) Si hubo errores, añade un bloque copiable exacto con una línea por error para que lo pegue en el cuaderno de errores de su app:
+2) RÚBRICA NUMÉRICA (suma máx. 100):
+   - Gramática (0–30)
+   - Vocabulario y naturalidad norteamericana (0–25)
+   - Cumplimiento de la consigna y límite de palabras (0–20)
+   - Coherencia y conexión de ideas (0–15)
+   - Ortografía y puntuación (0–10)
+3) LOS ERRORES, máximo 6, uno por línea: lo que escribió → cómo se dice bien → por qué (en una frase corta). Di si es de gramática, vocabulario u ortografía. Si no hay errores, dilo claramente.
+4) SU TEXTO REESCRITO BIEN en inglés norteamericano natural de nivel ${nivel}, para que compare línea a línea.
+5) Si hubo errores, añade este bloque copiable exacto para importar automáticamente a su cuaderno de errores:
 ERRORES_PARA_GUARDAR:
 ❌ lo que escribió | ✅ forma correcta | 💡 regla corta${bloqueVeredictoEscritura(meta)}`
+}
+
+// Extrae `PUNTAJE: NN/100` y `VEREDICTO: LISTO / AÚN NO` de la respuesta pegada de la IA.
+export function parsearEvaluacionEscritura(respuesta: string): {
+  puntaje?: number
+  aprobado?: boolean
+} {
+  const mPuntaje = respuesta.match(/PUNTAJE\s*[:=]\s*(\d{1,3})\s*(?:\/\s*100)?/i)
+  const puntaje = mPuntaje ? Math.min(100, Math.max(0, Number(mPuntaje[1]))) : undefined
+  let aprobado: boolean | undefined
+  if (/VEREDICTO\s*[:=][^\n]*LISTO/i.test(respuesta)) aprobado = true
+  else if (/VEREDICTO\s*[:=][^\n]*A[UÚ]N\s+NO/i.test(respuesta)) aprobado = false
+  else if (puntaje !== undefined) aprobado = puntaje >= 75
+  return { puntaje, aprobado }
 }

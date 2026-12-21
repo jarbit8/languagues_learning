@@ -1,379 +1,379 @@
 {
- "tema": 5,
- "textos": [
-  {
-   "titulo": "Así son ellos",
-   "texto": "Ana is short and thin. She has curly hair and big eyes. She is very kind and hardworking, but she is shy with her friends. Her friend Laura is not shy. Laura is tall and she has blond hair. Laura is very funny and friendly, and she is really nice. Ana has a brother. He is small and he is nine. He is smart but he is lazy: he is always tired in the morning, and he is angry in the morning too. Her grandmother is old, but she is strong and calm. Her grandfather is bald and he is very serious. Ana says her family is beautiful, and she is happy when she speaks with them. She is not sad in Canada.",
-   "preguntas": [
+  "tema": 5,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el pelo de Ana?",
-     "opciones": [
-      "curly",
-      "short",
-      "blond"
-     ],
-     "respuesta": "curly"
+      "titulo": "Así son ellos",
+      "texto": "Ana is short and thin. She has curly hair and big eyes. She is very kind and hardworking, but she is shy with her friends. Her friend Laura is not shy. Laura is tall and she has blond hair. Laura is very funny and friendly, and she is really nice. Ana has a brother. He is small and he is nine. He is smart but he is lazy: he is always tired in the morning, and he is angry in the morning too. Her grandmother is old, but she is strong and calm. Her grandfather is bald and he is very serious. Ana says her family is beautiful, and she is happy when she speaks with them. She is not sad in Canada.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el pelo de Ana?",
+          "opciones": [
+            "curly",
+            "short",
+            "blond"
+          ],
+          "respuesta": "curly"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura es tímida.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Escribe un adjetivo de personalidad del hermano de Ana.",
+          "respuesta": "smart",
+          "aceptadas": [
+            "lazy"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el abuelo?",
+          "opciones": [
+            "young and strong",
+            "bald and serious",
+            "tall and funny"
+          ],
+          "respuesta": "bald and serious"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura vive con Ana.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La abuela es fuerte y tranquila.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo tiene Ana los ojos?",
+          "respuesta": "big",
+          "aceptadas": [
+            "big eyes"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Laura es tímida.",
-     "respuesta": "falso"
+      "titulo": "¿Quién es quién?",
+      "texto": "Excuse me, who is Marc? He is the young man with dark hair. Is he tall? No, he is short and fat. He is handsome and he is very friendly. And Sofia? Sofia is the beautiful woman with red hair. She is red-haired and she has small eyes. Is she serious? No! She is funny and happy. My cousin is brown-haired and he is really brave. He is not shy with people. My aunt is thin and she is always calm. My uncle is bald. He is a big man and he is very strong. Is he angry? No, he is tired, but he is kind. My family is not young, but they are nice.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es Marc físicamente?",
+          "opciones": [
+            "bald and old",
+            "tall and thin",
+            "short and fat"
+          ],
+          "respuesta": "short and fat"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia tiene el pelo rojo.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo tiene Sofia los ojos?",
+          "respuesta": "small",
+          "aceptadas": [
+            "small eyes"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el primo?",
+          "opciones": [
+            "brave",
+            "lazy",
+            "shy"
+          ],
+          "respuesta": "brave"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc es el hermano de Sofia.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El tío está enfadado.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo es la tía de carácter?",
+          "respuesta": "calm"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "Excuse me, who is Marc?"
+        },
+        {
+          "hablante": "B",
+          "texto": "He is the young man with dark hair."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is he tall?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, he is short and fat. He is handsome and he is very friendly."
+        },
+        {
+          "hablante": "A",
+          "texto": "And Sofia?"
+        },
+        {
+          "hablante": "B",
+          "texto": "Sofia is the beautiful woman with red hair. She is red-haired and she has small eyes."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is she serious?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No! She is funny and happy. My cousin is brown-haired and he is really brave. He is not shy with people. My aunt is thin and she is always calm. My uncle is bald. He is a big man and he is very strong."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is he angry?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, he is tired, but he is kind. My family is not young, but they are nice."
+        }
+      ]
     },
     {
-     "tipo": "completar_dato",
-     "enunciado": "Escribe un adjetivo de personalidad del hermano de Ana.",
-     "respuesta": "smart",
-     "aceptadas": [
-      "lazy"
-     ]
+      "titulo": "Dos amigas muy distintas",
+      "texto": "Laura is tall and thin. She is blond and she has big eyes. She is very funny and friendly, and she is never shy. Marie is short and she has brown hair. Her eyes are small. Marie is calm and serious, but she is really kind. Laura is happy and Marie is happy too. Is Marie lazy? No! She is very hardworking and smart. And their brothers? Laura's brother is young and handsome. Marie's brother is old and bald, but he is strong and brave. He is never angry. Two families, and all of them are nice people.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es Laura físicamente?",
+          "opciones": [
+            "old",
+            "tall and thin",
+            "short and fat"
+          ],
+          "respuesta": "tall and thin"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie tiene el pelo castaño.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo tiene Marie los ojos?",
+          "respuesta": "small",
+          "aceptadas": [
+            "small eyes"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el hermano de Marie?",
+          "opciones": [
+            "young and handsome",
+            "tall and blond",
+            "old and bald"
+          ],
+          "respuesta": "old and bald"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie y Laura trabajan juntas.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie es perezosa.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Escribe un adjetivo de personalidad de Laura.",
+          "respuesta": "funny",
+          "aceptadas": [
+            "friendly",
+            "happy"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el abuelo?",
-     "opciones": [
-      "young and strong",
-      "bald and serious",
-      "tall and funny"
-     ],
-     "respuesta": "bald and serious"
+      "titulo": "En la foto de la clase",
+      "texto": "Who is the tall man? He is my uncle. He is handsome and very serious. Is he old? No, he is young. And the woman with red hair? She is my aunt. She is short and a bit fat, but she is beautiful. Is she shy? No, she is friendly and funny. And the boy with dark hair? That is my cousin. He is smart but he is lazy. He is always tired! And the girl with curly hair? She is my sister. She is thin, calm and hardworking. She is never sad and she is very brave.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el tío?",
+          "opciones": [
+            "tall and handsome",
+            "short and a bit fat",
+            "bald and very old"
+          ],
+          "respuesta": "tall and handsome"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La tía tiene el pelo rojo.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo tiene el pelo la hermana?",
+          "respuesta": "curly",
+          "aceptadas": [
+            "curly hair"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el primo de carácter?",
+          "opciones": [
+            "shy and calm",
+            "smart but lazy",
+            "brave and strong"
+          ],
+          "respuesta": "smart but lazy"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El tío vive con la familia.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La tía es tímida.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Escribe un adjetivo de personalidad de la hermana.",
+          "respuesta": "calm",
+          "aceptadas": [
+            "hardworking",
+            "brave"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "Who is the tall man?"
+        },
+        {
+          "hablante": "B",
+          "texto": "He is my uncle. He is handsome and very serious."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is he old?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, he is young."
+        },
+        {
+          "hablante": "A",
+          "texto": "And the woman with red hair?"
+        },
+        {
+          "hablante": "B",
+          "texto": "She is my aunt. She is short and a bit fat, but she is beautiful."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is she shy?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, she is friendly and funny."
+        },
+        {
+          "hablante": "A",
+          "texto": "And the boy with dark hair?"
+        },
+        {
+          "hablante": "B",
+          "texto": "That is my cousin. He is smart but he is lazy. He is always tired!"
+        },
+        {
+          "hablante": "A",
+          "texto": "And the girl with curly hair?"
+        },
+        {
+          "hablante": "B",
+          "texto": "She is my sister. She is thin, calm and hardworking. She is never sad and she is very brave."
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Laura vive con Ana.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La abuela es fuerte y tranquila.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo tiene Ana los ojos?",
-     "respuesta": "big",
-     "aceptadas": [
-      "big eyes"
-     ]
+      "titulo": "Examen · Tres personas",
+      "texto": "Marie is short and thin. She has brown hair and big eyes. She is friendly, funny and never shy. Her brother is tall and bald. He is old, but he is strong and very calm. He is never angry. Their cousin is young and handsome, with blond hair and small eyes. He is smart, but he is really lazy: he is always tired. Their aunt is beautiful and red-haired. She is a bit fat and she is very kind and hardworking. Is she serious? No, she is happy. Marie says: my family is not sad, my family is brave.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es Marie físicamente?",
+          "opciones": [
+            "bald",
+            "tall and fat",
+            "short and thin"
+          ],
+          "respuesta": "short and thin"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿De qué color tiene el pelo el primo?",
+          "respuesta": "blond"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El hermano es calvo.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es el primo de carácter?",
+          "opciones": [
+            "smart but lazy",
+            "brave and calm",
+            "shy"
+          ],
+          "respuesta": "smart but lazy"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La tía tiene hijos.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie es tímida.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Escribe un adjetivo de personalidad de la tía.",
+          "respuesta": "kind",
+          "aceptadas": [
+            "hardworking",
+            "happy"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "¿Quién es quién?",
-   "texto": "Excuse me, who is Marc? He is the young man with dark hair. Is he tall? No, he is short and fat. He is handsome and he is very friendly. And Sofia? Sofia is the beautiful woman with red hair. She is red-haired and she has small eyes. Is she serious? No! She is funny and happy. My cousin is brown-haired and he is really brave. He is not shy with people. My aunt is thin and she is always calm. My uncle is bald. He is a big man and he is very strong. Is he angry? No, he is tired, but he is kind. My family is not young, but they are nice.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es Marc físicamente?",
-     "opciones": [
-      "bald and old",
-      "tall and thin",
-      "short and fat"
-     ],
-     "respuesta": "short and fat"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Sofia tiene el pelo rojo.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo tiene Sofia los ojos?",
-     "respuesta": "small",
-     "aceptadas": [
-      "small eyes"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el primo?",
-     "opciones": [
-      "brave",
-      "lazy",
-      "shy"
-     ],
-     "respuesta": "brave"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marc es el hermano de Sofia.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El tío está enfadado.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo es la tía de carácter?",
-     "respuesta": "calm"
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "Excuse me, who is Marc?"
-    },
-    {
-     "hablante": "B",
-     "texto": "He is the young man with dark hair."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is he tall?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, he is short and fat. He is handsome and he is very friendly."
-    },
-    {
-     "hablante": "A",
-     "texto": "And Sofia?"
-    },
-    {
-     "hablante": "B",
-     "texto": "Sofia is the beautiful woman with red hair. She is red-haired and she has small eyes."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is she serious?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No! She is funny and happy. My cousin is brown-haired and he is really brave. He is not shy with people. My aunt is thin and she is always calm. My uncle is bald. He is a big man and he is very strong."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is he angry?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, he is tired, but he is kind. My family is not young, but they are nice."
-    }
-   ]
-  },
-  {
-   "titulo": "Dos amigas muy distintas",
-   "texto": "Laura is tall and thin. She is blond and she has big eyes. She is very funny and friendly, and she is never shy. Marie is short and she has brown hair. Her eyes are small. Marie is calm and serious, but she is really kind. Laura is happy and Marie is happy too. Is Marie lazy? No! She is very hardworking and smart. And their brothers? Laura's brother is young and handsome. Marie's brother is old and bald, but he is strong and brave. He is never angry. Two families, and all of them are nice people.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es Laura físicamente?",
-     "opciones": [
-      "old",
-      "tall and thin",
-      "short and fat"
-     ],
-     "respuesta": "tall and thin"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie tiene el pelo castaño.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo tiene Marie los ojos?",
-     "respuesta": "small",
-     "aceptadas": [
-      "small eyes"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el hermano de Marie?",
-     "opciones": [
-      "young and handsome",
-      "tall and blond",
-      "old and bald"
-     ],
-     "respuesta": "old and bald"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie y Laura trabajan juntas.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie es perezosa.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Escribe un adjetivo de personalidad de Laura.",
-     "respuesta": "funny",
-     "aceptadas": [
-      "friendly",
-      "happy"
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "En la foto de la clase",
-   "texto": "Who is the tall man? He is my uncle. He is handsome and very serious. Is he old? No, he is young. And the woman with red hair? She is my aunt. She is short and a bit fat, but she is beautiful. Is she shy? No, she is friendly and funny. And the boy with dark hair? That is my cousin. He is smart but he is lazy. He is always tired! And the girl with curly hair? She is my sister. She is thin, calm and hardworking. She is never sad and she is very brave.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el tío?",
-     "opciones": [
-      "tall and handsome",
-      "short and a bit fat",
-      "bald and very old"
-     ],
-     "respuesta": "tall and handsome"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La tía tiene el pelo rojo.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cómo tiene el pelo la hermana?",
-     "respuesta": "curly",
-     "aceptadas": [
-      "curly hair"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el primo de carácter?",
-     "opciones": [
-      "shy and calm",
-      "smart but lazy",
-      "brave and strong"
-     ],
-     "respuesta": "smart but lazy"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "El tío vive con la familia.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "La tía es tímida.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Escribe un adjetivo de personalidad de la hermana.",
-     "respuesta": "calm",
-     "aceptadas": [
-      "hardworking",
-      "brave"
-     ]
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "Who is the tall man?"
-    },
-    {
-     "hablante": "B",
-     "texto": "He is my uncle. He is handsome and very serious."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is he old?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, he is young."
-    },
-    {
-     "hablante": "A",
-     "texto": "And the woman with red hair?"
-    },
-    {
-     "hablante": "B",
-     "texto": "She is my aunt. She is short and a bit fat, but she is beautiful."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is she shy?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, she is friendly and funny."
-    },
-    {
-     "hablante": "A",
-     "texto": "And the boy with dark hair?"
-    },
-    {
-     "hablante": "B",
-     "texto": "That is my cousin. He is smart but he is lazy. He is always tired!"
-    },
-    {
-     "hablante": "A",
-     "texto": "And the girl with curly hair?"
-    },
-    {
-     "hablante": "B",
-     "texto": "She is my sister. She is thin, calm and hardworking. She is never sad and she is very brave."
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · Tres personas",
-   "texto": "Marie is short and thin. She has brown hair and big eyes. She is friendly, funny and never shy. Her brother is tall and bald. He is old, but he is strong and very calm. He is never angry. Their cousin is young and handsome, with blond hair and small eyes. He is smart, but he is really lazy: he is always tired. Their aunt is beautiful and red-haired. She is a bit fat and she is very kind and hardworking. Is she serious? No, she is happy. Marie says: my family is not sad, my family is brave.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es Marie físicamente?",
-     "opciones": [
-      "bald",
-      "tall and fat",
-      "short and thin"
-     ],
-     "respuesta": "short and thin"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿De qué color tiene el pelo el primo?",
-     "respuesta": "blond"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El hermano es calvo.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cómo es el primo de carácter?",
-     "opciones": [
-      "smart but lazy",
-      "brave and calm",
-      "shy"
-     ],
-     "respuesta": "smart but lazy"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "La tía tiene hijos.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie es tímida.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Escribe un adjetivo de personalidad de la tía.",
-     "respuesta": "kind",
-     "aceptadas": [
-      "hardworking",
-      "happy"
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

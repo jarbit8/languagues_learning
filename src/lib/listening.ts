@@ -4,10 +4,15 @@ import { puntuarVoz, generoVoz } from './audio'
 
 function vocesPara(): SpeechSynthesisVoice[] {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return []
-  return window.speechSynthesis
-    .getVoices()
-    .filter((v) => v.lang.toLowerCase().startsWith('en'))
-    .sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
+  const esNA = (v: SpeechSynthesisVoice) => {
+    const l = v.lang.toLowerCase().replace('_', '-')
+    return l.startsWith('en-us') || l.startsWith('en-ca')
+  }
+  const todas = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'))
+  // Prioriza voces norteamericanas (en-US / en-CA) para alinear el oído con EE.UU. y Canadá.
+  const na = todas.filter(esNA)
+  const base = na.length ? na : todas
+  return base.sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
 }
 
 // Elige las voces del diálogo: idealmente UNA FEMENINA y UNA MASCULINA (así se distinguen los
@@ -25,8 +30,9 @@ export function vocesDialogo(): SpeechSynthesisVoice[] {
   return resto.length ? [...cabeza, resto[0]] : cabeza
 }
 
-// Rate 0.85 en bloques 1-2, 0.95 en bloques 3-4 (skill listening-engine).
-export function rateListening(tema: number): number {
+// Rate progresivo: A1 bloques 1-2 = 0.85, A1 bloques 3-4 = 0.95; A2 = 0.95 → 1.02.
+export function rateListening(tema: number, nivel: 'A1' | 'A2' = 'A1'): number {
+  if (nivel === 'A2') return bloqueDeTema(tema) <= 2 ? 0.95 : 1.02
   return bloqueDeTema(tema) <= 2 ? 0.85 : 0.95
 }
 

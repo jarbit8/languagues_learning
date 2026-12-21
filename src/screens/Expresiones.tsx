@@ -1,24 +1,7 @@
 import { useState } from 'react'
 import { expresionesPack } from '../data/packs'
-import { NIVEL_DEL_CURSO } from '../lib/curriculum'
 import { hablar } from '../lib/audio'
-import type { Expresion } from '../types'
-
-// EXPRESIONES (2026-09-06, pedido suyo: "I am feeling blue no es 'me siento azul'").
-// Las frases que no se traducen palabra por palabra. Va aparte del vocabulario porque no es
-// lo mismo: una tarjeta enseña UNA palabra y entra al SRS y a los exámenes; esto son frases
-// hechas. Así que se consulta, como la rúbrica y la pronunciación: sin SRS, sin marca de
-// aprendida y sin entrar en ningún examen.
-//
-// SOLO EL NIVEL EN CURSO (2026-09-06, misma tarde). La primera versión las enseñaba las 87
-// juntas; él preguntó "¿todos esos son de A1?" —no lo eran, 33 de 87— y decidió "por ahora
-// solo deja A1". El pack conserva las de A2, B1 y B2 escritas y etiquetadas: no se borran,
-// se callan hasta que el curso suba de nivel. Por eso el filtro es la constante del
-// curriculum y no un botón: que aparezcan solas al llegar, sin tocar datos.
-//
-// El `tema` dice desde cuándo tiene el vocabulario para armarla; no la esconde. Esconder las
-// de más adelante sería peor: la gracia de la lista es ver el patrón entero de golpe (todo
-// el bloque de "tengo hambre / tengo frío / tengo 20 años" junto).
+import type { Expresion, NivelCurso } from '../types'
 
 function Ficha({ e, temaActual }: { e: Expresion; temaActual: number }) {
   return (
@@ -28,6 +11,9 @@ function Ficha({ e, temaActual }: { e: Expresion; temaActual: number }) {
           🔊
         </button>
         <span className="font-semibold">{e.texto}</span>
+        <span className="ml-auto rounded-full bg-indigo-100 px-1.5 py-0.5 text-[10px] font-bold text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-200">
+          {e.nivel}
+        </span>
       </div>
       <p className="pl-7 text-xs tracking-wide text-slate-400 dark:text-slate-500">/ {e.pron} /</p>
       <p className="pl-7 text-sm font-semibold text-emerald-700 dark:text-emerald-300">{e.es}</p>
@@ -44,12 +30,14 @@ function Ficha({ e, temaActual }: { e: Expresion; temaActual: number }) {
   )
 }
 
-export default function Expresiones({ tema }: { tema: number }) {
+export default function Expresiones({ tema, nivel = 'A1' }: { tema: number; nivel?: NivelCurso }) {
   const [abierto, setAbierto] = useState(0)
   if (!expresionesPack) return null
 
+  // En A1 muestra solo A1; en A2 muestra las expresiones de A1 y A2 desbloqueadas.
+  const nivelesVisibles = nivel === 'A2' ? new Set(['A1', 'A2']) : new Set(['A1'])
   const grupos = expresionesPack.grupos
-    .map((g) => ({ ...g, expresiones: g.expresiones.filter((e) => e.nivel === NIVEL_DEL_CURSO) }))
+    .map((g) => ({ ...g, expresiones: g.expresiones.filter((e) => nivelesVisibles.has(e.nivel)) }))
     .filter((g) => g.expresiones.length > 0)
   const cuantas = grupos.reduce((n, g) => n + g.expresiones.length, 0)
 
@@ -58,7 +46,7 @@ export default function Expresiones({ tema }: { tema: number }) {
       <p className="text-sm leading-relaxed text-slate-500 dark:text-slate-400">{expresionesPack.nota}</p>
 
       <p className="text-sm font-semibold">
-        {cuantas} expresiones de nivel {NIVEL_DEL_CURSO}
+        {cuantas} expresiones de nivel {nivel === 'A2' ? 'A1–A2' : 'A1'}
       </p>
 
       {grupos.map((g, i) => {

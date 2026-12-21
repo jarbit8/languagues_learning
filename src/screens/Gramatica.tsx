@@ -5,7 +5,7 @@ import { getProgresoTema, marcarGramaticaCompletada } from '../lib/progreso'
 import { marcarHecho, claveGramatica } from '../lib/avance'
 import { preguntaDeEjercicio } from '../lib/preguntas'
 import { hablar } from '../lib/audio'
-import type { GramaticaPack } from '../types'
+import type { GramaticaPack, NivelCurso } from '../types'
 import ExamRunner from '../components/ExamRunner'
 import { Resaltado, bloquesDeRegla } from '../components/ReglaGramatica'
 
@@ -104,14 +104,16 @@ export function leccionEntera(pack: GramaticaPack) {
 
 function LeccionCard({
   tema,
+  nivel,
   completada,
   onPracticar
 }: {
   tema: number
+  nivel: NivelCurso
   completada: boolean
   onPracticar: () => void
 }) {
-  const base = getGramatica(tema)
+  const base = getGramatica(tema, nivel)
   if (!base) return null
   const pack = leccionEntera(base)
   const degradado = 'bg-gradient-to-br from-en via-en to-indigo-700'
@@ -205,13 +207,13 @@ function LeccionCard({
   )
 }
 
-export default function Gramatica({ tema }: { tema: number }) {
+export default function Gramatica({ tema, nivel = 'A1' }: { tema: number; nivel?: NivelCurso }) {
   const [practicando, setPracticando] = useState(false)
   const [fin, setFin] = useState<{ aciertos: number; total: number } | null>(null)
-  const progreso = useLiveQuery(() => getProgresoTema(tema), [tema])
+  const progreso = useLiveQuery(() => getProgresoTema(tema, nivel), [tema, nivel])
 
   if (practicando) {
-    const base = getGramatica(tema)
+    const base = getGramatica(tema, nivel)
     if (!base) return null
     const pack = leccionEntera(base)
     if (fin) {
@@ -244,11 +246,11 @@ export default function Gramatica({ tema }: { tema: number }) {
     return (
       <ExamRunner
         preguntas={preguntas}
-        etiqueta="Gramática"
+        etiqueta={`Gramática · ${nivel} T${tema}`}
         onFinish={async (aciertos, total) => {
           // Terminar la lección abre la puerta del examen de tema.
-          await marcarGramaticaCompletada(tema)
-          await marcarHecho(tema, claveGramatica(1))
+          await marcarGramaticaCompletada(tema, nivel)
+          await marcarHecho(tema, claveGramatica(1), nivel)
           setFin({ aciertos, total })
         }}
       />
@@ -259,6 +261,7 @@ export default function Gramatica({ tema }: { tema: number }) {
     <div className="flex flex-col gap-4">
       <LeccionCard
         tema={tema}
+        nivel={nivel}
         completada={!!progreso?.gramaticaCompletada}
         onPracticar={() => setPracticando(true)}
       />

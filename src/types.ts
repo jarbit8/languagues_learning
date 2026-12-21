@@ -1,11 +1,19 @@
 // Tipos compartidos. El contenido vive en /data (JSON); Dexie solo guarda estado.
 
+export type NivelCurso = 'A1' | 'A2'
+
 export interface Concepto {
   id: string
   es: string
   texto: string
   ejemplo: string
   pron?: string
+  /** Transcripción IPA norteamericana para distinguir pares como live /lɪv/ vs leave /liːv/. */
+  ipa?: string
+  /** En verbos (A1 refuerzo y A2+): forma en pasado simple (ej. "went"). */
+  pasado?: string
+  /** En verbos (A2+): participio pasado para Present Perfect (ej. "gone"). */
+  participio?: string
   nota?: string
   /** Qué diría la tarjeta traducida palabra por palabra, cuando eso no es lo que significa. */
   literal?: string
@@ -170,6 +178,10 @@ export interface PlanEstudio {
   id: string
   fechaInicio: number
   diasPorTema: number
+  /** Sábados y domingos dedicados solo a repaso de vocabulario (no avanzan tema ni bloque). */
+  findesSoloVocab?: boolean
+  /** En modo intensivo, el examen de bloque se rinde integrado en el día del 6.º tema. */
+  bloqueEnDiaTema?: boolean
   pausas?: PausaPlan[]
   /** Cuándo se guardó por última vez. Lo usa la sincronización para decidir qué copia gana:
    *  el cronograma es una sola fila que se edita a mano, así que aquí sí manda la más reciente. */
@@ -186,7 +198,9 @@ export interface NotasBloque {
 }
 
 export interface ProgresoTema {
-  temaId: number
+  /** En A1 es número (1..24) para compatibilidad exacta con datos previos; en A2+ es 'A2:1'..'A2:24'. */
+  temaId: number | string
+  nivel?: NivelCurso
   estado: EstadoTema
   notaExamenTema?: number
   intentos: number
@@ -203,7 +217,9 @@ export interface ProgresoTema {
 
 
 export interface ProgresoBloque {
-  bloqueId: number
+  /** En A1 es número (1..4); en A2+ es 'A2:1'..'A2:4'. */
+  bloqueId: number | string
+  nivel?: NivelCurso
   estado: EstadoTema
   notas?: NotasBloque
   intentos: number
@@ -215,6 +231,7 @@ export interface ProgresoNivel {
   notaVocab?: number
   notaGramatica?: number
   notaHabilidades?: number
+  notasHab?: { listening?: number; reading?: number; writing?: number; speaking?: number }
   intentos: number
 }
 

@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import type { DialogoListening, Pregunta } from '../types'
-import { temaEnCurso } from '../lib/progreso'
+import type { DialogoListening, NivelCurso, Pregunta } from '../types'
+import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
+import { enunciadoListeningEnIngles } from '../lib/curriculum'
 import { getVocabPack, getListening } from '../data/packs'
 import {
   reproducirDialogo,
@@ -159,9 +160,13 @@ function DialogoCard({
 }
 
 export default function Listening() {
-  const temaActual = useLiveQuery(() => temaEnCurso(), [], 1) ?? 1
-  const [tema, setTema] = useState<number | null>(null)
-  // UN DÍA DE ESTUDIO Y OTRO DE EXAMEN (2026-09-13): se practica solo lo que traía el día 1.
+  const actual = useLiveQuery(async () => {
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
+    return { nivel, tema }
+  }, [], { nivel: 'A1' as NivelCurso, tema: 1 })
+  const { nivel, tema: temaActual } = actual
+  const [tema] = useState<number | null>(null)
   const dia = 1
   const [examenDialogo, setExamenDialogo] = useState<number | null>(null)
   const [deletreo, setDeletreo] = useState<Pregunta[] | null>(null)
@@ -169,19 +174,14 @@ export default function Listening() {
   const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
-  const pack = getListening(temaSel)
-  const temasDisponibles = Array.from({ length: temaActual }, (_, i) => i + 1)
+  const pack = getListening(temaSel, nivel)
+  const enIngles = enunciadoListeningEnIngles(nivel)
 
   function reset() {
     detener()
     setExamenDialogo(null)
     setDeletreo(null)
     setResultado(null)
-  }
-
-  function cambiarTema(t: number) {
-    reset()
-    setTema(t)
   }
 
   // --- Resultado: lo comparten los dos ejercicios de la pantalla (diálogo y deletreo) ---
@@ -215,7 +215,7 @@ export default function Listening() {
           preguntas={deletreo}
           etiqueta="Deletreo"
           onFinish={async (aciertos, total) => {
-            await marcarHecho(temaSel, claveDeletreo(dia))
+            await marcarHecho(temaSel, claveDeletreo(dia), nivel)
             setResultado({ aciertos, total })
           }}
         />
@@ -223,10 +223,9 @@ export default function Listening() {
     )
   }
 
-  // --- Modo examen de un diálogo ---
   if (pack && examenDialogo !== null) {
     const dialogo = pack.dialogos[examenDialogo]
-    const preguntas = dialogo.preguntas.map(preguntaDeListening)
+    const preguntas = dialogo.preguntas.map((q) => preguntaDeListening(q, enIngles))
     return (
       <div className="flex flex-col gap-4">
         <button onClick={reset} className="self-start text-sm text-slate-500 underline dark:text-slate-400">
@@ -237,7 +236,7 @@ export default function Listening() {
           etiqueta={`Listening · ${dialogo.titulo}`}
           onFinish={async (aciertos, total) => {
             if (porDia(pack.dialogos, 1).includes(dialogo)) {
-              await marcarHecho(temaSel, claveEscuchar(examenDialogo))
+              await marcarHecho(temaSel, claveEscuchar(examenDialogo), nivel)
             }
             setResultado({ aciertos, total })
           }}
@@ -248,10 +247,7 @@ export default function Listening() {
 
   return (
     <div className="flex flex-col gap-4">
-      {/* SIN SELECTOR DE TEMA (2026-08-30): Practicar es siempre el tema EN CURSO. El selector
-          dejaba elegir temas pasados y era ruido: al aprobar el examen aparece el siguiente y
-          ya está. Para repasar lo anterior están Aprender → Aprendido y Exámenes → POR TEMA. */}
-      <p className="text-sm font-semibold">{`Tema ${temaSel} — ${getVocabPack(temaSel)?.titulo ?? ''}`}</p>
+      <p className="text-sm font-semibold">{`${nivel} · Tema ${temaSel} — ${getVocabPack(temaSel, nivel)?.titulo ?? ''}`}</p>
 
       <AvisoVoz />
 
@@ -297,7 +293,7 @@ export default function Listening() {
           la habilidad es oírlas seguidas y armar la palabra. No cabía como tema (el examen de
           vocabulario pregunta "¿qué significa X?" y con una letra eso no existe), así que va
           aquí, que es donde el material es audio. */}
-      {itemsDisponibles(temaSel).length > 0 && (
+      {nivel === 'A1' && itemsDisponibles(temaSel).length > 0 && (
         <div className="tarjeta flex flex-col gap-3">
           <h2 className="font-bold">🔤 Dictado: deletreo</h2>
           <p className="text-sm text-slate-500 dark:text-slate-400">

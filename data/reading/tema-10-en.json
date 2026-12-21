@@ -1,390 +1,390 @@
 {
- "tema": 10,
- "textos": [
-  {
-   "titulo": "El apartamento nuevo",
-   "texto": "Ana lives in a small apartment with Laura. There are three rooms: a kitchen, a bathroom and a bedroom. There is also a living room. In the living room there is a sofa, a table and two chairs. There is a lamp near the sofa and a mirror on the wall. In the kitchen there is a fridge next to the window. Ana's bed is under the window and her closet is between the bed and the door. The apartment has a small balcony, but there is no garden and there is no garage. There are no stairs in the apartment. In the bathroom there is a toilet and a mirror too. Ana always has her key with her. The apartment is not big, but it is very nice.",
-   "preguntas": [
+  "tema": 10,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the fridge?",
-     "opciones": [
-      "under Ana's bed",
-      "near the sofa and the lamp",
-      "next to the window"
-     ],
-     "respuesta": "next to the window"
+      "titulo": "El apartamento nuevo",
+      "texto": "Ana lives in a small apartment with Laura. There are three rooms: a kitchen, a bathroom and a bedroom. There is also a living room. In the living room there is a sofa, a table and two chairs. There is a lamp near the sofa and a mirror on the wall. In the kitchen there is a fridge next to the window. Ana's bed is under the window and her closet is between the bed and the door. The apartment has a small balcony, but there is no garden and there is no garage. There are no stairs in the apartment. In the bathroom there is a toilet and a mirror too. Ana always has her key with her. The apartment is not big, but it is very nice.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the fridge?",
+          "opciones": [
+            "under Ana's bed",
+            "near the sofa and the lamp",
+            "next to the window"
+          ],
+          "respuesta": "next to the window"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a garden in the apartment.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana's bedroom is big.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the closet?",
+          "opciones": [
+            "between the bed and the door",
+            "in the kitchen, near the fridge",
+            "on the living room wall"
+          ],
+          "respuesta": "between the bed and the door"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a small balcony.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many rooms are there? Write the number in English.",
+          "respuesta": "three",
+          "aceptadas": [
+            "3"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is there in the bathroom?",
+          "opciones": [
+            "a sofa and a lamp",
+            "a toilet and a mirror",
+            "a fridge and a table"
+          ],
+          "respuesta": "a toilet and a mirror"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There are stairs in the apartment.",
+          "respuesta": "falso"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "There is a garden in the apartment.",
-     "respuesta": "falso"
+      "titulo": "La casa de los abuelos",
+      "texto": "Laura's grandparents' house is very big. There is a garden and there is a garage too. In the garden there is a table and four chairs, near the kitchen door. The house has two floors and there are stairs between them. On the first floor there is a living room with a big sofa, and there is a bathroom near the door. On the second floor there are three bedrooms. In every bedroom there is a bed, a closet and a lamp. There is a mirror on the bathroom wall. The living room window is under the balcony roof. In the kitchen there is a fridge next to the window. The house key is on the table, near the door. This is not an apartment: it is a house!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many floors does the house have?",
+          "opciones": [
+            "one",
+            "three",
+            "two"
+          ],
+          "respuesta": "two"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a garage in the house.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where is the key? Write two words.",
+          "respuesta": "on the table",
+          "aceptadas": [
+            "the table",
+            "table"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many bedrooms are there?",
+          "opciones": [
+            "three",
+            "four",
+            "two"
+          ],
+          "respuesta": "three"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The grandparents live in the house now.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There are no stairs in the house.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the mirror?",
+          "opciones": [
+            "in the garden, near the door",
+            "on the bathroom wall",
+            "under the balcony roof"
+          ],
+          "respuesta": "on the bathroom wall"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is in the garden? Write your answer.",
+          "respuesta": "a table and four chairs",
+          "aceptadas": [
+            "table and chairs",
+            "a table and chairs"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Ana's bedroom is big.",
-     "respuesta": "no dice"
+      "titulo": "El apartamento de Paul",
+      "texto": "Paul lives in a small apartment on the second floor. There is no garden and there is no garage, but there is a balcony with two chairs. From the balcony he can see the houses of the city. In the living room there is a sofa, a small table and a lamp near the window. The kitchen is next to the living room: there is a fridge under the window. The bathroom is between the kitchen and the bedroom, and in it there is a mirror on the wall and a toilet. In his bedroom there is a bed and a closet next to the door. There is no table in the bedroom, so the lamp is on the floor near the bed. There are no stairs: the apartment has one floor. The key of the door is always with him. On Saturday his sister comes and she sleeps on the sofa.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is Paul's apartment?",
+          "opciones": [
+            "on the first floor",
+            "near the garage",
+            "on the second floor"
+          ],
+          "respuesta": "on the second floor"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a garden.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is under the window in the kitchen?",
+          "respuesta": "a fridge",
+          "aceptadas": [
+            "fridge",
+            "the fridge"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the bathroom?",
+          "opciones": [
+            "between the kitchen and the bedroom",
+            "next to the balcony and the sofa",
+            "under the stairs of the apartment"
+          ],
+          "respuesta": "between the kitchen and the bedroom"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a table in the bedroom.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul's sister lives in this city.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where does his sister sleep?",
+          "respuesta": "on the sofa",
+          "aceptadas": [
+            "sofa",
+            "the sofa"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why are there no stairs?",
+          "opciones": [
+            "there is no balcony",
+            "the apartment has one floor",
+            "the apartment is very small"
+          ],
+          "respuesta": "the apartment has one floor"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the closet?",
-     "opciones": [
-      "between the bed and the door",
-      "in the kitchen, near the fridge",
-      "on the living room wall"
-     ],
-     "respuesta": "between the bed and the door"
+      "titulo": "Buscando apartamento",
+      "texto": "Is there a living room in this apartment? Yes, and there is a sofa, a table and three chairs. Where is the kitchen? The kitchen is next to the living room. There is a fridge under the window. And the bedroom? There is a bed and a closet between the bed and the door. There is a lamp near the bed and a mirror on the wall. Is there a bathroom? Yes, with a toilet. And a balcony? Yes, a small balcony, but there is no garden and there is no garage. Are there stairs? No, there are no stairs: the apartment has one floor. Here is the key. The apartment is not big, but there is a room for you.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is in the living room?",
+          "opciones": [
+            "a bed, a closet and a lamp",
+            "a fridge, a window and two chairs",
+            "a sofa, a table and three chairs"
+          ],
+          "respuesta": "a sofa, a table and three chairs"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a garden.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where is the fridge?",
+          "respuesta": "under the window"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the closet?",
+          "opciones": [
+            "between the bed and the door",
+            "on the wall, near the lamp",
+            "in the kitchen, with the fridge"
+          ],
+          "respuesta": "between the bed and the door"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The bedroom is big.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a small balcony.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many chairs are there? Write the number in English.",
+          "respuesta": "three",
+          "aceptadas": [
+            "3"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Are there stairs?",
+          "opciones": [
+            "yes, two",
+            "no",
+            "yes, one"
+          ],
+          "respuesta": "no"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "Is there a living room in this apartment?"
+        },
+        {
+          "hablante": "B",
+          "texto": "Yes, and there is a sofa, a table and three chairs."
+        },
+        {
+          "hablante": "A",
+          "texto": "Where is the kitchen?"
+        },
+        {
+          "hablante": "B",
+          "texto": "The kitchen is next to the living room. There is a fridge under the window."
+        },
+        {
+          "hablante": "A",
+          "texto": "And the bedroom?"
+        },
+        {
+          "hablante": "B",
+          "texto": "There is a bed and a closet between the bed and the door. There is a lamp near the bed and a mirror on the wall."
+        },
+        {
+          "hablante": "A",
+          "texto": "Is there a bathroom?"
+        },
+        {
+          "hablante": "B",
+          "texto": "Yes, with a toilet."
+        },
+        {
+          "hablante": "A",
+          "texto": "And a balcony?"
+        },
+        {
+          "hablante": "B",
+          "texto": "Yes, a small balcony, but there is no garden and there is no garage."
+        },
+        {
+          "hablante": "A",
+          "texto": "Are there stairs?"
+        },
+        {
+          "hablante": "B",
+          "texto": "No, there are no stairs: the apartment has one floor. Here is the key. The apartment is not big, but there is a room for you."
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "There is a small balcony.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How many rooms are there? Write the number in English.",
-     "respuesta": "three",
-     "aceptadas": [
-      "3"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What is there in the bathroom?",
-     "opciones": [
-      "a sofa and a lamp",
-      "a toilet and a mirror",
-      "a fridge and a table"
-     ],
-     "respuesta": "a toilet and a mirror"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There are stairs in the apartment.",
-     "respuesta": "falso"
+      "titulo": "Examen · La casa de Marie",
+      "texto": "Marie has a room in a big house with three friends. In her room there is a bed under the window, a closet next to the door and a small table with a lamp. There is a mirror on the wall, over the table. The bathroom is between her room and the kitchen. In the kitchen there is a fridge, a table and four chairs, and there is a big window. There is no living room in this house: the big table in the kitchen is for all the friends. There is a garden, but there is no garage and there is no balcony. The house has two floors and there are stairs near the door. Marie's room is on the second floor. The key of her room is always with her. On Saturday she cleans the floor of her room.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is under the window in her room?",
+          "opciones": [
+            "a table",
+            "a closet",
+            "a bed"
+          ],
+          "respuesta": "a bed"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a living room in the house.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where is the big table?",
+          "respuesta": "in the kitchen",
+          "aceptadas": [
+            "the kitchen",
+            "kitchen"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the bathroom?",
+          "opciones": [
+            "between her room and the kitchen",
+            "next to the garden and the stairs",
+            "on the first floor, near the door"
+          ],
+          "respuesta": "between her room and the kitchen"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a garage.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie's friends are students.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many chairs are in the kitchen?",
+          "respuesta": "four",
+          "aceptadas": [
+            "4",
+            "four chairs"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is Marie's room?",
+          "opciones": [
+            "next to the kitchen",
+            "on the second floor",
+            "on the first floor"
+          ],
+          "respuesta": "on the second floor"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "La casa de los abuelos",
-   "texto": "Laura's grandparents' house is very big. There is a garden and there is a garage too. In the garden there is a table and four chairs, near the kitchen door. The house has two floors and there are stairs between them. On the first floor there is a living room with a big sofa, and there is a bathroom near the door. On the second floor there are three bedrooms. In every bedroom there is a bed, a closet and a lamp. There is a mirror on the bathroom wall. The living room window is under the balcony roof. In the kitchen there is a fridge next to the window. The house key is on the table, near the door. This is not an apartment: it is a house!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "How many floors does the house have?",
-     "opciones": [
-      "one",
-      "three",
-      "two"
-     ],
-     "respuesta": "two"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a garage in the house.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Where is the key? Write two words.",
-     "respuesta": "on the table",
-     "aceptadas": [
-      "the table",
-      "table"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "How many bedrooms are there?",
-     "opciones": [
-      "three",
-      "four",
-      "two"
-     ],
-     "respuesta": "three"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "The grandparents live in the house now.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There are no stairs in the house.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the mirror?",
-     "opciones": [
-      "in the garden, near the door",
-      "on the bathroom wall",
-      "under the balcony roof"
-     ],
-     "respuesta": "on the bathroom wall"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What is in the garden? Write your answer.",
-     "respuesta": "a table and four chairs",
-     "aceptadas": [
-      "table and chairs",
-      "a table and chairs"
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "El apartamento de Paul",
-   "texto": "Paul lives in a small apartment on the second floor. There is no garden and there is no garage, but there is a balcony with two chairs. From the balcony he can see the houses of the city. In the living room there is a sofa, a small table and a lamp near the window. The kitchen is next to the living room: there is a fridge under the window. The bathroom is between the kitchen and the bedroom, and in it there is a mirror on the wall and a toilet. In his bedroom there is a bed and a closet next to the door. There is no table in the bedroom, so the lamp is on the floor near the bed. There are no stairs: the apartment has one floor. The key of the door is always with him. On Saturday his sister comes and she sleeps on the sofa.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is Paul's apartment?",
-     "opciones": [
-      "on the first floor",
-      "near the garage",
-      "on the second floor"
-     ],
-     "respuesta": "on the second floor"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a garden.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What is under the window in the kitchen?",
-     "respuesta": "a fridge",
-     "aceptadas": [
-      "fridge",
-      "the fridge"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the bathroom?",
-     "opciones": [
-      "between the kitchen and the bedroom",
-      "next to the balcony and the sofa",
-      "under the stairs of the apartment"
-     ],
-     "respuesta": "between the kitchen and the bedroom"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a table in the bedroom.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Paul's sister lives in this city.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Where does his sister sleep?",
-     "respuesta": "on the sofa",
-     "aceptadas": [
-      "sofa",
-      "the sofa"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Why are there no stairs?",
-     "opciones": [
-      "there is no balcony",
-      "the apartment has one floor",
-      "the apartment is very small"
-     ],
-     "respuesta": "the apartment has one floor"
-    }
-   ]
-  },
-  {
-   "titulo": "Buscando apartamento",
-   "texto": "Is there a living room in this apartment? Yes, and there is a sofa, a table and three chairs. Where is the kitchen? The kitchen is next to the living room. There is a fridge under the window. And the bedroom? There is a bed and a closet between the bed and the door. There is a lamp near the bed and a mirror on the wall. Is there a bathroom? Yes, with a toilet. And a balcony? Yes, a small balcony, but there is no garden and there is no garage. Are there stairs? No, there are no stairs: the apartment has one floor. Here is the key. The apartment is not big, but there is a room for you.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What is in the living room?",
-     "opciones": [
-      "a bed, a closet and a lamp",
-      "a fridge, a window and two chairs",
-      "a sofa, a table and three chairs"
-     ],
-     "respuesta": "a sofa, a table and three chairs"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a garden.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Where is the fridge?",
-     "respuesta": "under the window"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the closet?",
-     "opciones": [
-      "between the bed and the door",
-      "on the wall, near the lamp",
-      "in the kitchen, with the fridge"
-     ],
-     "respuesta": "between the bed and the door"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "The bedroom is big.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a small balcony.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How many chairs are there? Write the number in English.",
-     "respuesta": "three",
-     "aceptadas": [
-      "3"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Are there stairs?",
-     "opciones": [
-      "yes, two",
-      "no",
-      "yes, one"
-     ],
-     "respuesta": "no"
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "Is there a living room in this apartment?"
-    },
-    {
-     "hablante": "B",
-     "texto": "Yes, and there is a sofa, a table and three chairs."
-    },
-    {
-     "hablante": "A",
-     "texto": "Where is the kitchen?"
-    },
-    {
-     "hablante": "B",
-     "texto": "The kitchen is next to the living room. There is a fridge under the window."
-    },
-    {
-     "hablante": "A",
-     "texto": "And the bedroom?"
-    },
-    {
-     "hablante": "B",
-     "texto": "There is a bed and a closet between the bed and the door. There is a lamp near the bed and a mirror on the wall."
-    },
-    {
-     "hablante": "A",
-     "texto": "Is there a bathroom?"
-    },
-    {
-     "hablante": "B",
-     "texto": "Yes, with a toilet."
-    },
-    {
-     "hablante": "A",
-     "texto": "And a balcony?"
-    },
-    {
-     "hablante": "B",
-     "texto": "Yes, a small balcony, but there is no garden and there is no garage."
-    },
-    {
-     "hablante": "A",
-     "texto": "Are there stairs?"
-    },
-    {
-     "hablante": "B",
-     "texto": "No, there are no stairs: the apartment has one floor. Here is the key. The apartment is not big, but there is a room for you."
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · La casa de Marie",
-   "texto": "Marie has a room in a big house with three friends. In her room there is a bed under the window, a closet next to the door and a small table with a lamp. There is a mirror on the wall, over the table. The bathroom is between her room and the kitchen. In the kitchen there is a fridge, a table and four chairs, and there is a big window. There is no living room in this house: the big table in the kitchen is for all the friends. There is a garden, but there is no garage and there is no balcony. The house has two floors and there are stairs near the door. Marie's room is on the second floor. The key of her room is always with her. On Saturday she cleans the floor of her room.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What is under the window in her room?",
-     "opciones": [
-      "a table",
-      "a closet",
-      "a bed"
-     ],
-     "respuesta": "a bed"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a living room in the house.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Where is the big table?",
-     "respuesta": "in the kitchen",
-     "aceptadas": [
-      "the kitchen",
-      "kitchen"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is the bathroom?",
-     "opciones": [
-      "between her room and the kitchen",
-      "next to the garden and the stairs",
-      "on the first floor, near the door"
-     ],
-     "respuesta": "between her room and the kitchen"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "There is a garage.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie's friends are students.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How many chairs are in the kitchen?",
-     "respuesta": "four",
-     "aceptadas": [
-      "4",
-      "four chairs"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Where is Marie's room?",
-     "opciones": [
-      "next to the kitchen",
-      "on the second floor",
-      "on the first floor"
-     ],
-     "respuesta": "on the second floor"
-    }
-   ]
-  }
- ]
+  ]
 }

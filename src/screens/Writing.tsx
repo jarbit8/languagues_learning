@@ -1,25 +1,27 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { temaEnCurso } from '../lib/progreso'
+import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
+import type { NivelCurso } from '../types'
 import { getWriting, getVocabPack } from '../data/packs'
 import { bloqueDeTema } from '../lib/curriculum'
 import { EscribirConsigna } from '../components/PasoWriting'
 import { marcarHecho, claveEscribir } from '../lib/avance'
 
 export default function Writing() {
-  // Se elige por TEMA, igual que Leer y Escuchar. Los packs siguen agrupados por bloque en
-  // disco, pero cada consigna sabe de qué tema es: eso es cosa del archivo, no del usuario.
-  const temaActual = useLiveQuery(() => temaEnCurso(), [], 1) ?? 1
-  const [tema, setTema] = useState<number | null>(null)
-  // UN DÍA DE ESTUDIO Y OTRO DE EXAMEN (2026-09-13): se escribe solo la consigna del día 1.
+  const actual = useLiveQuery(async () => {
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
+    return { nivel, tema }
+  }, [], { nivel: 'A1' as NivelCurso, tema: 1 })
+  const { nivel, tema: temaActual } = actual
+  const [tema] = useState<number | null>(null)
   const dia = 1
   const [consignaIdx, setConsignaIdx] = useState<number | null>(null)
   const [veredicto, setVeredicto] = useState<'listo' | 'aun_no' | null>(null)
   const [verExtra, setVerExtra] = useState(false)
 
   const temaSel = tema ?? temaActual
-  const pack = getWriting(bloqueDeTema(temaSel))
-  const temasDisponibles = Array.from({ length: temaActual }, (_, i) => i + 1)
+  const pack = getWriting(bloqueDeTema(temaSel), nivel)
 
   function reset() {
     setConsignaIdx(null)
@@ -66,9 +68,10 @@ export default function Writing() {
           pack={consigna}
           tema={temaSel}
           dia={2}
-          meta={`si su texto del tema ${temaSel} ya está bien o si tiene que volver a escribirlo`}
+          nivel={nivel}
+          meta={`si su texto del tema ${temaSel} (${nivel}) ya está bien o si tiene que volver a escribirlo`}
           onDone={async (_nota, aprobado) => {
-            if (aprobado && esPrincipal) await marcarHecho(temaSel, claveEscribir(consignaIdx))
+            if (aprobado && esPrincipal) await marcarHecho(temaSel, claveEscribir(consignaIdx), nivel)
             setVeredicto(aprobado ? 'listo' : 'aun_no')
           }}
         />
@@ -78,10 +81,7 @@ export default function Writing() {
 
   return (
     <div className="flex flex-col gap-4">
-      {/* SIN SELECTOR DE TEMA (2026-08-30): Practicar es siempre el tema EN CURSO. El selector
-          dejaba elegir temas pasados y era ruido: al aprobar el examen aparece el siguiente y
-          ya está. Para repasar lo anterior están Aprender → Aprendido y Exámenes → POR TEMA. */}
-      <p className="text-sm font-semibold">{`Tema ${temaSel} — ${getVocabPack(temaSel)?.titulo ?? ''}`}</p>
+      <p className="text-sm font-semibold">{`${nivel} · Tema ${temaSel} — ${getVocabPack(temaSel, nivel)?.titulo ?? ''}`}</p>
 
       <p className="text-sm text-slate-500 dark:text-slate-400">
         Una consigna por tema, en formato IELTS/TOEFL: cada una dice cuántas palabras pide. Al enviar, la app arma un
@@ -116,7 +116,7 @@ export default function Writing() {
       )}
 
       {pack &&
-        ![6, 12, 18, 20, 24].includes(temaSel) &&
+        (nivel === 'A2' || ![6, 12, 18, 20, 24].includes(temaSel)) &&
         pack.consignas.filter((c) => c.tema === temaSel).length >= 3 && (
           <div className="flex flex-col gap-3">
             <button

@@ -1,10 +1,25 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { inicioDeHoy } from '../lib/fechas'
-import { mapaTemas, estadoExamenBloque, getProgresoBloque } from '../lib/progreso'
-import { temasDeBloque, bloqueDeTema } from '../lib/curriculum'
-import { getVocabPack, getGramatica, getListening, getReading, getWriting, vocabPacks } from '../data/packs'
-import { funcionDe, nombresBloque, gramaticaBloque } from '../data/funciones'
+import {
+  nivelEnCurso,
+  nivelDesbloqueado,
+  mapaTemas,
+  estadoExamenBloque,
+  getProgresoBloque,
+  getProgresoNivel
+} from '../lib/progreso'
+import { temasDeBloque, bloqueDeTema, NIVELES } from '../lib/curriculum'
+import {
+  getVocabPack,
+  getGramatica,
+  getListening,
+  getReading,
+  getWriting,
+  vocabPacksPorNivel,
+  nivelTieneContenido
+} from '../data/packs'
+import { funcionDe, nombresBloquePorNivel, gramaticaBloquePorNivel } from '../data/funciones'
 import {
   diasDeTema,
   fechaCorta,
@@ -13,18 +28,19 @@ import {
   anadirPausa,
   quitarPausa,
   enPausa,
+  esDiaSoloVocab,
   getPlan,
   fijarInicio,
+  aplicarModoPlan,
   fechaDeDia,
   PLAN_POR_DEFECTO,
   diaDeExamenFinal,
   diasDeTemasYBloques
 } from '../lib/plan'
+import type { NivelCurso } from '../types'
 
-// Cuántas consignas de escritura le tocan a un tema: los packs de writing son por bloque,
-// pero cada consigna lleva el tema al que corresponde.
-const consignasDe = (tema: number) =>
-  getWriting(bloqueDeTema(tema))?.consignas.filter((c) => c.tema === tema).length ?? 0
+const consignasDe = (tema: number, nivel: NivelCurso) =>
+  getWriting(bloqueDeTema(tema), nivel)?.consignas.filter((c) => c.tema === tema).length ?? 0
 
 const ESTADO_BADGE: Record<string, string> = {
   aprobado: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-200',
@@ -39,153 +55,219 @@ const ESTADO_TEXTO: Record<string, string> = {
 }
 
 export default function Temario() {
-  const mapa = useLiveQuery(() => mapaTemas(), [])
-  const estadosBloque = useLiveQuery(
-    () =>
-      Promise.all(
-        [1, 2, 3, 4].map(async (b) => {
-          if ((await getProgresoBloque(b))?.estado === 'aprobado') return 'aprobado'
-          return (await estadoExamenBloque(b)).disponible ? 'disponible' : 'bloqueado'
-        })
-      ),
-    []
-  )
-  // Si hay cronograma activo, cada tema muestra los días que le tocan.
-  const plan = useLiveQuery(() => getPlan(), [], PLAN_POR_DEFECTO)
+  const nivelActual = useLiveQuery(() => nivelEnCurso(), [], 'A1' as NivelCurso)
+  const [nivelVista, setNivelVista] = useState<NivelCurso | null>(null)
+  const nivel: NivelCurso = nivelVista ?? nivelActual
+
+  const datos = useLiveQuery(async () => {
+    const mapa = await mapaTemas(nivel)
+    const desbloqueado = await nivelDesbloqueado(nivel)
+    const progresoNivel = await getProgresoNivel(nivel)
+    const estadosBloque = await Promise.all(
+      [1, 2, 3, 4].map(async (b) => {
+        if ((await getProgresoBloque(b, nivel))?.estado === 'aprobado') return 'aprobado'
+        return (await estadoExamenBloque(b, nivel)).disponible ? 'disponible' : 'bloqueado'
+      })
+    )
+    const plan = await getPlan(nivel)
+    return { mapa, desbloqueado, progresoNivel, estadosBloque, plan }
+  }, [nivel])
+
+  const plan = datos?.plan ?? PLAN_POR_DEFECTO
+  const mapa = datos?.mapa
+  const estadosBloque = datos?.estadosBloque
   const temaActual = mapa?.find((t) => t.estado === 'en_curso')?.tema ?? 1
-  const estado = estadoDelPlan(plan, temaActual)
+  const estado = estadoDelPlan(plan, temaActual, Date.now(), nivel)
   const empezado = inicioDeHoy() >= plan.fechaInicio
   const [desde, setDesde] = useState('')
   const [hasta, setHasta] = useState('')
-  // Al revés que aFecha: input type=date quiere 'YYYY-MM-DD' en hora local.
+  const [motivo, setMotivo] = useState('')
+
   const deFecha = (t: number) => {
     const d = new Date(t)
     const dos = (n: number) => String(n).padStart(2, '0')
     return `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`
   }
-  // input type=date da 'YYYY-MM-DD'; se interpreta en hora local, no UTC.
   const aFecha = (v: string) => {
     const [a, m, d] = v.split('-').map(Number)
     return new Date(a, m - 1, d).getTime()
   }
   const estadoDe = (tema: number) => mapa?.find((t) => t.tema === tema)?.estado ?? 'bloqueado'
 
-  // Solo el titular: temas y palabras. El desglose de cada tema (ejercicios, diálogos,
-  // lectura, consigna) vive en los chips de su tarjeta, que es donde se necesita — arriba
-  // eran seis cifras de golpe y no se leía ninguna. Sale de los packs, se actualiza sola.
-  const totalPalabras = vocabPacks.reduce((n, p) => n + (getVocabPack(p.tema)?.conceptos.length ?? 0), 0)
-  const RESUMEN = [
-    { n: vocabPacks.length, label: 'temas' },
-    { n: totalPalabras, label: 'palabras' }
-  ]
+  const packsNivel = vocabPacksPorNivel(nivel)
+  const totalPalabras = packsNivel.reduce((n, p) => n + p.conceptos.length, 0)
+  const esIntensivo = plan.diasPorTema === 1 && !!plan.findesSoloVocab
+  const nombresBloque = nombresBloquePorNivel[nivel]
+  const gramaticaBloque = gramaticaBloquePorNivel[nivel]
+  const diasTemas = diasDeTemasYBloques(plan, nivel)
 
   return (
     <div className="flex flex-col gap-5">
-      {/* Resumen de todo el nivel */}
-      <div className="tarjeta grid grid-cols-2 text-center">
-        {RESUMEN.map((r) => (
-          <div key={r.label} className="px-1">
-            <p className="text-xl font-black">{r.n}</p>
-            <p className="text-[11px] uppercase tracking-wide text-slate-400">{r.label}</p>
-          </div>
+      {/* Selector de nivel para inspeccionar el plan completo A1 → A2 */}
+      <div className="segmentado grid-cols-2">
+        {NIVELES.map((n) => (
+          <button
+            key={n}
+            onClick={() => setNivelVista(n)}
+            className={`segmento py-2 text-sm font-bold ${nivel === n ? 'segmento-activo' : ''}`}
+          >
+            Nivel {n} {!nivelTieneContenido(n) ? '(en construcción)' : n === 'A2' && !datos?.desbloqueado && nivel === 'A2' ? '🔒' : ''}
+          </button>
         ))}
       </div>
 
-      <p className="text-sm text-slate-500 dark:text-slate-400">
-        El orden se desbloquea en secuencia, pero aquí ves el plan completo del nivel A1.
-      </p>
+      {nivel === 'A2' && !datos?.desbloqueado && (
+        <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
+          🔒 <b>Nivel A2 bloqueado por dominio:</b> se desbloquea automáticamente en cuanto apruebes el{' '}
+          <b>Examen Final A1</b>. Aquí ya puedes ver el temario y tus fechas exactas hasta el 7 de marzo.
+        </div>
+      )}
 
-      {/* El cronograma vive aquí, no en Inicio: es la vista del plan, y en Inicio molestaba. */}
-      {estado ? (
-        <div className="tarjeta flex flex-col gap-2">
-          <div className="flex items-baseline justify-between">
-            <span className="text-sm font-semibold">
-              {estado.terminado
-                ? 'Cronograma terminado'
-                : empezado
-                  ? `Día ${Math.min(estado.dia, diasDeTemasYBloques())} de ${diasDeTemasYBloques()}`
-                  : `Empiezas el ${fechaCorta(plan.fechaInicio)}`}
+      {/* Resumen del nivel */}
+      <div className="tarjeta grid grid-cols-2 text-center">
+        <div className="px-1">
+          <p className="text-xl font-black">{packsNivel.length || 24}</p>
+          <p className="text-[11px] uppercase tracking-wide text-slate-400">temas {nivel}</p>
+        </div>
+        <div className="px-1">
+          <p className="text-xl font-black">{totalPalabras}</p>
+          <p className="text-[11px] uppercase tracking-wide text-slate-400">palabras</p>
+        </div>
+      </div>
+
+      {/* Cronograma editable */}
+      <div className="tarjeta flex flex-col gap-3">
+        <div className="flex items-baseline justify-between gap-2">
+          <span className="text-sm font-semibold">
+            {estado.terminado
+              ? `Cronograma ${nivel} terminado`
+              : empezado
+                ? `Día ${Math.min(estado.dia, diasTemas)} de ${diasTemas}`
+                : `Empieza el ${fechaCorta(plan.fechaInicio)}`}
+          </span>
+          <span className="text-xs font-semibold text-sky-600 dark:text-sky-400">
+            final {nivel}: {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel)))}–
+            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel) + 1))}
+          </span>
+        </div>
+
+        {/* Selector de ritmo (Intensivo 5+2 vs Normal 2 días/tema) */}
+        <div className="grid grid-cols-2 gap-1.5 text-xs">
+          <button
+            onClick={() => void aplicarModoPlan('intensivo', nivel)}
+            className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
+              esIntensivo
+                ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
+                : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
+            }`}
+          >
+            ⚡ Intensivo 5+2
+            <span className="block text-[10px] font-normal opacity-80">1 día/tema · Sáb–Dom vocab</span>
+          </button>
+          <button
+            onClick={() => void aplicarModoPlan('normal', nivel)}
+            className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
+              !esIntensivo
+                ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
+                : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
+            }`}
+          >
+            📘 Normal
+            <span className="block text-[10px] font-normal opacity-80">2 días/tema · bloque aparte</span>
+          </button>
+        </div>
+
+        {empezado && enPausa(plan, Date.now()) && (
+          <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">
+            ⏸ Hoy estás en descanso programado.
+          </p>
+        )}
+        {empezado && esDiaSoloVocab(plan, Date.now()) && (
+          <p className="text-xs font-semibold text-sky-600 dark:text-sky-400">
+            📚 Fin de semana: hoy es solo vocabulario, SRS y cuaderno de errores.
+          </p>
+        )}
+
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-slate-500 dark:text-slate-400">Inicio {nivel}:</span>
+          <input
+            type="date"
+            value={deFecha(plan.fechaInicio)}
+            onChange={(e) => {
+              if (e.target.value) void fijarInicio(aFecha(e.target.value), nivel)
+            }}
+            className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
+          />
+        </div>
+
+        {(plan.pausas ?? []).map((p) => (
+          <div key={p.desde} className="flex items-center gap-2 text-xs">
+            <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-700 dark:bg-amber-900/40 dark:text-amber-200">
+              ⏸ {fechaCorta(p.desde)}
+              {fechaCorta(p.hasta) !== fechaCorta(p.desde) && ` – ${fechaCorta(p.hasta)}`}
+              {p.motivo ? ` · ${p.motivo}` : ''}
             </span>
-            <span className="text-xs text-slate-500 dark:text-slate-400">
-              examen final el {fechaCorta(fechaDeDia(plan, diaDeExamenFinal()))}
-            </span>
+            <button onClick={() => void quitarPausa(p.desde, nivel)} className="text-slate-400 underline">
+              quitar
+            </button>
           </div>
-          {empezado && enPausa(plan, Date.now()) && (
-            <p className="text-xs font-semibold text-amber-600 dark:text-amber-400">
-              ⏸ Hoy estás en pausa: repasa lo visto, no avances tema.
-            </p>
-          )}
+        ))}
 
-          {/* El día de arranque manda sobre todo lo demás: al cambiarlo se recalculan las
-              fechas de los 24 temas. Las pausas las pone el usuario, ninguna sale sola. */}
-          <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-slate-500 dark:text-slate-400">Empiezo el</span>
+        <details className="text-xs">
+          <summary className="cursor-pointer text-slate-500 dark:text-slate-400">Añadir un día de descanso</summary>
+          <div className="mt-2 flex flex-wrap items-center gap-2">
             <input
               type="date"
-              value={deFecha(plan.fechaInicio)}
-              onChange={(e) => { if (e.target.value) void fijarInicio(aFecha(e.target.value)) }}
+              value={desde}
+              onChange={(e) => setDesde(e.target.value)}
               className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
             />
+            <span className="text-slate-400">→</span>
+            <input
+              type="date"
+              value={hasta}
+              onChange={(e) => setHasta(e.target.value)}
+              className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
+            />
+            <input
+              type="text"
+              value={motivo}
+              onChange={(e) => setMotivo(e.target.value)}
+              placeholder="Motivo (opcional)"
+              className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
+            />
+            <button
+              disabled={!desde || !hasta}
+              onClick={() => {
+                void anadirPausa(aFecha(desde), aFecha(hasta), motivo.trim() || undefined, nivel)
+                setDesde('')
+                setHasta('')
+                setMotivo('')
+              }}
+              className="rounded-lg bg-slate-900 px-3 py-1 text-white disabled:opacity-40 dark:bg-white dark:text-slate-900"
+            >
+              Añadir
+            </button>
           </div>
-
-          {/* Pausas: semanas de exámenes, viajes… Los días de pausa no cuentan y todo lo
-              que viene después se corre solo, sin cambiar el orden de los temas. */}
-          {(plan.pausas ?? []).map((p) => (
-            <div key={p.desde} className="flex items-center gap-2 text-xs">
-              <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-700 dark:bg-amber-900/40 dark:text-amber-200">
-                ⏸ {fechaCorta(p.desde)}
-                {fechaCorta(p.hasta) !== fechaCorta(p.desde) && ` – ${fechaCorta(p.hasta)}`}
-              </span>
-              <button onClick={() => void quitarPausa(p.desde)} className="text-slate-400 underline">
-                quitar
-              </button>
-            </div>
-          ))}
-
-          <details className="text-xs">
-            <summary className="cursor-pointer text-slate-500 dark:text-slate-400">Añadir una pausa</summary>
-            <div className="mt-2 flex flex-wrap items-center gap-2">
-              <input
-                type="date"
-                value={desde}
-                onChange={(e) => setDesde(e.target.value)}
-                className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
-              />
-              <span className="text-slate-400">→</span>
-              <input
-                type="date"
-                value={hasta}
-                onChange={(e) => setHasta(e.target.value)}
-                className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
-              />
-              <button
-                disabled={!desde || !hasta}
-                onClick={() => {
-                  void anadirPausa(aFecha(desde), aFecha(hasta))
-                  setDesde('')
-                  setHasta('')
-                }}
-                className="rounded-lg bg-slate-900 px-3 py-1 text-white disabled:opacity-40 dark:bg-white dark:text-slate-900"
-              >
-                Añadir
-              </button>
-            </div>
-          </details>
-        </div>
-      ) : null}
+        </details>
+      </div>
 
       {[1, 2, 3, 4].map((bloque) => (
         <div key={bloque} className="flex flex-col gap-2">
           <div className="flex flex-col gap-0.5">
             <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">
-              Bloque {bloque} — {nombresBloque[bloque]}
+              {nivel} · Bloque {bloque} — {nombresBloque[bloque]}
             </h2>
-            {/* El nombre del bloque dice de qué se habla; esto dice qué gramática se domina. */}
             <p className="text-xs text-slate-500 dark:text-slate-400">📘 {gramaticaBloque[bloque]}</p>
           </div>
           {temasDeBloque(bloque).map((tema) => {
-            const pack = getVocabPack(tema)
-            const estado = estadoDe(tema)
+            const pack = getVocabPack(tema, nivel)
+            const estTema = estadoDe(tema)
+            const rango = diasDeTema(plan, tema)
+            const fechaEtiqueta =
+              rango.desde === rango.hasta
+                ? fechaCorta(rango.desde)
+                : `${fechaCorta(rango.desde)}–${fechaCorta(rango.hasta)}`
             return (
               <div key={tema} className="tarjeta flex flex-col gap-2">
                 <div className="flex items-start gap-3">
@@ -194,23 +276,18 @@ export default function Temario() {
                   </span>
                   <div className="flex-1">
                     <p className="font-semibold leading-snug">{pack?.titulo ?? `Tema ${tema}`}</p>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">{funcionDe(tema)}</p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">{funcionDe(tema, nivel)}</p>
                   </div>
                   <div className="flex shrink-0 flex-col items-end gap-0.5">
-                    <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${ESTADO_BADGE[estado]}`}>
-                      {ESTADO_TEXTO[estado]}
+                    <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${ESTADO_BADGE[estTema]}`}>
+                      {ESTADO_TEXTO[estTema]}
                     </span>
-                    {plan && (
-                      <span className="text-[10px] text-sky-600 dark:text-sky-400">
-                        {fechaCorta(diasDeTema(plan, tema).desde)}–{fechaCorta(diasDeTema(plan, tema).hasta)}
-                      </span>
-                    )}
+                    <span className="text-[10px] text-sky-600 dark:text-sky-400">{fechaEtiqueta}</span>
                   </div>
                 </div>
 
-                {/* Gramática de este tema, siempre visible: es el corazón del temario */}
                 {(() => {
-                  const gram = getGramatica(tema)
+                  const gram = getGramatica(tema, nivel)
                   if (!gram) return null
                   return (
                     <div className="flex items-start gap-2 rounded-lg bg-indigo-50 px-2.5 py-1.5 dark:bg-indigo-950/40">
@@ -220,16 +297,13 @@ export default function Temario() {
                   )
                 })()}
 
-                {/* Todo lo que trae el tema, con su número: antes solo se veían palabras y
-                    ejercicios, y "listening" suelto sin contar — la lectura y la consigna de
-                    escritura de cada tema no aparecían por ningún lado. */}
                 <div className="flex flex-wrap gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
                   {[
                     { n: pack?.conceptos.length ?? 0, uno: 'palabra', varias: 'palabras' },
-                    { n: getGramatica(tema)?.ejercicios.length ?? 0, uno: 'ejercicio', varias: 'ejercicios' },
-                    { n: getListening(tema)?.dialogos.length ?? 0, uno: 'diálogo', varias: 'diálogos' },
-                    { n: getReading(tema)?.textos.length ?? 0, uno: 'lectura', varias: 'lecturas' },
-                    { n: consignasDe(tema), uno: 'consigna', varias: 'consignas' }
+                    { n: getGramatica(tema, nivel)?.ejercicios.length ?? 0, uno: 'ejercicio', varias: 'ejercicios' },
+                    { n: getListening(tema, nivel)?.dialogos.length ?? 0, uno: 'diálogo', varias: 'diálogos' },
+                    { n: getReading(tema, nivel)?.textos.length ?? 0, uno: 'lectura', varias: 'lecturas' },
+                    { n: consignasDe(tema, nivel), uno: 'consigna', varias: 'consignas' }
                   ]
                     .filter((c) => c.n > 0)
                     .map((c) => (
@@ -242,9 +316,6 @@ export default function Temario() {
             )
           })}
 
-          {/* EL EXAMEN DEL BLOQUE COMO UNA FILA MÁS (2026-09-13, él: "pon un apartado que diga
-              examen del bloque 1, que demora 1 día"). Antes solo lo anunciaba un 🧩 junto a las
-              fechas del sexto tema. */}
           {(() => {
             const est = estadosBloque?.[bloque - 1] ?? 'bloqueado'
             const temas = temasDeBloque(bloque)
@@ -252,9 +323,12 @@ export default function Temario() {
               <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
                 <span className="icono-tile">🧩</span>
                 <div className="flex-1">
-                  <p className="font-semibold leading-snug">Examen del bloque {bloque}</p>
+                  <p className="font-semibold leading-snug">
+                    Examen del bloque {bloque} ({nivel})
+                  </p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    1 día · temas {temas[0]} a {temas.at(-1)}
+                    {plan.bloqueEnDiaTema ? 'Integrado con tema ' + temas.at(-1) : '1 día'} · temas {temas[0]} a{' '}
+                    {temas.at(-1)}
                   </p>
                 </div>
                 <div className="flex shrink-0 flex-col items-end gap-0.5">
@@ -275,15 +349,23 @@ export default function Temario() {
         </div>
       ))}
 
-      {/* EL FINAL, SOLO CON SU FECHA (2026-09-13, él: "solo quiero que pongas el día que será
-          el examen, nada más, no cuánto durará"). Es el día siguiente al examen del bloque 4. */}
       <div className="flex flex-col gap-2">
-        <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Examen final</h2>
+        <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Examen final {nivel}</h2>
         <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
           <span className="icono-tile">🏆</span>
-          <p className="flex-1 font-semibold">Examen final A1</p>
+          <div className="flex-1">
+            <p className="font-semibold">Examen final {nivel}</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              {datos?.progresoNivel?.estado === 'aprobado'
+                ? 'Certificado ✓'
+                : nivel === 'A1'
+                  ? 'Al aprobar se desbloquea el nivel A2'
+                  : 'Certifica nivel A2 completo'}
+            </p>
+          </div>
           <span className="text-sm font-semibold text-sky-600 dark:text-sky-400">
-            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal()))}
+            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel)))}–
+            {fechaCorta(fechaDeDia(plan, diaDeExamenFinal(plan, nivel) + 1))}
           </span>
         </div>
       </div>

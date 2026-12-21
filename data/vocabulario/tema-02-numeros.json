@@ -1,40 +1,300 @@
-{ "tema": 2, "titulo": "Números 0-100 y edad", "conceptos": [
-{"id":"a1-t02-001","es":"número","texto":"number","ejemplo":"What is the number?","pron":"NAM-ber"},
-{"id":"a1-t02-002","es":"cero","texto":"zero","ejemplo":"My phone number has a zero.","pron":"SI-rou"},
-{"id":"a1-t02-003","es":"uno","texto":"one","ejemplo":"I am twenty-one years old.","pron":"UAN"},
-{"id":"a1-t02-004","es":"dos","texto":"two","ejemplo":"I have two phone numbers.","pron":"TU"},
-{"id":"a1-t02-005","es":"tres","texto":"three","ejemplo":"She is three years old.","pron":"ZRI"},
-{"id":"a1-t02-006","es":"cuatro","texto":"four","ejemplo":"He is four years old.","pron":"FOR"},
-{"id":"a1-t02-007","es":"cinco","texto":"five","ejemplo":"I am twenty-five years old.","pron":"FAIV"},
-{"id":"a1-t02-008","es":"seis","texto":"six","ejemplo":"She is six years old.","pron":"SIKS"},
-{"id":"a1-t02-009","es":"siete","texto":"seven","ejemplo":"She is seven years old.","pron":"SE-ven"},
-{"id":"a1-t02-010","es":"ocho","texto":"eight","ejemplo":"My phone number has an eight.","pron":"EIT"},
-{"id":"a1-t02-011","es":"nueve","texto":"nine","ejemplo":"He is nine years old.","pron":"NAIN"},
-{"id":"a1-t02-012","es":"diez","texto":"ten","ejemplo":"My number is ten.","pron":"TEN"},
-{"id":"a1-t02-013","es":"once","texto":"eleven","ejemplo":"He is eleven years old.","pron":"i-LE-ven"},
-{"id":"a1-t02-014","es":"doce","texto":"twelve","ejemplo":"Twelve, thirteen, fourteen.","pron":"TUELV"},
-{"id":"a1-t02-015","es":"trece","texto":"thirteen","ejemplo":"He is thirteen years old.","pron":"zer-TIN","nota":"THIR-teen lleva el acento al final."},
-{"id":"a1-t02-016","es":"catorce","texto":"fourteen","ejemplo":"She is fourteen.","pron":"for-TIN"},
-{"id":"a1-t02-017","es":"quince","texto":"fifteen","ejemplo":"My age is fifteen.","pron":"fif-TIN"},
-{"id":"a1-t02-018","es":"veinte","texto":"twenty","ejemplo":"I am twenty years old.","pron":"TUEN-ti","rapido":"TUEN-i — se comen la t"},
-{"id":"a1-t02-019","es":"treinta","texto":"thirty","ejemplo":"She is thirty years old.","pron":"ZER-ti","rapido":"ZER-di"},
-{"id":"a1-t02-020","es":"cuarenta","texto":"forty","ejemplo":"She is forty years old.","pron":"FOR-ti","rapido":"FOR-di"},
-{"id":"a1-t02-021","es":"cincuenta","texto":"fifty","ejemplo":"Mr. Lee is fifty years old.","pron":"FIF-ti"},
-{"id":"a1-t02-022","es":"cien","texto":"one hundred","ejemplo":"He is one hundred years old!","pron":"uan JAN-dred"},
-{"id":"a1-t02-023","es":"edad","texto":"age","ejemplo":"What is your age?","pron":"EICH"},
-{"id":"a1-t02-024","es":"¿cuántos años tienes?","texto":"how old are you?","literal":"¿qué tan viejo eres?","ejemplo":"How old are you?","pron":"jau OULD ar yu","rapido":"jau-OULD-ar-ya"},
-{"id":"a1-t02-025","es":"tengo … años","texto":"I'm … years old","literal":"soy … años viejo","ejemplo":"I'm twenty years old.","pron":"aim … YIRS ould","tambien":"I'm 20. — sueltan el years old"},
-{"id":"a1-t02-026","es":"año","texto":"year","ejemplo":"This year is very good.","pron":"YIR"},
-{"id":"a1-t02-027","es":"años (de edad)","texto":"years old","literal":"años viejo","ejemplo":"He is ten years old.","pron":"YIRS ould"},
-{"id":"a1-t02-028","es":"tener","texto":"to have","ejemplo":"I have a phone number.","pron":"tu JAV"},
-{"id":"a1-t02-029","es":"número de teléfono","texto":"phone number","ejemplo":"What is your phone number?","pron":"FOUN NAM-ber"},
-{"id":"a1-t02-030","es":"cumpleaños","texto":"birthday","ejemplo":"When is your birthday?","pron":"BERZ-dei"},
-{"id":"a1-t02-031","es":"dieciséis","texto":"sixteen","ejemplo":"Sixteen, seventeen, eighteen.","pron":"siks-TIN"},
-{"id":"a1-t02-032","es":"diecisiete","texto":"seventeen","ejemplo":"She is seventeen.","pron":"se-ven-TIN"},
-{"id":"a1-t02-033","es":"dieciocho","texto":"eighteen","ejemplo":"He is eighteen years old.","pron":"ei-TIN"},
-{"id":"a1-t02-034","es":"diecinueve","texto":"nineteen","ejemplo":"I'm nineteen.","pron":"nain-TIN"},
-{"id":"a1-t02-035","es":"sesenta","texto":"sixty","ejemplo":"My phone number has a sixty.","pron":"SIKS-ti"},
-{"id":"a1-t02-036","es":"setenta","texto":"seventy","ejemplo":"She is seventy years old.","pron":"SE-ven-ti"},
-{"id":"a1-t02-037","es":"ochenta","texto":"eighty","ejemplo":"He is eighty years old.","pron":"EI-ti"},
-{"id":"a1-t02-038","es":"noventa","texto":"ninety","ejemplo":"The number is ninety.","pron":"NAIN-ti"}
-] }
+{
+  "tema": 2,
+  "titulo": "Números 0-100 y edad",
+  "conceptos": [
+    {
+      "id": "a1-t02-001",
+      "es": "número",
+      "texto": "number",
+      "ejemplo": "What is the number?",
+      "pron": "NAM-ber"
+    },
+    {
+      "id": "a1-t02-002",
+      "es": "cero",
+      "texto": "zero",
+      "ejemplo": "My phone number has a zero.",
+      "pron": "SI-rou"
+    },
+    {
+      "id": "a1-t02-003",
+      "es": "uno",
+      "texto": "one",
+      "ejemplo": "I am twenty-one years old.",
+      "pron": "UAN"
+    },
+    {
+      "id": "a1-t02-004",
+      "es": "dos",
+      "texto": "two",
+      "ejemplo": "I have two phone numbers.",
+      "pron": "TU"
+    },
+    {
+      "id": "a1-t02-005",
+      "es": "tres",
+      "texto": "three",
+      "ejemplo": "She is three years old.",
+      "pron": "ZRI"
+    },
+    {
+      "id": "a1-t02-006",
+      "es": "cuatro",
+      "texto": "four",
+      "ejemplo": "He is four years old.",
+      "pron": "FOR"
+    },
+    {
+      "id": "a1-t02-007",
+      "es": "cinco",
+      "texto": "five",
+      "ejemplo": "I am twenty-five years old.",
+      "pron": "FAIV"
+    },
+    {
+      "id": "a1-t02-008",
+      "es": "seis",
+      "texto": "six",
+      "ejemplo": "She is six years old.",
+      "pron": "SIKS"
+    },
+    {
+      "id": "a1-t02-009",
+      "es": "siete",
+      "texto": "seven",
+      "ejemplo": "She is seven years old.",
+      "pron": "SE-ven"
+    },
+    {
+      "id": "a1-t02-010",
+      "es": "ocho",
+      "texto": "eight",
+      "ejemplo": "My phone number has an eight.",
+      "pron": "EIT"
+    },
+    {
+      "id": "a1-t02-011",
+      "es": "nueve",
+      "texto": "nine",
+      "ejemplo": "He is nine years old.",
+      "pron": "NAIN"
+    },
+    {
+      "id": "a1-t02-012",
+      "es": "diez",
+      "texto": "ten",
+      "ejemplo": "My number is ten.",
+      "pron": "TEN"
+    },
+    {
+      "id": "a1-t02-013",
+      "es": "once",
+      "texto": "eleven",
+      "ejemplo": "He is eleven years old.",
+      "pron": "i-LE-ven"
+    },
+    {
+      "id": "a1-t02-014",
+      "es": "doce",
+      "texto": "twelve",
+      "ejemplo": "Twelve, thirteen, fourteen.",
+      "pron": "TUELV"
+    },
+    {
+      "id": "a1-t02-015",
+      "es": "trece",
+      "texto": "thirteen",
+      "ejemplo": "He is thirteen years old.",
+      "pron": "zer-TIN",
+      "nota": "THIR-teen lleva el acento al final."
+    },
+    {
+      "id": "a1-t02-016",
+      "es": "catorce",
+      "texto": "fourteen",
+      "ejemplo": "She is fourteen.",
+      "pron": "for-TIN"
+    },
+    {
+      "id": "a1-t02-017",
+      "es": "quince",
+      "texto": "fifteen",
+      "ejemplo": "My age is fifteen.",
+      "pron": "fif-TIN"
+    },
+    {
+      "id": "a1-t02-018",
+      "es": "veinte",
+      "texto": "twenty",
+      "ejemplo": "I am twenty years old.",
+      "pron": "TUEN-ti",
+      "rapido": "TUEN-i — se comen la t"
+    },
+    {
+      "id": "a1-t02-019",
+      "es": "treinta",
+      "texto": "thirty",
+      "ejemplo": "She is thirty years old.",
+      "pron": "ZER-ti",
+      "rapido": "ZER-di"
+    },
+    {
+      "id": "a1-t02-020",
+      "es": "cuarenta",
+      "texto": "forty",
+      "ejemplo": "She is forty years old.",
+      "pron": "FOR-ti",
+      "rapido": "FOR-di"
+    },
+    {
+      "id": "a1-t02-021",
+      "es": "cincuenta",
+      "texto": "fifty",
+      "ejemplo": "Mr. Lee is fifty years old.",
+      "pron": "FIF-ti"
+    },
+    {
+      "id": "a1-t02-022",
+      "es": "cien",
+      "texto": "one hundred",
+      "ejemplo": "He is one hundred years old!",
+      "pron": "uan JAN-dred"
+    },
+    {
+      "id": "a1-t02-023",
+      "es": "edad",
+      "texto": "age",
+      "ejemplo": "What is your age?",
+      "pron": "EICH"
+    },
+    {
+      "id": "a1-t02-024",
+      "es": "¿cuántos años tienes?",
+      "texto": "how old are you?",
+      "literal": "¿qué tan viejo eres?",
+      "ejemplo": "How old are you?",
+      "pron": "jau OULD ar yu",
+      "rapido": "jau-OULD-ar-ya"
+    },
+    {
+      "id": "a1-t02-025",
+      "es": "tengo … años",
+      "texto": "I'm … years old",
+      "literal": "soy … años viejo",
+      "ejemplo": "I'm twenty years old.",
+      "pron": "aim … YIRS ould",
+      "tambien": "I'm 20. — sueltan el years old"
+    },
+    {
+      "id": "a1-t02-026",
+      "es": "año",
+      "texto": "year",
+      "ejemplo": "This year is very good.",
+      "pron": "YIR"
+    },
+    {
+      "id": "a1-t02-027",
+      "es": "años (de edad)",
+      "texto": "years old",
+      "literal": "años viejo",
+      "ejemplo": "He is ten years old.",
+      "pron": "YIRS ould"
+    },
+    {
+      "id": "a1-t02-028",
+      "es": "tener",
+      "texto": "to have",
+      "ejemplo": "I have a phone number.",
+      "pron": "tu JAV",
+      "ipa": "/hæv/",
+      "pasado": "had",
+      "participio": "had"
+    },
+    {
+      "id": "a1-t02-029",
+      "es": "número de teléfono",
+      "texto": "phone number",
+      "ejemplo": "What is your phone number?",
+      "pron": "FOUN NAM-ber"
+    },
+    {
+      "id": "a1-t02-030",
+      "es": "cumpleaños",
+      "texto": "birthday",
+      "ejemplo": "When is your birthday?",
+      "pron": "BERZ-dei"
+    },
+    {
+      "id": "a1-t02-031",
+      "es": "dieciséis",
+      "texto": "sixteen",
+      "ejemplo": "Sixteen, seventeen, eighteen.",
+      "pron": "siks-TIN"
+    },
+    {
+      "id": "a1-t02-032",
+      "es": "diecisiete",
+      "texto": "seventeen",
+      "ejemplo": "She is seventeen.",
+      "pron": "se-ven-TIN"
+    },
+    {
+      "id": "a1-t02-033",
+      "es": "dieciocho",
+      "texto": "eighteen",
+      "ejemplo": "He is eighteen years old.",
+      "pron": "ei-TIN"
+    },
+    {
+      "id": "a1-t02-034",
+      "es": "diecinueve",
+      "texto": "nineteen",
+      "ejemplo": "I'm nineteen.",
+      "pron": "nain-TIN"
+    },
+    {
+      "id": "a1-t02-035",
+      "es": "sesenta",
+      "texto": "sixty",
+      "ejemplo": "My phone number has a sixty.",
+      "pron": "SIKS-ti"
+    },
+    {
+      "id": "a1-t02-036",
+      "es": "setenta",
+      "texto": "seventy",
+      "ejemplo": "She is seventy years old.",
+      "pron": "SE-ven-ti"
+    },
+    {
+      "id": "a1-t02-037",
+      "es": "ochenta",
+      "texto": "eighty",
+      "ejemplo": "He is eighty years old.",
+      "pron": "EI-ti"
+    },
+    {
+      "id": "a1-t02-038",
+      "es": "noventa",
+      "texto": "ninety",
+      "ejemplo": "The number is ninety.",
+      "pron": "NAIN-ti"
+    },
+    {
+      "id": "a1-t02-039",
+      "texto": "thousand",
+      "es": "mil",
+      "pron": "ZAU-send",
+      "ipa": "/ˈθaʊzənd/",
+      "ejemplo": "Two thousand is a number."
+    },
+    {
+      "id": "a1-t02-040",
+      "texto": "million",
+      "es": "millón",
+      "pron": "MIL-ien",
+      "ipa": "/ˈmɪljən/",
+      "ejemplo": "One million is a number."
+    }
+  ]
+}

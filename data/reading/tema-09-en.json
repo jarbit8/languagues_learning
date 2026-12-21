@@ -1,338 +1,338 @@
 {
- "tema": 9,
- "textos": [
-  {
-   "titulo": "Un día normal",
-   "texto": "Ana wakes up at six and she gets up quickly. First she takes a shower and she brushes her teeth. Then she gets dressed and she makes the bed. She has breakfast and she goes to work. She arrives at eight, she starts and she finishes at two. Then she comes back and she has lunch. In the afternoon she does her homework and she studies. Sometimes she takes a nap, but not every day. In the evening she cooks dinner and she cleans. Then she listens to music or she reads. On Saturday she goes out with her friends and they walk in the city. She never runs in the morning, but she often walks. That day she goes to bed very late and she sleeps eight hours, and on Sunday she rests. This is her routine.",
-   "preguntas": [
+  "tema": 9,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does Ana do first?",
-     "opciones": [
-      "has breakfast",
-      "makes the bed",
-      "takes a shower"
-     ],
-     "respuesta": "takes a shower"
+      "titulo": "Un día normal",
+      "texto": "Ana wakes up at six and she gets up quickly. First she takes a shower and she brushes her teeth. Then she gets dressed and she makes the bed. She has breakfast and she goes to work. She arrives at eight, she starts and she finishes at two. Then she comes back and she has lunch. In the afternoon she does her homework and she studies. Sometimes she takes a nap, but not every day. In the evening she cooks dinner and she cleans. Then she listens to music or she reads. On Saturday she goes out with her friends and they walk in the city. She never runs in the morning, but she often walks. That day she goes to bed very late and she sleeps eight hours, and on Sunday she rests. This is her routine.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ana do first?",
+          "opciones": [
+            "has breakfast",
+            "makes the bed",
+            "takes a shower"
+          ],
+          "respuesta": "takes a shower"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana finishes work at two.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana walks to work.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do on Saturday?",
+          "opciones": [
+            "goes out with friends",
+            "works and studies",
+            "takes a nap at noon"
+          ],
+          "respuesta": "goes out with friends"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana takes a nap every day.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does she do on Sunday? Write one word.",
+          "respuesta": "rests",
+          "aceptadas": [
+            "rest",
+            "she rests"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do in the evening?",
+          "opciones": [
+            "walks and rests",
+            "cooks and cleans",
+            "runs and studies"
+          ],
+          "respuesta": "cooks and cleans"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana runs in the morning.",
+          "respuesta": "falso"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Ana finishes work at two.",
-     "respuesta": "verdadero"
+      "titulo": "La rutina de Paul",
+      "texto": "Paul wakes up late, at nine o'clock, because he works in the evening. He does not get up quickly: first he rests in bed for half an hour. Then he showers, he brushes his teeth and he gets dressed. He never makes the bed! He has breakfast at ten, and after he reads. In the morning he cleans and he walks in the city. He has lunch at noon with Laura. In the afternoon he does his homework, and sometimes he takes a nap. He goes to work at five and he finishes at midnight. He comes back and he has dinner very late. Then he listens to music. He goes to bed at two. Is this a good routine? No! says Ana. But Paul runs every Sunday and he is never tired.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What time does Paul wake up?",
+          "opciones": [
+            "at five",
+            "at six",
+            "at nine"
+          ],
+          "respuesta": "at nine"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul makes the bed every day.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does Paul have breakfast? Write the number in English.",
+          "respuesta": "ten",
+          "aceptadas": [
+            "at ten",
+            "10"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does Paul work?",
+          "opciones": [
+            "in the evening",
+            "at noon",
+            "in the morning"
+          ],
+          "respuesta": "in the evening"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul works in an office.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul runs every Sunday.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Paul go to bed?",
+          "respuesta": "2:00",
+          "aceptadas": [
+            "two",
+            "at two"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who has lunch with Paul?",
+          "opciones": [
+            "his mother",
+            "Laura",
+            "Ana"
+          ],
+          "respuesta": "Laura"
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Ana walks to work.",
-     "respuesta": "no dice"
+      "titulo": "La rutina del fin de semana",
+      "texto": "On Saturday Ana does not go to work. She wakes up late, at nine, and she rests in bed. Then she gets up, she takes a shower and she brushes her teeth. She does not make the bed on Saturday! She has breakfast very late and she reads. In the morning she cleans. At noon she has lunch with Laura and after they walk in the city. In the afternoon she takes a nap, and then she does her homework: she studies every day, also on Saturday. In the evening she cooks and she listens to music. She goes out with her friends and she comes back very late. On Sunday she sleeps and she rests. That is her weekend routine.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Ana wake up on Saturday?",
+          "respuesta": "9:00",
+          "aceptadas": [
+            "nine",
+            "at nine"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana makes the bed on Saturday.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who does she have lunch with?",
+          "respuesta": "Laura"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do in the afternoon?",
+          "opciones": [
+            "runs",
+            "goes to work",
+            "takes a nap"
+          ],
+          "respuesta": "takes a nap"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana goes out with Paul.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana studies on Saturday too.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does she do on Sunday? Write one word.",
+          "respuesta": "rests",
+          "aceptadas": [
+            "sleeps",
+            "rest"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do in the evening?",
+          "opciones": [
+            "cooks and listens to music",
+            "studies and does her homework",
+            "walks and takes a nap"
+          ],
+          "respuesta": "cooks and listens to music"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do on Saturday?",
-     "opciones": [
-      "goes out with friends",
-      "works and studies",
-      "takes a nap at noon"
-     ],
-     "respuesta": "goes out with friends"
+      "titulo": "Dos rutinas distintas",
+      "texto": "Ana wakes up at six and Paul wakes up at nine. Ana gets up quickly, but Paul rests in bed for half an hour. Ana has breakfast at half past six and she goes to work at seven. She arrives at eight and she finishes at two. Paul goes to work at five in the afternoon and he finishes at midnight. Ana has lunch at noon and Paul has lunch with Laura. In the afternoon Ana does her homework and Paul takes a nap. In the evening Ana cooks and cleans; Paul comes back very late and he has dinner. Ana goes to bed at eleven and Paul goes to bed at two. Ana runs on Sunday and Paul walks every day.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who wakes up first?",
+          "opciones": [
+            "Laura",
+            "Ana",
+            "Paul"
+          ],
+          "respuesta": "Ana"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Paul finish work?",
+          "respuesta": "12:00",
+          "aceptadas": [
+            "midnight",
+            "at midnight"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul gets up quickly.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does Ana arrive at work? Write the number in English.",
+          "respuesta": "eight",
+          "aceptadas": [
+            "at eight",
+            "8"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who takes a nap in the afternoon?",
+          "opciones": [
+            "Laura",
+            "Ana",
+            "Paul"
+          ],
+          "respuesta": "Paul"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Paul works in an office.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana runs on Sunday.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does Paul go to bed? Write the number in English.",
+          "respuesta": "two",
+          "aceptadas": [
+            "at two",
+            "2"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Ana takes a nap every day.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What does she do on Sunday? Write one word.",
-     "respuesta": "rests",
-     "aceptadas": [
-      "rest",
-      "she rests"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do in the evening?",
-     "opciones": [
-      "walks and rests",
-      "cooks and cleans",
-      "runs and studies"
-     ],
-     "respuesta": "cooks and cleans"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana runs in the morning.",
-     "respuesta": "falso"
+      "titulo": "Examen · Un día de Marie",
+      "texto": "Marie wakes up at seven and she gets up quickly. First she takes a shower and she brushes her teeth. Then she gets dressed and she makes the bed: every day, also on the weekend. She has breakfast at half past seven and she goes to work. She arrives at nine and she finishes at five. At noon she has lunch. In the afternoon she comes back and she rests: sometimes she takes a nap, but not every day. Then she does her homework and she studies. In the evening she cooks dinner and she cleans. She listens to music or she reads. She never runs, but she walks every day. She goes to bed at eleven and she sleeps eight hours. That is her routine.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Marie wake up?",
+          "respuesta": "7:00",
+          "aceptadas": [
+            "seven",
+            "at seven"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie makes the bed every day.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do first?",
+          "opciones": [
+            "takes a shower",
+            "has breakfast",
+            "makes the bed"
+          ],
+          "respuesta": "takes a shower"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does she finish work?",
+          "respuesta": "5:00",
+          "aceptadas": [
+            "five",
+            "at five"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie works in a company.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie runs every day.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many hours does she sleep? Write the number in English.",
+          "respuesta": "eight",
+          "aceptadas": [
+            "8"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do in the evening?",
+          "opciones": [
+            "runs and studies",
+            "cooks and cleans",
+            "goes out with friends"
+          ],
+          "respuesta": "cooks and cleans"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "La rutina de Paul",
-   "texto": "Paul wakes up late, at nine o'clock, because he works in the evening. He does not get up quickly: first he rests in bed for half an hour. Then he showers, he brushes his teeth and he gets dressed. He never makes the bed! He has breakfast at ten, and after he reads. In the morning he cleans and he walks in the city. He has lunch at noon with Laura. In the afternoon he does his homework, and sometimes he takes a nap. He goes to work at five and he finishes at midnight. He comes back and he has dinner very late. Then he listens to music. He goes to bed at two. Is this a good routine? No! says Ana. But Paul runs every Sunday and he is never tired.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What time does Paul wake up?",
-     "opciones": [
-      "at five",
-      "at six",
-      "at nine"
-     ],
-     "respuesta": "at nine"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Paul makes the bed every day.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What time does Paul have breakfast? Write the number in English.",
-     "respuesta": "ten",
-     "aceptadas": [
-      "at ten",
-      "10"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "When does Paul work?",
-     "opciones": [
-      "in the evening",
-      "at noon",
-      "in the morning"
-     ],
-     "respuesta": "in the evening"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Paul works in an office.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Paul runs every Sunday.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "What time does Paul go to bed?",
-     "respuesta": "2:00",
-     "aceptadas": [
-      "two",
-      "at two"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Who has lunch with Paul?",
-     "opciones": [
-      "his mother",
-      "Laura",
-      "Ana"
-     ],
-     "respuesta": "Laura"
-    }
-   ]
-  },
-  {
-   "titulo": "La rutina del fin de semana",
-   "texto": "On Saturday Ana does not go to work. She wakes up late, at nine, and she rests in bed. Then she gets up, she takes a shower and she brushes her teeth. She does not make the bed on Saturday! She has breakfast very late and she reads. In the morning she cleans. At noon she has lunch with Laura and after they walk in the city. In the afternoon she takes a nap, and then she does her homework: she studies every day, also on Saturday. In the evening she cooks and she listens to music. She goes out with her friends and she comes back very late. On Sunday she sleeps and she rests. That is her weekend routine.",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "What time does Ana wake up on Saturday?",
-     "respuesta": "9:00",
-     "aceptadas": [
-      "nine",
-      "at nine"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana makes the bed on Saturday.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "Who does she have lunch with?",
-     "respuesta": "Laura"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do in the afternoon?",
-     "opciones": [
-      "runs",
-      "goes to work",
-      "takes a nap"
-     ],
-     "respuesta": "takes a nap"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Ana goes out with Paul.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana studies on Saturday too.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What does she do on Sunday? Write one word.",
-     "respuesta": "rests",
-     "aceptadas": [
-      "sleeps",
-      "rest"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do in the evening?",
-     "opciones": [
-      "cooks and listens to music",
-      "studies and does her homework",
-      "walks and takes a nap"
-     ],
-     "respuesta": "cooks and listens to music"
-    }
-   ]
-  },
-  {
-   "titulo": "Dos rutinas distintas",
-   "texto": "Ana wakes up at six and Paul wakes up at nine. Ana gets up quickly, but Paul rests in bed for half an hour. Ana has breakfast at half past six and she goes to work at seven. She arrives at eight and she finishes at two. Paul goes to work at five in the afternoon and he finishes at midnight. Ana has lunch at noon and Paul has lunch with Laura. In the afternoon Ana does her homework and Paul takes a nap. In the evening Ana cooks and cleans; Paul comes back very late and he has dinner. Ana goes to bed at eleven and Paul goes to bed at two. Ana runs on Sunday and Paul walks every day.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Who wakes up first?",
-     "opciones": [
-      "Laura",
-      "Ana",
-      "Paul"
-     ],
-     "respuesta": "Ana"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "What time does Paul finish work?",
-     "respuesta": "12:00",
-     "aceptadas": [
-      "midnight",
-      "at midnight"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Paul gets up quickly.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What time does Ana arrive at work? Write the number in English.",
-     "respuesta": "eight",
-     "aceptadas": [
-      "at eight",
-      "8"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "Who takes a nap in the afternoon?",
-     "opciones": [
-      "Laura",
-      "Ana",
-      "Paul"
-     ],
-     "respuesta": "Paul"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Paul works in an office.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana runs on Sunday.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "What time does Paul go to bed? Write the number in English.",
-     "respuesta": "two",
-     "aceptadas": [
-      "at two",
-      "2"
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · Un día de Marie",
-   "texto": "Marie wakes up at seven and she gets up quickly. First she takes a shower and she brushes her teeth. Then she gets dressed and she makes the bed: every day, also on the weekend. She has breakfast at half past seven and she goes to work. She arrives at nine and she finishes at five. At noon she has lunch. In the afternoon she comes back and she rests: sometimes she takes a nap, but not every day. Then she does her homework and she studies. In the evening she cooks dinner and she cleans. She listens to music or she reads. She never runs, but she walks every day. She goes to bed at eleven and she sleeps eight hours. That is her routine.",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "What time does Marie wake up?",
-     "respuesta": "7:00",
-     "aceptadas": [
-      "seven",
-      "at seven"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie makes the bed every day.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do first?",
-     "opciones": [
-      "takes a shower",
-      "has breakfast",
-      "makes the bed"
-     ],
-     "respuesta": "takes a shower"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "What time does she finish work?",
-     "respuesta": "5:00",
-     "aceptadas": [
-      "five",
-      "at five"
-     ]
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie works in a company.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie runs every day.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "How many hours does she sleep? Write the number in English.",
-     "respuesta": "eight",
-     "aceptadas": [
-      "8"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "What does she do in the evening?",
-     "opciones": [
-      "runs and studies",
-      "cooks and cleans",
-      "goes out with friends"
-     ],
-     "respuesta": "cooks and cleans"
-    }
-   ]
-  }
- ]
+  ]
 }

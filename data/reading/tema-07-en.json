@@ -1,354 +1,354 @@
 {
- "tema": 7,
- "textos": [
-  {
-   "titulo": "Los días de Ana",
-   "texto": "Ana works on Monday and on Wednesday. On Tuesday and on Thursday she studies. On Friday she is with her friends, and on the weekend she is with Laura. Her birthday is in May, in spring. Her brother's birthday is in December, in winter. In Canada, summer is short and fall is beautiful. In Peru, summer is in December and in January. Today is Thursday. Tomorrow is Friday and Ana is happy! The day after tomorrow is Saturday. The day before yesterday: Tuesday, a day of work. In June her family comes to Canada. Every Sunday Ana speaks with her mother and with her grandmother, and every month she speaks with her cousins too. And your birthday, Laura? In August, she says. In one week!",
-   "preguntas": [
+  "tema": 7,
+  "textos": [
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué días trabaja Ana?",
-     "opciones": [
-      "Friday and Saturday",
-      "Tuesday and Thursday",
-      "Monday and Wednesday"
-     ],
-     "respuesta": "Monday and Wednesday"
+      "titulo": "Los días de Ana",
+      "texto": "Ana works on Monday and on Wednesday. On Tuesday and on Thursday she studies. On Friday she is with her friends, and on the weekend she is with Laura. Her birthday is in May, in spring. Her brother's birthday is in December, in winter. In Canada, summer is short and fall is beautiful. In Peru, summer is in December and in January. Today is Thursday. Tomorrow is Friday and Ana is happy! The day after tomorrow is Saturday. The day before yesterday: Tuesday, a day of work. In June her family comes to Canada. Every Sunday Ana speaks with her mother and with her grandmother, and every month she speaks with her cousins too. And your birthday, Laura? In August, she says. In one week!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué días trabaja Ana?",
+          "opciones": [
+            "Friday and Saturday",
+            "Tuesday and Thursday",
+            "Monday and Wednesday"
+          ],
+          "respuesta": "Monday and Wednesday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El cumpleaños de Ana es en primavera.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Su familia viene en avión.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué día es hoy?",
+          "opciones": [
+            "Thursday",
+            "Sunday",
+            "Friday"
+          ],
+          "respuesta": "Thursday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "En Canadá el verano es corto.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué mes viene su familia a Canadá?",
+          "respuesta": "June"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué mes es el cumpleaños de Laura?",
+          "opciones": [
+            "May",
+            "August",
+            "December"
+          ],
+          "respuesta": "August"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Anteayer fue martes.",
+          "respuesta": "verdadero"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "El cumpleaños de Ana es en primavera.",
-     "respuesta": "verdadero"
+      "titulo": "El calendario de Laura",
+      "texto": "When is your birthday, Laura? It is in February, in winter. And your brother? His birthday is in August, in summer. What day is today? Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday. On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend. Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January. And the date of the weekend? Saturday and Sunday, of course! Very well, Laura.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué mes es el cumpleaños de Laura?",
+          "opciones": [
+            "August",
+            "March",
+            "February"
+          ],
+          "respuesta": "February"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El cumpleaños del hermano de Laura es en verano.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué día es hoy en el texto?",
+          "respuesta": "Monday"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué días trabaja Laura?",
+          "opciones": [
+            "Thursday and Friday",
+            "Monday and Tuesday",
+            "Saturday and Sunday"
+          ],
+          "respuesta": "Thursday and Friday"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántas semanas tiene un mes según el texto?",
+          "respuesta": "four",
+          "aceptadas": [
+            "4"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Laura tiene hermanas.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El otoño es en septiembre y octubre.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué días son el fin de semana?",
+          "opciones": [
+            "Monday and Tuesday",
+            "Saturday and Sunday",
+            "Friday and Saturday"
+          ],
+          "respuesta": "Saturday and Sunday"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "When is your birthday, Laura?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "It is in February, in winter."
+        },
+        {
+          "hablante": "A",
+          "texto": "And your brother?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "His birthday is in August, in summer."
+        },
+        {
+          "hablante": "A",
+          "texto": "What day is today?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday."
+        },
+        {
+          "hablante": "A",
+          "texto": "On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January."
+        },
+        {
+          "hablante": "A",
+          "texto": "And the date of the weekend?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Saturday and Sunday, of course!"
+        },
+        {
+          "hablante": "A",
+          "texto": "Very well, Laura."
+        }
+      ]
     },
     {
-     "tipo": "vfnd",
-     "enunciado": "Su familia viene en avión.",
-     "respuesta": "no dice"
+      "titulo": "El año de Ana",
+      "texto": "The year has twelve months and four seasons. In Canada, winter is in December, January and February. Spring is in March, April and May. Summer is in June, July and August, and fall is in September, October and November. Ana works from Monday to Friday. On Saturday and on Sunday she is with Laura: that is the weekend. Today is Tuesday and tomorrow is Wednesday. The day after tomorrow is Thursday. Her birthday is in May and her brother's birthday is in December. Every month Ana speaks with her family, and every week she is with her friends. In one year she is here!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos meses tiene el año?",
+          "opciones": [
+            "seven",
+            "four",
+            "twelve"
+          ],
+          "respuesta": "twelve"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué estación está diciembre en Canadá?",
+          "respuesta": "winter"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana trabaja de lunes a viernes.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué día es hoy?",
+          "opciones": [
+            "Tuesday",
+            "Thursday",
+            "Wednesday"
+          ],
+          "respuesta": "Tuesday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana habla con su familia por teléfono.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué mes es el cumpleaños de Ana?",
+          "respuesta": "May"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El otoño es en septiembre, octubre y noviembre.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué mes es el cumpleaños de su hermano?",
+          "respuesta": "December"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué día es hoy?",
-     "opciones": [
-      "Thursday",
-      "Sunday",
-      "Friday"
-     ],
-     "respuesta": "Thursday"
+      "titulo": "Una fecha importante",
+      "texto": "When is the date? It is Monday. Today is a good day. Tomorrow is Tuesday and the day before yesterday was Saturday. In June Ana's family comes to Canada. June is in summer here, but in Peru June is in winter. The seasons are not the same! Every year Ana is in Peru in December, in the summer of Peru. Her weekend is Saturday and Sunday, but she works on Saturday too. One week has seven days and one month has four weeks. In one month it is July, and in two months it is August. Ana is very happy: the date is here!",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué día es hoy en el texto?",
+          "respuesta": "Monday"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué mes viene la familia?",
+          "opciones": [
+            "July",
+            "June",
+            "December"
+          ],
+          "respuesta": "June"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "En Perú junio es invierno.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos días tiene una semana?",
+          "opciones": [
+            "twelve",
+            "four",
+            "seven"
+          ],
+          "respuesta": "seven"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "La familia viene por dos semanas.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué día fue anteayer?",
+          "respuesta": "Saturday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Las estaciones son iguales en Perú y en Canadá.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántas semanas tiene un mes?",
+          "opciones": [
+            "seven",
+            "four",
+            "twelve"
+          ],
+          "respuesta": "four"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "En Canadá el verano es corto.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué mes viene su familia a Canadá?",
-     "respuesta": "June"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué mes es el cumpleaños de Laura?",
-     "opciones": [
-      "May",
-      "August",
-      "December"
-     ],
-     "respuesta": "August"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Anteayer fue martes.",
-     "respuesta": "verdadero"
+      "titulo": "Examen · El calendario de Marie",
+      "texto": "Marie works from Monday to Thursday. On Friday she is with her family and on Saturday and Sunday she is with her friends: that is her weekend. Her birthday is in November, in the fall. Her brother's birthday is in July, in summer. The year has twelve months and four seasons: spring in March, April and May; summer in June, July and August; fall in September, October and November; winter in December, January and February. Today is Friday, tomorrow is Saturday and the day after tomorrow is Sunday. The day before yesterday was Wednesday, a day of work. Every week has seven days and every month has four weeks. In one month it is December!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué días trabaja Marie?",
+          "opciones": [
+            "Monday to Thursday",
+            "every day",
+            "Friday to Sunday"
+          ],
+          "respuesta": "Monday to Thursday"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué mes es el cumpleaños de Marie?",
+          "respuesta": "November"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El cumpleaños del hermano es en verano.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué día es hoy?",
+          "opciones": [
+            "Saturday",
+            "Friday",
+            "Wednesday"
+          ],
+          "respuesta": "Friday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie trabaja en una oficina.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué estación está noviembre?",
+          "respuesta": "fall"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Un mes tiene cuatro semanas.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué día fue anteayer?",
+          "opciones": [
+            "Thursday",
+            "Sunday",
+            "Wednesday"
+          ],
+          "respuesta": "Wednesday"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "El calendario de Laura",
-   "texto": "When is your birthday, Laura? It is in February, in winter. And your brother? His birthday is in August, in summer. What day is today? Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday. On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend. Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January. And the date of the weekend? Saturday and Sunday, of course! Very well, Laura.",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué mes es el cumpleaños de Laura?",
-     "opciones": [
-      "August",
-      "March",
-      "February"
-     ],
-     "respuesta": "February"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El cumpleaños del hermano de Laura es en verano.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué día es hoy en el texto?",
-     "respuesta": "Monday"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué días trabaja Laura?",
-     "opciones": [
-      "Thursday and Friday",
-      "Monday and Tuesday",
-      "Saturday and Sunday"
-     ],
-     "respuesta": "Thursday and Friday"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuántas semanas tiene un mes según el texto?",
-     "respuesta": "four",
-     "aceptadas": [
-      "4"
-     ]
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Laura tiene hermanas.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El otoño es en septiembre y octubre.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué días son el fin de semana?",
-     "opciones": [
-      "Monday and Tuesday",
-      "Saturday and Sunday",
-      "Friday and Saturday"
-     ],
-     "respuesta": "Saturday and Sunday"
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "When is your birthday, Laura?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "It is in February, in winter."
-    },
-    {
-     "hablante": "A",
-     "texto": "And your brother?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "His birthday is in August, in summer."
-    },
-    {
-     "hablante": "A",
-     "texto": "What day is today?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday."
-    },
-    {
-     "hablante": "A",
-     "texto": "On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend."
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January."
-    },
-    {
-     "hablante": "A",
-     "texto": "And the date of the weekend?"
-    },
-    {
-     "hablante": "Laura",
-     "texto": "Saturday and Sunday, of course!"
-    },
-    {
-     "hablante": "A",
-     "texto": "Very well, Laura."
-    }
-   ]
-  },
-  {
-   "titulo": "El año de Ana",
-   "texto": "The year has twelve months and four seasons. In Canada, winter is in December, January and February. Spring is in March, April and May. Summer is in June, July and August, and fall is in September, October and November. Ana works from Monday to Friday. On Saturday and on Sunday she is with Laura: that is the weekend. Today is Tuesday and tomorrow is Wednesday. The day after tomorrow is Thursday. Her birthday is in May and her brother's birthday is in December. Every month Ana speaks with her family, and every week she is with her friends. In one year she is here!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cuántos meses tiene el año?",
-     "opciones": [
-      "seven",
-      "four",
-      "twelve"
-     ],
-     "respuesta": "twelve"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué estación está diciembre en Canadá?",
-     "respuesta": "winter"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana trabaja de lunes a viernes.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué día es hoy?",
-     "opciones": [
-      "Tuesday",
-      "Thursday",
-      "Wednesday"
-     ],
-     "respuesta": "Tuesday"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Ana habla con su familia por teléfono.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué mes es el cumpleaños de Ana?",
-     "respuesta": "May"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El otoño es en septiembre, octubre y noviembre.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué mes es el cumpleaños de su hermano?",
-     "respuesta": "December"
-    }
-   ]
-  },
-  {
-   "titulo": "Una fecha importante",
-   "texto": "When is the date? It is Monday. Today is a good day. Tomorrow is Tuesday and the day before yesterday was Saturday. In June Ana's family comes to Canada. June is in summer here, but in Peru June is in winter. The seasons are not the same! Every year Ana is in Peru in December, in the summer of Peru. Her weekend is Saturday and Sunday, but she works on Saturday too. One week has seven days and one month has four weeks. In one month it is July, and in two months it is August. Ana is very happy: the date is here!",
-   "preguntas": [
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué día es hoy en el texto?",
-     "respuesta": "Monday"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿En qué mes viene la familia?",
-     "opciones": [
-      "July",
-      "June",
-      "December"
-     ],
-     "respuesta": "June"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "En Perú junio es invierno.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cuántos días tiene una semana?",
-     "opciones": [
-      "twelve",
-      "four",
-      "seven"
-     ],
-     "respuesta": "seven"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "La familia viene por dos semanas.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Qué día fue anteayer?",
-     "respuesta": "Saturday"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Las estaciones son iguales en Perú y en Canadá.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Cuántas semanas tiene un mes?",
-     "opciones": [
-      "seven",
-      "four",
-      "twelve"
-     ],
-     "respuesta": "four"
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · El calendario de Marie",
-   "texto": "Marie works from Monday to Thursday. On Friday she is with her family and on Saturday and Sunday she is with her friends: that is her weekend. Her birthday is in November, in the fall. Her brother's birthday is in July, in summer. The year has twelve months and four seasons: spring in March, April and May; summer in June, July and August; fall in September, October and November; winter in December, January and February. Today is Friday, tomorrow is Saturday and the day after tomorrow is Sunday. The day before yesterday was Wednesday, a day of work. Every week has seven days and every month has four weeks. In one month it is December!",
-   "preguntas": [
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué días trabaja Marie?",
-     "opciones": [
-      "Monday to Thursday",
-      "every day",
-      "Friday to Sunday"
-     ],
-     "respuesta": "Monday to Thursday"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué mes es el cumpleaños de Marie?",
-     "respuesta": "November"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "El cumpleaños del hermano es en verano.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué día es hoy?",
-     "opciones": [
-      "Saturday",
-      "Friday",
-      "Wednesday"
-     ],
-     "respuesta": "Friday"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie trabaja en una oficina.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿En qué estación está noviembre?",
-     "respuesta": "fall"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Un mes tiene cuatro semanas.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Qué día fue anteayer?",
-     "opciones": [
-      "Thursday",
-      "Sunday",
-      "Wednesday"
-     ],
-     "respuesta": "Wednesday"
-    }
-   ]
-  }
- ]
+  ]
 }

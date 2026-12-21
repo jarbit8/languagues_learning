@@ -1,388 +1,388 @@
 {
- "tema": 8,
- "textos": [
-  {
-   "titulo": "Un día con reloj",
-   "texto": "What time is it? It is half past six in the morning and Ana is always early. She is never late and she is usually on time. Her work is from eight o'clock to two o'clock. At noon she is with Paul for half an hour. In the afternoon she studies, usually at a quarter past four. She rarely studies before four. In the evening she is often with Laura, and sometimes they are with friends. At midnight it is very late for Ana and the night is short. In Peru it is two hours before. Now it is nine in the evening here, so in Peru it is seven. Her clock is here and every minute has sixty seconds. One second! says Ana. I come right away. Her mother says: it is very late for you! Yes, but tomorrow is Saturday! A quarter of an hour after, Ana is in bed.",
-   "preguntas": [
+  "tema": 8,
+  "textos": [
     {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es al principio del texto?",
-     "respuesta": "6:30",
-     "aceptadas": [
-      "half past six"
-     ]
+      "titulo": "Un día con reloj",
+      "texto": "What time is it? It is half past six in the morning and Ana is always early. She is never late and she is usually on time. Her work is from eight o'clock to two o'clock. At noon she is with Paul for half an hour. In the afternoon she studies, usually at a quarter past four. She rarely studies before four. In the evening she is often with Laura, and sometimes they are with friends. At midnight it is very late for Ana and the night is short. In Peru it is two hours before. Now it is nine in the evening here, so in Peru it is seven. Her clock is here and every minute has sixty seconds. One second! says Ana. I come right away. Her mother says: it is very late for you! Yes, but tomorrow is Saturday! A quarter of an hour after, Ana is in bed.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es al principio del texto?",
+          "respuesta": "6:30",
+          "aceptadas": [
+            "half past six"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana llega tarde a menudo.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora empieza su trabajo?",
+          "respuesta": "8:00",
+          "aceptadas": [
+            "eight o'clock",
+            "eight"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia estudia antes de las cuatro?",
+          "opciones": [
+            "rarely",
+            "often",
+            "always"
+          ],
+          "respuesta": "rarely"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora estudia normalmente por la tarde?",
+          "respuesta": "4:15",
+          "aceptadas": [
+            "a quarter past four",
+            "quarter past four"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana tiene dos relojes.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuánto tiempo está con Paul al mediodía?",
+          "respuesta": "half an hour",
+          "aceptadas": [
+            "an hour and a half",
+            "30 minutes"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "En Perú son dos horas menos.",
+          "respuesta": "verdadero"
+        }
+      ]
     },
     {
-     "tipo": "vf",
-     "enunciado": "Ana llega tarde a menudo.",
-     "respuesta": "falso"
+      "titulo": "¿A qué hora quedamos?",
+      "texto": "What time is it now? It is a quarter to nine. Are you always on time, Marc? Yes, I am usually on time and I am never late. Sometimes I am early. Good! And Laura? At ten o'clock? Ten? That is late for me. I am in bed before midnight and I am early in the morning. No problem, and at half past nine? Very good. One hour before. What time is it in Peru now? It is two hours before: a quarter to seven in the evening. In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work. Now it is nine o'clock! Right away, Marc, right away! A minute is a minute and a second is a second.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es al empezar la conversación?",
+          "respuesta": "8:45",
+          "aceptadas": [
+            "a quarter to nine",
+            "quarter to nine"
+          ]
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora queda Marc con Laura?",
+          "respuesta": "10:00",
+          "aceptadas": [
+            "ten o'clock",
+            "ten"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc llega tarde normalmente.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora quedan al final?",
+          "respuesta": "9:30",
+          "aceptadas": [
+            "half past nine"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia está Marc con amigos por la tarde?",
+          "opciones": [
+            "always",
+            "rarely",
+            "usually"
+          ],
+          "respuesta": "rarely"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es en Perú en ese momento?",
+          "respuesta": "6:45",
+          "aceptadas": [
+            "a quarter to seven",
+            "quarter to seven"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc y Laura se ven en la oficina.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marc está en la cama antes de medianoche.",
+          "respuesta": "verdadero"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "A",
+          "texto": "What time is it now?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "It is a quarter to nine."
+        },
+        {
+          "hablante": "A",
+          "texto": "Are you always on time, Marc?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Yes, I am usually on time and I am never late. Sometimes I am early."
+        },
+        {
+          "hablante": "A",
+          "texto": "Good! And Laura? At ten o'clock?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Ten? That is late for me. I am in bed before midnight and I am early in the morning."
+        },
+        {
+          "hablante": "A",
+          "texto": "No problem, and at half past nine?"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "Very good. One hour before. What time is it in Peru now?"
+        },
+        {
+          "hablante": "A",
+          "texto": "It is two hours before: a quarter to seven in the evening."
+        },
+        {
+          "hablante": "Marc",
+          "texto": "In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work."
+        },
+        {
+          "hablante": "A",
+          "texto": "Now it is nine o'clock! Right away, Marc, right away!"
+        },
+        {
+          "hablante": "Marc",
+          "texto": "A minute is a minute and a second is a second."
+        }
+      ]
     },
     {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora empieza su trabajo?",
-     "respuesta": "8:00",
-     "aceptadas": [
-      "eight o'clock",
-      "eight"
-     ]
+      "titulo": "El reloj de Ana",
+      "texto": "It is a quarter past six in the morning. Ana is always early and she is never late. Her work is from eight o'clock to two o'clock, and at noon she has half an hour. In the afternoon she usually studies at half past four. She rarely studies before four. In the evening she is often with Laura. At ten o'clock it is night and at midnight it is very late. Her clock has hours, minutes and seconds. One hour has sixty minutes and one minute has sixty seconds. Sometimes Ana is in bed early, and sometimes she is late. I am here in a quarter of an hour! she says.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es al principio?",
+          "respuesta": "6:15",
+          "aceptadas": [
+            "a quarter past six",
+            "quarter past six"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana llega tarde a menudo.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora termina el trabajo?",
+          "respuesta": "2:00",
+          "aceptadas": [
+            "two o'clock",
+            "two"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia estudia antes de las cuatro?",
+          "opciones": [
+            "usually",
+            "always",
+            "rarely"
+          ],
+          "respuesta": "rarely"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ana tiene un reloj nuevo.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántos minutos tiene una hora?",
+          "respuesta": "sixty",
+          "aceptadas": [
+            "60"
+          ]
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora estudia normalmente?",
+          "respuesta": "4:30",
+          "aceptadas": [
+            "half past four"
+          ]
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántos segundos tiene un minuto?",
+          "respuesta": "sixty"
+        }
+      ]
     },
     {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con qué frecuencia estudia antes de las cuatro?",
-     "opciones": [
-      "rarely",
-      "often",
-      "always"
-     ],
-     "respuesta": "rarely"
+      "titulo": "Nunca llego tarde",
+      "texto": "What time is it now? It is a quarter to eight. I am usually on time and I am never late. Sometimes I am early. In the morning I am here at eight o'clock. At noon I have half an hour and after, one hour of work. In the afternoon I am often in the office. In the evening, at nine, I am with my friends. At eleven o'clock I am in bed, and at midnight I am always in bed. The night is short! Before eight in the morning it is early, and after ten in the evening it is late. One second, please! Right away!",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es ahora?",
+          "respuesta": "7:45",
+          "aceptadas": [
+            "a quarter to eight",
+            "quarter to eight"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "A veces llega temprano.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora está con sus amigos?",
+          "respuesta": "9:00",
+          "aceptadas": [
+            "nine",
+            "at nine"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia llega tarde?",
+          "opciones": [
+            "never",
+            "often",
+            "usually"
+          ],
+          "respuesta": "never"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Trabaja los fines de semana.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora está en la cama?",
+          "respuesta": "11:00",
+          "aceptadas": [
+            "eleven",
+            "at eleven"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "A medianoche siempre está en la cama.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Dónde está por la tarde?",
+          "opciones": [
+            "in bed",
+            "in the office",
+            "with friends"
+          ],
+          "respuesta": "in the office"
+        }
+      ]
     },
     {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora estudia normalmente por la tarde?",
-     "respuesta": "4:15",
-     "aceptadas": [
-      "a quarter past four",
-      "quarter past four"
-     ]
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Ana tiene dos relojes.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuánto tiempo está con Paul al mediodía?",
-     "respuesta": "half an hour",
-     "aceptadas": [
-      "an hour and a half",
-      "30 minutes"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "En Perú son dos horas menos.",
-     "respuesta": "verdadero"
+      "titulo": "Examen · El horario de Marie",
+      "texto": "It is three twenty in the afternoon. Marie is never late: she is usually early and always on time. Her work is from nine o'clock to five o'clock, and at noon she has half an hour. In the morning she is here at a quarter to nine. She rarely works after five. In the evening, at half past eight, she is with Laura. At eleven o'clock she is in bed and at midnight she is always in bed. The night is short! Her clock is very old, but it is always on time: one hour has sixty minutes and one minute has sixty seconds. Sometimes she is in bed early, and she is never late in the morning.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es al principio?",
+          "respuesta": "3:20",
+          "aceptadas": [
+            "three twenty"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie llega tarde a menudo.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora empieza el trabajo?",
+          "respuesta": "9:00",
+          "aceptadas": [
+            "nine o'clock",
+            "nine"
+          ]
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora queda con Laura?",
+          "respuesta": "8:30",
+          "aceptadas": [
+            "half past eight"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia trabaja después de las cinco?",
+          "opciones": [
+            "often",
+            "rarely",
+            "always"
+          ],
+          "respuesta": "rarely"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Marie trabaja los sábados.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántos segundos tiene un minuto?",
+          "respuesta": "sixty",
+          "aceptadas": [
+            "60"
+          ]
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora está en la cama?",
+          "respuesta": "11:00",
+          "aceptadas": [
+            "eleven",
+            "at eleven"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "titulo": "¿A qué hora quedamos?",
-   "texto": "What time is it now? It is a quarter to nine. Are you always on time, Marc? Yes, I am usually on time and I am never late. Sometimes I am early. Good! And Laura? At ten o'clock? Ten? That is late for me. I am in bed before midnight and I am early in the morning. No problem, and at half past nine? Very good. One hour before. What time is it in Peru now? It is two hours before: a quarter to seven in the evening. In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work. Now it is nine o'clock! Right away, Marc, right away! A minute is a minute and a second is a second.",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es al empezar la conversación?",
-     "respuesta": "8:45",
-     "aceptadas": [
-      "a quarter to nine",
-      "quarter to nine"
-     ]
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora queda Marc con Laura?",
-     "respuesta": "10:00",
-     "aceptadas": [
-      "ten o'clock",
-      "ten"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marc llega tarde normalmente.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora quedan al final?",
-     "respuesta": "9:30",
-     "aceptadas": [
-      "half past nine"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con qué frecuencia está Marc con amigos por la tarde?",
-     "opciones": [
-      "always",
-      "rarely",
-      "usually"
-     ],
-     "respuesta": "rarely"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es en Perú en ese momento?",
-     "respuesta": "6:45",
-     "aceptadas": [
-      "a quarter to seven",
-      "quarter to seven"
-     ]
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marc y Laura se ven en la oficina.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marc está en la cama antes de medianoche.",
-     "respuesta": "verdadero"
-    }
-   ],
-   "lineas": [
-    {
-     "hablante": "A",
-     "texto": "What time is it now?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "It is a quarter to nine."
-    },
-    {
-     "hablante": "A",
-     "texto": "Are you always on time, Marc?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Yes, I am usually on time and I am never late. Sometimes I am early."
-    },
-    {
-     "hablante": "A",
-     "texto": "Good! And Laura? At ten o'clock?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Ten? That is late for me. I am in bed before midnight and I am early in the morning."
-    },
-    {
-     "hablante": "A",
-     "texto": "No problem, and at half past nine?"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "Very good. One hour before. What time is it in Peru now?"
-    },
-    {
-     "hablante": "A",
-     "texto": "It is two hours before: a quarter to seven in the evening."
-    },
-    {
-     "hablante": "Marc",
-     "texto": "In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work."
-    },
-    {
-     "hablante": "A",
-     "texto": "Now it is nine o'clock! Right away, Marc, right away!"
-    },
-    {
-     "hablante": "Marc",
-     "texto": "A minute is a minute and a second is a second."
-    }
-   ]
-  },
-  {
-   "titulo": "El reloj de Ana",
-   "texto": "It is a quarter past six in the morning. Ana is always early and she is never late. Her work is from eight o'clock to two o'clock, and at noon she has half an hour. In the afternoon she usually studies at half past four. She rarely studies before four. In the evening she is often with Laura. At ten o'clock it is night and at midnight it is very late. Her clock has hours, minutes and seconds. One hour has sixty minutes and one minute has sixty seconds. Sometimes Ana is in bed early, and sometimes she is late. I am here in a quarter of an hour! she says.",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es al principio?",
-     "respuesta": "6:15",
-     "aceptadas": [
-      "a quarter past six",
-      "quarter past six"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Ana llega tarde a menudo.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora termina el trabajo?",
-     "respuesta": "2:00",
-     "aceptadas": [
-      "two o'clock",
-      "two"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con qué frecuencia estudia antes de las cuatro?",
-     "opciones": [
-      "usually",
-      "always",
-      "rarely"
-     ],
-     "respuesta": "rarely"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Ana tiene un reloj nuevo.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuántos minutos tiene una hora?",
-     "respuesta": "sixty",
-     "aceptadas": [
-      "60"
-     ]
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora estudia normalmente?",
-     "respuesta": "4:30",
-     "aceptadas": [
-      "half past four"
-     ]
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuántos segundos tiene un minuto?",
-     "respuesta": "sixty"
-    }
-   ]
-  },
-  {
-   "titulo": "Nunca llego tarde",
-   "texto": "What time is it now? It is a quarter to eight. I am usually on time and I am never late. Sometimes I am early. In the morning I am here at eight o'clock. At noon I have half an hour and after, one hour of work. In the afternoon I am often in the office. In the evening, at nine, I am with my friends. At eleven o'clock I am in bed, and at midnight I am always in bed. The night is short! Before eight in the morning it is early, and after ten in the evening it is late. One second, please! Right away!",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es ahora?",
-     "respuesta": "7:45",
-     "aceptadas": [
-      "a quarter to eight",
-      "quarter to eight"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "A veces llega temprano.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora está con sus amigos?",
-     "respuesta": "9:00",
-     "aceptadas": [
-      "nine",
-      "at nine"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con qué frecuencia llega tarde?",
-     "opciones": [
-      "never",
-      "often",
-      "usually"
-     ],
-     "respuesta": "never"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Trabaja los fines de semana.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora está en la cama?",
-     "respuesta": "11:00",
-     "aceptadas": [
-      "eleven",
-      "at eleven"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "A medianoche siempre está en la cama.",
-     "respuesta": "verdadero"
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Dónde está por la tarde?",
-     "opciones": [
-      "in bed",
-      "in the office",
-      "with friends"
-     ],
-     "respuesta": "in the office"
-    }
-   ]
-  },
-  {
-   "titulo": "Examen · El horario de Marie",
-   "texto": "It is three twenty in the afternoon. Marie is never late: she is usually early and always on time. Her work is from nine o'clock to five o'clock, and at noon she has half an hour. In the morning she is here at a quarter to nine. She rarely works after five. In the evening, at half past eight, she is with Laura. At eleven o'clock she is in bed and at midnight she is always in bed. The night is short! Her clock is very old, but it is always on time: one hour has sixty minutes and one minute has sixty seconds. Sometimes she is in bed early, and she is never late in the morning.",
-   "preguntas": [
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es al principio?",
-     "respuesta": "3:20",
-     "aceptadas": [
-      "three twenty"
-     ]
-    },
-    {
-     "tipo": "vf",
-     "enunciado": "Marie llega tarde a menudo.",
-     "respuesta": "falso"
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora empieza el trabajo?",
-     "respuesta": "9:00",
-     "aceptadas": [
-      "nine o'clock",
-      "nine"
-     ]
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora queda con Laura?",
-     "respuesta": "8:30",
-     "aceptadas": [
-      "half past eight"
-     ]
-    },
-    {
-     "tipo": "opcion_multiple",
-     "enunciado": "¿Con qué frecuencia trabaja después de las cinco?",
-     "opciones": [
-      "often",
-      "rarely",
-      "always"
-     ],
-     "respuesta": "rarely"
-    },
-    {
-     "tipo": "vfnd",
-     "enunciado": "Marie trabaja los sábados.",
-     "respuesta": "no dice"
-    },
-    {
-     "tipo": "completar_dato",
-     "enunciado": "¿Cuántos segundos tiene un minuto?",
-     "respuesta": "sixty",
-     "aceptadas": [
-      "60"
-     ]
-    },
-    {
-     "tipo": "anota_la_hora",
-     "enunciado": "¿A qué hora está en la cama?",
-     "respuesta": "11:00",
-     "aceptadas": [
-      "eleven",
-      "at eleven"
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

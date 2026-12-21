@@ -1,12 +1,12 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { temaEnCurso, resumenVocabTema } from '../lib/progreso'
+import { nivelEnCurso, temaEnCurso, resumenVocabTema } from '../lib/progreso'
 import { avanceTema } from '../lib/avance'
 import { getVocabPack } from '../data/packs'
 import { repasosVencidos } from '../lib/srs'
 import { hojaPendiente, nombreDeHoja } from '../lib/hojaVocab'
+import { getPlan, enPausa, esDiaSoloVocab } from '../lib/plan'
 
-// El saludo va en inglés a propósito: son frases del tema 1.
 function saludo(): string {
   const h = new Date().getHours()
   return h < 12 ? 'Good morning' : h < 19 ? 'Good afternoon' : 'Good evening'
@@ -25,7 +25,6 @@ function Anillo({ pct, completo }: { pct: number; completo: boolean }) {
           </linearGradient>
         </defs>
         <circle cx="40" cy="40" r={r} fill="none" strokeWidth="8" className="stroke-slate-200 dark:stroke-slate-800" />
-        {/* Con 0 % el extremo redondeado pintaría un punto suelto. */}
         {pct > 0 && (
           <circle
             cx="40"
@@ -48,20 +47,21 @@ function Anillo({ pct, completo }: { pct: number; completo: boolean }) {
 
 export default function Inicio() {
   const data = useLiveQuery(async () => {
-    const tema = await temaEnCurso()
-    const pack = getVocabPack(tema)
-    const resumen = await resumenVocabTema(tema)
-    const avance = await avanceTema(tema)
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
+    const pack = getVocabPack(tema, nivel)
+    const resumen = await resumenVocabTema(tema, nivel)
+    const avance = await avanceTema(tema, nivel)
     const repasos = (await repasosVencidos()).length
     const hoja = await hojaPendiente()
-    return { tema, titulo: pack?.titulo ?? '', ...resumen, avance, repasos, hoja }
+    const plan = await getPlan(nivel)
+    const soloVocabHoy = esDiaSoloVocab(plan, Date.now())
+    const pausaHoy = enPausa(plan, Date.now())
+    return { nivel, tema, titulo: pack?.titulo ?? '', ...resumen, avance, repasos, hoja, soloVocabHoy, pausaHoy }
   }, [])
 
   if (!data) return <p className="tarjeta">Cargando…</p>
 
-  // EL AVANCE MIDE EL TEMA ENTERO, NO SOLO EL VOCABULARIO (2026-09-08, pedido suyo). Antes
-  // marcaba 100% con las palabras marcadas y la gramática sin abrir, así que decía "tema
-  // terminado" cuando faltaban cinco de las seis cosas que el examen de tema sí pregunta.
   const { pct, modulos, completo } = data.avance
 
   return (
@@ -72,9 +72,24 @@ export default function Inicio() {
           <h1 className="text-3xl font-extrabold tracking-tight">English</h1>
         </div>
         <span className="rounded-full bg-gradient-to-br from-indigo-500 to-violet-600 px-3 py-1 text-xs font-extrabold text-white shadow-lg shadow-indigo-500/30">
-          A1
+          {data.nivel}
         </span>
       </header>
+
+      {data.pausaHoy && (
+        <div className="tarjeta border border-amber-300/70 bg-amber-50 text-xs font-semibold text-amber-800 dark:border-amber-500/30 dark:bg-amber-950/30 dark:text-amber-200">
+          ⏸ Hoy es día de descanso en tu plan. Descansa sin culpa (si quieres, la app sigue 100% abierta).
+        </div>
+      )}
+
+      {data.soloVocabHoy && (
+        <div className="tarjeta border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200">
+          <p className="font-bold">📚 Fin de semana de vocabulario</p>
+          <p className="mt-0.5 opacity-90">
+            Hoy toca barrer repasos SRS, practicar ES → EN en Aprendido y revisar tu cuaderno de errores (sin avanzar tema nuevo).
+          </p>
+        </div>
+      )}
 
       <div className="tarjeta relative flex flex-col gap-4 overflow-hidden">
         <div
@@ -84,7 +99,9 @@ export default function Inicio() {
         <div className="relative flex items-center gap-4">
           <Anillo pct={pct} completo={completo} />
           <div className="min-w-0 flex-1">
-            <p className="text-xs font-bold uppercase tracking-widest text-slate-400">Tema {data.tema}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-slate-400">
+              {data.nivel} · Tema {data.tema}
+            </p>
             <h2 className="mt-0.5 text-xl font-extrabold leading-tight tracking-tight">{data.titulo}</h2>
             {completo ? (
               <p className="mt-1 text-sm font-semibold text-emerald-600 dark:text-emerald-400">
@@ -99,8 +116,6 @@ export default function Inicio() {
           </div>
         </div>
 
-        {/* Los módulos del tema, los mismos que las secciones de su examen. Se ve de un vistazo
-            qué falta, que es lo que el porcentaje solo no dice. */}
         <div className="relative grid grid-cols-2 gap-2">
           {modulos.map((m) => {
             const listo = m.hechas >= m.total

@@ -58,19 +58,40 @@ const ORDEN_PALABRA = { nueva: 0, marcada: 1, fallada: 1, aprendida: 2, dominada
 const cuandoPalabra = (p: PalabraEstado) => Math.max(p.ultimoExamen ?? 0, p.fechaAprendida ?? 0)
 
 function mezclaPalabra(a: PalabraEstado, b: PalabraEstado): PalabraEstado {
-  // Gana la que está más adelante en el SRS; a igualdad, la que se tocó más tarde.
-  const rangoA = ORDEN_PALABRA[a.estado] ?? 0
-  const rangoB = ORDEN_PALABRA[b.estado] ?? 0
-  const mejor = rangoA !== rangoB ? (rangoA > rangoB ? a : b)
-    : a.cajaSRS !== b.cajaSRS ? (a.cajaSRS > b.cajaSRS ? a : b)
-    : cuandoPalabra(a) >= cuandoPalabra(b) ? a : b
+  // P0 (2026-12-20): un fallo reciente en el SRS NUNCA puede ser pisado por un "dominada" más viejo.
+  // Si tienen `ultimoExamen` distinto, manda el resultado del examen MÁS RECIENTE; a igualdad
+  // (o sin examen aún), gana lo más avanzado en el SRS.
+  const examA = a.ultimoExamen ?? 0
+  const examB = b.ultimoExamen ?? 0
+  let mejor: PalabraEstado
+  if (examA !== examB) {
+    mejor = examA > examB ? a : b
+  } else {
+    const rangoA = ORDEN_PALABRA[a.estado] ?? 0
+    const rangoB = ORDEN_PALABRA[b.estado] ?? 0
+    mejor =
+      rangoA !== rangoB
+        ? rangoA > rangoB
+          ? a
+          : b
+        : a.cajaSRS !== b.cajaSRS
+          ? a.cajaSRS > b.cajaSRS
+            ? a
+            : b
+          : cuandoPalabra(a) >= cuandoPalabra(b)
+            ? a
+            : b
+  }
   const otra = mejor === a ? b : a
   return {
     ...mejor,
     // los contadores son acumulativos: se queda el mayor de los dos
     fallosTotales: Math.max(a.fallosTotales ?? 0, b.fallosTotales ?? 0),
-    fechaAprendida: mejor.fechaAprendida ?? otra.fechaAprendida,
-    ultimoExamen: Math.max(a.ultimoExamen ?? 0, b.ultimoExamen ?? 0) || undefined
+    fechaAprendida:
+      a.fechaAprendida && b.fechaAprendida
+        ? Math.min(a.fechaAprendida, b.fechaAprendida)
+        : (mejor.fechaAprendida ?? otra.fechaAprendida),
+    ultimoExamen: Math.max(examA, examB) || undefined
   }
 }
 
@@ -88,6 +109,7 @@ function mezclaNotas(a?: NotasBloque, b?: NotasBloque): NotasBloque | undefined 
 function mezclaTema(a: ProgresoTema, b: ProgresoTema): ProgresoTema {
   return {
     temaId: a.temaId,
+    nivel: a.nivel ?? b.nivel,
     estado: (ORDEN_TEMA[a.estado] ?? 0) >= (ORDEN_TEMA[b.estado] ?? 0) ? a.estado : b.estado,
     notaExamenTema: Math.max(a.notaExamenTema ?? 0, b.notaExamenTema ?? 0) || undefined,
     intentos: Math.max(a.intentos ?? 0, b.intentos ?? 0),
@@ -108,6 +130,7 @@ function mezclaHechos(a?: string[], b?: string[]): string[] | undefined {
 
 const mezclaBloque = (a: ProgresoBloque, b: ProgresoBloque): ProgresoBloque => ({
   bloqueId: a.bloqueId,
+  nivel: a.nivel ?? b.nivel,
   estado: (ORDEN_TEMA[a.estado] ?? 0) >= (ORDEN_TEMA[b.estado] ?? 0) ? a.estado : b.estado,
   intentos: Math.max(a.intentos ?? 0, b.intentos ?? 0),
   notas: mezclaNotas(a.notas, b.notas)
@@ -119,7 +142,8 @@ const mezclaNivel = (a: ProgresoNivel, b: ProgresoNivel): ProgresoNivel => ({
   intentos: Math.max(a.intentos ?? 0, b.intentos ?? 0),
   notaVocab: Math.max(a.notaVocab ?? 0, b.notaVocab ?? 0) || undefined,
   notaGramatica: Math.max(a.notaGramatica ?? 0, b.notaGramatica ?? 0) || undefined,
-  notaHabilidades: Math.max(a.notaHabilidades ?? 0, b.notaHabilidades ?? 0) || undefined
+  notaHabilidades: Math.max(a.notaHabilidades ?? 0, b.notaHabilidades ?? 0) || undefined,
+  notasHab: mezclaNotas(a.notasHab, b.notasHab)
 })
 
 const mezclaPron = (a: PracticaPron, b: PracticaPron): PracticaPron => ({
@@ -222,10 +246,18 @@ const claveReinicio = (uid: string) => `idiomas:reinicio:${uid}`
 const reinicioConocido = (uid: string) => Number(localStorage.getItem(claveReinicio(uid)) ?? 0)
 const apuntarReinicio = (uid: string, fecha: number) => localStorage.setItem(claveReinicio(uid), String(fecha))
 
+const CLAVE_UID_LOCAL = 'idiomas:uidLocal'
+
 // Recorre `db.tables` en vez de nombrarlas: al añadir `abreviaciones` (v5) la lista escrita a
 // mano se quedó atrás y el reinicio dejaba vivas las marcadas.
 async function vaciarLocal(): Promise<void> {
-  localStorage.removeItem('idiomas:examenFinal:progreso')
+  try {
+    localStorage.removeItem('idiomas:examenFinal:progreso')
+    localStorage.removeItem('idiomas:examenFinal:progreso:A1')
+    localStorage.removeItem('idiomas:examenFinal:progreso:A2')
+  } catch {
+    // noop
+  }
   await db.transaction('rw', db.tables, async () => {
     await Promise.all(db.tables.map((t) => t.clear()))
   })
@@ -286,6 +318,19 @@ export async function sincronizar(uid: string): Promise<ResultadoSync> {
   let vaciado = false
   try {
     const remoto = await leerRemoto(uid)
+    // P0 (2026-12-20): aislamiento estricto de cuentas en el mismo navegador.
+    // Si otra cuenta de Google entra después de otro UID, JAMÁS mezclamos el progreso local
+    // de la cuenta previa con la nueva: vaciamos local y descargamos solo lo de este `uid`.
+    const uidLocal = localStorage.getItem(CLAVE_UID_LOCAL)
+    if (uidLocal && uidLocal !== uid) {
+      await vaciarLocal()
+      await escribirLocal(remoto.paquete)
+      apuntarReinicio(uid, remoto.reinicio)
+      localStorage.setItem(CLAVE_UID_LOCAL, uid)
+      const cuando = Date.now()
+      localStorage.setItem(CLAVE_ULTIMO, String(cuando))
+      return { ok: true, cuando, vaciado: true }
+    }
     if (remoto.reinicio !== reinicioConocido(uid)) {
       // Sin marca en la nube no hay reinicio que aplicar (alguien la borró a mano): solo se adopta.
       if (remoto.reinicio) {
@@ -297,6 +342,7 @@ export async function sincronizar(uid: string): Promise<ResultadoSync> {
     const unido = mezclaPaquetes(await leerLocal(), remoto.paquete)
     await escribirLocal(unido)
     await escribirRemoto(uid, unido, remoto.reinicio)
+    localStorage.setItem(CLAVE_UID_LOCAL, uid)
     const cuando = Date.now()
     localStorage.setItem(CLAVE_ULTIMO, String(cuando))
     return { ok: true, cuando, vaciado }

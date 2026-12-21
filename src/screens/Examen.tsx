@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import type { HojaVocab } from '../types'
+import type { HojaVocab, NivelCurso } from '../types'
 import {
+  nivelEnCurso,
   temaEnCurso,
   estadoExamenTema,
-  registrarExamenTema,
   bloqueEnCurso,
   estadoExamenBloque,
   estadoExamenFinal,
@@ -13,7 +13,6 @@ import {
 } from '../lib/progreso'
 import { getVocabPack } from '../data/packs'
 import { idsExamenDiario } from '../lib/examenDiario'
-import { getPlan, estadoDelPlan } from '../lib/plan'
 import ExamenBloque from './ExamenBloque'
 import ExamenTema from './ExamenTema'
 import ExamenFinal from './ExamenFinal'
@@ -23,49 +22,40 @@ import { hojaPendiente, nombreDeHoja } from '../lib/hojaVocab'
 
 type Vista =
   | { modo: 'hub' }
-  // El examen de tema son dos secciones seguidas, con nota propia cada una.
-  | { modo: 'tema'; tema: number }
-  | { modo: 'bloque'; bloque: number }
-  | { modo: 'final' }
+  | { modo: 'tema'; tema: number; nivel: NivelCurso }
+  | { modo: 'bloque'; bloque: number; nivel: NivelCurso }
+  | { modo: 'final'; nivel: NivelCurso }
   | { modo: 'papel' }
   | { modo: 'calificar'; hoja: HojaVocab }
   | { modo: 'fin'; titulo: string; aciertos: number; total: number; nota?: string }
-  | { modo: 'finTema'; tema: number; notaVocab: number; notaGramatica: number; aprobado: boolean }
 
 export default function Examen() {
   const [vista, setVista] = useState<Vista>({ modo: 'hub' })
-  // Tema elegido en el módulo de gramática; por defecto, el tema en curso.
 
   const info = useLiveQuery(async () => {
-    const tema = await temaEnCurso()
+    const nivel = await nivelEnCurso()
+    const tema = await temaEnCurso(nivel)
     const pendientes = (await idsExamenDiario()).length
-    const gateTema = await estadoExamenTema(tema)
-    const pack = getVocabPack(tema)
-    const bloque = await bloqueEnCurso()
-    const gateBloque = await estadoExamenBloque(bloque)
-    const gateFinal = await estadoExamenFinal()
-    const nivel = await getProgresoNivel()
-    // El plan dice si HOY toca el examen del tema (día 2). Sin plan, siempre disponible.
-    const plan = await getPlan()
-    const jornada = plan ? estadoDelPlan(plan, tema).jornada : undefined
+    const gateTema = await estadoExamenTema(tema, nivel)
+    const pack = getVocabPack(tema, nivel)
+    const bloque = await bloqueEnCurso(nivel)
+    const gateBloque = await estadoExamenBloque(bloque, nivel)
+    const gateFinal = await estadoExamenFinal(nivel)
+    const progresoNivel = await getProgresoNivel(nivel)
     const hoja = await hojaPendiente()
-    return { tema, titulo: pack?.titulo ?? '', pendientes, gateTema, bloque, gateBloque, gateFinal, nivel, hoja }
+    return { nivel, tema, titulo: pack?.titulo ?? '', pendientes, gateTema, bloque, gateBloque, gateFinal, progresoNivel, hoja }
   }, [])
 
-  function iniciarTema(tema: number) {
-    setVista({ modo: 'tema', tema })
-  }
-
   if (vista.modo === 'tema') {
-    return <ExamenTema tema={vista.tema} onSalir={() => setVista({ modo: 'hub' })} />
+    return <ExamenTema tema={vista.tema} nivel={vista.nivel} onSalir={() => setVista({ modo: 'hub' })} />
   }
 
   if (vista.modo === 'bloque') {
-    return <ExamenBloque bloque={vista.bloque} onSalir={() => setVista({ modo: 'hub' })} />
+    return <ExamenBloque bloque={vista.bloque} nivel={vista.nivel} onSalir={() => setVista({ modo: 'hub' })} />
   }
 
   if (vista.modo === 'final') {
-    return <ExamenFinal onSalir={() => setVista({ modo: 'hub' })} />
+    return <ExamenFinal nivel={vista.nivel} onSalir={() => setVista({ modo: 'hub' })} />
   }
 
   if (vista.modo === 'papel') {
@@ -113,7 +103,7 @@ export default function Examen() {
           )}
           {vista.nota === 'reprobado' && (
             <span className="text-center text-sm text-slate-500 dark:text-slate-400">
-              Necesitas 80%. Las palabras falladas volvieron al repaso; puedes repetir cuando quieras.
+              Las palabras falladas volvieron al repaso; puedes repetir cuando quieras.
             </span>
           )}
         </div>
@@ -124,25 +114,21 @@ export default function Examen() {
     )
   }
 
-  // hub
   if (!info) return <p className="tarjeta">Cargando…</p>
   const gt = info.gateTema
   const gb = info.gateBloque
   const gf = info.gateFinal
   const hojaSinCalificar = info.hoja
+
   return (
     <div className="flex flex-col gap-4">
-      <h1 className="text-2xl font-extrabold tracking-tight">Exámenes</h1>
+      <div className="flex items-center justify-between">
+        <h1 className="text-2xl font-extrabold tracking-tight">Exámenes</h1>
+        <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-extrabold text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-200">
+          Nivel {info.nivel}
+        </span>
+      </div>
 
-      {/* --- Vocabulario: SOLO el examen diario ---
-          «Vocabulario del tema N» se quitó el 2026-09-09 (él: "estaría repitiendo pues con
-          vocabulario del tema 1, anula eso"). Preguntaba las palabras marcadas de ese tema y
-          el examen de tema ya pregunta las del pack ENTERAS: dos entradas para el mismo
-          repaso, una que cuenta y otra que no. Es exactamente el motivo por el que ya se había
-          borrado la sección "Por tema" de destrezas en agosto. El repaso espaciado lo lleva
-          el diario, que es el único que sabe qué toca hoy.
-          Y el diario va SOLO EN PAPEL desde el 2026-09-13: la versión en la app se quitó (él:
-          "debes quitar el de arriba"), porque quiere pasar la última hora del día sin pantallas. */}
       <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Vocabulario</h2>
       {hojaSinCalificar && (
         <button
@@ -176,49 +162,42 @@ export default function Examen() {
         <span className="text-slate-400">›</span>
       </button>
 
-      {/* La sección "Por tema" se eliminó (2026-08-30). Tenía una versión de entrenamiento de
-          las cinco destrezas, primero como cinco botones y luego encadenada, y acabó siendo un
-          segundo examen del mismo tema al lado del de verdad: dos entradas casi iguales, una
-          que cuenta y otra que no. El usuario lo quiso en UNO SOLO. El examen de tema de abajo
-          ya entra todo, gramática incluida; el vocabulario tiene además su propia sección
-          arriba. Los modos habListening/habReading/habWriting/habHablar siguen vivos porque son
-          los pasos internos del examen de tema. */}
-
-      {/* --- Los que sí abren contenido nuevo --- */}
-      <h2 className="mt-2 text-sm font-bold uppercase tracking-wide text-slate-400">Progresión</h2>
+      <h2 className="mt-2 text-sm font-bold uppercase tracking-wide text-slate-400">Progresión ({info.nivel})</h2>
 
       <button
-        onClick={() => gt.disponible && iniciarTema(info.tema)}
+        onClick={() => gt.disponible && setVista({ modo: 'tema', tema: info.tema, nivel: info.nivel })}
         disabled={!gt.disponible}
         className={`tarjeta flex items-center gap-3 text-left ${gt.disponible ? '' : 'opacity-70'}`}
       >
         <span className="icono-tile">{gt.disponible ? '🎯' : '🔒'}</span>
         <div className="flex-1">
-          <p className="font-semibold">Examen de tema {info.tema}</p>
+          <p className="font-semibold">
+            Examen de tema {info.tema} ({info.nivel})
+          </p>
           {gt.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 5 secciones · 80% gramática, 75% promedio destrezas, mín. 60% escuchar/leer
+              Disponible · 5 secciones · 80% gramática, mín. 60% cada destreza, 75% promedio
             </p>
           ) : (
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-              Falta: terminar la gramática del tema
-            </p>
+            <p className="text-sm text-slate-500 dark:text-slate-400">Falta: terminar la gramática del tema</p>
           )}
         </div>
         <span className="text-slate-400">›</span>
       </button>
 
       <button
-        onClick={() => gb.disponible && setVista({ modo: 'bloque', bloque: info.bloque })}
+        onClick={() => gb.disponible && setVista({ modo: 'bloque', bloque: info.bloque, nivel: info.nivel })}
         disabled={!gb.disponible}
         className={`tarjeta flex items-center gap-3 text-left ${gb.disponible ? '' : 'opacity-70'}`}
       >
         <span className="icono-tile">{gb.disponible ? '🧩' : '🔒'}</span>
         <div className="flex-1">
-          <p className="font-semibold">Examen de bloque {info.bloque}</p>
+          <p className="font-semibold">
+            Examen de bloque {info.bloque} ({info.nivel})
+          </p>
           {gb.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 6 secciones · repaso de los 6 temas · aprueba con 75%
+              Disponible · 80% vocab y gramática · mín. 65% cada destreza · 75% promedio
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -230,18 +209,18 @@ export default function Examen() {
       </button>
 
       <button
-        onClick={() => gf.disponible && setVista({ modo: 'final' })}
+        onClick={() => gf.disponible && setVista({ modo: 'final', nivel: info.nivel })}
         disabled={!gf.disponible}
         className={`tarjeta flex items-center gap-3 text-left ${gf.disponible ? '' : 'opacity-70'}`}
       >
         <span className="icono-tile">{gf.disponible ? '🏆' : '🔒'}</span>
         <div className="flex-1">
-          <p className="font-semibold">Examen final A1</p>
-          {info.nivel?.estado === 'aprobado' ? (
-            <p className="text-sm text-emerald-600 dark:text-emerald-400">¡Nivel certificado! 🎓</p>
+          <p className="font-semibold">Examen final {info.nivel}</p>
+          {info.progresoNivel?.estado === 'aprobado' ? (
+            <p className="text-sm text-emerald-600 dark:text-emerald-400">¡Nivel {info.nivel} certificado! 🎓</p>
           ) : gf.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 85% vocab / 80% gramática / 80% habilidades
+              Disponible · 85% vocab / 80% gramática / mín. 70% cada destreza / 80% prom.
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">

@@ -36,7 +36,8 @@ export default function ExamRunner({
   etiqueta,
   tiempoSegundos,
   estadoInicial,
-  onAvance
+  onAvance,
+  ocultarPistas = false
 }: {
   preguntas: Pregunta[]
   onAnswer?: (pregunta: Pregunta, acierto: boolean) => void
@@ -45,6 +46,8 @@ export default function ExamRunner({
   tiempoSegundos?: number
   estadoInicial?: EstadoRunner
   onAvance?: (estado: EstadoRunner) => void
+  /** En exámenes oficiales oculta las pistas para no regalar la respuesta. */
+  ocultarPistas?: boolean
 }) {
   const [idx, setIdx] = useState(estadoInicial?.idx ?? 0)
   const [texto, setTexto] = useState('')
@@ -228,7 +231,7 @@ export default function ExamRunner({
 
       <div className="tarjeta flex flex-col gap-4">
         <p className="text-xl font-bold leading-snug tracking-tight">{p.enunciado}</p>
-        {p.pista && <p className="text-sm text-slate-500 dark:text-slate-400">Pista: {p.pista}</p>}
+        {!ocultarPistas && p.pista && <p className="text-sm text-slate-500 dark:text-slate-400">Pista: {p.pista}</p>}
 
         {p.tipo === 'deletreo' && p.audioTexto && (
           <div className="flex gap-2">
