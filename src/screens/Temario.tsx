@@ -119,7 +119,7 @@ export default function Temario() {
       {nivel === 'A2' && !datos?.desbloqueado && (
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
           🔒 <b>Nivel A2 bloqueado por dominio:</b> se desbloquea automáticamente en cuanto apruebes el{' '}
-          <b>Examen Final A1</b>. Aquí ya puedes ver el temario y tus fechas exactas hasta el 7 de marzo.
+          <b>Examen Final A1</b>. Aquí ya puedes ver el temario completo y tus fechas exactas del plan.
         </div>
       )}
 

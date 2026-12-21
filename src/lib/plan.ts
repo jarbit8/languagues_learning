@@ -9,17 +9,16 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 // Sigue siendo una GUÍA: nunca bloquea ni desbloquea temas ni exámenes (regla 1: avance por dominio).
 //
 // Soporta dos ritmos editables desde Progreso → Temario:
-//   - Intensivo 5+2 (por defecto, 2026-12-20): 1 día/tema de lunes a viernes, sábado y domingo
+//   - Intensivo 5+2 (por defecto, 2026-12-21): 1 día/tema de lunes a viernes, sábado y domingo
 //     solo vocabulario/SRS, examen de bloque integrado al día del 6.º tema y 3 descansos
-//     (25 dic Navidad, 1 ene Año Nuevo, 2 feb cumpleaños) → A1 (21 dic–27 ene) + A2 (28 ene–5 mar)
-//     + finde final de vocabulario (6–7 mar).
+//     (25 dic Navidad, 1 ene Año Nuevo, 2 feb cumpleaños) → A1 (22 dic–28 ene) + A2 (29 ene–8 mar).
 //   - Normal (ideal para semestre UCSP o para estudiar a ritmo más pausado): 2 días/tema,
 //     examen de bloque en día aparte y todos los días activos (54 días por nivel).
 
 export const ID_PLAN = 'a1'
 
-// Arranque por defecto del plan intensivo de verano: lunes 21 de diciembre de 2026.
-export const INICIO_A1 = new Date(2026, 11, 21).getTime()
+// Arranque por defecto del plan intensivo de verano: martes 22 de diciembre de 2026.
+export const INICIO_A1 = new Date(2026, 11, 22).getTime()
 
 export const DIAS_POR_TEMA = 1
 export const TEMAS_POR_BLOQUE = 6
