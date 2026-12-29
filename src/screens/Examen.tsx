@@ -141,40 +141,9 @@ export default function Examen() {
         </span>
       </div>
 
-      <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Vocabulario</h2>
-      {hojaSinCalificar && (
-        <button
-          onClick={() => setVista({ modo: 'calificar', hoja: hojaSinCalificar })}
-          className="tarjeta flex items-center gap-3 text-left ring-2 ring-amber-400/70 dark:ring-amber-400/50"
-        >
-          <span className="icono-tile">✏️</span>
-          <div className="flex-1">
-            <p className="font-semibold">Calificar la hoja del {nombreDeHoja(hojaSinCalificar.fecha)}</p>
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-              {hojaSinCalificar.ids.length} palabras · toca las que fallaste
-            </p>
-          </div>
-          <span className="text-slate-400">›</span>
-        </button>
-      )}
-      <button
-        onClick={() => info.pendientes > 0 && setVista({ modo: 'papel' })}
-        disabled={info.pendientes === 0}
-        className={`tarjeta flex items-center gap-3 text-left ${info.pendientes > 0 ? '' : 'opacity-70'}`}
-      >
-        <span className="icono-tile">🖨️</span>
-        <div className="flex-1">
-          <p className="font-semibold">Examen de vocabulario (noche)</p>
-          <p className="text-sm text-slate-500 dark:text-slate-400">
-            {info.pendientes > 0
-              ? `${info.pendientes} ${info.pendientes === 1 ? 'palabra' : 'palabras'} · en papel; las acertadas quedan listas hasta el sábado`
-              : 'Nada pendiente hoy. Marca las palabras del tema para generar tu hoja de la noche.'}
-          </p>
-        </div>
-        <span className="text-slate-400">›</span>
-      </button>
-
-      <h2 className="mt-2 text-sm font-bold uppercase tracking-wide text-slate-400">Progresión ({info.nivel})</h2>
+      <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">
+        Exámenes oficiales · desbloquean avance ({info.nivel})
+      </h2>
 
       <button
         onClick={() => gt.disponible && setVista({ modo: 'tema', tema: info.tema, nivel: info.nivel })}
@@ -188,7 +157,7 @@ export default function Examen() {
           </p>
           {gt.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 6 secciones · 80% vocab y gramática, mín. 60% cada destreza, 75% promedio
+              En la app · 6 secciones · 80% vocab y gramática, mín. 60% cada destreza, 75% promedio
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -201,20 +170,6 @@ export default function Examen() {
                 .join(' y ')}
             </p>
           )}
-        </div>
-        <span className="text-slate-400">›</span>
-      </button>
-
-      <button
-        onClick={() => setVista({ modo: 'tema_papel', tema: info.tema, nivel: info.nivel })}
-        className="tarjeta flex items-center gap-3 text-left"
-      >
-        <span className="icono-tile">🖨️</span>
-        <div className="flex-1">
-          <p className="font-semibold">Imprimir tema {info.tema} en papel ({info.nivel})</p>
-          <p className="text-sm text-slate-500 dark:text-slate-400">
-            Modo Práctica o Examen: vocabulario, gramática, reading, writing y hoja de soluciones
-          </p>
         </div>
         <span className="text-slate-400">›</span>
       </button>
@@ -275,6 +230,57 @@ export default function Examen() {
         </div>
         <span className="text-slate-400">›</span>
       </button>
+
+      <h2 className="mt-2 text-sm font-bold uppercase tracking-wide text-slate-400">Hojas en papel (imprimir)</h2>
+
+      {hojaSinCalificar && (
+        <button
+          onClick={() => setVista({ modo: 'calificar', hoja: hojaSinCalificar })}
+          className="tarjeta flex items-center gap-3 text-left ring-2 ring-amber-400/70 dark:ring-amber-400/50"
+        >
+          <span className="icono-tile">✏️</span>
+          <div className="flex-1">
+            <p className="font-semibold">Calificar la hoja del {nombreDeHoja(hojaSinCalificar.fecha)}</p>
+            <p className="text-sm text-slate-500 dark:text-slate-400">
+              {hojaSinCalificar.ids.length} palabras · toca las que fallaste
+            </p>
+          </div>
+          <span className="text-slate-400">›</span>
+        </button>
+      )}
+
+      <button
+        onClick={() => info.pendientes > 0 && setVista({ modo: 'papel' })}
+        disabled={info.pendientes === 0}
+        className={`tarjeta flex items-center gap-3 text-left ${info.pendientes > 0 ? '' : 'opacity-70'}`}
+      >
+        <span className="icono-tile">🖨️</span>
+        <div className="flex-1">
+          <p className="font-semibold">Vocabulario de la noche (hoja)</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            {info.pendientes > 0
+              ? `${info.pendientes} ${info.pendientes === 1 ? 'palabra' : 'palabras'} · en papel; las acertadas quedan listas hasta el sábado`
+              : 'Nada pendiente hoy. Marca las palabras del tema para generar tu hoja de la noche.'}
+          </p>
+        </div>
+        <span className="text-slate-400">›</span>
+      </button>
+
+      <button
+        onClick={() => setVista({ modo: 'tema_papel', tema: info.tema, nivel: info.nivel })}
+        className="tarjeta flex items-center gap-3 text-left"
+      >
+        <span className="icono-tile">📄</span>
+        <div className="flex-1">
+          <p className="font-semibold">Hoja del tema {info.tema} ({info.nivel})</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Imprimir Práctica o Examen a mano (vocab, gramática, reading, writing + soluciones · no desbloquea avance)
+          </p>
+        </div>
+        <span className="text-slate-400">›</span>
+      </button>
+
+      <h2 className="mt-2 text-sm font-bold uppercase tracking-wide text-slate-400">Repaso</h2>
 
       <Link to="/repaso" className="tarjeta flex items-center gap-3 text-left">
         <span className="icono-tile">📚</span>
