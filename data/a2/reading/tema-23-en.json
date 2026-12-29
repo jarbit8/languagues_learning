@@ -74,7 +74,7 @@
     },
     {
       "titulo": "Primeras compras en un supermercado canadiense",
-      "texto": "During his very first week as a newcomer in Vancouver, Diego walked around the corner from his cozy apartment to a big neighborhood grocery store. He had his paper shopping list ready in his hand: red apples, eggs, bread, warm chicken soup, and a cold soft drink. As he walked slowly down every bright store line, he carefully checked all the prices in his head so he would stay within his twenty-five-dollar budget. However, when he arrived at the front checkout, the screen showed a higher price than he expected! Diego felt confused and politely asked the cashier, Excuse me, I'm wondering if there is a mistake on my receipt. The friendly cashier smiled right away and explained that in Canada, provincial sales tax isn't included in store price signs! Daily food like fruit, vegetables, milk, and eggs has zero sales tax, while warm cooked soup, snacks, and soft drinks have provincial sales tax at checkout. Diego laughed with huge relief—that was a really helpful lesson for daily life in Canada! Before leaving the grocery store, he also asked, Could you tell me where the washroom is? and Do you know where the recycling bin is? The cashier showed him the clean washroom around the corner and the blue recycling bin right outside the front door.",
+      "texto": "During his very first week as a newcomer in Vancouver, Diego walked around the corner from his cozy apartment to a big neighborhood grocery store. He had his paper shopping list ready in his hand: red apples, eggs, bread, warm chicken soup, and a cold soft drink. As he walked slowly through the bright store, he carefully checked all the prices in his head so he would stay within his twenty-five-dollar budget. However, when he arrived at the front checkout, the screen showed a higher price than he expected! Diego felt confused and politely asked the cashier, Excuse me, I'm wondering if there is a mistake on my receipt. The friendly cashier smiled right away and explained that in Canada, provincial sales tax isn't included in store price signs! Daily food like fruit, vegetables, milk, and eggs has zero sales tax, while warm cooked soup, snacks, and soft drinks have provincial sales tax at checkout. Diego laughed with huge relief—that was a really helpful lesson for daily life in Canada! Before leaving the grocery store, he also asked, Could you tell me where the washroom is? and Do you know where the recycling bin is? The cashier showed him the clean washroom around the corner and the blue recycling bin right outside the front door.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -104,7 +104,7 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "Which foods on Diego's shopping list had zero provincial sales tax?",
+          "enunciado": "Which foods have zero provincial sales tax according to the cashier?",
           "opciones": [
             "soft drinks and snacks",
             "fruit, milk, and eggs",
@@ -282,7 +282,7 @@
     },
     {
       "titulo": "La vida en un centro comunitario de suburbio",
-      "texto": "In almost every quiet Canadian suburb near Toronto, Ottawa, or Vancouver, the local community center is the heart of neighborhood life. Open to the public seven days a week, a community center gives families, students, and newcomers an affordable place to stay healthy, play sports, and make close friends—mostly during freezing winter months! When you walk in the front door, you can usually find a warm swimming pool, a modern gym, quiet study tables, clean washrooms, and bright rooms for soccer, basketball, or chess games. Many community centers also host free weekly English speaking groups where newcomers practice talking calmly with friendly local volunteers. Registering is easy and affordable for everyone: just bring your local ID card and postal code during weekday or weekend business hours, and a helpful employee will show you every schedule. Many monthly passes cost between twenty-five and thirty-five dollars, and public reading rooms and weekend community gatherings are completely free! Outside the front door, you will also find big blue recycling bins and convenient public transit stops right around the corner. If you ever move to a new Canadian suburb, visiting the community center is by far the fastest way to meet neighbors and feel right at home!",
+      "texto": "In almost every quiet Canadian suburb near Toronto, Ottawa, or Vancouver, the local community center is the heart of neighborhood life. Open to the public seven days a week, a community center gives families, students, and newcomers an affordable place to stay healthy, play sports, and make close friends during freezing winter months! When you walk in the front door, you can usually find a warm swimming pool, a modern gym, quiet study tables, clean washrooms, and bright rooms for soccer, basketball, or chess games. Many community centers also host free weekly English speaking groups where newcomers practice talking calmly with friendly local volunteers. Registering is easy and affordable for everyone: just bring your local ID card and postal code during weekday or weekend business hours, and a helpful employee will show you every schedule. Many monthly passes cost between twenty-five and thirty-five dollars, and public reading rooms and weekend community gatherings are completely free! Outside the front door, you will also find big blue recycling bins and convenient public transit stops right around the corner. If you ever move to a new Canadian suburb, visiting the community center is by far the fastest way to meet neighbors and feel right at home!",
       "preguntas": [
         {
           "tipo": "vfnd",
@@ -395,7 +395,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura tells Joel to wait after the first snowstorm to buy winter boots.",
+          "enunciado": "Laura tells Joel to wait until after the first snowstorm to buy winter boots.",
           "respuesta": "false"
         },
         {

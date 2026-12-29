@@ -10,7 +10,7 @@
         },
         {
           "hablante": "Paul",
-          "texto": "Nice! How did you compare them?"
+          "texto": "Nice! How do they compare?"
         },
         {
           "hablante": "Ana",
@@ -95,7 +95,7 @@
       "lineas": [
         {
           "hablante": "Laura",
-          "texto": "Hey, Ben! Did you move in to your new studio on Saturday?"
+          "texto": "Hey, Ben! Did you move into your new studio on Saturday?"
         },
         {
           "hablante": "Ben",

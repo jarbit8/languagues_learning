@@ -63,7 +63,7 @@
       "id": "a1-t12-008",
       "es": "chaqueta",
       "texto": "jacket",
-      "ejemplo": "I buy a jacket.",
+      "ejemplo": "I have a new jacket.",
       "pron": "YA-ket",
       "ipa": "/ˈdʒækɪt/"
     },
@@ -141,7 +141,7 @@
       "id": "a1-t12-018",
       "es": "comprar",
       "texto": "to buy",
-      "ejemplo": "I buy a new shirt.",
+      "ejemplo": "I buy new shoes every year.",
       "pron": "tu BAI",
       "ipa": "/baɪ/",
       "pasado": "bought",

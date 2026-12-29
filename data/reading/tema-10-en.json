@@ -86,7 +86,7 @@
         },
         {
           "tipo": "completar_dato",
-          "enunciado": "Where is the key? Write two words.",
+          "enunciado": "Where is the key?",
           "respuesta": "on the table",
           "aceptadas": [
             "the table",

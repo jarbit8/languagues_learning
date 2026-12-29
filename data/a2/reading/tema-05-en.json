@@ -30,7 +30,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana kept her phone and keys in her black bag.",
+          "enunciado": "Ana did not have her computer or wallet in her black bag.",
           "respuesta": "false"
         },
         {
@@ -194,7 +194,8 @@
           "aceptadas": [
             "so proud",
             "very proud",
-            "in a great mood"
+            "in a great mood",
+            "in a good mood"
           ]
         },
         {
@@ -211,7 +212,7 @@
     },
     {
       "titulo": "Una noche de ruidos extraños",
-      "texto": "Last weekend, Ben stayed at his uncle's small cabin in a quiet forest valley. On Saturday night, his uncle went to a friend's house in the village, so Ben stayed in the cabin by himself. At ten o'clock, while Ben was reading a comic book in bed, he heard a different voice outdoors right next to the window! All of a sudden, the light wind moved the trees, and someone hit the glass quietly. Ben freaked out and felt really scared! He stood up slowly, held his flashlight in his right hand, and walked carefully to the window. He turned on his strong flashlight and looked outdoors. Believe it or not, his cousin Lucas was standing under the tree with a big smile! Lucas arrived early for Sunday's hiking trip and made the funny voice on purpose as a joke. Ben opened the door, felt very relieved, and they both burst out laughing for ten minutes.",
+      "texto": "Last weekend, Ben stayed at his uncle's small cabin in a quiet forest valley. On Saturday night, his uncle went to a friend's house in the village, so Ben stayed in the cabin by himself. At ten o'clock, while Ben was reading a comic book in bed, he heard a voice outdoors right next to the window! All of a sudden, the light wind moved the trees, and someone hit the glass quietly. Ben freaked out and felt really scared! He stood up slowly, held his flashlight in his right hand, and walked carefully to the window. He turned on his strong flashlight and looked outdoors. Believe it or not, his cousin Lucas was standing under the tree with a big smile! Lucas arrived early for Sunday's hiking trip and made the funny voice on purpose as a joke. Ben opened the door, felt very relieved, and they both burst out laughing for ten minutes.",
       "preguntas": [
         {
           "tipo": "vfnd",

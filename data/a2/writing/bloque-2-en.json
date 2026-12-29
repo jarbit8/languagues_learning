@@ -216,7 +216,7 @@
       "consigna": "Examen de bloque: escribe un email a tu primo que planea mudarse a Canadá dándole consejos sobre alquiler y dinero: combina should/shouldn't, comparativos y cuantificadores (too much, too many, enough, a few, a little).",
       "minPalabras": 55,
       "maxPalabras": 75,
-      "respuestaModelo": "Hi Carlos! I am excited about your plan to move to Vancouver! Rent here is more expensive than in Peru, so you should make a budget early. You shouldn't waste too much money on restaurants or open too many credit cards. You should bring enough cash and keep a few extra dollars for taxes and tips. With a little savings and a cheaper studio, life here is much easier!",
+      "respuestaModelo": "Hi Carlos! I am excited about your plan to move to Vancouver! Rent here is more expensive than in Peru, so you should make a budget early. You shouldn't waste too much money on restaurants or open too many credit cards. You should bring enough cash and keep a few extra dollars for taxes and tips. With a little extra money and a cheaper studio, life here is much easier!",
       "checklist": [
         "Combiné consejos (should/shouldn't) con comparativos (more expensive, cheaper, much easier)",
         "Usé cinco cuantificadores distintos sin errores (too much, too many, enough, a few, a little)",
@@ -230,7 +230,7 @@
       "consigna": "Escribe un email de postulación para un trabajo a tiempo completo como programador: describe tus cualidades y habilidades actuales (can / be good at), cuenta un logro pasado con was able to y cierra de forma profesional.",
       "minPalabras": 55,
       "maxPalabras": 75,
-      "respuestaModelo": "Hello Mr. Lee, I am writing to apply for the full-time programmer job at your company. I am punctual, reliable, and organized, and I am good at computer science. I can speak fluent Spanish and English, and I can handle client emails well. Last year, I was able to train two interns before a close deadline. Here is my resume. I look forward to hearing from you!",
+      "respuestaModelo": "Hello Mr. Lee, I am writing to apply for the full-time programmer job at your company. I am punctual, reliable, and organized, and I am good at computer science. I can speak fluent Spanish and English, and I can handle client emails well. Last year, I was able to train two interns before a strict deadline. Here is my resume. I look forward to hearing from you!",
       "checklist": [
         "Usé apply for, full-time, resume y cierre profesional (I look forward to hearing from you)",
         "Presenté mis habilidades con can y be good at",

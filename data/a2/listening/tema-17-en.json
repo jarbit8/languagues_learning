@@ -75,10 +75,10 @@
           "enunciado": "What did Paul tell Ana to do to restart the system?",
           "opciones": [
             "unplug the wireless mouse",
-            "hold the button five seconds",
+            "hold it for five seconds",
             "call tech support right away"
           ],
-          "respuesta": "hold the button five seconds"
+          "respuesta": "hold it for five seconds"
         },
         {
           "tipo": "vf",
@@ -450,7 +450,7 @@
         },
         {
           "hablante": "Liam",
-          "texto": "Yes, and my charger cable broke yesterday while I packed my suitcase!"
+          "texto": "Yes, and my charger cable broke yesterday while I was packing my suitcase!"
         },
         {
           "hablante": "Olivia",
@@ -470,7 +470,7 @@
         },
         {
           "hablante": "Olivia",
-          "texto": "Awesome! Also send me the boarding pass link when it logs in."
+          "texto": "Awesome! Also send me the boarding pass link when you log in."
         },
         {
           "hablante": "Liam",
@@ -496,9 +496,9 @@
         {
           "tipo": "completar_dato",
           "enunciado": "Where is the working outlet that Olivia shows Liam?",
-          "respuesta": "behind seats",
+          "respuesta": "behind their seats",
           "aceptadas": [
-            "behind their seats",
+            "behind seats",
             "behind our seats",
             "behind the seats"
           ]

@@ -121,13 +121,18 @@
    "respuesta": "I am twenty.",
    "aceptadas": [
     "I'm twenty",
-    "I am twenty years old"
+    "I am twenty years old",
+    "I'm twenty years old"
    ]
   },
   {
    "tipo": "corregir_error",
    "enunciado": "You is not twenty.",
-   "respuesta": "You are not twenty."
+   "respuesta": "You are not twenty.",
+   "aceptadas": [
+    "You aren't twenty.",
+    "You're not twenty."
+   ]
   },
   {
    "tipo": "corregir_error",
@@ -148,7 +153,8 @@
    "respuesta": "I am ten.",
    "aceptadas": [
     "I'm ten",
-    "I am ten years old"
+    "I am ten years old",
+    "I'm ten years old"
    ]
   },
   {

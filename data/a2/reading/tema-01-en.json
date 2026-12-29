@@ -129,7 +129,9 @@
           "aceptadas": [
             "pizza",
             "a cheese pizza",
-            "a large cheese pizza"
+            "a large cheese pizza",
+            "a big cheese pizza",
+            "big cheese pizza"
           ]
         },
         {
@@ -196,7 +198,8 @@
           "enunciado": "What did Laura buy at the market?",
           "respuesta": "fruit",
           "aceptadas": [
-            "fresh fruit"
+            "fresh fruit",
+            "sweet fruit"
           ]
         },
         {
@@ -272,7 +275,7 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "Why didn't they drive to downtown?",
+          "enunciado": "Why didn't they drive downtown?",
           "opciones": [
             "Ben sold his old blue car.",
             "The road downtown was closed.",
@@ -357,7 +360,7 @@
     },
     {
       "titulo": "Dos fines de semana diferentes",
-      "texto": "Lucas and Sofia are classmates at the university, and last weekend they did very different activities. Lucas loves being outdoors and never likes to stay in. On Saturday morning, he ran in the park for an hour and then went to the pool. In the afternoon, he met up with three friends, played bowling at the mall, and ate pizza. On Sunday, he drove to the beach with his brother and swam in the sea until four o'clock. Sofia had a very different schedule. She worked late on Friday and felt exhausted, so she decided to take it easy. On Saturday, she slept in until ten, made eggs and warm bread for breakfast, and stayed on the couch all afternoon. On Sunday, she did one small errand at the pharmacy, went for a short walk in the park, and ate a snack while reading. Both friends enjoyed their weekends in a different way.",
+      "texto": "Lucas and Sofia are classmates at the university, and last weekend they did very different activities. Lucas loves being outdoors and never likes to stay in. On Saturday morning, he ran in the park for an hour and then went to the pool. In the afternoon, he met up with three friends, went bowling at the mall, and ate pizza. On Sunday, he drove to the beach with his brother and swam in the sea until four o'clock. Sofia had a very different schedule. She worked late on Friday and felt exhausted, so she decided to take it easy. On Saturday, she slept in until ten, made eggs and warm bread for breakfast, and stayed on the couch all afternoon. On Sunday, she did one small errand at the pharmacy, went for a short walk in the park, and ate a snack while reading. Both friends enjoyed their weekends in a different way.",
       "preguntas": [
         {
           "tipo": "vfnd",

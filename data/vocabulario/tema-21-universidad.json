@@ -22,7 +22,7 @@
       "id": "a1-t21-003",
       "es": "materia",
       "texto": "subject",
-      "ejemplo": "My subject is difficult.",
+      "ejemplo": "Math is my favorite subject.",
       "pron": "SAB-yekt",
       "ipa": "/ˈsʌbdʒɪkt/"
     },
@@ -72,7 +72,7 @@
       "id": "a1-t21-010",
       "es": "aprender",
       "texto": "to learn",
-      "ejemplo": "I learn English.",
+      "ejemplo": "I want to learn English.",
       "pron": "tu LERN",
       "ipa": "/lɜːrn/"
     },

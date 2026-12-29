@@ -38,7 +38,7 @@
       "id": "a1-t19-005",
       "es": "nariz",
       "texto": "nose",
-      "ejemplo": "The nose is small.",
+      "ejemplo": "My nose is cold.",
       "pron": "NOUS",
       "ipa": "/noʊz/"
     },
@@ -118,7 +118,7 @@
       "id": "a1-t19-015",
       "es": "corazón",
       "texto": "heart",
-      "ejemplo": "The heart is strong.",
+      "ejemplo": "My heart is strong.",
       "pron": "JART",
       "ipa": "/hɑːrt/"
     },
@@ -142,7 +142,7 @@
       "id": "a1-t19-019",
       "es": "medicina",
       "texto": "medicine",
-      "ejemplo": "I take the medicine.",
+      "ejemplo": "I take my medicine every morning.",
       "pron": "MED-sin",
       "ipa": "/ˈmedɪsən/"
     },

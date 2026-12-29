@@ -3,7 +3,7 @@
   "textos": [
     {
       "titulo": "Buscando departamento en Toronto",
-      "texto": "Last month, Ana decided to move out of her small room and rent a nicer apartment in Toronto. She compared three places for rent in one busy weekend. The first place was a modern studio close to downtown. It was bright and clean, but the rent was two thousand dollars a month, which was way more expensive than her old room, and utilities were not included. The second place was a cheap basement apartment far from the subway. It had lower rent and a small deposit, but the hallway was dark, the rooms felt cold, and there were no big windows. On Sunday afternoon, Ana visited the third apartment on the second floor of a quiet street. It was bigger and more spacious than the studio, with a huge kitchen, a cozy bedroom, and a nice balcony. Utilities were included, and the supermarket was within walking distance. Ana felt happy because the third apartment was by far the best place she saw, so she signed a one-year lease on Monday morning.",
+      "texto": "Last month, Ana decided to move out of her small room and rent a nicer apartment in Toronto. She compared three places for rent in one busy weekend. The first place was a modern studio close to downtown. It was bright and clean, but the rent was two thousand dollars a month, which was way more expensive than her old room, and utilities were not included. The second place was a cheap basement apartment far from the subway. It had lower rent and a small deposit, but the hallway was dark, the rooms felt cold, and there were no big windows. On Sunday afternoon, Ana visited the third apartment on the second floor of a building on a quiet street. It was bigger and more spacious than the studio, with a huge kitchen, a cozy bedroom, and a nice balcony. Utilities were included, and the supermarket was within walking distance. Ana felt happy because the third apartment was by far the best place she saw, so she signed a one-year lease on Monday morning.",
       "preguntas": [
         {
           "tipo": "vfnd",
@@ -43,10 +43,10 @@
           "enunciado": "What did Ana like about the third apartment?",
           "opciones": [
             "It had a free garage.",
-            "It was spacious and bright.",
+            "It was spacious and cozy.",
             "It was right near downtown."
           ],
-          "respuesta": "It was spacious and bright."
+          "respuesta": "It was spacious and cozy."
         },
         {
           "tipo": "vfnd",
@@ -357,7 +357,7 @@
     },
     {
       "titulo": "El vecindario más tranquilo de Ottawa",
-      "texto": "For three years, Elena and David lived in a small one-bedroom apartment right in the city center of Ottawa. At first, they enjoyed being close to downtown because they could walk to work in fifteen minutes. But the traffic was noisy all night, the hallway was messy, and their landlord never answered their messages. Last April, they decided to look for a safer, greener neighborhood farther from downtown. They compared four apartments and chose a bright place on the second floor of a clean modern house. The new living room is much more spacious, and the kitchen has three tall windows, making it the brightest room in their new home! Much better, they now have a free parking spot behind the house and a comfortable balcony for warm summer evenings. Their neighbor Rosa is by far the kindest tenant on the street; on their first weekend, she brought warm soup and bread to welcome them. David drives twenty minutes to work now, but both say this peaceful neighborhood is much better.",
+      "texto": "For three years, Elena and David lived in a small one-bedroom apartment right in the city center of Ottawa. At first, they enjoyed being close to downtown because they could walk to work in fifteen minutes. But the traffic was noisy all night, the hallway was messy, and their landlord never answered their messages. Last April, they decided to look for a safer, greener neighborhood farther from downtown. They compared four apartments and chose a bright place on the second floor of a clean modern house. The new living room is much more spacious, and the kitchen has three tall windows, making it the brightest room in their new home! Best of all, they now have a free parking spot behind the house and a comfortable balcony for warm summer evenings. Their neighbor Rosa is by far the kindest tenant on the street; on their first weekend, she brought warm soup and bread to welcome them. David drives twenty minutes to work now, but both say this peaceful neighborhood is much better.",
       "preguntas": [
         {
           "tipo": "vfnd",

@@ -146,7 +146,7 @@
     },
     {
       "titulo": "Sin calefacción en una noche de enero",
-      "texto": "January in Montreal can be very cold, so every apartment needs a good heater. Last Wednesday night, a strong winter snow storm hit the city, and Emma felt her bedroom was much colder than before. She walked to the living room heater and checked it: it was cold! Her heater broke down on the coldest night of winter. Emma put on a warm sweater, warm socks, and a heavy coat, and called the urgent maintenance phone number. The technician, Marc, answered and told her she must shut off the heater switch right away so it would not make more damage. He said he had to inspect it early the next morning at eight thirty. Emma did not sleep well that cold night, and she felt exhausted in the morning. Right at eight thirty, Marc arrived with his heavy tool bag. He checked out the heater, found a broken switch, and replaced it in forty minutes. Emma did not have to leave her apartment or pay for the repair. Soon warm air was in every room, and she finally felt comfortable again.",
+      "texto": "January in Montreal can be very cold, so every apartment needs a good heater. Last Wednesday night, a strong winter snow storm hit the city, and Emma felt her bedroom was much colder than before. She walked to the living room heater and checked it: it was cold! Her heater broke down on the coldest night of winter. Emma put on a warm sweater, warm socks, and a heavy coat, and called the urgent maintenance phone number. The technician, Marc, answered and told her she must shut off the heater switch right away so it would not do more damage. He said he had to inspect it early the next morning at eight thirty. Emma did not sleep well that cold night, and she felt exhausted in the morning. Right at eight thirty, Marc arrived with his heavy tool bag. He checked out the heater, found a broken switch, and replaced it in forty minutes. Emma did not have to leave her apartment or pay for the repair. Soon warm air was in every room, and she finally felt comfortable again.",
       "preguntas": [
         {
           "tipo": "vfnd",
@@ -288,7 +288,7 @@
     },
     {
       "titulo": "Consejos simples para usar enchufes con cuidado",
-      "texto": "Every tenant and house family needs to know simple home ideas for staying safe with wall outlets and switches. Small mistakes with outlets and light switches can make serious damage or bad injuries. First, you must always unplug a lamp before you replace a broken light bulb. Never put your fingers in a lamp while it is plugged in! Second, do not plug a lot of heavy things, like a heater, a big TV, and a fridge, into the same wall outlet, because the outlet can get too hot and break down. Third, if a light switch is loose or an outlet is not working properly, you must not open the wall by yourself. Call your landlord or a good electrician to inspect the outlet and replace any damaged switch. Fourth, keep water far from every outlet in the kitchen and bathroom. You don't have to be an electrician to keep your apartment safe: you just have to shut off broken things, unplug old lamps when you leave for vacation, and ask a technician to take a look when something is wrong.",
+      "texto": "Every tenant and family needs to know simple home ideas for staying safe with wall outlets and switches. Small mistakes with outlets and light switches can bring serious damage or bad injuries. First, you must always unplug a lamp before you replace a broken light bulb. Never put your fingers in a lamp while it is plugged in! Second, do not plug a lot of heavy things, like a heater, a big TV, and a fridge, into the same wall outlet, because the outlet can get too hot and break down. Third, if a light switch is loose or an outlet is not working properly, you must not open the wall by yourself. Call your landlord or a good electrician to inspect the outlet and replace any damaged switch. Fourth, keep water far from every outlet in the kitchen and bathroom. You don't have to be an electrician to keep your apartment safe: you just have to shut off broken things, unplug old lamps when you leave for vacation, and ask a technician to take a look when something is wrong.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -345,7 +345,7 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "What can small mistakes with outlets and switches make?",
+          "enunciado": "What can small mistakes with outlets and switches bring?",
           "opciones": [
             "clogged basement drains",
             "higher monthly deposits",

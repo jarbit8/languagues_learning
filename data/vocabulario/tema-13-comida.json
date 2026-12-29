@@ -54,7 +54,7 @@
       "id": "a1-t13-007",
       "es": "huevo",
       "texto": "egg",
-      "ejemplo": "I eat an egg.",
+      "ejemplo": "I eat an egg for breakfast.",
       "pron": "EG",
       "ipa": "/eɡ/"
     },
@@ -118,7 +118,7 @@
       "id": "a1-t13-015",
       "es": "ensalada",
       "texto": "salad",
-      "ejemplo": "I eat a salad.",
+      "ejemplo": "I eat a salad for lunch.",
       "pron": "SA-lad",
       "ipa": "/ˈsæləd/"
     },
@@ -192,7 +192,7 @@
       "id": "a1-t13-024",
       "es": "algo de",
       "texto": "some",
-      "ejemplo": "I eat some bread.",
+      "ejemplo": "There is some bread on the table.",
       "pron": "SAM",
       "ipa": "/sʌm/"
     },
@@ -252,7 +252,7 @@
       "id": "a1-t13-031",
       "es": "pimienta",
       "texto": "pepper",
-      "ejemplo": "I eat the chicken with pepper.",
+      "ejemplo": "There is salt and pepper on the table.",
       "pron": "PE-per",
       "ipa": "/ˈpepər/"
     },

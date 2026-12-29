@@ -107,7 +107,7 @@
         },
         {
           "hablante": "Ben",
-          "texto": "Yes, a big traffic jam! Suddenly I heard something bad and stopped."
+          "texto": "Yes, a big traffic jam! Suddenly something went wrong and I stopped."
         },
         {
           "hablante": "Laura",
@@ -197,7 +197,7 @@
         },
         {
           "hablante": "Lucas",
-          "texto": "I spilled hot soup while I was moving the plate."
+          "texto": "I spilled hot soup while I was taking it to the table."
         },
         {
           "hablante": "Emma",
@@ -331,7 +331,7 @@
       "lineas": [
         {
           "hablante": "Maria",
-          "texto": "Joel, did the storm make problems on your street last night?"
+          "texto": "Joel, did the storm bring problems on your street last night?"
         },
         {
           "hablante": "Joel",
@@ -347,7 +347,7 @@
         },
         {
           "hablante": "Maria",
-          "texto": "That sounds dangerous! Did you see any crash?"
+          "texto": "That sounds dangerous! Did you see a crash?"
         },
         {
           "hablante": "Joel",

@@ -273,7 +273,7 @@
         },
         {
           "hablante": "Lee",
-          "texto": "Yes! I cooked pasta and salad, and everyone brought snacks and dessert."
+          "texto": "Yes! I made pasta and salad, and everyone brought snacks and dessert."
         },
         {
           "hablante": "Sofia",
@@ -313,7 +313,7 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "What did Lee cook for his guests?",
+          "enunciado": "What did Lee make for his guests?",
           "opciones": [
             "pasta and salad",
             "chicken and rice",

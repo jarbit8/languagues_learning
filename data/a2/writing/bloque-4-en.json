@@ -34,7 +34,7 @@
       "consigna": "Examen: escribe un email a tus compañeros de equipo (Sarah y Carlos) organizando el encuentro final del semestre en un local del centro: usa be going to para los preparativos, Present Continuous para la fecha y hora confirmadas, aclara quién no podrá asistir y pide confirmación con anticipación.",
       "minPalabras": 80,
       "maxPalabras": 100,
-      "respuestaModelo": "Hi Sarah and Carlos! Save the date for our upcoming team gathering! Everything is confirmed now: we are meeting at the café downtown next Friday at six o'clock, and our companion Elena is joining us right after her shift. However, Diego isn't coming because he is flying to Montreal that evening. Ahead of time, I'm going to confirm the venue reservation and bring a printed agenda for everyone. I'm also going to set a reminder on my cell phone so we aren't running late. Please send your confirmation in advance. Count me in!",
+      "respuestaModelo": "Hi Sarah and Carlos! Save the date for our upcoming team gathering! Everything is confirmed now: we are meeting at the café downtown next Friday at six o'clock, and our coworker Elena is joining us right after her shift. However, Diego isn't coming because he is flying to Montreal that evening. Ahead of time, I'm going to confirm the venue reservation and bring a printed agenda for everyone. I'm also going to set a reminder on my cell phone so we aren't running late. Please send your confirmation in advance. See you there!",
       "checklist": [
         "Usé Present Continuous para planes confirmados con hora y lugar (we are meeting, Elena is joining, Diego isn't coming, is flying)",
         "Usé be going to para intenciones y preparativos (I'm going to confirm, I'm also going to set a reminder)",
@@ -174,7 +174,7 @@
       "consigna": "Escribe un email educado de reclamo a servicio al cliente porque tu pedido en línea llegó dañado y no es lo que pediste: suaviza el reclamo, pide devolver el paquete o recibir un reembolso completo (I'd like to… / I'd like…) y haz una pregunta con Could you…?",
       "minPalabras": 80,
       "maxPalabras": 100,
-      "respuestaModelo": "Hello customer service team, I am writing about my online delivery, order number 4821, which arrived yesterday afternoon. Sorry, there seems to be a mistake with this package. First, this isn't what I ordered: I bought a black wireless keyboard, but you sent a gray mouse instead. Second, the package arrived damaged and the cable is missing. I'd like to return this defective delivery, and I'd like a full refund instead of store credit, please. Could you explain your return shipping policy and send me a free return form? Thank you!",
+      "respuestaModelo": "Hello customer service team, I am writing about my online delivery, order number 4821, which arrived yesterday afternoon. Sorry, there seems to be a mistake with this package. First, this isn't what I ordered: I bought a black wireless keyboard, but you sent a gray mouse instead. Second, the package arrived damaged and the cable is missing. I'd like to return this defective package, and I'd like a full refund instead of store credit, please. Could you explain your return shipping policy and send me a free return form? Thank you!",
       "checklist": [
         "Suavicé el reclamo con cortesía (there seems to be a mistake, this isn't what I ordered)",
         "Usé I'd like to + verbo y I'd like + sustantivo correctamente (I'd like to return / I'd like a full refund)",
@@ -202,7 +202,7 @@
       "consigna": "Examen: escribe un email formal de reclamo al gerente de una tienda (Mr. Lee) por un paquete faltante y una mala atención telefónica: usa I'd like to…, Could you…?, Would you…? y Would you mind + -ing…?, cita tu número de pedido y solicita una solución justa.",
       "minPalabras": 80,
       "maxPalabras": 100,
-      "respuestaModelo": "Hello Mr. Lee, I'd like to make a polite complaint about order number 7512. I paid for fast delivery two weeks ago, yet my package is still missing. When I called customer service yesterday, the representative put me on hold for forty minutes and spoke in a very rude voice, which felt unacceptable. I'd like to speak with you directly about a fair solution. Could you verify where my delivery is today? Would you cancel an order this late, or would you mind sending a free replacement right away? I look forward to your reply!",
+      "respuestaModelo": "Hello Mr. Lee, I'd like to make a polite complaint about order number 7512. I paid for fast delivery two weeks ago, yet my package is still missing. When I called customer service yesterday, the representative put me on hold for forty minutes and spoke in a very rude voice, which felt unacceptable. I'd like to speak with you directly about a fair solution. Could you verify where my delivery is today? Would you cancel this late order, or would you mind sending a free replacement right away? I look forward to your reply!",
       "checklist": [
         "Usé I'd like to + verbo dos veces con estructura correcta",
         "Usé Could you + verbo base, Would you + verbo base y Would you mind + -ing",

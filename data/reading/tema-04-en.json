@@ -3,7 +3,7 @@
   "textos": [
     {
       "titulo": "La familia de Ana",
-      "texto": "Ana has a family in Peru. Her father is Jorge and her mother is Rosa. They are her parents. She has one brother and two sisters. Her brother is nine years old and my brother's name is Luis. Her sisters are twins! They are seventeen. Ana also has a grandmother and a grandfather in Peru: her grandparents. Her grandmother is eighty years old. Ana has an uncle, an aunt and four cousins too. Her uncle is married and he has two children: a son and a daughter. Ana is single. In Canada she lives with a friend, and they have a cat. The cat is Tom.",
+      "texto": "Ana has a family in Peru. Her father is Jorge and her mother is Rosa. They are her parents. She has one brother and two sisters. Her brother is nine years old and his name is Luis. Her sisters are twins! They are seventeen. Ana also has a grandmother and a grandfather in Peru: her grandparents. Her grandmother is eighty years old. Ana has an uncle, an aunt and four cousins too. Her uncle is married and he has two children: a son and a daughter. Ana is single. In Canada she lives with a friend, and they have a cat. The cat is Tom.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -57,7 +57,7 @@
     },
     {
       "titulo": "Las fotos de la familia",
-      "texto": "This is my family. Who is this? This is my dad and this is my mom. They are my parents. And these? My grandfather and my grandmother: my grandparents. My grandfather is eighty and my grandmother is seventy. This is my uncle. He is divorced. He has a son and a daughter, and they are my cousin and my cousin. My nephew is a baby and my niece is three years old. Is your brother married? Yes, his wife is Canadian. And my sister's husband is Peruvian. And your pet? I have a dog and a cat. My dog is Max. My family is in Peru, but my friend is here in Canada. Her name is Laura.",
+      "texto": "This is my family. Who is this? This is my dad and this is my mom. They are my parents. And these? My grandfather and my grandmother: my grandparents. My grandfather is eighty and my grandmother is seventy. This is my uncle. He is divorced. He has a son and a daughter, and they are my cousins. My nephew is a baby and my niece is three years old. Is your brother married? Yes, his wife is Canadian. And my sister's husband is Peruvian. And your pet? I have a dog and a cat. My dog is Max. My family is in Peru, but my friend is here in Canada. Her name is Laura.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -279,7 +279,7 @@
     },
     {
       "titulo": "Examen · Una familia grande",
-      "texto": "Noah lives in Montreal with his wife, Chloe. They are married and they have two children: one son and one daughter. Their son is a boy of ten, and their daughter is a baby girl of one. Noah's parents live in France. His father is sixty-one and his mother is fifty-eight. Noah has only one brother, Liam, and no sisters. Liam is single and lives in Toronto with his pet, a dog with the name Max. Noah's grandparents live in Spain. Both his uncle and his aunt are in Canada too, and Noah has three cousins there. Everyone in the family speaks French and English.",
+      "texto": "Noah lives in Montreal with his wife, Chloe. They are married and they have two children: one son and one daughter. Their son is ten years old, and their daughter is one. Noah's parents live in France. His father is sixty-one and his mother is fifty-eight. Noah has only one brother, Liam, and no sisters. Liam is single and lives in Toronto with his pet, a dog with the name Max. Noah's grandparents live in Spain. Both his uncle and his aunt are in Canada too, and Noah has three cousins there. Everyone in the family speaks French and English.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",

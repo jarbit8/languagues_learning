@@ -39,7 +39,7 @@
       "id": "a2-t08-005",
       "es": "daño",
       "texto": "damage",
-      "ejemplo": "The water leak made big damage to the floor.",
+      "ejemplo": "The water leak did a lot of damage to the floor.",
       "pron": "DA-miy",
       "ipa": "/ˈdæm.ɪdʒ/"
     },
@@ -172,7 +172,7 @@
       "id": "a2-t08-021",
       "es": "suelto, flojo",
       "texto": "loose",
-      "ejemplo": "The kitchen lock on the door is loose.",
+      "ejemplo": "The lock on the kitchen door is loose.",
       "pron": "LUS",
       "ipa": "/luːs/",
       "nota": "Se pronuncia con /s/ (LUS), a diferencia de lose (perder) que suena con /z/."
@@ -295,7 +295,7 @@
       "es": "malograrse, dejar de funcionar",
       "texto": "to break down",
       "literal": "romper abajo",
-      "ejemplo": "Please check out the broken lock in the kitchen.",
+      "ejemplo": "Our fridge broke down yesterday afternoon.",
       "pron": "tu breik DAUN",
       "ipa": "/breɪk daʊn/",
       "pasado": "broke down",

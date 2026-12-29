@@ -26,9 +26,9 @@
    "comoSeLee": "jus síster is shi"
   },
   {
-   "frase": "This name is mine.",
-   "traduccion": "Este nombre es mío.",
-   "comoSeLee": "dis neim is main"
+   "frase": "This dog is mine.",
+   "traduccion": "Este perro es mío.",
+   "comoSeLee": "dis dog is main"
   }
  ],
  "ejercicios": [
@@ -179,12 +179,12 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "This is my name. This name is ___.",
+   "enunciado": "This is my dog. This dog is ___.",
    "respuesta": "mine"
   },
   {
    "tipo": "opcion_multiple",
-   "enunciado": "That is her family. That family is ___.",
+   "enunciado": "That is her cat. That cat is ___.",
    "opciones": [
     "she",
     "hers",
@@ -194,8 +194,8 @@
   },
   {
    "tipo": "corregir_error",
-   "enunciado": "This family is my.",
-   "respuesta": "This family is mine."
+   "enunciado": "This dog is my.",
+   "respuesta": "This dog is mine."
   }
  ],
  "dias": [
@@ -227,7 +227,7 @@
   {
    "titulo": "Whose y los pronombres mine, yours, hers",
    "regla": "'Whose' pregunta de QUIÉN es algo: 'Whose bag is this?'. Ojo: 'who' pregunta por la persona y 'whose' por el dueño. Los pronombres posesivos van SOLOS, sin sustantivo detrás: mine, yours, his, hers, ours, theirs — my name → the name is mine.",
-   "trampa": "Los pronombres posesivos no llevan sustantivo detrás ni apóstrofo: 'This family is mine', nunca 'This family is my' ni 'is mine family'.",
+   "trampa": "Los pronombres posesivos no llevan sustantivo detrás ni apóstrofo: 'This dog is mine', nunca 'This dog is my' ni 'is mine dog'.",
    "ejemplos": [
     3,
     4

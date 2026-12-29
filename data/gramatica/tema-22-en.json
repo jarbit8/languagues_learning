@@ -153,7 +153,10 @@
     {
       "tipo": "hueco",
       "enunciado": "Ayer no trabajé: I ___ work yesterday.",
-      "respuesta": "didn't"
+      "respuesta": "didn't",
+      "aceptadas": [
+        "did not"
+      ]
     },
     {
       "tipo": "opcion_multiple",
@@ -173,7 +176,10 @@
     {
       "tipo": "corregir_error",
       "enunciado": "I didn't worked yesterday.",
-      "respuesta": "I didn't work yesterday."
+      "respuesta": "I didn't work yesterday.",
+      "aceptadas": [
+        "I did not work yesterday."
+      ]
     },
     {
       "tipo": "ordenar",

@@ -97,7 +97,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says apologizing shows you are brave, thoughtful, and caring.",
+          "enunciado": "The text says apologizing shows you are brave, honest, and caring.",
           "respuesta": "true"
         },
         {
@@ -209,7 +209,7 @@
     },
     {
       "titulo": "Mi tía Rosa, mi consejera favorita",
-      "texto": "Every family has one special relative that everyone trusts and loves, and in my family that person is my aunt Rosa! I have relied on her all my life, since I was a curious little boy growing up in Arequipa. Every time I had a difficult argument with a classmate or felt worried about a school exam, Aunt Rosa always made time to sit with me, listen calmly, and give honest, thoughtful advice. She never laughed at my small problems, and she always kept every secret I told her. Six years ago, Aunt Rosa moved to Calgary with her husband Luis to start a new job as a nurse at a big clinic. When she left Peru, I worried that we might lose our close bond. Happily, I was completely wrong! Since 2020, we have called each other every Sunday afternoon without missing a single week, and she has sent me caring letters on every birthday. Last winter, I finally visited her in Calgary for two weeks, and seeing her in person again felt amazing. I have learned so much about being kind and loyal from Aunt Rosa, and I hope to stay close to her forever!",
+      "texto": "Hi, I am Diego! Every family has one special relative that everyone trusts and loves, and in my family that person is my aunt Rosa! I have relied on her all my life, since I was a curious little boy growing up in Arequipa. Every time I had a difficult argument with a classmate or felt worried about a school exam, Aunt Rosa always made time to sit with me, listen calmly, and give honest, thoughtful advice. She never laughed at my small problems, and she always kept every secret I told her. Six years ago, Aunt Rosa moved to Calgary with her husband Luis to start a new job as a nurse at a big clinic. When she left Peru, I worried that we might lose our close bond. Happily, I was completely wrong! Since 2020, we have called each other every Sunday afternoon without missing a single week, and she has sent me caring letters on every birthday. Last winter, I finally visited her in Calgary for two weeks, and seeing her in person again felt amazing. I have learned so much about being kind and loyal from Aunt Rosa, and I hope to stay close to her forever!",
       "preguntas": [
         {
           "tipo": "vfnd",
@@ -280,14 +280,14 @@
     },
     {
       "titulo": "Dos parejas con mucho en común",
-      "texto": "Sarah and Kevin have been a happy couple for four years, ever since they met in a university history class in Vancouver! On their first week together, they discovered they had a lot in common: both loved hiking scenic mountain trails, cooking healthy vegetable soup, and playing board games on rainy Friday nights. Two years ago, they rented a cozy two-bedroom apartment on a quiet street near a green park. That same month, they met their next-door neighbors, Lisa and Alex, who have lived in that building since 2019! At first, the two couples only said hello in the hallway, but one rainy evening Lisa came to their door to borrow a cup of sugar. Since that simple moment, all four have become loyal close friends! For the past two years, the two couples have cooked dinner together every Saturday evening and taken turns choosing a fun game to play after dessert. When Kevin hurt his ankle hiking last fall, Alex drove him straight to the clinic and Lisa brought hot soup. Having supportive friends right next door has made their neighborhood feel like a real home.",
+      "texto": "Sarah and Kevin have been a happy couple for four years, ever since they met in a university history class in Vancouver! During their first week together, they discovered they had a lot in common: both loved hiking scenic mountain trails, cooking healthy vegetable soup, and playing board games on rainy Friday nights. Two years ago, they rented a cozy two-bedroom apartment on a quiet street near a green park. That same month, they met their next-door neighbors, Lisa and Alex, who have lived in that building since 2019! At first, the two couples only said hello in the hallway, but one rainy evening Lisa came to their door to borrow a cup of sugar. Since that simple moment, all four have become loyal close friends! For the past two years, the two couples have cooked dinner together every Saturday evening and taken turns choosing a fun game to play after dessert. When Kevin hurt his ankle hiking last fall, Alex drove him straight to the clinic and Lisa brought hot soup. Having supportive friends right next door has made their neighborhood feel like a real home.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
           "enunciado": "Where did Sarah and Kevin first meet four years ago?",
           "opciones": [
             "in a history class",
-            "in a hallway rain",
+            "in a building hallway",
             "at a downtown park"
           ],
           "respuesta": "in a history class"

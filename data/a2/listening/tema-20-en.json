@@ -26,7 +26,7 @@
         },
         {
           "hablante": "Paul",
-          "texto": "True! Maybe we might host lunch in my living room instead."
+          "texto": "True! We might host lunch in my living room instead."
         },
         {
           "hablante": "Ana",
@@ -512,7 +512,7 @@
         },
         {
           "hablante": "Sarah",
-          "texto": "Good thought! Then I won't wait after April to book my flight."
+          "texto": "Good thought! Then I won't wait until after April to book my flight."
         },
         {
           "hablante": "Kevin",
@@ -563,7 +563,7 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Sarah decides to wait after April before buying her summer flight.",
+          "enunciado": "Sarah decides to wait until after April before buying her summer flight.",
           "respuesta": "false"
         }
       ]

@@ -22,7 +22,7 @@
         },
         {
           "hablante": "Ana",
-          "texto": "For the first time! It has been on my bucket list for a long time."
+          "texto": "This was the first time! It has been on my bucket list for a long time."
         },
         {
           "hablante": "Paul",
@@ -210,7 +210,7 @@
         },
         {
           "hablante": "Emma",
-          "texto": "Yes! Everyone clapped a lot! I have overcome my shy feeling in crowds."
+          "texto": "Yes! Everyone clapped a lot! I have overcome feeling shy in crowds."
         },
         {
           "hablante": "Lucas",
@@ -401,11 +401,11 @@
           "tipo": "opcion_multiple",
           "enunciado": "Which food has Lee learned to cook?",
           "opciones": [
-            "French sweet cake",
-            "Peruvian warm soup",
-            "Canadian warm fish"
+            "French cake",
+            "Peruvian soup",
+            "Canadian fish"
           ],
-          "respuesta": "Peruvian warm soup"
+          "respuesta": "Peruvian soup"
         },
         {
           "tipo": "completar_dato",
@@ -509,10 +509,10 @@
           "enunciado": "What has David learned to do recently?",
           "opciones": [
             "work late every night",
-            "plan step by step well",
+            "plan step by step",
             "avoid talking to clients"
           ],
-          "respuesta": "plan step by step well"
+          "respuesta": "plan step by step"
         },
         {
           "tipo": "vf",

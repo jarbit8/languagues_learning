@@ -52,9 +52,9 @@
         {
           "tipo": "completar_dato",
           "enunciado": "What wise old saying does the guide tell drivers to remember?",
-          "respuesta": "better safe",
+          "respuesta": "better safe than sorry",
           "aceptadas": [
-            "better safe than sorry"
+            "better safe"
           ]
         },
         {
@@ -330,9 +330,9 @@
         {
           "tipo": "completar_dato",
           "enunciado": "How many reliable classmates are good for a small study group?",
-          "respuesta": "two three",
+          "respuesta": "two or three",
           "aceptadas": [
-            "two or three",
+            "two three",
             "2 or 3",
             "2-3"
           ]
@@ -351,7 +351,7 @@
     },
     {
       "titulo": "Manejando un corte de energía en invierno",
-      "texto": "Living in a cold winter city like Winnipeg teaches people why a home backup plan is never a waste of time. Last January, a strong ice storm hit the city in the evening and caused a six-hour power outage across Lisa's whole neighborhood. Suddenly, every lamp, heater, and wifi device in her apartment shut off, and outside temperatures fell far under zero degrees! Some neighbors panicked because their cell phone batteries were almost empty and they had no flashlights at home. Good thing Lisa had made a smart backup plan back in the fall—better safe than sorry! She knew that if she opened her apartment door or fridge too often, all the warm air would leave quickly and her cold food could go bad. Right away, she put on warm socks, two cozy sweaters, and her long winter scarf. Next, she turned on a bright battery flashlight from her kitchen closet and plugged her cell phone into a charged backup battery. Because she kept easy soup, cheese, and bread in her kitchen, she ate a calm dinner by flashlight and read a favorite book before the lights came back on at midnight. When you plan for the worst-case scenario, a winter emergency stays completely under control!",
+      "texto": "Living in a cold winter city like Winnipeg teaches people why a home backup plan is never a waste of time. Last January, a strong ice storm hit the city in the evening and caused a six-hour power outage across Lisa's whole neighborhood. Suddenly, every lamp, heater, and wifi device in her apartment shut off, and outside temperatures fell to zero degrees! Some neighbors panicked because their cell phone batteries were almost empty and they had no flashlights at home. Good thing Lisa had made a smart backup plan back in the fall—better safe than sorry! She knew that if she opened her apartment door or fridge too often, all the warm air would leave quickly and her cold food could go bad. Right away, she put on warm socks, two cozy sweaters, and her long winter scarf. Next, she turned on a bright battery flashlight from her kitchen closet and plugged her cell phone into a charged backup battery. Because she kept easy soup, cheese, and bread in her kitchen, she ate a calm dinner by flashlight and read a favorite book before the lights came back on at midnight. When you plan for the worst-case scenario, a winter emergency stays completely under control!",
       "preguntas": [
         {
           "tipo": "opcion_multiple",

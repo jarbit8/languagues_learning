@@ -90,7 +90,7 @@
       "consigna": "Examen: describe un recuerdo especial de tu infancia: menciona un año o 'years ago', describe el lugar usando there was/there were y was/were, y cuenta qué hiciste con tu familia o amigos.",
       "minPalabras": 45,
       "maxPalabras": 60,
-      "respuestaModelo": "I have a great memory from 2012, when I was a curious kid. My family visited my grandfather's small village in the mountains. There wasn't any wifi there, and there were many flowers in his garden. My cousins and I hid behind the big trees and built a little house. Those were good old days.",
+      "respuestaModelo": "I have a great memory from 2012, when I was a curious kid. My family visited my grandfather's small village in the mountains. There wasn't any wifi there, and there were many flowers in his garden. My cousins and I hid behind the big trees and built a little house. Those were the good old days.",
       "checklist": [
         "Mencioné un año o una expresión con ago",
         "Usé there was / there wasn't y there were",

@@ -415,7 +415,7 @@
    "preguntas": [
     {
      "tipo": "anota_la_hora",
-     "enunciado": "¿Qué hora es cuando pregunta Liam?",
+     "enunciado": "¿Qué hora es cuando pregunta A?",
      "respuesta": "3:45",
      "aceptadas": [
       "a quarter to four",

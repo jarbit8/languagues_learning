@@ -6,9 +6,9 @@
    "consigna": "Escribe un mensaje a un amigo: dile que no te sientes bien, qué síntomas tienes y qué necesitas.",
    "minPalabras": 28,
    "maxPalabras": 38,
-   "respuestaModelo": "Hi Paul! I am not well today. I have got a headache and a cold. My neck hurts and I am very tired. I can't go to the office. I need to see a doctor. See you soon!",
+   "respuestaModelo": "Hi Paul! I am not well today. I have a headache and a cold. My neck hurts and I am very tired. I can't go to the office. I need to see a doctor. See you soon!",
    "checklist": [
-    "Usé have got para los síntomas",
+    "Usé have para los síntomas",
     "Nombré al menos dos síntomas",
     "Dije qué necesito",
     "Escribí entre 28 y 38 palabras"
@@ -19,7 +19,7 @@
    "consigna": "Escribe qué haces para estar sano: qué comes, cuánto duermes y qué haces cuando te duele algo.",
    "minPalabras": 40,
    "maxPalabras": 55,
-   "respuestaModelo": "I eat fruit and vegetables every day and I drink a lot of water. I sleep eight hours every night, so my body is healthy. I walk thirty minutes in the morning. When my head hurts I do not take medicine: I rest one hour in my bedroom.",
+   "respuestaModelo": "I eat fruit and vegetables every day and I drink a lot of water. I sleep eight hours every night, so my body is healthy. I walk thirty minutes in the morning. When my head hurts I do not take medicine: I rest for one hour in my bedroom.",
    "checklist": [
     "Dije qué como para estar sano",
     "Dije cuánto duermo",
@@ -74,7 +74,7 @@
    "consigna": "Examen: escribe sobre tus pasatiempos y tus deportes: qué haces cada día de la semana, qué te gusta y qué no, y por qué.",
    "minPalabras": 45,
    "maxPalabras": 60,
-   "respuestaModelo": "I love music and I play the guitar every day. On Monday and Wednesday I go to the gym: there I run for thirty minutes. On Saturday I play tennis with my sister. I hate basketball, because I am not tall. In summer swimming is my sport. On Sunday I watch a movie and I draw.",
+   "respuestaModelo": "I love music and I play the guitar every day. On Monday and Wednesday I go to the gym: I run there for thirty minutes. On Saturday I play tennis with my sister. I hate basketball, because I am not tall. In summer swimming is my sport. On Sunday I watch a movie and I draw.",
    "checklist": [
     "Hablé de al menos tres días de la semana",
     "Nombré dos deportes y dos pasatiempos",
@@ -142,7 +142,7 @@
    "consigna": "Cuenta qué hiciste ayer con tu teléfono o tu computadora: usa el pasado simple (was/were y verbos con -ed).",
    "minPalabras": 40,
    "maxPalabras": 55,
-   "respuestaModelo": "Yesterday I turned on my computer at eight and I opened my email. There were twenty messages and I answered five. Then I searched a website for my homework and I saved my notes in a file. At night the battery of my phone was not good, so I charged it.",
+   "respuestaModelo": "Yesterday I turned on my computer at eight and I opened my email. There were twenty messages and I answered five. Then I searched a website for my homework and I saved my notes in a file. At night my phone battery was not good, so I charged it.",
    "checklist": [
     "Usé 'yesterday' o 'last'",
     "Usé was/were al menos dos veces",
@@ -242,7 +242,7 @@
    "consigna": "Examen: escribe sobre tu futuro: tu meta, tu sueño, qué vas a hacer para conseguirlo y qué es lo difícil. Usa conectores.",
    "minPalabras": 45,
    "maxPalabras": 60,
-   "respuestaModelo": "My goal is a good job in computer science, but my dream is another one: I am going to move abroad. First I am going to finish my degree, then I am going to practice English, and finally I am going to apply for the visa. It is not sure, because the visa is difficult and also expensive.",
+   "respuestaModelo": "My goal is a good job in computer science, but my dream is another one: I am going to move abroad. First I am going to finish my degree, then I am going to practice English, and finally I am going to apply for the visa. I am not sure, because the visa is difficult and also expensive.",
    "checklist": [
     "Dije mi meta y mi sueño",
     "Usé 'going to' al menos tres veces",

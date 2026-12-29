@@ -16,9 +16,9 @@
    "comoSeLee": "shi is ríding"
   },
   {
-   "frase": "I've got a new phone.",
+   "frase": "I have a new phone.",
    "traduccion": "Tengo un teléfono nuevo.",
-   "comoSeLee": "aiv gat e niú fon"
+   "comoSeLee": "ai jav a niú foun"
   },
   {
    "frase": "She isn't reading.",
@@ -142,7 +142,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "They is wearing jeans.",
-   "respuesta": "They are wearing jeans."
+   "respuesta": "They are wearing jeans.",
+   "aceptadas": [
+    "They're wearing jeans."
+   ]
   },
   {
    "tipo": "traducir",
@@ -164,7 +167,10 @@
   {
    "tipo": "hueco",
    "enunciado": "Ella no está leyendo: She ___ reading.",
-   "respuesta": "isn't"
+   "respuesta": "isn't",
+   "aceptadas": [
+    "is not"
+   ]
   },
   {
    "tipo": "opcion_multiple",
@@ -239,7 +245,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I haven't got a hat.",
-   "respuesta": "I don't have a hat."
+   "respuesta": "I don't have a hat.",
+   "aceptadas": [
+    "I do not have a hat."
+   ]
   }
  ],
  "dias": [

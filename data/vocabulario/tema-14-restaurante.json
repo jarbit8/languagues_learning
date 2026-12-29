@@ -109,7 +109,7 @@
       "id": "a1-t14-013",
       "es": "pedir",
       "texto": "to order",
-      "ejemplo": "I order a coffee.",
+      "ejemplo": "I want to order a coffee.",
       "pron": "tu OR-der",
       "ipa": "/ˈɔːrdər/"
     },
@@ -238,14 +238,14 @@
       "ejemplo": "I would like a soft drink.",
       "pron": "saft DRINK",
       "ipa": "/sɔːft drɪŋk/",
-      "tambien": "soda en EE.UU. · pop en Canada"
+      "tambien": "soda en EE.UU. · pop en Canadá"
     },
     {
       "id": "a1-t14-032",
       "es": "helado",
       "texto": "ice cream",
       "literal": "crema de hielo",
-      "ejemplo": "For dessert, ice cream please.",
+      "ejemplo": "For dessert, ice cream, please.",
       "pron": "AIS krim",
       "ipa": "/ˈaɪs kriːm/"
     },
@@ -253,7 +253,7 @@
       "id": "a1-t14-033",
       "es": "dar",
       "texto": "to give",
-      "ejemplo": "I give the tip to the waiter.",
+      "ejemplo": "I always give a tip to the waiter.",
       "pron": "tu GUIV",
       "ipa": "/ɡɪv/",
       "pasado": "gave",

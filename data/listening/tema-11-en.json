@@ -256,11 +256,11 @@
     },
     {
      "hablante": "A",
-     "texto": "How much money?"
+     "texto": "Here is my wallet. Thank you!"
     },
     {
      "hablante": "B",
-     "texto": "Here is my wallet. Thank you!"
+     "texto": "You're welcome! Have a nice day!"
     }
    ],
    "preguntas": [

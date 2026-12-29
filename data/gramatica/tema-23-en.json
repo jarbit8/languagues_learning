@@ -118,8 +118,8 @@
   },
   {
    "tipo": "corregir_error",
-   "enunciado": "She haved a trip.",
-   "respuesta": "She had a trip."
+   "enunciado": "She haved a good trip.",
+   "respuesta": "She had a good trip."
   },
   {
    "tipo": "corregir_error",
@@ -145,7 +145,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I didn't went to New York.",
-   "respuesta": "I didn't go to New York."
+   "respuesta": "I didn't go to New York.",
+   "aceptadas": [
+    "I did not go to New York."
+   ]
   },
   {
    "tipo": "opcion_multiple",

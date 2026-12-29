@@ -31,7 +31,7 @@
       "id": "a2-t09-004",
       "es": "síntoma",
       "texto": "symptom",
-      "ejemplo": "A cough is a bad symptom of a cold.",
+      "ejemplo": "A bad cough is a symptom of a cold.",
       "pron": "SIMP-tom",
       "ipa": "/ˈsɪmp.təm/"
     },
@@ -71,7 +71,7 @@
       "id": "a2-t09-009",
       "es": "chequeo médico",
       "texto": "checkup",
-      "ejemplo": "You should get a doctor checkup every year.",
+      "ejemplo": "You should get a checkup at the clinic every year.",
       "pron": "CHEK-ap",
       "ipa": "/ˈtʃek.ʌp/"
     },

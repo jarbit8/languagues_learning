@@ -342,19 +342,19 @@
     },
     {
       "tipo": "ordenar",
-      "enunciado": "Ordena: ¿le importaría enviarme un comprobante de compra?",
+      "enunciado": "Ordena: ¿le importaría enviarme el comprobante de compra?",
       "opciones": [
         "Would",
         "you",
         "mind",
         "sending",
         "me",
-        "a",
+        "the",
         "proof",
         "of",
         "purchase"
       ],
-      "respuesta": "Would you mind sending me a proof of purchase"
+      "respuesta": "Would you mind sending me the proof of purchase"
     },
     {
       "tipo": "corregir_error",

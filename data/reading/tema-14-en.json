@@ -199,7 +199,7 @@
     },
     {
       "titulo": "Un café con Lee",
-      "texto": "Every Tuesday Ana has a coffee with Lee. They go to a small restaurant next to her house. Ana always orders a hot coffee with milk; Lee wants a cold soft drink, because he is thirsty. On the table there is a napkin, a spoon and a cup for every friend. Ana does not want anything to eat, but Lee is hungry: he orders a sandwich with cheese and a salad. He wants a glass of water too: 'I would like some water, please.' The sandwich is very salty, but the salad is delicious. For dessert Lee wants an ice cream, but today there isn't any ice cream, so he orders a tea with sugar. The tea is very sweet and very hot. Then Ana wants the check. It is not expensive: two coffees, a sandwich, a salad and a tea. She puts the money and a tip on the plate.",
+      "texto": "Every Tuesday Ana has a coffee with Lee. They go to a small restaurant next to her house. Ana always orders a hot coffee with milk; Lee wants a cold soft drink, because he is thirsty. On the table there is a napkin, a spoon and a cup for every friend. Ana does not want anything to eat, but Lee is hungry: he orders a sandwich with cheese and a salad. He wants a glass of water too: 'I would like some water, please.' The sandwich is very salty, but the salad is delicious. For dessert Lee wants an ice cream, but today there isn't any ice cream, so he orders a tea with sugar. The tea is very sweet and very hot. Then Ana wants the check. It is not expensive: a coffee, a soft drink, a sandwich, a salad and a tea. She puts the money and a tip on the plate.",
       "preguntas": [
         {
           "tipo": "completar_dato",

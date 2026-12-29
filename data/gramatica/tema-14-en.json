@@ -119,7 +119,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I would like coffee a.",
-   "respuesta": "I would like a coffee."
+   "respuesta": "I would like a coffee.",
+   "aceptadas": [
+    "I'd like a coffee."
+   ]
   },
   {
    "tipo": "corregir_error",
@@ -129,7 +132,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I would liking a tea.",
-   "respuesta": "I would like a tea."
+   "respuesta": "I would like a tea.",
+   "aceptadas": [
+    "I'd like a tea."
+   ]
   },
   {
    "tipo": "traducir",

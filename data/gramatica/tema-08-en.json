@@ -134,7 +134,8 @@
    "enunciado": "Siempre llego temprano.",
    "respuesta": "I am always early.",
    "aceptadas": [
-    "i am always early"
+    "i am always early",
+    "I'm always early."
    ]
   },
   {
@@ -241,7 +242,10 @@
   {
    "tipo": "hueco",
    "enunciado": "It is a quarter ___ eight. (8:15)",
-   "respuesta": "past"
+   "respuesta": "past",
+   "aceptadas": [
+    "after"
+   ]
   },
   {
    "tipo": "hueco",

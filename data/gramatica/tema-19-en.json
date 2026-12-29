@@ -6,9 +6,9 @@
  "trampa": "El síntoma lleva artículo: 'I have A headache', nunca 'I have headache'. Y la pregunta no es 'Have you got...?' sino 'Do you have...?'.",
  "ejemplos": [
   {
-   "frase": "I've got a headache.",
+   "frase": "I have a headache.",
    "traduccion": "Tengo dolor de cabeza.",
-   "comoSeLee": "aiv gat e jédeik"
+   "comoSeLee": "ai jav a jédeik"
   },
   {
    "frase": "Do you have a fever?",
@@ -16,9 +16,9 @@
    "comoSeLee": "du yu jav e fíver"
   },
   {
-   "frase": "She's got a cold.",
+   "frase": "She has a cold.",
    "traduccion": "Ella tiene un resfriado.",
-   "comoSeLee": "shis gat e cold"
+   "comoSeLee": "shi jas a kould"
   },
   {
    "frase": "My tooth hurts.",
@@ -68,7 +68,7 @@
   },
   {
    "tipo": "opcion_multiple",
-   "enunciado": "She ___ got a cold.",
+   "enunciado": "She ___ a cold.",
    "opciones": [
     "have",
     "is",
@@ -152,8 +152,8 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "___ you have a fever? (pregunta)",
-   "respuesta": "Do"
+   "enunciado": "___ she have a headache? (pregunta, inglés americano)",
+   "respuesta": "Does"
   },
   {
    "tipo": "opcion_multiple",
@@ -168,7 +168,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I not have a headache.",
-   "respuesta": "I don't have a headache."
+   "respuesta": "I don't have a headache.",
+   "aceptadas": [
+    "I do not have a headache."
+   ]
   },
   {
    "tipo": "traducir",

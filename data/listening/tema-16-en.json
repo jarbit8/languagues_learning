@@ -183,7 +183,7 @@
     },
     {
      "hablante": "A",
-     "texto": "Can one eat near the museum?"
+     "texto": "Can we eat near the museum?"
     },
     {
      "hablante": "B",
@@ -322,7 +322,7 @@
     },
     {
      "hablante": "B",
-     "texto": "In a street near the park."
+     "texto": "On a street near the park."
     },
     {
      "hablante": "A",
@@ -354,11 +354,11 @@
      "tipo": "opcion_multiple",
      "enunciado": "¿Dónde vive Marie?",
      "opciones": [
-      "in a street near the hospital",
+      "on a street near the hospital",
       "in the city center, near the museum",
-      "in a street near the park"
+      "on a street near the park"
      ],
-     "respuesta": "in a street near the park"
+     "respuesta": "on a street near the park"
     },
     {
      "tipo": "completar_dato",

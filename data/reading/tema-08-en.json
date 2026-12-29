@@ -56,7 +56,6 @@
           "enunciado": "¿Cuánto tiempo está con Paul al mediodía?",
           "respuesta": "half an hour",
           "aceptadas": [
-            "an hour and a half",
             "30 minutes"
           ]
         },
@@ -69,7 +68,7 @@
     },
     {
       "titulo": "¿A qué hora quedamos?",
-      "texto": "What time is it now? It is a quarter to nine. Are you always on time, Marc? Yes, I am usually on time and I am never late. Sometimes I am early. Good! And Laura? At ten o'clock? Ten? That is late for me. I am in bed before midnight and I am early in the morning. No problem, and at half past nine? Very good. One hour before. What time is it in Peru now? It is two hours before: a quarter to seven in the evening. In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work. Now it is nine o'clock! Right away, Marc, right away! A minute is a minute and a second is a second.",
+      "texto": "What time is it now? It is a quarter to nine. Are you always on time, Marc? Yes, I am usually on time and I am never late. Sometimes I am early. Good! And Laura? At ten o'clock? Ten? That is late for me. I am in bed before midnight and I am early in the morning. No problem, and at half past nine? Very good. Half an hour before. What time is it in Peru now? It is two hours before: a quarter to seven in the evening. In the afternoon I am often in the office and I am rarely with friends. At noon I have half an hour, and after, one hour of work. Now it is nine o'clock! Right away, Marc, right away! A minute is a minute and a second is a second.",
       "preguntas": [
         {
           "tipo": "anota_la_hora",
@@ -82,7 +81,7 @@
         },
         {
           "tipo": "anota_la_hora",
-          "enunciado": "¿A qué hora queda Marc con Laura?",
+          "enunciado": "¿Qué hora propone A primero para verse con Laura?",
           "respuesta": "10:00",
           "aceptadas": [
             "ten o'clock",
@@ -163,7 +162,7 @@
         },
         {
           "hablante": "Marc",
-          "texto": "Very good. One hour before. What time is it in Peru now?"
+          "texto": "Very good. Half an hour before. What time is it in Peru now?"
         },
         {
           "hablante": "A",

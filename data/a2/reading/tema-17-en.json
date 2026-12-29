@@ -53,7 +53,7 @@
         },
         {
           "tipo": "completar_dato",
-          "enunciado": "Where has Kevin turned on his laptop to back up all his data automatically?",
+          "enunciado": "What has Kevin turned on to back up all his data automatically?",
           "respuesta": "cloud storage",
           "aceptadas": [
             "on cloud storage",
@@ -360,7 +360,7 @@
     },
     {
       "titulo": "El problema del enlace antiguo",
-      "texto": "Last Wednesday morning, Mark arrived at his office in Halifax thirty minutes early because he wanted to upload an important client folder before his nine o'clock meeting. He turned on his laptop, connected to the office wireless network, and clicked the saved link on his screen to log in. Right away, a red error message came on the screen: wrong username or password! Mark felt confused because he has used the same username and password for two years without a single error! He tried logging in three more times slowly, checking every letter on his keyboard, and then he rebooted his laptop. Still nothing worked! At eight forty-five, Mark asked his coworker Lisa to take a quick look at his screen. Lisa smiled and saw the mistake in five seconds! Two weeks ago, the company moved its cloud storage to a new website address, and tech support sent everyone the new link by email. Mark had clicked the old saved link by accident! Once Lisa sent him the new link, Mark logged in right away, uploaded the folder, and saved the new link. Since Wednesday, he has never had an error logging in again!",
+      "texto": "Last Wednesday morning, Mark arrived at his office in Halifax thirty minutes early because he wanted to upload an important client folder before his nine o'clock meeting. He turned on his laptop, connected to the office wireless network, and clicked the saved link on his screen to log in. Right away, a red error message came on the screen: wrong username or password! Mark felt confused because he had used the same username and password for two years without a single error! He tried logging in three more times slowly, checking every letter on his keyboard, and then he rebooted his laptop. Still nothing worked! At eight forty-five, Mark asked his coworker Lisa to take a quick look at his screen. Lisa smiled and saw the mistake in five seconds! Two weeks ago, the company moved its cloud storage to a new website address, and tech support sent everyone the new link by email. Mark had clicked the old saved link by accident! Once Lisa sent him the new link, Mark logged in right away, uploaded the folder, and saved the new link. Since Wednesday, he has never had an error logging in again!",
       "preguntas": [
         {
           "tipo": "vfnd",

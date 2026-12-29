@@ -235,8 +235,8 @@
     },
     {
       "tipo": "corregir_error",
-      "enunciado": "Next month, I am going apply for my bachelor's degree certification.",
-      "respuesta": "Next month, I am going to apply for my bachelor's degree certification."
+      "enunciado": "Next month, I am going apply for my bachelor's degree.",
+      "respuesta": "Next month, I am going to apply for my bachelor's degree."
     },
     {
       "tipo": "traducir",

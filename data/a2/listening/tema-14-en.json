@@ -180,11 +180,11 @@
       "lineas": [
         {
           "hablante": "Ana",
-          "texto": "Paul, have you ever visited historic ruins in America?"
+          "texto": "Paul, have you ever visited historic ruins in another country?"
         },
         {
           "hablante": "Paul",
-          "texto": "Never before! Have you been to famous ruins in Peru?"
+          "texto": "No, never! Have you been to famous ruins in Peru?"
         },
         {
           "hablante": "Ana",
@@ -497,7 +497,7 @@
         },
         {
           "tipo": "completar_dato",
-          "enunciado": "Which two countries in America has Lee visited?",
+          "enunciado": "Which two countries has Lee visited?",
           "respuesta": "Peru and Colombia",
           "aceptadas": [
             "peru and colombia",

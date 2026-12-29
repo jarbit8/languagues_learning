@@ -217,7 +217,7 @@
     },
     {
      "tipo": "completar_dato",
-     "enunciado": "¿Cómo se despide A al final?",
+     "enunciado": "¿Cómo se despide B al final?",
      "respuesta": "see you later",
      "aceptadas": [
       "later"

@@ -22,7 +22,7 @@
   },
   {
    "frase": "I'll help you with your homework.",
-   "traduccion": "Te ayudaré con tus deberes.",
+   "traduccion": "Te ayudaré con tu tarea.",
    "comoSeLee": "ail jelp iu uíd iór jóumuerk"
   },
   {
@@ -138,12 +138,18 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I going to study.",
-   "respuesta": "I am going to study."
+   "respuesta": "I am going to study.",
+   "aceptadas": [
+    "I'm going to study."
+   ]
   },
   {
    "tipo": "corregir_error",
    "enunciado": "She going to travel.",
-   "respuesta": "She is going to travel."
+   "respuesta": "She is going to travel.",
+   "aceptadas": [
+    "She's going to travel."
+   ]
   },
   {
    "tipo": "corregir_error",
@@ -232,7 +238,11 @@
   {
    "tipo": "corregir_error",
    "enunciado": "She not going to study.",
-   "respuesta": "She isn't going to study."
+   "respuesta": "She isn't going to study.",
+   "aceptadas": [
+    "She is not going to study.",
+    "She's not going to study."
+   ]
   },
   {
    "tipo": "traducir",

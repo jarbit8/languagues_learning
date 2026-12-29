@@ -203,7 +203,7 @@
     },
     {
      "tipo": "completar_dato",
-     "enunciado": "¿En qué país vive Marc ahora?",
+     "enunciado": "¿En qué país vive la persona A ahora?",
      "respuesta": "Canada"
     },
     {
@@ -339,7 +339,7 @@
    "preguntas": [
     {
      "tipo": "opcion_multiple",
-     "enunciado": "¿De dónde viene la persona A?",
+     "enunciado": "¿De dónde viene la persona B?",
      "opciones": [
       "England",
       "Spain",

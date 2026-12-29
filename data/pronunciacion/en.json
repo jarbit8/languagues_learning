@@ -135,7 +135,7 @@
     {
      "palabra": "Z",
      "pron": "SI (zumbando)",
-     "es": "la Z — como la C pero zumbando; en EE. UU. \"zi\", en Reino Unido \"zed\""
+     "es": "la Z — como la C pero zumbando; en EE. UU. \"zi\" (en Canadá y Reino Unido también \"zed\")"
     }
    ],
    "pares": [
@@ -205,7 +205,7 @@
    "id": "th",
    "titulo": "El sonido TH",
    "dificultad": "No existe en español",
-   "explicacion": "El inglés tiene dos sonidos 'th' y ninguno existe en español. Los hispanohablantes los cambian por 's', 'f', 'z' o 'd', y eso hace que 'think' suene como 'sink' (hundirse).",
+   "explicacion": "El inglés tiene dos sonidos 'th' y ninguno existe en el español de América. Los hispanohablantes los cambian por 's', 't', 'f' o 'd', y eso hace que 'think' suene como 'sink' (hundirse) o 'three' como 'tree' (árbol).",
    "truco": "Saca un poquito la lengua entre los dientes y sopla. Si tu lengua no toca los dientes, no es 'th'.",
    "ejemplos": [
     {
@@ -225,7 +225,7 @@
     },
     {
      "palabra": "mother",
-     "pron": "MA-der (lengua fuera)",
+     "pron": "MA-der (lengua fuera, vibrando)",
      "es": "madre"
     }
    ],
@@ -423,7 +423,7 @@
    "titulo": "Vocales largas y cortas",
    "dificultad": "El español tiene 5 vocales, el inglés 12",
    "explicacion": "En inglés la DURACIÓN de la vocal cambia la palabra. 'Ship' (barco) y 'sheep' (oveja) se escriben casi igual pero son palabras distintas. Los hispanohablantes las pronunciamos iguales.",
-   "truco": "La vocal larga se estira casi el doble: shiiip. La corta es un golpe seco: ship.",
+   "truco": "La vocal larga se estira con labios tensos (shiiip). La corta es un golpe seco y relajado, casi rozando la 'e' (ship).",
    "ejemplos": [
     {
      "palabra": "sheep",
@@ -556,7 +556,7 @@
    "ejemplos": [
     {
      "palabra": "water",
-     "pron": "UA-ter (boca de beso)",
+     "pron": "UA-rer (boca de beso)",
      "es": "agua"
     },
     {
@@ -740,7 +740,7 @@
    "id": "y-j",
    "titulo": "La Y y la J inglesas",
    "dificultad": "Se cruzan con la Y española",
-   "explicacion": "Son dos sonidos distintos y el español solo tiene algo parecido a uno. La \"y\" inglesa (yes, year, young) es suave, como la i de \"hielo\". La \"j\" — y la \"g\" suave de job, June, George — es un sonido fuerte que no existe en español: como una \"ch\" pero haciendo vibrar la garganta. Decir \"yob\" en vez de \"job\" es de los errores que más se notan. Aviso importante: la pronunciación figurada escribe las dos con «y» (yes → YES, job → YOB) porque el español no tiene una letra para la j inglesa. O sea que esta diferencia NO se ve escrita: se aprende de oído, con el audio.",
+   "explicacion": "Son dos sonidos distintos y el español solo tiene algo parecido a uno. La \"y\" inglesa (yes, year, young) es suave, como la i de \"hielo\". La \"j\" — y la \"g\" suave de job, June, George — es un sonido fuerte que no existe en español: como una \"ch\" pero haciendo vibrar la garganta. Decir \"yob\" en vez de \"job\" es de los errores que más se notan. Aviso importante: la pronunciación figurada escribe las dos con «y» (yes → YES, job → YAB) porque el español no tiene una letra para la j inglesa. O sea que esta diferencia NO se ve escrita: se aprende de oído, con el audio.",
    "truco": "La y de \"yes\" es la suave del español. Para la j: prepara una \"ch\" y enciende la voz sin soltar el aire — sale una \"ch\" con zumbido. Escritas se ven igual, así que hay que ir al oído.",
    "ejemplos": [
     {
@@ -750,7 +750,7 @@
     },
     {
      "palabra": "year",
-     "pron": "YIAR (y suave)",
+     "pron": "YIR (y suave)",
      "es": "año"
     },
     {
@@ -813,12 +813,12 @@
     },
     {
      "palabra": "restaurant",
-     "pron": "RES-to-rant",
+     "pron": "RES-te-rant",
      "es": "restaurante"
     },
     {
      "palabra": "very",
-     "pron": "VE-ri (r suave)",
+     "pron": "VE-ri (lengua sin tocar)",
      "es": "muy"
     }
    ],
@@ -845,7 +845,7 @@
     },
     {
      "palabra": "happy",
-     "pron": "JA-pi (soplo suave)",
+     "pron": "JAE-pi (soplo suave)",
      "es": "feliz"
     },
     {
@@ -913,7 +913,7 @@
     },
     {
      "palabra": "student",
-     "pron": "STIU-dent (no 'estudent')",
+     "pron": "STUU-dent (no 'estudent')",
      "es": "estudiante"
     },
     {
@@ -965,7 +965,7 @@
    "id": "grupos-consonantes",
    "titulo": "Varias consonantes juntas",
    "dificultad": "El español las separa con vocales",
-   "explicacion": "El inglés junta consonantes que en español nunca van juntas: 'str' de street, 'ths' de months, 'lths' de clothes. Nosotros metemos una vocal sin querer ('estrit') o nos saltamos sonidos.",
+   "explicacion": "El inglés junta consonantes que en español nunca van juntas: 'str' de street, 'ths' de months, 'dz' de clothes. Nosotros metemos una vocal sin querer ('estrit') o nos saltamos sonidos.",
    "truco": "Practica lento y sin meter vocales entre las consonantes. Mejor decirlo despacio bien que rápido mal.",
    "ejemplos": [
     {
@@ -985,7 +985,7 @@
     },
     {
      "palabra": "breakfast",
-     "pron": "BREK-fast",
+     "pron": "BREK-fest",
      "es": "desayuno"
     }
    ],
@@ -996,7 +996,7 @@
    "titulo": "Letras que se escriben y no suenan",
    "dificultad": "Están ahí pero no se leen",
    "explicacion": "El inglés conserva letras que dejaron de pronunciarse hace siglos. Si las lees, te delatas al instante: \"know\" no es \"ke-nou\", es \"NOU\". No hay que adivinar, van por grupos y son siempre los mismos.",
-   "truco": "Apréndetelas por familias: kn- muda la k (know, knife) · wr- muda la w (write, wrong) · -mb muda la b (climb, thumb) · l muda (half, talk, would, walk) · h muda (hour, honest) · t muda (listen, castle). Y Wednesday pierde la primera d: WENZ-day.",
+   "truco": "Apréndetelas por familias: kn- muda la k (know, knife) · wr- muda la w (write, wrong) · -mb muda la b (climb, thumb) · l muda (half, talk, would, walk) · h muda (hour, honest) · t muda (listen, castle). Y Wednesday pierde la primera d: UÉNS-dei.",
    "ejemplos": [
     {
      "palabra": "know",
@@ -1020,7 +1020,7 @@
     },
     {
      "palabra": "half",
-     "pron": "JAF (sin la l)",
+     "pron": "JAEF (sin la l)",
      "es": "mitad"
     },
     {
@@ -1052,7 +1052,7 @@
     },
     {
      "palabra": "wanted",
-     "pron": "UON-tid (suena 'id')",
+     "pron": "UAN-tid (suena 'id')",
      "es": "quiso"
     },
     {
@@ -1117,7 +1117,7 @@
     },
     {
      "palabra": "banana",
-     "pron": "be-NA-ne",
+     "pron": "be-NAE-ne",
      "es": "plátano"
     }
    ],
@@ -1127,7 +1127,7 @@
    "id": "acento",
    "titulo": "Dónde va el acento",
    "dificultad": "Cambia el significado",
-   "explicacion": "En inglés el acento de la palabra puede cambiarlo todo. 'THIR-teen' (13) y 'thir-TY' (30) se confunden constantemente al oído, y eso te cuesta puntos en el listening del examen.",
+   "explicacion": "En inglés el acento de la palabra puede cambiarlo todo. 'thir-TEEN' (13) y 'THIR-ty' (30) se confunden constantemente al oído, y eso te cuesta puntos en el listening del examen.",
    "truco": "Los números 13-19 llevan el acento AL FINAL (thir-TEEN). Las decenas 20-90 lo llevan AL PRINCIPIO (THIR-ty).",
    "ejemplos": [
     {
@@ -1228,7 +1228,7 @@
     },
     {
      "palabra": "hospital",
-     "pron": "JAS-pi-tal",
+     "pron": "JAS-pi-tel",
      "es": "hospital"
     },
     {
@@ -1238,7 +1238,7 @@
     },
     {
      "palabra": "restaurant",
-     "pron": "RES-to-rant",
+     "pron": "RES-te-rant",
      "es": "restaurante"
     },
     {
@@ -1260,7 +1260,7 @@
    "ejemplos": [
     {
      "palabra": "Are you a student?",
-     "pron": "ar yu a STIU-dent ↗",
+     "pron": "ar yu a STUU-dent ↗",
      "es": "¿Eres estudiante?"
     },
     {
@@ -1290,7 +1290,7 @@
    "ejemplos": [
     {
      "palabra": "going to",
-     "pron": "suena GO-na (gonna)",
+     "pron": "suena GA-na (gonna)",
      "es": "voy a"
     },
     {
@@ -1306,7 +1306,7 @@
     {
      "palabra": "what do you",
      "pron": "suena UA-du-yu",
-     "es": "qué haces tú"
+     "es": "qué ... (tú), ej. what do you want?"
     }
    ],
    "pares": []
@@ -1377,12 +1377,12 @@
     },
     {
      "a": {
-      "palabra": "first",
-      "es": "primero (férst)"
+      "palabra": "heard",
+      "es": "oyó, escuchó (jérd)"
      },
      "b": {
-      "palabra": "fast",
-      "es": "rápido (fást)"
+      "palabra": "hard",
+      "es": "difícil, duro (járd)"
      }
     }
    ],
@@ -1984,7 +1984,7 @@
    "id": "vocal-a-vs-o",
    "titulo": "A2 · Cot-caught y la vocal abierta /ɑː/ norteamericana",
    "dificultad": "En EE.UU. y Canadá muchas O, AW y AL suenan como una A abierta",
-   "explicacion": "En gran parte de EE.UU. y en casi todo Canadá se da la fusión 'cot-caught': las vocales de 'hot', 'job', 'stop', 'coffee', 'talk', 'bought' y 'caught' se pronuncian con la misma vocal abierta /ɑː/ sin redondear los labios. Por eso un canadiense dice 'TAK' para 'talk', 'KA-fi' para 'coffee' y pronuncia 'cot' (catre) y 'caught' (atrapó) prácticamente iguales. En cambio, las palabras con O larga /oʊ/ como 'coat' o 'won't' SÍ redondean los labios.",
+   "explicacion": "En gran parte de EE.UU. y en casi todo Canadá se da la fusión 'cot-caught': las vocales de 'hot', 'job', 'stop', 'coffee', 'talk', 'bought' y 'caught' se pronuncian con la misma vocal abierta /ɑː/ sin redondear los labios. Por eso en gran parte de EE.UU. y en Canadá se dice 'TAK' para 'talk', 'KA-fi' para 'coffee' y se pronuncian 'cot' (catre) y 'caught' (atrapó) prácticamente iguales. En cambio, las palabras con O larga /oʊ/ como 'coat' o 'won't' SÍ redondean los labios.",
    "truco": "Baja la lengua al fondo y abre la boca como cuando el médico dice 'di aaaa': JAT (hot), YAB (job), STAP (stop), KA-fi (coffee), TAK (talk). Reserva los labios redondos solo para /oʊ/ (coat, note, won't).",
    "ejemplos": [
     {
@@ -2369,7 +2369,7 @@
      "es": "Vamos a mudarnos el próximo mes."
     },
     {
-     "palabra": "He's BEEN WORKING here for YEARS.",
+     "palabra": "He's been WORKING here for YEARS.",
      "pron": "jiz bin UER-king jir fər YIRZ",
      "es": "Él lleva trabajando aquí años."
     },

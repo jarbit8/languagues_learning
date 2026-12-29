@@ -75,7 +75,7 @@ export function tareaPorId(id: string): TareaSpeaking | undefined {
 }
 
 // Qué tarea toca en el examen de cada bloque semanal según la gramática ya dominada:
-// nunca pide pasado antes del Bloque 4 de A1 (T20–T24).
+// nunca pide pasado antes del Bloque 4 de A1 (T19–T24).
 const TAREA_POR_BLOQUE: Record<NivelCurso, Record<number, string>> = {
   A1: {
     1: 'describir',

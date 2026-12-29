@@ -57,7 +57,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "Everyone should ___ a doctor checkup every year. (verbo: hacerse / obtener)",
+      "enunciado": "Everyone should ___ a checkup at the clinic every year. (verbo: hacerse / obtener)",
       "respuesta": "get",
       "aceptadas": [
         "have"

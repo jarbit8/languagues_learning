@@ -139,7 +139,7 @@
     },
     {
       "titulo": "Las clases de Laura",
-      "texto": "Laura studies history at the university and she loves her degree. Her campus is in the city center, near the museum, so she goes on foot. This semester she has four subjects: history, English, science and math. Math is very difficult for her and she does not understand the classes, so she practices with a classmate every Tuesday. Her teacher of history is very good: she teaches with movies and with old books, and the classes are never long. In her classroom there are thirty classmates and every one has a computer. Laura has a big notebook for her notes and a dictionary in English. When she does not understand a question, she reads the dictionary or she has the answer from her teacher. Laura wants to teach history in a school, so she must graduate with good grades. She does not have a scholarship: her parents pay for the university. In June she has three exams. History is easy for her, but she does not want to fail math.",
+      "texto": "Laura studies history at the university and she loves her degree. Her campus is in the city center, near the museum, so she goes on foot. This semester she has four subjects: history, English, science and math. Math is very difficult for her and she does not understand the classes, so she practices with a classmate every Tuesday. Her history teacher is very good: she teaches with movies and with old books, and the classes are never long. In her classroom there are thirty classmates and every one has a computer. Laura has a big notebook for her notes and a dictionary in English. When she does not understand a question, she reads the dictionary or she has the answer from her teacher. Laura wants to teach history in a school, so she must graduate with good grades. She does not have a scholarship: her parents pay for the university. In June she has three exams. History is easy for her, but she does not want to fail math.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -167,7 +167,7 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "How does her teacher of history teach?",
+          "enunciado": "How does her history teacher teach?",
           "opciones": [
             "with a computer and a book",
             "with a dictionary in English",
@@ -276,7 +276,7 @@
     },
     {
       "titulo": "Examen · Los estudios de Marie",
-      "texto": "Marie studies science at the university. The campus is near her house, so she goes on foot every morning. This semester she has four subjects: science, math, history and English. Her first class is at nine in a big classroom next to the library. Science is easy for her, because she practices every day, but math is very difficult: she does not understand the questions of her teacher. On Tuesday a classmate teaches her in the library: Marie has the questions and he has the answers. In her bag there is a notebook with her notes, a dictionary and a book of history. Marie does not have a scholarship, so she works in a café on Saturday. In June there are exams for every subject. She must not fail: with good grades she can graduate in three years. Then she wants to teach science in a school. Her degree is difficult, but for Marie it is not a problem.",
+      "texto": "Marie studies science at the university. The campus is near her house, so she goes on foot every morning. This semester she has four subjects: science, math, history and English. Her first class is at nine in a big classroom next to the library. Science is easy for her, because she practices every day, but math is very difficult: she does not understand the questions of her teacher. On Tuesday a classmate teaches her in the library: Marie has the questions and he has the answers. In her bag there is a notebook with her notes, a dictionary and a history book. Marie does not have a scholarship, so she works in a café on Saturday. In June there are exams for every subject. She must not fail: with good grades she can graduate in three years. Then she wants to teach science in a school. Her degree is difficult, but for Marie it is not a problem.",
       "preguntas": [
         {
           "tipo": "completar_dato",

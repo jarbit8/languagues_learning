@@ -252,10 +252,10 @@
           "enunciado": "How do some people feel at first right after a failure?",
           "opciones": [
             "thrilled and proud",
-            "disappointed and shy",
+            "sad and disappointed",
             "calm and relaxed"
           ],
-          "respuesta": "disappointed and shy"
+          "respuesta": "sad and disappointed"
         },
         {
           "tipo": "vfnd",
@@ -286,7 +286,7 @@
     },
     {
       "titulo": "Voluntaria en el carnaval de verano",
-      "texto": "This summer, Sofia has volunteered at the Ottawa river carnival for the third time in her life, and it has been her most memorable experience so far! During her first two summers, Sofia only helped clean tables and hand out cold water to tired guests near the gate. This year, the carnival manager saw her hard work and asked her to lead a team of eight student volunteers on the busy food street. At first, Sofia felt a little nervous because she had never managed a team before. On Saturday afternoon, a sudden storm hit the park, and two big tents broke in the strong wind. Sofia stayed calm, quickly moved all the snacks, fruit, and bread under a safe roof, and gave each volunteer a simple job to do. Within twenty minutes, the heavy rain stopped, the bright sun came back out, and the happy crowd came back! Not one bag of food was broken or dirty. After the carnival ended on Sunday night, the manager gave Sofia a special volunteer award in front of the happy audience. Sofia felt thrilled and confident because she had overcome a huge challenge step by step.",
+      "texto": "This summer, Sofia has volunteered at the Ottawa river carnival for the third time in her life, and it has been her most memorable experience so far! During her first two summers, Sofia only helped clean tables and hand out cold water to tired guests near the gate. This year, the carnival manager saw her hard work and asked her to lead a team of eight student volunteers on the busy food street. At first, Sofia felt a little nervous because she had never managed a team before. On Saturday afternoon, a sudden storm hit the park, and two big tents broke in the strong wind. Sofia stayed calm, quickly moved all the snacks, fruit, and bread under a safe roof, and gave each volunteer a simple job to do. Within twenty minutes, the heavy rain stopped, the bright sun came back out, and the happy crowd came back! Not one bag of food was open or dirty. After the carnival ended on Sunday night, the manager gave Sofia a special volunteer award in front of the happy audience. Sofia felt thrilled and confident because she had overcome a huge challenge step by step.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",

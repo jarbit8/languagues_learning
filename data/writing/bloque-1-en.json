@@ -6,7 +6,7 @@
    "consigna": "Escribe un email a un nuevo amigo: preséntate (nombre, edad, nacionalidad), y cuéntale sobre tu familia y tu profesión.",
    "minPalabras": 30,
    "maxPalabras": 40,
-   "respuestaModelo": "Hello! My name is Joel. I'm 22 years old and I'm Peruvian. I'm a student and I work in an office. I have one sister, she's young and kind. My father is an engineer. See you later!",
+   "respuestaModelo": "Hello! My name is Joel. I'm 22 years old and I'm Peruvian. I'm a student and I work in an office. I have one sister. She's young and kind. My father is an engineer. See you later!",
    "checklist": [
     "Usé un saludo y una despedida",
     "Dije mi nombre y mi edad",
@@ -105,7 +105,7 @@
    "consigna": "Escribe tu ficha de inscripción en frases completas para un segundo compañero: su nombre, su edad, su cumpleaños y su número de teléfono.",
    "minPalabras": 20,
    "maxPalabras": 30,
-   "respuestaModelo": "Good morning! His name is Marc. He is twenty-two years old. His birthday is in May. His phone number is zero, five, one, six, eight, ten. Thank you!",
+   "respuestaModelo": "Good morning! His name is Marc. He is twenty-two years old. His birthday is in May. His phone number is zero, five, one, six, eight, two. Thank you!",
    "checklist": [
     "Dije el nombre",
     "Dije la edad con 'years old'",
@@ -203,7 +203,7 @@
    "consigna": "Examen: escribe de dónde son tres personas, dónde viven ahora y qué idiomas hablan.",
    "minPalabras": 28,
    "maxPalabras": 38,
-   "respuestaModelo": "Marie comes from England. She is English and she speaks English and French. Marc is from France and he lives in Canada. Sofia is Spanish, she comes from Spain and she speaks Spanish and English.",
+   "respuestaModelo": "Marie comes from England. She is English and she speaks English and French. Marc is from France and he lives in Canada. Sofia is Spanish. She comes from Spain and she speaks Spanish and English.",
    "checklist": [
     "Escribí tres personas",
     "Dije el país de origen",
@@ -245,7 +245,7 @@
    "consigna": "Examen: escribe en qué trabaja cada persona de una familia, dónde trabaja y si el salario es bueno.",
    "minPalabras": 30,
    "maxPalabras": 40,
-   "respuestaModelo": "Marie is a dentist and she works in an office. Her husband is a farmer. Her father is a doctor and her mother is a teacher. Her sister is unemployed. Her salary is very good.",
+   "respuestaModelo": "Marie is a dentist and she works in an office. Her husband is a farmer. Her father is a doctor and her mother is a teacher. Her sister is unemployed. Marie's salary is very good.",
    "checklist": [
     "Usé cinco profesiones distintas",
     "Dije dónde trabaja alguien",

@@ -210,7 +210,7 @@
     },
     {
       "titulo": "Un domingo de deportes",
-      "texto": "On Sunday morning Ana and Paul go to the gym in the city center. Paul runs for forty minutes and Ana plays tennis with a friend from the gym. There is a big room for basketball: five friends play with a ball and they run a lot. Ana hates basketball, but she likes to watch the game. In the gym there is music all day and you can listen to songs in English. At twelve they swim: the water is not cold and swimming is a very good sport for the back. After the gym they eat in a café and they play chess for one hour. Paul loves chess, but Ana hates it: it is a very slow game for her. In the afternoon they watch a soccer game on the computer. Then Ana plays the guitar and she sings with Laura. Sport and music: it is a fun Sunday in their free time.",
+      "texto": "On Sunday morning Ana and Paul go to the gym in the city center. Paul runs for forty minutes and Ana plays tennis with a friend from the gym. There is a big room for basketball: five friends play with a ball and they run a lot. Ana hates basketball, but she likes to watch the game. In the gym there is music all day and you can listen to songs in English. At twelve they swim: the water is not cold and swimming is a very good sport for the back. After the gym they eat in a café and they play chess for one hour. Paul loves chess, but Ana hates it: it is a very slow game for her. In the afternoon they watch a soccer game on the computer. Then Ana plays the guitar and she sings with Laura. Sports and music: it is a fun Sunday in their free time.",
       "preguntas": [
         {
           "tipo": "completar_dato",
@@ -339,7 +339,7 @@
           "enunciado": "Why does Marie want to travel to France?",
           "opciones": [
             "for the music and the parties",
-            "for the sport and the gym",
+            "for the sports and the gym",
             "for the movies and the games"
           ],
           "respuesta": "for the music and the parties"

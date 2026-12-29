@@ -135,7 +135,7 @@
       "id": "a1-t02-017",
       "es": "quince",
       "texto": "fifteen",
-      "ejemplo": "My age is fifteen.",
+      "ejemplo": "I am fifteen years old.",
       "pron": "fif-TIN",
       "ipa": "/ˌfɪfˈtiːn/"
     },
@@ -231,7 +231,7 @@
       "id": "a1-t02-028",
       "es": "tener",
       "texto": "to have",
-      "ejemplo": "I have a phone number.",
+      "ejemplo": "She has two phone numbers.",
       "pron": "tu JAV",
       "ipa": "/hæv/",
       "pasado": "had",

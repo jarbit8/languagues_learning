@@ -29,12 +29,12 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "I like ___. (read)",
+   "enunciado": "I like ___. (read, con -ing)",
    "respuesta": "reading"
   },
   {
    "tipo": "hueco",
-   "enunciado": "I love ___. (swim)",
+   "enunciado": "I love ___. (swim, con -ing)",
    "respuesta": "swimming"
   },
   {
@@ -114,7 +114,10 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I like read.",
-   "respuesta": "I like reading."
+   "respuesta": "I like reading.",
+   "aceptadas": [
+    "I like to read."
+   ]
   },
   {
    "tipo": "corregir_error",
@@ -124,14 +127,18 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I love to dancing.",
-   "respuesta": "I love dancing."
+   "respuesta": "I love dancing.",
+   "aceptadas": [
+    "I love to dance."
+   ]
   },
   {
    "tipo": "traducir",
    "enunciado": "Me gusta leer.",
    "respuesta": "I like reading.",
    "aceptadas": [
-    "i like reading"
+    "i like reading",
+    "I like to read."
    ]
   },
   {
@@ -169,7 +176,7 @@
  "dias": [
   {
    "titulo": "like, love y hate + verbo en -ing",
-   "regla": "Detrás de 'like', 'love' y 'hate' el segundo verbo va en -ing: 'I like reading', 'I love swimming', 'I hate waiting'. En español dirías el infinitivo (me gusta leer), pero en inglés es -ing.",
+   "regla": "Detrás de 'like', 'love' y 'hate' se usa mucho el verbo en -ing: 'I like reading', 'I love swimming', 'I hate waiting' (también se puede usar 'to + verbo', como 'I like to dance', pero nunca el verbo solo ni 'to + -ing').",
    "trampa": "Ni 'I like read' ni 'I love to dancing': la fórmula es like/love/hate + verbo-ING.",
    "ejemplos": [
     0
@@ -211,7 +218,7 @@
  "ejerciciosExamen": [
   {
    "tipo": "hueco",
-   "enunciado": "Sofia hates ___ in the rain. (wait)",
+   "enunciado": "Sofia hates ___ in the rain. (wait, con -ing)",
    "respuesta": "waiting"
   },
   {

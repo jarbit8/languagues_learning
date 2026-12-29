@@ -106,7 +106,7 @@ export const escenariosA1: Record<number, string[]> = {
   21: [
     'hablar de tu carrera (Ciencia de la Computación) y por qué la elegiste',
     'contar cómo estudias para un examen y qué materia se te hace difícil',
-    'explicar tu carrera, tus materias y cómo te preparas un examen'
+    'explicar tu carrera, tus materias y cómo te preparas para un examen'
   ],
   22: [
     'contarle a alguien un problema técnico con tu celular',
@@ -243,8 +243,8 @@ export const escenariosA2: Record<number, string[]> = {
   ],
   24: [
     'contar tu historia, tu presente y tus metas profesionales y de migración integrando tiempos',
-    'entrevistarte mutuamente sobre pasado, logros actuales y planes a 2 años',
-    'mantener una conversación completa estilo CELPIP integrando pasado, presente, perfecto y futuro'
+    'hacer una entrevista mutua sobre pasado, logros actuales y planes a 2 años',
+    'mantener una conversación completa estilo CELPIP/IELTS integrando pasado, presente, perfecto y futuro'
   ]
 }
 

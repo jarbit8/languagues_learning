@@ -300,7 +300,8 @@
           "respuesta": "the playground",
           "aceptadas": [
             "playground",
-            "across the playground"
+            "across the playground",
+            "in the playground"
           ]
         },
         {
@@ -347,7 +348,7 @@
     },
     {
       "titulo": "Lo que solía hacer hace diez años",
-      "texto": "Last night I opened an old bag in my closet and found my comic books from ten years ago. At that time, I was a teenager in high school in Lima, and my life was much simpler. Every Saturday morning, I used to sleep in late and then meet up with my cousins at the park. We used to play basketball for two hours and buy cheap snacks at the corner store. On rainy Sundays, we stayed at my uncle's house and played board games for a long time. Back then, I also used to write songs on my old guitar and dream about music. I do not play the guitar anymore, and I rarely read comic books now because I work full days as a programmer. Still, finding those old comic books brought back warm childhood memories. I called my cousin Joel right away, and we talked about the good old days for an hour.",
+      "texto": "Hi, I am Lucas. Last night I opened an old bag in my closet and found my comic books from ten years ago. At that time, I was a teenager in high school in Lima, and my life was much simpler. Every Saturday morning, I used to sleep in late and then meet up with my cousins at the park. We used to play basketball for two hours and buy cheap snacks at the corner store. On rainy Sundays, we stayed at my uncle's house and played board games for a long time. Back then, I also used to write songs on my old guitar and dream about music. I do not play the guitar anymore, and I rarely read comic books now because I work full days as a programmer. Still, finding those old comic books brought back warm childhood memories. I called my cousin Joel right away, and we talked about the good old days for an hour.",
       "preguntas": [
         {
           "tipo": "completar_dato",

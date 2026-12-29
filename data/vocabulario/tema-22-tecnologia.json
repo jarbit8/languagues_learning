@@ -71,7 +71,7 @@
       "id": "a1-t22-009",
       "es": "enviar",
       "texto": "to send",
-      "ejemplo": "I send a message.",
+      "ejemplo": "I sent you a message yesterday.",
       "pron": "tu SEND",
       "ipa": "/send/",
       "pasado": "sent",
@@ -81,7 +81,7 @@
       "id": "a1-t22-010",
       "es": "llamar",
       "texto": "to call",
-      "ejemplo": "I call my mother.",
+      "ejemplo": "I call my mother every Sunday.",
       "pron": "tu KOL",
       "ipa": "/kɔːl/"
     },
@@ -89,7 +89,7 @@
       "id": "a1-t22-011",
       "es": "mandar un mensaje de texto",
       "texto": "to text",
-      "ejemplo": "I text my friend.",
+      "ejemplo": "I text my friend every day.",
       "pron": "tu TEKST",
       "ipa": "/tekst/"
     },
@@ -169,7 +169,7 @@
       "id": "a1-t22-021",
       "es": "guardar",
       "texto": "to save",
-      "ejemplo": "I save the file.",
+      "ejemplo": "I saved the file yesterday.",
       "pron": "tu SEIV",
       "ipa": "/seɪv/"
     },
@@ -177,7 +177,7 @@
       "id": "a1-t22-022",
       "es": "buscar",
       "texto": "to search",
-      "ejemplo": "I search on the internet.",
+      "ejemplo": "I always search on the internet.",
       "pron": "tu SERCH",
       "ipa": "/sɜːrtʃ/"
     },
@@ -225,7 +225,7 @@
       "id": "a1-t22-028",
       "es": "cargar",
       "texto": "to charge",
-      "ejemplo": "I charge my phone.",
+      "ejemplo": "I charge my phone every night.",
       "pron": "tu CHARCH",
       "ipa": "/tʃɑːrdʒ/"
     },

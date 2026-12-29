@@ -49,7 +49,7 @@
       "ejemplo": "The bathroom is here.",
       "pron": "BAZ-rum",
       "ipa": "/ˈbæθruːm/",
-      "tambien": "restroom en EE.UU. y washroom en Canada cuando es un sitio publico"
+      "tambien": "restroom en EE.UU. y washroom en Canadá cuando es un sitio público"
     },
     {
       "id": "a1-t10-007",
@@ -246,7 +246,7 @@
       "id": "a1-t10-030",
       "es": "llave (de casa)",
       "texto": "key",
-      "ejemplo": "The key is on the door.",
+      "ejemplo": "The key is in the door.",
       "pron": "KI",
       "ipa": "/kiː/"
     },

@@ -280,7 +280,7 @@
     },
     {
       "titulo": "Cómo prepararse para un examen oficial de idioma",
-      "texto": "Taking an official English language test is a major milestone for every newcomer applying for a Canadian university bachelor's degree, a work permit, or permanent residency. Although many people feel nervous before test day, smart planning puts everything completely under control! First, register early and set a clear test date at least three months in advance. Knowing your real deadline gives you strong focus and helps you stick to a weekly study planner without falling behind. Second, practice all four skills—listening, reading, writing, and speaking—steadily every weekday instead of only reading long word lists by heart. Listen to natural Canadian and American talks, read short news stories on daily life, write clear emails, and practice answering daily questions clearly on your own every evening. Third, take at least two full practice tests with a clock two weeks beforehand. Real tests have strict time schedules, so practicing with a clock prevents last-minute panic and teaches you how to work at a steady pace. Finally, the night before your official test, stop studying early! Verify your photo ID card and test venue address, eat a healthy dinner, and sleep eight full hours. If you prepare with consistency and calm dedication, you will walk into the test room completely ready for success!",
+      "texto": "Taking an official English language test is a major milestone for every newcomer applying for a Canadian university bachelor's degree, a work permit, or permanent residency. Although many people feel nervous before test day, smart planning puts everything completely under control! First, register early and set a clear test date at least three months in advance. Knowing your real deadline gives you strong focus and helps you stick to a weekly study planner without falling behind. Second, practice all four skills—listening, reading, writing, and speaking—steadily every weekday instead of only learning long word lists by heart. Listen to natural Canadian and American talks, read short news stories on daily life, write clear emails, and practice answering daily questions clearly on your own every evening. Third, take at least two full practice tests with a clock two weeks beforehand. Real tests have strict time schedules, so practicing with a clock prevents last-minute panic and teaches you how to work at a steady pace. Finally, the night before your official test, stop studying early! Verify your photo ID card and test venue address, eat a healthy dinner, and sleep eight full hours. If you prepare with consistency and calm dedication, you will walk into the test room completely ready for success!",
       "preguntas": [
         {
           "tipo": "vfnd",
@@ -372,9 +372,9 @@
         {
           "tipo": "completar_dato",
           "enunciado": "At what pace should you continue practicing from now on?",
-          "respuesta": "own pace",
+          "respuesta": "your own pace",
           "aceptadas": [
-            "your own pace",
+            "own pace",
             "at your own pace",
             "my own pace"
           ]

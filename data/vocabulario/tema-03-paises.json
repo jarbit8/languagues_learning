@@ -54,7 +54,7 @@
       "id": "a1-t03-007",
       "es": "Estados Unidos",
       "texto": "the United States",
-      "ejemplo": "I come from the United States.",
+      "ejemplo": "I am from the United States.",
       "pron": "de yu-NAI-ted STEITS",
       "ipa": "/ðə juːˈnaɪtɪd steɪts/",
       "tambien": "the US · the USA"
@@ -200,11 +200,12 @@
     },
     {
       "id": "a1-t03-027",
-      "es": "América",
+      "es": "América / Estados Unidos",
       "texto": "America",
-      "ejemplo": "Peru is in America.",
+      "ejemplo": "I live in America.",
       "pron": "a-ME-ri-ka",
-      "ipa": "/əˈmerɪkə/"
+      "ipa": "/əˈmerɪkə/",
+      "nota": "En inglés estadounidense, 'America' suele referirse a Estados Unidos. Para todo el continente se dice 'the Americas' (o North/South America)."
     },
     {
       "id": "a1-t03-028",

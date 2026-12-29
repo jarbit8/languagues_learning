@@ -165,7 +165,11 @@
   {
    "tipo": "corregir_error",
    "enunciado": "I don't have nothing.",
-   "respuesta": "I don't have anything."
+   "respuesta": "I don't have anything.",
+   "aceptadas": [
+    "I have nothing.",
+    "I do not have anything."
+   ]
   }
  ],
  "dias": [

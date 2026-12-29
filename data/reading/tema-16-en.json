@@ -3,7 +3,7 @@
   "textos": [
     {
       "titulo": "La ciudad de Ana",
-      "texto": "Ana lives in a small city. Her house is in a street near the city center. In the center there is a big square with a church and the city hall. Next to the square there is a bank and a post office. The bank is open from nine to four, but on Sunday it is closed. There is a pharmacy in the same street: it is open every day. Ana works in a school near the park. The park is very big and there is a zoo in it. On Saturday she visits the museum or she goes to the movie theater with Laura. The movie theater is in a street near the theater. The library is far from her house, but the school is very near. There is a station, a hotel and a hospital in this city, and the airport is far, near the bridge. You can visit all the places in one day.",
+      "texto": "Ana lives in a small city. Her house is on a street near the city center. In the center there is a big square with a church and the city hall. Next to the square there is a bank and a post office. The bank is open from nine to four, but on Sunday it is closed. There is a pharmacy on the same street: it is open every day. Ana works in a school near the park. The park is very big and there is a zoo in it. On Saturday she visits the museum or she goes to the movie theater with Laura. The movie theater is on a street near the theater. The library is far from her house, but the school is very near. There is a station, a hotel and a hospital in this city, and the airport is far, near the bridge. You can visit all the places in one day.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -135,11 +135,11 @@
     },
     {
       "titulo": "Lugares cerca de casa",
-      "texto": "Laura lives in a street near the station. In her street there is a pharmacy, a café and a small store. The pharmacy is open every day, but the store is closed on Sunday. The hospital is not far: it is next to the park. Her school is in the city center, near the square and the church. Laura can walk to the school in twenty minutes. The library is between the museum and the city hall. She visits the library every Tuesday, because there you can read and study. The post office and the bank are in the same street, next to the police station. On Saturday Laura goes to the movie theater or to the theater with Ana. The movie theater is near the stadium, but the theater is far. The airport is very far from the city center. Laura prefers her street: all the places are near.",
+      "texto": "Laura lives on a street near the station. On her street there is a pharmacy, a café and a small store. The pharmacy is open every day, but the store is closed on Sunday. The hospital is not far: it is next to the park. Her school is in the city center, near the square and the church. Laura can walk to the school in twenty minutes. The library is between the museum and the city hall. She visits the library every Tuesday, because there you can read and study. The post office and the bank are on the same street, next to the police station. On Saturday Laura goes to the movie theater or to the theater with Ana. The movie theater is near the stadium, but the theater is far. The airport is very far from the city center. Laura prefers her street: all the places are near.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
-          "enunciado": "What is in Laura's street?",
+          "enunciado": "What is on Laura's street?",
           "opciones": [
             "the hospital, the bank and the park",
             "the museum and the library",
@@ -178,7 +178,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The café in her street is expensive.",
+          "enunciado": "The café on her street is expensive.",
           "respuesta": "no dice"
         },
         {
@@ -265,7 +265,7 @@
     },
     {
       "titulo": "Examen · La ciudad de Marie",
-      "texto": "Marie lives in a big city, in a street near the park. In the city center there is a square with a church, the city hall and the police station. The bank and the post office are in the same street, but the bank is closed on Saturday. There is a pharmacy near her house and it is open every day. Marie works in a hospital far from the city center. On Saturday she visits the museum or she goes to the movie theater with her sister. The museum is next to the library and it is not expensive. The theater is near the station, and there is a big stadium near the bridge. Marie prefers the park: you can walk there and it is very beautiful. The airport is very far from her house. In this city you can visit many places in one day.",
+      "texto": "Marie lives in a big city, on a street near the park. In the city center there is a square with a church, the city hall and the police station. The bank and the post office are on the same street, but the bank is closed on Saturday. There is a pharmacy near her house and it is open every day. Marie works in a hospital far from the city center. On Saturday she visits the museum or she goes to the movie theater with her sister. The museum is next to the library and it is not expensive. The theater is near the station, and there is a big stadium near the bridge. Marie prefers the park: you can walk there and it is very beautiful. The airport is very far from her house. In this city you can visit many places in one day.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -333,7 +333,7 @@
     },
     {
       "titulo": "El barrio de Ben",
-      "texto": "Ben lives in an apartment in a quiet street near the bridge. Next to his apartment there is a small hotel and a pharmacy. The pharmacy is open every day, also on Sunday. In front of the hotel there is a nice café where Ben has coffee every morning. On Friday Ben walks to the city center. First he goes to the post office, which is between the bank and the police station. The bank closes at four, so Ben goes there early at ten. Near the big square there is an old church and the city hall. On Saturday Ben visits the museum with his cousin Tom. The museum is near the theater and is free for students. On Sunday the library is closed, so Ben cannot study there. He walks to the big park near the hospital and visits the zoo. The airport is very far, so Ben never walks there.",
+      "texto": "Ben lives in an apartment on a quiet street near the bridge. Next to his apartment there is a small hotel and a pharmacy. The pharmacy is open every day, also on Sunday. In front of the hotel there is a nice café where Ben has coffee every morning. On Friday Ben walks to the city center. First he goes to the post office, which is between the bank and the police station. The bank closes at four, so Ben goes there early at ten. Near the big square there is an old church and the city hall. On Saturday Ben visits the museum with his cousin Tom. The museum is near the theater and is free for students. On Sunday the library is closed, so Ben cannot study there. He walks to the big park near the hospital and visits the zoo. The airport is very far, so Ben never walks there.",
       "preguntas": [
         {
           "tipo": "vfnd",

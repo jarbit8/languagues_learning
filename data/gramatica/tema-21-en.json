@@ -152,7 +152,7 @@
   },
   {
    "tipo": "opcion_multiple",
-   "enunciado": "The exam is difficult ___ I pass.",
+   "enunciado": "The exam is difficult, ___ I like the class.",
    "opciones": [
     "or",
     "and",

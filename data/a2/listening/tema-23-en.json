@@ -209,7 +209,7 @@
         },
         {
           "hablante": "Lucas",
-          "texto": "Yes! We need your passport, immigration form, and address with your postal code."
+          "texto": "Almost! We need your passport, immigration form, and address with your postal code."
         },
         {
           "hablante": "Emma",
@@ -385,7 +385,7 @@
       "lineas": [
         {
           "hablante": "Sofia",
-          "texto": "Hey, Lee! A huge snowstorm is hitting Calgary this night!"
+          "texto": "Hey, Lee! A huge snowstorm is hitting Calgary tonight!"
         },
         {
           "hablante": "Lee",
@@ -421,7 +421,7 @@
         },
         {
           "hablante": "Lee",
-          "texto": "About ninety to one hundred twenty dollars and sales tax—worth it for warm feet!"
+          "texto": "About ninety to one hundred twenty dollars before sales tax—worth it for warm feet!"
         },
         {
           "hablante": "Sofia",

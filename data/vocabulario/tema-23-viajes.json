@@ -33,7 +33,7 @@
       "ejemplo": "My luggage is heavy.",
       "pron": "LA-guich",
       "ipa": "/ˈlʌɡɪdʒ/",
-      "tambien": "bags — en el aeropuerto se oye mas"
+      "tambien": "bags — en el aeropuerto se oye más"
     },
     {
       "id": "a1-t23-008",
@@ -67,7 +67,7 @@
       "id": "a1-t23-015",
       "es": "quedarse",
       "texto": "to stay",
-      "ejemplo": "I stay three days.",
+      "ejemplo": "I stayed for three days.",
       "pron": "tu STEI",
       "ipa": "/steɪ/"
     },
@@ -86,7 +86,7 @@
       "ejemplo": "I am on vacation.",
       "pron": "vei-KEI-shon",
       "ipa": "/veɪˈkeɪʃən/",
-      "tambien": "holiday es la británica; allá holiday es un feriado, no tus vacaciones"
+      "tambien": "holiday es la británica; en EE.UU., holiday es un feriado, no tus vacaciones"
     },
     {
       "id": "a1-t23-019",
@@ -101,7 +101,7 @@
       "es": "hacer las maletas",
       "texto": "to pack",
       "literal": "empacar",
-      "ejemplo": "I pack tonight.",
+      "ejemplo": "I need to pack tonight.",
       "pron": "tu PAK",
       "ipa": "/pæk/"
     },
@@ -118,7 +118,7 @@
       "es": "tomar el avión",
       "texto": "to fly",
       "literal": "volar",
-      "ejemplo": "I fly to New York.",
+      "ejemplo": "I flew to New York last week.",
       "pron": "tu FLAI",
       "ipa": "/flaɪ/",
       "pasado": "flew",
@@ -240,7 +240,7 @@
       "id": "a1-t23-037",
       "es": "reservar",
       "texto": "to book",
-      "ejemplo": "I book a hotel.",
+      "ejemplo": "I need to book a hotel.",
       "pron": "tu BUK",
       "ipa": "/bʊk/"
     },

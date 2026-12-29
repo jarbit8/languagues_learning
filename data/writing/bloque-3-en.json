@@ -33,7 +33,7 @@
    "consigna": "Examen: escribe qué hay en tu cocina, qué comes durante el día y qué comida es sabrosa para ti. Usa some, any y nothing.",
    "minPalabras": 45,
    "maxPalabras": 60,
-   "respuestaModelo": "In my fridge there is milk, cheese and some vegetables. There aren't any eggs. For breakfast I eat bread with butter. For lunch I cook rice with chicken and a salad with tomatoes and onions. I put salt in my salad. In the evening I eat some soup. On Sunday there is nothing in my fridge. Fruit is tasty.",
+   "respuestaModelo": "In my fridge there is milk, cheese and some vegetables. There aren't any eggs. For breakfast I eat bread with butter. For lunch I cook rice with chicken and a salad with tomatoes and onions. I put salt on my salad. In the evening I eat some soup. On Sunday there is nothing in my fridge. Fruit is tasty.",
    "checklist": [
     "Dije qué hay en mi cocina",
     "Usé some, any y nothing",
@@ -47,7 +47,7 @@
    "consigna": "Escribe un email a un amigo invitándolo a un restaurante: dile qué se puede comer, cómo llegar y qué tiempo hace.",
    "minPalabras": 30,
    "maxPalabras": 40,
-   "respuestaModelo": "Hi! Do you want to have dinner at a new restaurant? They have salad, chicken and rice. It's near the park, turn left at the corner. It is sunny today. Can you come at eight o'clock? See you there!",
+   "respuestaModelo": "Hi! Do you want to have dinner at a new restaurant? They have salad, chicken and rice. It's near the park. Turn left at the corner. It is sunny today. Can you come at eight o'clock? See you there!",
    "checklist": [
     "Usé un saludo y una despedida",
     "Mencioné comida o bebida",
@@ -103,7 +103,7 @@
    "consigna": "Escribe tu lista de compras de la semana: qué necesitas, dónde lo compras y cuánto cuesta cada cosa.",
    "minPalabras": 40,
    "maxPalabras": 55,
-   "respuestaModelo": "This week I need bread, milk, eggs and vegetables. I go to the supermarket near my house on Saturday. The bread costs three soles and the milk costs five. The tomatoes are on sale today. I buy the fruit in the market, because there it is cheap. I spend forty soles.",
+   "respuestaModelo": "This week I need bread, milk, eggs and vegetables. I go to the supermarket near my house on Saturday. The bread costs three soles and the milk costs five. The tomatoes are on sale today. I buy the fruit at the market, because it is cheap there. I spend forty soles.",
    "checklist": [
     "Dije al menos cinco cosas que necesito",
     "Dije dónde compro cada cosa",
@@ -146,7 +146,7 @@
    "consigna": "Describe tu barrio: qué lugares hay cerca de tu casa, cuáles están lejos y qué horarios tienen.",
    "minPalabras": 40,
    "maxPalabras": 55,
-   "respuestaModelo": "My house is in a street near the park. There is a pharmacy and a small store near my house. The pharmacy is open every day, but the store is closed on Sunday. The hospital is far and the airport is very far. I can walk to the school in ten minutes.",
+   "respuestaModelo": "My house is on a street near the park. There is a pharmacy and a small store near my house. The pharmacy is open every day, but the store is closed on Sunday. The hospital is far and the airport is very far. I can walk to the school in ten minutes.",
    "checklist": [
     "Nombré al menos cinco lugares",
     "Usé 'near' y 'far'",
@@ -215,7 +215,7 @@
    "consigna": "Compara el clima de tu ciudad con el de otro lugar: cómo es en cada estación y cuál es más frío o más caluroso.",
    "minPalabras": 30,
    "maxPalabras": 40,
-   "respuestaModelo": "In Arequipa the weather is sunny and warm. It is hotter than New York. In winter New York is colder than Peru. It is the coldest month. Today it is raining here. What is the weather like there?",
+   "respuestaModelo": "In Arequipa the weather is sunny and warm. It is hotter than New York. In winter New York is colder than Peru. It is the coldest season. Today it is raining here. What is the weather like there?",
    "checklist": [
     "Usé un comparativo con than",
     "Usé un superlativo",
