@@ -274,8 +274,8 @@ export default function Aprendidas() {
       ) : (
         <>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Escalera SRS de largo plazo: 📌/❌ (+1d) → ⭐ (+2d) → ⭐⭐ (+5d) → ⭐⭐⭐ (+12d) → ⭐⭐⭐⭐ (+25d) → ⭐⭐⭐⭐⭐ (+60d) →
-            🏆 dominada.
+            Estados: 📌 vista hoy (examen de la noche) · ✅ lista (repaso el sábado y examen de bloque) · ❌ por repasar
+            (sigue saliendo hasta acertarla).
           </p>
 
           {temas.map((t) => (
