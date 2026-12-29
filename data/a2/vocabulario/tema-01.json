@@ -32,7 +32,8 @@
       "es": "pícnic",
       "texto": "picnic",
       "ejemplo": "Ana and Paul had a picnic in the park.",
-      "pron": "PIK-nik"
+      "pron": "PIK-nik",
+      "ipa": "/ˈpɪknɪk/"
     },
     {
       "id": "a2-t01-005",
@@ -49,6 +50,7 @@
       "texto": "downtown",
       "ejemplo": "We went downtown on Saturday evening.",
       "pron": "daun-TAUN",
+      "ipa": "/ˌdaʊnˈtaʊn/",
       "nota": "No lleva 'to' ni 'the' antes: We went downtown (nunca 'to the downtown')."
     },
     {
@@ -74,6 +76,7 @@
       "texto": "backyard",
       "ejemplo": "We cooked chicken in the backyard.",
       "pron": "bak-YARD",
+      "ipa": "/ˌbækˈjɑːrd/",
       "nota": "En EE.UU. y Canadá se dice backyard; en Reino Unido suelen decir back garden."
     },
     {
@@ -90,14 +93,16 @@
       "es": "bocadillo / piqueo",
       "texto": "snack",
       "ejemplo": "I ate a small snack before the movie.",
-      "pron": "SNAK"
+      "pron": "SNAK",
+      "ipa": "/snæk/"
     },
     {
       "id": "a2-t01-012",
       "es": "palomitas de maíz / canchita",
       "texto": "popcorn",
       "ejemplo": "We bought popcorn at the movie theater.",
-      "pron": "PAP-korn"
+      "pron": "PAP-korn",
+      "ipa": "/ˈpɑːpkɔːrn/"
     },
     {
       "id": "a2-t01-013",
@@ -269,6 +274,7 @@
       "texto": "on the weekend",
       "ejemplo": "What did you do on the weekend?",
       "pron": "on da UI-kend",
+      "ipa": "/ɑːn ðə ˈwiːkend/",
       "rapido": "on-da-UI-kend",
       "tambien": "on weekends (los fines de semana) · en Reino Unido dicen 'at the weekend'"
     },
@@ -279,6 +285,7 @@
       "literal": "¿cómo hizo eso ir?",
       "ejemplo": "You had a basketball game yesterday. How did it go?",
       "pron": "jau did it GOU",
+      "ipa": "/haʊ dɪd ɪt ɡoʊ/",
       "rapido": "jau-di-dit-GOU — la t suena suave como d",
       "tambien": "How was it?"
     },
@@ -288,6 +295,7 @@
       "texto": "That sounds good",
       "ejemplo": "Let's eat pizza on Friday. That sounds good!",
       "pron": "dat saundz GUD",
+      "ipa": "/ðæt saʊndz ɡʊd/",
       "rapido": "dat saunz GUD — la d de sounds casi desaparece",
       "tambien": "Sounds good! · Sounds great!"
     },
@@ -297,6 +305,7 @@
       "texto": "last weekend",
       "ejemplo": "Did you visit your grandparents last weekend?",
       "pron": "last UI-kend",
+      "ipa": "/læst ˈwiːkend/",
       "nota": "Nunca lleva 'the' delante: last weekend (no 'the last weekend')."
     },
     {
@@ -306,6 +315,7 @@
       "literal": "nada mucho",
       "ejemplo": "What did you do on Sunday? Nothing much.",
       "pron": "NA-zing mach",
+      "ipa": "/ˈnʌθɪŋ mʌtʃ/",
       "rapido": "NA-zin mach",
       "tambien": "Not much"
     },
@@ -316,6 +326,7 @@
       "literal": "tener un buen tiempo",
       "ejemplo": "Did you have a good time at the concert?",
       "pron": "jav a gud TAIM",
+      "ipa": "/hæv ə ɡʊd taɪm/",
       "rapido": "ja-va gud TAIM",
       "tambien": "have a great time · have fun"
     },
@@ -326,6 +337,7 @@
       "literal": "correr mandados",
       "ejemplo": "Maria ran errands downtown on Saturday morning.",
       "pron": "ran E-randz",
+      "ipa": "/rʌn ˈerəndz/",
       "nota": "En pasado cambia a ran errands."
     },
     {
@@ -335,6 +347,7 @@
       "literal": "tomarlo fácil",
       "ejemplo": "I didn't go out; I just took it easy at home.",
       "pron": "teik it I-zi",
+      "ipa": "/teɪk ɪt ˈiːzi/",
       "rapido": "tei-ki-TI-zi"
     },
     {
@@ -344,6 +357,7 @@
       "literal": "agarrar una mordida",
       "ejemplo": "We grabbed a bite before the movie.",
       "pron": "grab a BAIT",
+      "ipa": "/ɡræb ə baɪt/",
       "rapido": "gra-ba BAIT",
       "tambien": "grab a bite to eat · grab some food"
     },
@@ -353,6 +367,7 @@
       "texto": "What did you do?",
       "ejemplo": "Hi, Lucas! What did you do last weekend?",
       "pron": "uat did yu DU",
+      "ipa": "/wʌt dɪd juː duː/",
       "rapido": "wa-di-ya-DU / wa-ju-DU — did+you se pega en 'yu' o 'ju'"
     },
     {
@@ -362,6 +377,7 @@
       "literal": "no me sentí como eso",
       "ejemplo": "Did you go to the gym? No, I didn't feel like it.",
       "pron": "ai DI-dent fil lai-kit",
+      "ipa": "/aɪ ˈdɪdənt fiːl laɪk ɪt/",
       "rapido": "ai di-den FIL lai-kit",
       "nota": "Muy útil para explicar sin sonar brusco por qué no hiciste un plan."
     },
@@ -372,6 +388,7 @@
       "literal": "ir por una caminata",
       "ejemplo": "Ana and Sofia went for a walk in the park.",
       "pron": "gou for a UOK",
+      "ipa": "/ɡoʊ fɔːr ə wɔːk/",
       "rapido": "gou fer a UOK",
       "tambien": "take a walk"
     },
@@ -382,6 +399,7 @@
       "literal": "gastar tiempo con",
       "ejemplo": "I spent time with my family on the weekend.",
       "pron": "spend TAIM uiz",
+      "ipa": "/spend taɪm wɪð/",
       "nota": "En inglés el tiempo se 'gasta' (spend), no se 'pasa' (pass)."
     }
   ]

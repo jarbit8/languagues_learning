@@ -155,7 +155,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "We didn't ___ the train because we woke up late. (catch)",
+      "enunciado": "We didn't ___ the train because we woke up late. (verbo: atrapar)",
       "respuesta": "catch"
     },
     {
@@ -297,6 +297,59 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "During our road trip, David ___ to the waterfall early in the morning. (drive)",
+      "respuesta": "drove"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Sarah ___ sunscreen and a flashlight in her backpack. (bring)",
+      "respuesta": "brought"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We didn't ___ the round-trip ferry because of the rain.",
+      "opciones": [
+        "caught",
+        "catching",
+        "catch"
+      ],
+      "respuesta": "catch"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Emma ___ a peaceful cabin in the valley.",
+      "opciones": [
+        "chose",
+        "choose",
+        "choosed"
+      ],
+      "respuesta": "chose"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿montaste tu bicicleta en el sendero de la costa?",
+      "opciones": [
+        "Did",
+        "you",
+        "ride",
+        "your",
+        "bike",
+        "on",
+        "the",
+        "coast",
+        "trail"
+      ],
+      "respuesta": "Did you ride your bike on the coast trail"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Yesterday Ben ride his bike near the campsite.",
+      "respuesta": "Yesterday Ben rode his bike near the campsite."
     }
   ]
 }

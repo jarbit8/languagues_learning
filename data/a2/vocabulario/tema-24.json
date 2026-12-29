@@ -87,6 +87,7 @@
       "texto": "career path",
       "es": "camino profesional",
       "pron": "ke-RIR paz",
+      "ipa": "/kəˈrɪr pæθ/",
       "ejemplo": "Computer science is an exciting career path."
     },
     {
@@ -135,6 +136,7 @@
       "texto": "next chapter",
       "es": "próxima etapa / nuevo capítulo",
       "pron": "nekst CHAP-ter",
+      "ipa": "/nekst ˈtʃæptər/",
       "ejemplo": "Moving to Canada will be an exciting next chapter."
     },
     {
@@ -174,6 +176,7 @@
       "texto": "ready for",
       "es": "listo para",
       "pron": "RE-di for",
+      "ipa": "/ˈredi fɔːr/",
       "ejemplo": "I feel ready for my next English exam."
     },
     {
@@ -252,6 +255,7 @@
       "texto": "day by day",
       "es": "día a día",
       "pron": "dei bai dei",
+      "ipa": "/deɪ baɪ deɪ/",
       "ejemplo": "My listening gets better day by day."
     },
     {
@@ -260,13 +264,15 @@
       "texto": "in the long run",
       "literal": "en la corrida larga",
       "ejemplo": "Studying every day will help you in the long run.",
-      "pron": "in de long RAN"
+      "pron": "in de long RAN",
+      "ipa": "/ɪn ðə lɔːŋ rʌn/"
     },
     {
       "id": "a2-t24-032",
       "texto": "from now on",
       "es": "de ahora en adelante",
       "pron": "from nau on",
+      "ipa": "/frʌm naʊ ɑːn/",
       "ejemplo": "From now on, I will read tech books in English."
     },
     {
@@ -276,6 +282,7 @@
       "literal": "el trabajo duro paga afuera",
       "ejemplo": "Paul passed the exam—hard work pays off!",
       "pron": "jard uerk peis OF",
+      "ipa": "/hɑːrd wɜːrk peɪz ɔːf/",
       "rapido": "jard uerk pei-ZOF"
     },
     {
@@ -292,6 +299,7 @@
       "texto": "over time",
       "es": "con el tiempo",
       "pron": "OU-ver taim",
+      "ipa": "/ˈoʊvər taɪm/",
       "ejemplo": "Over time, speaking English feels easy."
     },
     {
@@ -300,6 +308,7 @@
       "texto": "set a goal",
       "ejemplo": "Set a clear goal and stick to your habit every week.",
       "pron": "set a GOUL",
+      "ipa": "/set ə ɡoʊl/",
       "rapido": "se-da GOUL"
     },
     {
@@ -308,7 +317,8 @@
       "texto": "make progress",
       "literal": "hacer progreso",
       "ejemplo": "If you practice every morning, you'll make progress fast.",
-      "pron": "meik PRA-gres"
+      "pron": "meik PRA-gres",
+      "ipa": "/meɪk ˈprɑːɡres/"
     },
     {
       "id": "a2-t24-038",
@@ -317,6 +327,7 @@
       "literal": "mantén yendo",
       "ejemplo": "Some days are hard, so just keep going!",
       "pron": "kip GOU-ing",
+      "ipa": "/kiːp ˈɡoʊɪŋ/",
       "rapido": "kip GOU-in"
     },
     {
@@ -332,6 +343,7 @@
       "texto": "it pays off",
       "es": "vale la pena / da frutos",
       "pron": "it peiz of",
+      "ipa": "/ɪt peɪz ɔːf/",
       "ejemplo": "Studying every morning really pays off."
     },
     {
@@ -339,14 +351,16 @@
       "es": "soñar en grande",
       "texto": "dream big",
       "ejemplo": "Dream big and work step by step toward your future.",
-      "pron": "drim BIG"
+      "pron": "drim BIG",
+      "ipa": "/driːm bɪɡ/"
     },
     {
       "id": "a2-t24-042",
       "es": "nunca es demasiado tarde",
       "texto": "never too late",
       "ejemplo": "It's never too late to start a new career path.",
-      "pron": "NE-ver tu LEIT"
+      "pron": "NE-ver tu LEIT",
+      "ipa": "/ˈnevər tuː leɪt/"
     }
   ]
 }

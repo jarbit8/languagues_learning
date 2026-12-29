@@ -386,6 +386,83 @@
      "respuesta": "falso"
     }
    ]
+  },
+  {
+   "titulo": "Preparando el almuerzo",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Hi Carlos! Are you hungry now?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, Sofia. Is there any pasta in the kitchen?"
+    },
+    {
+     "hablante": "A",
+     "texto": "There is no pasta, but there is rice and chicken."
+    },
+    {
+     "hablante": "B",
+     "texto": "Good! Do we have any vegetables for a salad?"
+    },
+    {
+     "hablante": "A",
+     "texto": "We have carrots, potatoes and two onions."
+    },
+    {
+     "hablante": "B",
+     "texto": "Is there any salt on the table?"
+    },
+    {
+     "hablante": "A",
+     "texto": "Yes, and there are bananas for dessert."
+    },
+    {
+     "hablante": "B",
+     "texto": "Great! Let's cook rice with chicken."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué NO hay en la cocina?",
+     "opciones": [
+      "pasta",
+      "rice",
+      "salt"
+     ],
+     "respuesta": "pasta"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Tienen zanahorias, papas y dos cebollas.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué hay de postre?",
+     "respuesta": "bananas",
+     "aceptadas": [
+      "some bananas"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué van a cocinar Carlos y Sofia?",
+     "opciones": [
+      "pasta with carrots",
+      "rice with chicken",
+      "soup with onions"
+     ],
+     "respuesta": "rice with chicken"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "No hay sal en la mesa.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

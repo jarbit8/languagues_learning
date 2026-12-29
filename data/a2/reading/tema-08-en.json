@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Paul shut off the water under the sink before cleaning the floor.",
-          "respuesta": "true"
+          "enunciado": "Paul went to his office in the afternoon after the repair.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,7 +24,12 @@
           "tipo": "completar_dato",
           "enunciado": "Who did Paul text as soon as possible about the leak?",
           "respuesta": "his landlord",
-          "aceptadas": ["landlord", "mr smith", "mr. smith", "the landlord"]
+          "aceptadas": [
+            "landlord",
+            "mr smith",
+            "mr. smith",
+            "the landlord"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +48,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul went to his office in the afternoon after the repair.",
-          "respuesta": "not given"
+          "enunciado": "Paul shut off the water under the sink before cleaning the floor.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day of the week did the kitchen pipe leak?",
           "respuesta": "Tuesday",
-          "aceptadas": ["tuesday", "tuesday morning", "last tuesday"]
+          "aceptadas": [
+            "tuesday",
+            "tuesday morning",
+            "last tuesday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -87,7 +96,11 @@
           "tipo": "completar_dato",
           "enunciado": "On which morning does the maintenance team clean the stairs and basement?",
           "respuesta": "Wednesday",
-          "aceptadas": ["wednesday", "wednesday morning", "every wednesday"]
+          "aceptadas": [
+            "wednesday",
+            "wednesday morning",
+            "every wednesday"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +126,11 @@
           "tipo": "completar_dato",
           "enunciado": "Who will inspect and repair broken wall outlets?",
           "respuesta": "an electrician",
-          "aceptadas": ["electrician", "the electrician", "our electrician"]
+          "aceptadas": [
+            "electrician",
+            "the electrician",
+            "our electrician"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +150,16 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Emma's heater broke down during a strong winter snow storm.",
-          "respuesta": "true"
+          "enunciado": "Emma had to wait until afternoon for Marc to arrive.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is the name of the technician who repaired Emma's heater?",
           "respuesta": "Marc",
-          "aceptadas": ["marc"]
+          "aceptadas": [
+            "marc"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,7 +173,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Emma had to wait until afternoon for Marc to arrive.",
+          "enunciado": "Emma had to pay Marc to replace the broken heater switch.",
           "respuesta": "false"
         },
         {
@@ -169,14 +188,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Emma's neighbor also had a broken heater that night.",
-          "respuesta": "not given"
+          "enunciado": "Emma's heater broke down during a strong winter snow storm.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which city does Emma live?",
           "respuesta": "Montreal",
-          "aceptadas": ["montreal", "in montreal"]
+          "aceptadas": [
+            "montreal",
+            "in montreal"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +218,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Laura lives in apartment twelve on the second floor.",
-          "respuesta": "true"
+          "enunciado": "Mr. Lee owns three apartment houses on Laura's street.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +235,19 @@
           "tipo": "completar_dato",
           "enunciado": "Which bathroom problem needs a plumber to check it out?",
           "respuesta": "clogged drain",
-          "aceptadas": ["shower drain", "the shower drain", "the drain", "drain", "a clogged drain", "clogged shower drain"]
+          "aceptadas": [
+            "shower drain",
+            "the shower drain",
+            "the drain",
+            "drain",
+            "a clogged drain",
+            "clogged shower drain"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura asks Mr. Lee to send a technician tonight because it is an emergency.",
-          "respuesta": "false"
+          "enunciado": "Laura lives in apartment twelve on the second floor.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +261,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mr. Lee owns three apartment houses on Laura's street.",
-          "respuesta": "not given"
+          "enunciado": "Laura asks Mr. Lee to send a technician tonight because it is an emergency.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which day does Laura ask maintenance to visit?",
           "respuesta": "Thursday",
-          "aceptadas": ["thursday", "thursday morning", "this thursday"]
+          "aceptadas": [
+            "thursday",
+            "thursday morning",
+            "this thursday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +302,21 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Plugging a heater, TV, and fridge into one outlet can make it get too hot.",
-          "respuesta": "true"
+          "enunciado": "Tenants must open the wall themselves if a light switch is loose.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What must you keep far from kitchen and bathroom outlets?",
           "respuesta": "water",
-          "aceptadas": ["any water"]
+          "aceptadas": [
+            "any water"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Tenants must open the wall themselves if a light switch is loose.",
-          "respuesta": "false"
+          "enunciado": "Replacing a light bulb usually takes less than two minutes.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +330,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Replacing a light bulb usually takes less than two minutes.",
-          "respuesta": "not given"
+          "enunciado": "Plugging a heater, TV, and fridge into one outlet can make it get too hot.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who should inspect a loose switch or broken outlet?",
           "respuesta": "an electrician",
-          "aceptadas": ["electrician", "a good electrician", "the landlord"]
+          "aceptadas": [
+            "electrician",
+            "a good electrician",
+            "the landlord"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +361,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Maria's grandfather Jorge is seventy-eight years old.",
-          "respuesta": "true"
+          "enunciado": "Jorge replaced the three old hallway light bulbs by himself.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many old light bulbs did Maria replace?",
           "respuesta": "three",
-          "aceptadas": ["3", "three light bulbs", "3 light bulbs"]
+          "aceptadas": [
+            "3",
+            "three light bulbs",
+            "3 light bulbs"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +408,11 @@
           "tipo": "completar_dato",
           "enunciado": "What did Jorge want to order for dinner at five o'clock?",
           "respuesta": "pizza",
-          "aceptadas": ["a pizza", "a huge pizza", "huge pizza"]
+          "aceptadas": [
+            "a pizza",
+            "a huge pizza",
+            "huge pizza"
+          ]
         },
         {
           "tipo": "opcion_multiple",

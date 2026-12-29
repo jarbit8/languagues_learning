@@ -345,6 +345,77 @@
           "respuesta": "for the music and the parties"
         }
       ]
+    },
+    {
+      "titulo": "Los pasatiempos de Lucas y Mia",
+      "texto": "Lucas and Mia are cousins and they have very different hobbies in their free time. Lucas loves sports. He plays basketball on a team on Tuesday and Thursday, and he runs in the park every morning before work. On Saturday he plays soccer with his friends in the stadium. His team always wants to win, but sometimes they lose. Lucas hates playing chess because it is too slow for him, and he does not like dancing. Mia does not enjoy ball games. She loves music, painting and drawing. Every evening she plays the guitar and writes short songs in her bedroom. She also likes singing and dancing at parties with her friends. For sports, Mia enjoys swimming at the gym three times a week. Their hobbies are very different, but on Sunday night Lucas and Mia always watch a funny movie at home.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does Lucas play basketball?",
+          "opciones": [
+            "on Tuesday and Thursday",
+            "on Monday and Wednesday",
+            "on Saturday and Sunday"
+          ],
+          "respuesta": "on Tuesday and Thursday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lucas's soccer team wins every game.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia plays the guitar every evening.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Why does Lucas hate playing chess?",
+          "respuesta": "because it is too slow",
+          "aceptadas": [
+            "it is too slow",
+            "it is slow",
+            "because it is too slow for him"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What sport does Mia enjoy at the gym?",
+          "opciones": [
+            "basketball",
+            "swimming",
+            "running"
+          ],
+          "respuesta": "swimming"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mia's friends play the guitar too.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What do Lucas and Mia do on Sunday night?",
+          "respuesta": "watch a funny movie",
+          "aceptadas": [
+            "they watch a funny movie",
+            "watch a movie",
+            "they watch a movie"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How many times a week does Mia swim?",
+          "opciones": [
+            "two times",
+            "five times",
+            "three times"
+          ],
+          "respuesta": "three times"
+        }
+      ]
     }
   ]
 }

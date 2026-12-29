@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Elena has visited Canada twice over the last three years.",
-          "respuesta": "true"
+          "enunciado": "Elena bought ten souvenirs for her coworkers at the Vancouver harbor.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,7 +24,11 @@
           "tipo": "completar_dato",
           "enunciado": "In which month did Elena visit Vancouver?",
           "respuesta": "May",
-          "aceptadas": ["may", "last may", "in may"]
+          "aceptadas": [
+            "may",
+            "last may",
+            "in may"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +47,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Elena bought ten souvenirs for her coworkers at the Vancouver harbor.",
-          "respuesta": "not given"
+          "enunciado": "Elena has visited Canada twice over the last three years.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What food did Elena eat at the family restaurant near the small beach?",
           "respuesta": "fish soup",
-          "aceptadas": ["soup", "delicious fish soup"]
+          "aceptadas": [
+            "soup",
+            "delicious fish soup"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +87,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says you should plan every single minute of your afternoons strictly.",
-          "respuesta": "false"
+          "enunciado": "A friendly local guide can help you learn history and meet other tourists.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When should you book at least one guided tour in a new city?",
           "respuesta": "first two days",
-          "aceptadas": ["the first two days", "during your first two days", "your first two days"]
+          "aceptadas": [
+            "the first two days",
+            "during your first two days",
+            "your first two days"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "A friendly local guide can help you learn history and meet other tourists.",
-          "respuesta": "true"
+          "enunciado": "The text says you should plan every single minute of your afternoons strictly.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -113,7 +124,11 @@
           "tipo": "completar_dato",
           "enunciado": "What should you buy before your departure to help build your itinerary?",
           "respuesta": "a guidebook",
-          "aceptadas": ["guidebook", "a good guidebook", "good guidebook"]
+          "aceptadas": [
+            "guidebook",
+            "a good guidebook",
+            "good guidebook"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +148,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Ben took a direct flight from Toronto to Halifax on Monday morning.",
-          "respuesta": "true"
+          "enunciado": "Ben plans to fly back home to Toronto on Friday morning.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How long was Ben's guided tour through the old district yesterday?",
           "respuesta": "three hours",
-          "aceptadas": ["three-hour", "3 hours", "three", "3"]
+          "aceptadas": [
+            "three-hour",
+            "3 hours",
+            "three",
+            "3"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +174,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben plans to fly back home to Toronto on Friday morning.",
-          "respuesta": "false"
+          "enunciado": "Ben took a direct flight from Toronto to Halifax on Monday morning.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +189,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas visited Halifax twice with his parents when he was a teenager.",
-          "respuesta": "not given"
+          "enunciado": "Ben stayed in his hotel all day yesterday because of cold rain.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day does Ben want to grab coffee with Lucas back home?",
           "respuesta": "Tuesday",
-          "aceptadas": ["tuesday", "on tuesday"]
+          "aceptadas": [
+            "tuesday",
+            "on tuesday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +219,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Most tourists take a scenic morning train along a river to visit the ruins.",
-          "respuesta": "true"
+          "enunciado": "The train ride through the valley costs ninety dollars for each passenger.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +236,16 @@
           "tipo": "completar_dato",
           "enunciado": "What hides the old walls early in the morning before the sun comes out?",
           "respuesta": "clouds",
-          "aceptadas": ["white clouds", "soft white clouds", "soft clouds"]
+          "aceptadas": [
+            "white clouds",
+            "soft white clouds",
+            "soft clouds"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says tourists can easily buy train tickets at the last minute without a reservation.",
-          "respuesta": "false"
+          "enunciado": "Most tourists take a scenic morning train along a river to visit the ruins.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +259,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The train ride through the valley costs ninety dollars for each passenger.",
-          "respuesta": "not given"
+          "enunciado": "The text says tourists can easily buy train tickets at the last minute without a reservation.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many days do smart tourists also spend wandering quiet villages close by?",
           "respuesta": "two days",
-          "aceptadas": ["two", "2", "2 days"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 days"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +307,16 @@
           "tipo": "completar_dato",
           "enunciado": "Who went on the weekend road trip with Anna last month?",
           "respuesta": "Kate",
-          "aceptadas": ["kate", "her cousin kate", "her cousin"]
+          "aceptadas": [
+            "kate",
+            "her cousin kate",
+            "her cousin"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Anna's parents have gone to Ottawa to visit her grandparents right now.",
-          "respuesta": "true"
+          "enunciado": "Anna's cousin Kate works as a nurse at a Vancouver hospital.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +330,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Anna's cousin Kate works as a nurse at a Vancouver hospital.",
-          "respuesta": "not given"
+          "enunciado": "Anna's parents have gone to Ottawa to visit her grandparents right now.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is Anna taking care of back home while her parents are in Ottawa?",
           "respuesta": "their dog",
-          "aceptadas": ["dog", "the dog", "the family dog", "their family dog"]
+          "aceptadas": [
+            "dog",
+            "the dog",
+            "the family dog",
+            "their family dog"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +362,17 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos has visited five different countries so far.",
-          "respuesta": "true"
+          "enunciado": "Carlos thinks small mountain villages are much more expensive than popular tourist spots.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which country does Carlos plan to fly to next October?",
           "respuesta": "Colombia",
-          "aceptadas": ["colombia", "to colombia"]
+          "aceptadas": [
+            "colombia",
+            "to colombia"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,8 +386,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos spent two full weeks exploring landmarks in Madrid last spring.",
-          "respuesta": "false"
+          "enunciado": "Carlos speaks both French and German fluently.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -358,14 +401,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos speaks both French and German fluently.",
-          "respuesta": "not given"
+          "enunciado": "Carlos spent two full weeks exploring landmarks in Madrid last spring.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When did Carlos visit Spain?",
           "respuesta": "spring",
-          "aceptadas": ["last spring", "in spring"]
+          "aceptadas": [
+            "last spring",
+            "in spring"
+          ]
         },
         {
           "tipo": "opcion_multiple",

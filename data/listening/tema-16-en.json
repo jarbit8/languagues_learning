@@ -390,6 +390,84 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Cerca del hotel",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Excuse me, is there a post office near this hotel?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, it is next to the police station."
+    },
+    {
+     "hablante": "A",
+     "texto": "Can I walk there now?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, it is very near. It closes at half past four."
+    },
+    {
+     "hablante": "A",
+     "texto": "Good. And is the theater open on Monday?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, the theater is closed on Monday."
+    },
+    {
+     "hablante": "A",
+     "texto": "What about the big bridge near the square?"
+    },
+    {
+     "hablante": "B",
+     "texto": "You can visit it today. It is beautiful!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Al lado de qué lugar está la oficina de correos?",
+     "opciones": [
+      "the city hall",
+      "the police station",
+      "the movie theater"
+     ],
+     "respuesta": "the police station"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora cierra la oficina de correos?",
+     "respuesta": "4:30",
+     "aceptadas": [
+      "half past four",
+      "four thirty"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El teatro está abierto los lunes.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué lugar cerca de la plaza puede visitar A hoy?",
+     "opciones": [
+      "the big bridge",
+      "the old church",
+      "the small zoo"
+     ],
+     "respuesta": "the big bridge"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "La oficina de correos está lejos del hotel.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

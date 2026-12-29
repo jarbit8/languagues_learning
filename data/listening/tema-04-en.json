@@ -389,6 +389,83 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Fotos de la familia",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Who is this, Olivia?"
+    },
+    {
+     "hablante": "B",
+     "texto": "That's my aunt. She's married and has two daughters."
+    },
+    {
+     "hablante": "A",
+     "texto": "Are they twins?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! Both girls are twelve years old."
+    },
+    {
+     "hablante": "A",
+     "texto": "And who is this with the dog?"
+    },
+    {
+     "hablante": "B",
+     "texto": "That's my uncle. He is divorced and lives in Calgary."
+    },
+    {
+     "hablante": "A",
+     "texto": "Do you have a pet too?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, I have one cat. Her name is Mia."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Quién es la mujer de la foto?",
+     "opciones": [
+      "her aunt",
+      "her mother",
+      "her sister"
+     ],
+     "respuesta": "her aunt"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Las primas de Olivia son gemelas.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuántos años tienen las dos niñas?",
+     "respuesta": "twelve",
+     "aceptadas": [
+      "12"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El tío está casado.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué mascota tiene Olivia?",
+     "opciones": [
+      "a dog",
+      "a cat",
+      "two cats"
+     ],
+     "respuesta": "a cat"
+    }
+   ]
   }
  ]
 }

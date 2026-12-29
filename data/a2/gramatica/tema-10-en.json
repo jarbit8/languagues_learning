@@ -301,5 +301,57 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "We only have a ___ coins left for the parking lot. (unos pocos, contable)",
+      "respuesta": "few"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Our checking account doesn't have ___ balance for that transfer. (suficiente)",
+      "respuesta": "enough"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I don't want to owe ___ debt to the bank.",
+      "opciones": [
+        "too many",
+        "too much",
+        "a few of"
+      ],
+      "respuesta": "too much"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Is this hotel room ___ for our vacation budget?",
+      "opciones": [
+        "enough affordable",
+        "too much cheap",
+        "affordable enough"
+      ],
+      "respuesta": "affordable enough"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: tenemos unos pocos gastos adicionales este mes.",
+      "opciones": [
+        "We",
+        "have",
+        "a",
+        "few",
+        "extra",
+        "expenses",
+        "this",
+        "month"
+      ],
+      "respuesta": "We have a few extra expenses this month"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "How many interest do we owe on this loan?",
+      "respuesta": "How much interest do we owe on this loan?"
+    }
   ]
 }

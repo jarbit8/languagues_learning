@@ -292,5 +292,56 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "At nine o'clock, my dad ___ waiting for the mechanic at the gas station. (verbo to be en pasado)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Watch out! Noah was ___ too fast on the slippery road. (drive)",
+      "respuesta": "driving"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ Elena and Mark walking downtown during the storm?",
+      "opciones": [
+        "Did",
+        "Were",
+        "Was"
+      ],
+      "respuesta": "Were"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Was Mike cutting fruit in the kitchen? — No, he ___.",
+      "opciones": [
+        "didn't",
+        "weren't",
+        "wasn't"
+      ],
+      "respuesta": "wasn't"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no estábamos mirando el semáforo.",
+      "opciones": [
+        "We",
+        "weren't",
+        "looking",
+        "at",
+        "the",
+        "traffic",
+        "light"
+      ],
+      "respuesta": "We weren't looking at the traffic light"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My sister was sit on the couch during the power outage.",
+      "respuesta": "My sister was sitting on the couch during the power outage."
+    }
   ]
 }

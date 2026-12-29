@@ -341,6 +341,74 @@
           "respuesta": "teach science in a school"
         }
       ]
+    },
+    {
+      "titulo": "El primer semestre de Sofia",
+      "texto": "Sofia is in her first semester at the university in Arequipa. She studies computer science and loves her degree. Her campus is very big and has a quiet library and many classrooms. This semester she has four subjects: computer science, math, English and science. Her favorite subject is computer science because she understands the classes well and enjoys using her computer every day. English is difficult for her, so she has a dictionary in her bag and practices new words every afternoon with her classmate Kevin. Kevin teaches her English, and she helps him with math. Sofia writes careful notes in every class because she never wants to forget an answer before an exam. She has a scholarship from the university, so she must pass every exam with good grades. She studies a lot every week because she wants to graduate in four years.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia is in her second semester at the university.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Sofia's favorite subject?",
+          "opciones": [
+            "computer science",
+            "English and math",
+            "science and history"
+          ],
+          "respuesta": "computer science"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many subjects does Sofia have this semester?",
+          "respuesta": "four",
+          "aceptadas": [
+            "4",
+            "four subjects"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kevin has a scholarship too.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Sofia help Kevin?",
+          "opciones": [
+            "with English",
+            "with math",
+            "with science"
+          ],
+          "respuesta": "with math"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sofia writes careful notes in every class.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Sofia have in her bag for English?",
+          "respuesta": "a dictionary",
+          "aceptadas": [
+            "dictionary"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When does Sofia want to graduate?",
+          "opciones": [
+            "in two years",
+            "in three years",
+            "in four years"
+          ],
+          "respuesta": "in four years"
+        }
+      ]
     }
   ]
 }

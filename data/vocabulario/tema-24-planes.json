@@ -7,112 +7,128 @@
       "es": "plan",
       "texto": "plan",
       "ejemplo": "I have a plan.",
-      "pron": "PLAN"
+      "pron": "PLAN",
+      "ipa": "/plæn/"
     },
     {
       "id": "a1-t24-002",
       "es": "futuro",
       "texto": "future",
       "ejemplo": "I think about the future.",
-      "pron": "FIU-cher"
+      "pron": "FIU-cher",
+      "ipa": "/ˈfjuːtʃər/"
     },
     {
       "id": "a1-t24-003",
       "es": "esperar (desear)",
       "texto": "to hope",
       "ejemplo": "I hope to travel.",
-      "pron": "tu JOUP"
+      "pron": "tu JOUP",
+      "ipa": "/hoʊp/"
     },
     {
       "id": "a1-t24-004",
       "es": "planear",
       "texto": "to plan",
       "ejemplo": "I plan my week.",
-      "pron": "tu PLAN"
+      "pron": "tu PLAN",
+      "ipa": "/plæn/"
     },
     {
       "id": "a1-t24-005",
       "es": "próximo",
       "texto": "next",
       "ejemplo": "Next year I travel.",
-      "pron": "NEKST"
+      "pron": "NEKST",
+      "ipa": "/nekst/"
     },
     {
       "id": "a1-t24-007",
       "es": "proyecto",
       "texto": "project",
       "ejemplo": "I have a big project.",
-      "pron": "PRA-yekt"
+      "pron": "PRA-yekt",
+      "ipa": "/ˈprɑːdʒekt/"
     },
     {
       "id": "a1-t24-008",
       "es": "sueño",
       "texto": "dream",
       "ejemplo": "My dream is a job in the United States.",
-      "pron": "DRIM"
+      "pron": "DRIM",
+      "ipa": "/driːm/"
     },
     {
       "id": "a1-t24-009",
       "es": "meta",
       "texto": "goal",
       "ejemplo": "My goal is to learn English.",
-      "pron": "GOUL"
+      "pron": "GOUL",
+      "ipa": "/ɡoʊl/"
     },
     {
       "id": "a1-t24-010",
       "es": "mudarse",
       "texto": "to move",
       "ejemplo": "I am going to move to the United States.",
-      "pron": "tu MUV"
+      "pron": "tu MUV",
+      "ipa": "/muːv/"
     },
     {
       "id": "a1-t24-015",
       "es": "luego",
       "texto": "then",
       "ejemplo": "First study, then rest.",
-      "pron": "DEN"
+      "pron": "DEN",
+      "ipa": "/ðen/"
     },
     {
       "id": "a1-t24-016",
       "es": "también",
       "texto": "also",
       "ejemplo": "I also speak Spanish.",
-      "pron": "OL-sou"
+      "pron": "OL-sou",
+      "ipa": "/ˈɔːlsoʊ/"
     },
     {
       "id": "a1-t24-017",
       "es": "cambiar",
       "texto": "to change",
       "ejemplo": "I want to change my life.",
-      "pron": "tu CHEINCH"
+      "pron": "tu CHEINCH",
+      "ipa": "/tʃeɪndʒ/"
     },
     {
       "id": "a1-t24-019",
       "es": "finalmente",
       "texto": "finally",
       "ejemplo": "Finally, I move to the United States.",
-      "pron": "FAI-na-li"
+      "pron": "FAI-na-li",
+      "ipa": "/ˈfaɪnəli/"
     },
     {
       "id": "a1-t24-020",
       "es": "juntos",
       "texto": "together",
       "ejemplo": "We study together.",
-      "pron": "tu-GUE-der"
+      "pron": "tu-GUE-der",
+      "ipa": "/təˈɡeðər/"
     },
     {
       "id": "a1-t24-021",
       "es": "tal vez",
       "texto": "maybe",
       "ejemplo": "Maybe next year.",
-      "pron": "MEI-bi"
+      "pron": "MEI-bi",
+      "ipa": "/ˈmeɪbi/"
     },
     {
       "id": "a1-t24-022",
       "es": "emigrar",
       "texto": "to emigrate",
       "ejemplo": "I want to emigrate to the United States.",
-      "pron": "tu E-mi-greit"
+      "pron": "tu E-mi-greit",
+      "ipa": "/ˈemɪɡreɪt/"
     },
     {
       "id": "a1-t24-023",
@@ -130,6 +146,7 @@
       "texto": "better",
       "ejemplo": "A better future.",
       "pron": "BE-ter",
+      "ipa": "/ˈbetər/",
       "rapido": "BE-der"
     },
     {
@@ -138,6 +155,7 @@
       "texto": "important",
       "ejemplo": "English is important.",
       "pron": "im-POR-tant",
+      "ipa": "/ɪmˈpɔːrtənt/",
       "rapido": "im-POR-nt — se comen la t"
     },
     {
@@ -145,7 +163,8 @@
       "es": "seguro (de)",
       "texto": "sure",
       "ejemplo": "I am sure.",
-      "pron": "SHUR"
+      "pron": "SHUR",
+      "ipa": "/ʃʊr/"
     },
     {
       "id": "a1-t24-028",
@@ -154,6 +173,7 @@
       "literal": "nosotros estamos yendo a",
       "ejemplo": "We are going to study.",
       "pron": "ui ar GOU-ing tu",
+      "ipa": "/wiː ɑːr ˈɡoʊɪŋ tuː/",
       "rapido": "uir-GO-na (gonna)"
     },
     {
@@ -163,6 +183,7 @@
       "literal": "yo estoy yendo a",
       "ejemplo": "I am going to move.",
       "pron": "ai am GOU-ing tu",
+      "ipa": "/aɪ æm ˈɡoʊɪŋ tuː/",
       "rapido": "aim-GO-na (gonna)",
       "nota": "Para un plan ya decidido: going to + verbo base."
     },
@@ -171,42 +192,48 @@
       "es": "ciudadanía",
       "texto": "citizenship",
       "ejemplo": "My goal is citizenship in the United States.",
-      "pron": "SI-ti-zen-ship"
+      "pron": "SI-ti-zen-ship",
+      "ipa": "/ˈsɪtɪzənʃɪp/"
     },
     {
       "id": "a1-t24-032",
       "es": "oportunidad",
       "texto": "opportunity",
       "ejemplo": "This job is a great opportunity.",
-      "pron": "a-per-TU-ni-ti"
+      "pron": "a-per-TU-ni-ti",
+      "ipa": "/ˌɑːpərˈtuːnəti/"
     },
     {
       "id": "a1-t24-033",
       "es": "decidir",
       "texto": "to decide",
       "ejemplo": "I decide to move.",
-      "pron": "tu di-SÁID"
+      "pron": "tu di-SÁID",
+      "ipa": "/dɪˈsaɪd/"
     },
     {
       "id": "a1-t24-034",
       "es": "postular, solicitar",
       "texto": "to apply",
       "ejemplo": "I apply for a visa.",
-      "pron": "tu a-PLÁI"
+      "pron": "tu a-PLÁI",
+      "ipa": "/əˈplaɪ/"
     },
     {
       "id": "a1-t24-035",
       "es": "difícil, duro",
       "texto": "hard",
       "ejemplo": "It's hard but fun.",
-      "pron": "JARD"
+      "pron": "JARD",
+      "ipa": "/hɑːrd/"
     },
     {
       "id": "a1-t24-036",
       "es": "recordar, acordarse",
       "texto": "to remember",
       "ejemplo": "I remember my first day at the university.",
-      "pron": "tu ri-MEM-ber"
+      "pron": "tu ri-MEM-ber",
+      "ipa": "/rɪˈmembər/"
     }
   ]
 }

@@ -7,14 +7,16 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Ana was sitting near the back window of the bus.",
-          "respuesta": "true"
+          "enunciado": "The stranger was a student at the same university.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What color was Ana's bag?",
           "respuesta": "black",
-          "aceptadas": ["a black bag"]
+          "aceptadas": [
+            "a black bag"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +45,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The stranger was a student at the same university.",
-          "respuesta": "not given"
+          "enunciado": "Ana was sitting near the back window of the bus.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did the stranger run back to bring Ana's bag?",
           "respuesta": "the sidewalk",
-          "aceptadas": ["sidewalk", "the next stop", "down the sidewalk"]
+          "aceptadas": [
+            "sidewalk",
+            "the next stop",
+            "down the sidewalk"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -87,7 +93,11 @@
           "tipo": "completar_dato",
           "enunciado": "When was the surprise party planned?",
           "respuesta": "Saturday night",
-          "aceptadas": ["Saturday", "on Saturday", "on Saturday night"]
+          "aceptadas": [
+            "Saturday",
+            "on Saturday",
+            "on Saturday night"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +123,9 @@
           "tipo": "completar_dato",
           "enunciado": "How did Laura look when Paul stopped speaking?",
           "respuesta": "confused",
-          "aceptadas": ["very confused"]
+          "aceptadas": [
+            "very confused"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -135,12 +147,15 @@
           "tipo": "completar_dato",
           "enunciado": "Where was Emma waiting when the older woman talked to her?",
           "respuesta": "subway station",
-          "aceptadas": ["the subway station", "at the subway station"]
+          "aceptadas": [
+            "the subway station",
+            "at the subway station"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The older woman wanted to go to the city museum.",
-          "respuesta": "true"
+          "enunciado": "The woman did not understand Emma's route.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +169,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The woman did not understand Emma's route.",
-          "respuesta": "false"
+          "enunciado": "The older woman wanted to go to the city museum.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +184,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The older woman was visiting Toronto from Montreal.",
-          "respuesta": "not given"
+          "enunciado": "The older woman got angry because Emma forgot two words.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How did Emma feel as she walked to work?",
           "respuesta": "proud",
-          "aceptadas": ["so proud", "very proud", "in a great mood"]
+          "aceptadas": [
+            "so proud",
+            "very proud",
+            "in a great mood"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +215,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Ben was reading a comic book in bed at ten o'clock.",
-          "respuesta": "true"
+          "enunciado": "Ben's uncle came back to the cabin at midnight.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +232,16 @@
           "tipo": "completar_dato",
           "enunciado": "Who was standing under the tree outdoors?",
           "respuesta": "his cousin",
-          "aceptadas": ["Lucas", "his cousin Lucas", "cousin Lucas"]
+          "aceptadas": [
+            "Lucas",
+            "his cousin Lucas",
+            "cousin Lucas"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas made the funny voice by accident.",
-          "respuesta": "false"
+          "enunciado": "Ben was reading a comic book in bed at ten o'clock.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +255,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben's uncle came back to the cabin at midnight.",
-          "respuesta": "not given"
+          "enunciado": "Lucas made the funny voice by accident.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How did Ben feel when he opened the door?",
           "respuesta": "relieved",
-          "aceptadas": ["super relieved", "very relieved"]
+          "aceptadas": [
+            "super relieved",
+            "very relieved"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -261,7 +287,11 @@
           "tipo": "completar_dato",
           "enunciado": "Where were Joel and Lee studying on Sunday evening?",
           "respuesta": "the library",
-          "aceptadas": ["library", "university library", "the university library"]
+          "aceptadas": [
+            "library",
+            "university library",
+            "the university library"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -280,8 +310,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel sent an email to check with their teacher.",
-          "respuesta": "true"
+          "enunciado": "The classmate started the rumor on purpose as a joke.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +325,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The classmate started the rumor on purpose as a joke.",
-          "respuesta": "not given"
+          "enunciado": "Joel sent an email to check with their teacher.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What day was the exam really on?",
           "respuesta": "Friday",
-          "aceptadas": ["Friday morning", "friday", "on Friday"]
+          "aceptadas": [
+            "Friday morning",
+            "friday",
+            "on Friday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,8 +356,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas applied for a scholarship to study in Canada.",
-          "respuesta": "true"
+          "enunciado": "Lucas applied for a scholarship to study history in Spain.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -339,12 +373,15 @@
           "tipo": "completar_dato",
           "enunciado": "What was Lucas cooking when his phone rang?",
           "respuesta": "chicken",
-          "aceptadas": ["some chicken", "dinner"]
+          "aceptadas": [
+            "some chicken",
+            "dinner"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas got the scholarship news by email.",
-          "respuesta": "false"
+          "enunciado": "Lucas is going to study at a university in Montreal.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -358,14 +395,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas is going to study at a university in Montreal.",
-          "respuesta": "not given"
+          "enunciado": "Lucas got the scholarship news by email.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who did Lucas call right after the good news?",
           "respuesta": "his parents",
-          "aceptadas": ["parents"]
+          "aceptadas": [
+            "parents"
+          ]
         },
         {
           "tipo": "opcion_multiple",

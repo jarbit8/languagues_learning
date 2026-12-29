@@ -308,5 +308,62 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "___ the soundtrack was amazing, the ending felt predictable. (aunque)",
+      "respuesta": "Although"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "That is the Canadian actor ___ performed at our local theater. (persona)",
+      "respuesta": "who",
+      "aceptadas": [
+        "that"
+      ]
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "To be honest, I prefer listening to podcasts ___ watching long thrillers.",
+      "opciones": [
+        "than",
+        "for",
+        "to"
+      ],
+      "respuesta": "to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We streamed a new documentary ___ got great reviews.",
+      "opciones": [
+        "who",
+        "which",
+        "where"
+      ],
+      "respuesta": "which"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: pensé que era aburrido; en realidad, es muy entretenido.",
+      "opciones": [
+        "I",
+        "thought",
+        "it",
+        "was",
+        "boring",
+        "actually",
+        "it",
+        "is",
+        "very",
+        "entertaining"
+      ],
+      "respuesta": "I thought it was boring actually it is very entertaining"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "This is the live show that we rated it last night.",
+      "respuesta": "This is the live show that we rated last night."
+    }
   ]
 }

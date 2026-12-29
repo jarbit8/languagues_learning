@@ -166,8 +166,8 @@ export default function Temario() {
                 : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
             }`}
           >
-            ⚡ Semanal (11 sem)
-            <span className="block text-[10px] font-normal opacity-80">1 tema/día · Sáb repaso · Dom examen</span>
+            ⚡ Semanal (10 sem)
+            <span className="block text-[10px] font-normal opacity-80">1 tema/día · 5 bloques · Sáb repaso · Dom ex.</span>
           </button>
           <button
             onClick={() => void aplicarModoPlan('normal', nivel)}
@@ -184,7 +184,7 @@ export default function Temario() {
 
         {esSemanal && (
           <p className="rounded-xl bg-slate-100 px-2.5 py-1.5 text-[11px] text-slate-600 dark:bg-slate-800/80 dark:text-slate-300">
-            ⏱️ <b>L–V (3 h inglés):</b> 1 h examen de ayer + vocab · 45 m gramática · 45 m práctica · 30 m con tu mamá.
+            ⏱️ <b>L–V (3 h inglés):</b> 35 m ex. frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m con tu mamá.
           </p>
         )}
 

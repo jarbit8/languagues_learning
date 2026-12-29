@@ -175,5 +175,57 @@
     14
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "___ umbrella over there is blue. (ese/esa, lejos singular)",
+   "respuesta": "That"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Ana has two ___ notebooks. (verdes)",
+   "respuesta": "green"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "___ glasses here on the table are black.",
+   "opciones": [
+    "These",
+    "Those",
+    "This"
+   ],
+   "respuesta": "These"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "¿Cómo se dice 'billeteras marrones'?",
+   "opciones": [
+    "wallets brown",
+    "browns wallets",
+    "brown wallets"
+   ],
+   "respuesta": "brown wallets"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ese reloj allí es amarillo.",
+   "opciones": [
+    "That",
+    "watch",
+    "there",
+    "is",
+    "yellow"
+   ],
+   "respuesta": "That watch there is yellow"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Those computer is very old.",
+   "respuesta": "That computer is very old.",
+   "aceptadas": [
+    "Those computers are very old."
+   ]
+  }
  ]
 }

@@ -9,12 +9,14 @@
           "tipo": "completar_dato",
           "enunciado": "What color was the speaker's school uniform?",
           "respuesta": "gray",
-          "aceptadas": ["a gray uniform"]
+          "aceptadas": [
+            "a gray uniform"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The speaker walked to elementary school with Carlos.",
-          "respuesta": "true"
+          "enunciado": "Carlos still lives in the town near Arequipa.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +45,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos still lives in the town near Arequipa.",
-          "respuesta": "not given"
+          "enunciado": "The speaker walked to elementary school with Carlos.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did the family play on Sunday evenings?",
           "respuesta": "board games",
-          "aceptadas": ["a board game"]
+          "aceptadas": [
+            "a board game"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -87,7 +91,11 @@
           "tipo": "completar_dato",
           "enunciado": "How old was Ben in the messy bedroom photo?",
           "respuesta": "six",
-          "aceptadas": ["6", "six years old", "6 years old"]
+          "aceptadas": [
+            "6",
+            "six years old",
+            "6 years old"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +121,10 @@
           "tipo": "completar_dato",
           "enunciado": "What was Laura hiding behind in the other photo?",
           "respuesta": "the sofa",
-          "aceptadas": ["sofa", "behind the sofa"]
+          "aceptadas": [
+            "sofa",
+            "behind the sofa"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -135,12 +146,17 @@
           "tipo": "completar_dato",
           "enunciado": "Where did Emma meet her old classmate Diego?",
           "respuesta": "the café",
-          "aceptadas": ["café", "cafe", "at the café", "at the cafe"]
+          "aceptadas": [
+            "café",
+            "cafe",
+            "at the café",
+            "at the cafe"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Emma and Diego saw each other two years ago.",
-          "respuesta": "false"
+          "enunciado": "Mr. Smith was their strict math teacher.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +170,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mr. Smith was their strict math teacher.",
-          "respuesta": "true"
+          "enunciado": "Emma and Diego saw each other two years ago.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +185,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Diego is married and has two children.",
-          "respuesta": "not given"
+          "enunciado": "Diego became a doctor in Montreal two years ago.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What job did Diego get in Montreal?",
           "respuesta": "engineer",
-          "aceptadas": ["an engineer"]
+          "aceptadas": [
+            "an engineer"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +214,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Lee's childhood village was two hours from Ottawa.",
-          "respuesta": "true"
+          "enunciado": "Lee's parents still have a house in the village.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +231,14 @@
           "tipo": "completar_dato",
           "enunciado": "Which city did Lee's family move to?",
           "respuesta": "Toronto",
-          "aceptadas": ["toronto"]
+          "aceptadas": [
+            "toronto"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lee went to high school in his small village.",
-          "respuesta": "false"
+          "enunciado": "Lee's childhood village was two hours from Ottawa.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +252,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lee's parents still have a house in the village.",
-          "respuesta": "not given"
+          "enunciado": "Lee went to high school in his small village.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did the kids drink at home in the winter?",
           "respuesta": "hot milk",
-          "aceptadas": ["milk"]
+          "aceptadas": [
+            "milk"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +298,15 @@
           "tipo": "completar_dato",
           "enunciado": "Where did Ana run during recess?",
           "respuesta": "the playground",
-          "aceptadas": ["playground", "across the playground"]
+          "aceptadas": [
+            "playground",
+            "across the playground"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria and Ana got along well in the evening.",
-          "respuesta": "true"
+          "enunciado": "Maria became a school teacher in Lima.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +320,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria became a school teacher in Lima.",
-          "respuesta": "not given"
+          "enunciado": "Maria and Ana got along well in the evening.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where do both sisters live today?",
           "respuesta": "Lima",
-          "aceptadas": ["lima", "in Lima", "in lima"]
+          "aceptadas": [
+            "lima",
+            "in Lima",
+            "in lima"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -324,12 +353,15 @@
           "tipo": "completar_dato",
           "enunciado": "What did Lucas find in his closet last night?",
           "respuesta": "comic books",
-          "aceptadas": ["his comic books", "old comic books"]
+          "aceptadas": [
+            "his comic books",
+            "old comic books"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ten years ago, Lucas was a teenager in high school.",
-          "respuesta": "true"
+          "enunciado": "Joel kept all his old comic books too.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -343,7 +375,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas still plays the guitar every weekend.",
+          "enunciado": "Ten years ago, Lucas lived in Toronto and worked as a programmer.",
           "respuesta": "false"
         },
         {
@@ -358,14 +390,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel kept all his old comic books too.",
-          "respuesta": "not given"
+          "enunciado": "Lucas still plays the guitar every weekend.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is Lucas's job now?",
           "respuesta": "programmer",
-          "aceptadas": ["a programmer"]
+          "aceptadas": [
+            "a programmer"
+          ]
         },
         {
           "tipo": "opcion_multiple",

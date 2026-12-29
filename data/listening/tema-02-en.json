@@ -384,6 +384,80 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Registro en la escuela",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Good afternoon! What is your name, please?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Hello! My name is Carlos."
+    },
+    {
+     "hablante": "A",
+     "texto": "Nice to meet you, Carlos. How old are you?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I'm thirty-four years old."
+    },
+    {
+     "hablante": "A",
+     "texto": "Thank you. And your birthday?"
+    },
+    {
+     "hablante": "B",
+     "texto": "My birthday is in September."
+    },
+    {
+     "hablante": "A",
+     "texto": "And your phone number, please?"
+    },
+    {
+     "hablante": "B",
+     "texto": "It's seven, two, eight, zero, four, nine. Thanks!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cómo se llama el hombre?",
+     "respuesta": "Carlos"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuántos años tiene Carlos?",
+     "opciones": [
+      "forty-three",
+      "thirty-four",
+      "twenty-four"
+     ],
+     "respuesta": "thirty-four"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El cumpleaños de Carlos es en noviembre.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuál es el último número de su teléfono?",
+     "opciones": [
+      "seven",
+      "four",
+      "nine"
+     ],
+     "respuesta": "nine"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿En qué mes es su cumpleaños?",
+     "respuesta": "September"
+    }
+   ]
   }
  ]
 }

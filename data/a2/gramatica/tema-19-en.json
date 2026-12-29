@@ -39,7 +39,7 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "I ___ going to buy a new planner before the upcoming semester. (am / is / are)",
+      "enunciado": "I ___ going to buy a new planner before the upcoming semester. (verbo to be)",
       "respuesta": "am"
     },
     {
@@ -303,6 +303,63 @@
         22,
         23,
         24
+      ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Next week, Kevin is ___ to organize his agenda ahead of time. (intención futura)",
+      "respuesta": "going"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Everything is confirmed: my parents are ___ to Ottawa tomorrow morning. (fly)",
+      "respuesta": "flying"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ your companions going to join the weekend outing?",
+      "opciones": [
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "respuesta": "Are"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Sorry, I am booked solid: I ___ my advisor at two on Thursday.",
+      "opciones": [
+        "meet",
+        "going to meet",
+        "am meeting"
+      ],
+      "respuesta": "am meeting"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ellos no van a cancelar la reunión con poca anticipación.",
+      "opciones": [
+        "They",
+        "aren't",
+        "going",
+        "to",
+        "cancel",
+        "the",
+        "meeting",
+        "on",
+        "short",
+        "notice"
+      ],
+      "respuesta": "They aren't going to cancel the meeting on short notice"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Tomorrow at noon I have lunch with my coworkers at the venue.",
+      "respuesta": "Tomorrow at noon I am having lunch with my coworkers at the venue.",
+      "aceptadas": [
+        "Tomorrow at noon I'm having lunch with my coworkers at the venue."
       ]
     }
   ]

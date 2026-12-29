@@ -44,6 +44,7 @@
       "texto": "winter boots",
       "ejemplo": "You'll definitely need warm winter boots in Toronto.",
       "pron": "UIN-ter buts",
+      "ipa": "/ˈwɪntər buːts/",
       "rapido": "UI-ner buts"
     },
     {
@@ -278,6 +279,7 @@
       "texto": "Could you tell me where...?",
       "ejemplo": "Could you tell me where the nearest pharmacy is?",
       "pron": "kud yu tel mi UER",
+      "ipa": "/kʊd juː tel mi wer/",
       "rapido": "ku-ya tel mi UER",
       "nota": "En preguntas indirectas el verbo va al final: '...where the pharmacy IS?' (no 'is the pharmacy')."
     },
@@ -287,6 +289,7 @@
       "texto": "Do you know what time...?",
       "ejemplo": "Do you know what time the bank opens on Saturday?",
       "pron": "du yu nou uat TAIM",
+      "ipa": "/duː juː noʊ wʌt taɪm/",
       "rapido": "d'ya nou wa-TAIM",
       "nota": "Sin auxiliar do/does en la segunda parte: '...what time the bank opens?'."
     },
@@ -296,6 +299,7 @@
       "texto": "Do you know if...?",
       "ejemplo": "Do you know if this bus goes downtown?",
       "pron": "du yu nou IF",
+      "ipa": "/duː juː noʊ ɪf/",
       "rapido": "d'ya nou IF"
     },
     {
@@ -304,6 +308,7 @@
       "texto": "Could you tell me how much...?",
       "ejemplo": "Could you tell me how much a transit pass costs?",
       "pron": "kud yu tel mi jau MACH",
+      "ipa": "/kʊd juː tel mi haʊ mʌtʃ/",
       "rapido": "ku-ya tel mi jau MACH"
     },
     {
@@ -321,7 +326,8 @@
       "texto": "Excuse me, is this seat taken?",
       "literal": "disculpe, ¿está tomado este asiento?",
       "ejemplo": "Excuse me, is this seat taken? No, go ahead and sit!",
-      "pron": "iks-KIUS mi, is dis sit TEI-ken"
+      "pron": "iks-KIUS mi, is dis sit TEI-ken",
+      "ipa": "/ɪkˈskjuːz mi ɪz ðɪs siːt ˈteɪkən/"
     },
     {
       "id": "a2-t23-037",
@@ -346,7 +352,8 @@
       "es": "abierto al público",
       "texto": "open to the public",
       "ejemplo": "Do you know if the community center is open to the public?",
-      "pron": "OU-pen tu de PA-blik"
+      "pron": "OU-pen tu de PA-blik",
+      "ipa": "/ˈoʊpən tə ðə ˈpʌblɪk/"
     },
     {
       "id": "a2-t23-040",

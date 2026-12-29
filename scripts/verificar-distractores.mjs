@@ -35,6 +35,7 @@ function revisar(q, archivo, donde) {
 for (const a of archivos) {
   const pack = JSON.parse(readFileSync(a, 'utf8'))
   if (pack.ejercicios) pack.ejercicios.forEach((q, i) => revisar(q, a, `ejercicio ${i}`))
+  if (pack.ejerciciosExamen) pack.ejerciciosExamen.forEach((q, i) => revisar(q, a, `ejercicioExamen ${i}`))
   if (pack.dialogos) pack.dialogos.forEach((d, i) => d.preguntas?.forEach((q, j) => revisar(q, a, `diálogo ${i} pregunta ${j}`)))
   if (pack.textos) pack.textos.forEach((t, i) => t.preguntas?.forEach((q, j) => revisar(q, a, `texto ${i} pregunta ${j}`)))
 }

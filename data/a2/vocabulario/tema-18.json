@@ -288,7 +288,8 @@
       "texto": "on the other hand",
       "literal": "en la otra mano",
       "ejemplo": "The movie is expensive at the theater. On the other hand, the sound is amazing.",
-      "pron": "an di A-der jand"
+      "pron": "an di A-der jand",
+      "ipa": "/ɑːn ði ˈʌðər hænd/"
     },
     {
       "id": "a2-t18-034",
@@ -296,6 +297,7 @@
       "texto": "if you ask me",
       "ejemplo": "If you ask me, the soundtrack is the best thing in the movie.",
       "pron": "if yu ASK mi",
+      "ipa": "/ɪf juː æsk mi/",
       "rapido": "if-ya-ASK-mi"
     },
     {
@@ -305,6 +307,7 @@
       "literal": "no es mi tipo",
       "ejemplo": "Thrillers are not my type, so I prefer comedies.",
       "pron": "nat mai TAIP",
+      "ipa": "/nɑːt maɪ taɪp/",
       "tambien": "not my thing"
     },
     {
@@ -312,7 +315,8 @@
       "es": "personaje principal / protagonista",
       "texto": "main character",
       "ejemplo": "The main character is brave and honest.",
-      "pron": "mein KE-rak-ter"
+      "pron": "mein KE-rak-ter",
+      "ipa": "/meɪn ˈkerɪktər/"
     },
     {
       "id": "a2-t18-037",
@@ -328,7 +332,8 @@
       "es": "gran fanático / muy fan",
       "texto": "big fan",
       "ejemplo": "Maria is a big fan of Canadian music.",
-      "pron": "big FAN"
+      "pron": "big FAN",
+      "ipa": "/bɪɡ fæn/"
     },
     {
       "id": "a2-t18-039",
@@ -361,6 +366,7 @@
       "literal": "tipo de",
       "ejemplo": "The ending was kind of sad, although I liked it.",
       "pron": "KAIND ov",
+      "ipa": "/kaɪnd əv/",
       "rapido": "KAIN-da (kinda) — muy común al hablar",
       "tambien": "sort of"
     }

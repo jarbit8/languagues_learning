@@ -39,17 +39,17 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "I ___ accomplished a big goal on my bucket list so far. (have / has)",
+      "enunciado": "I ___ accomplished a big goal on my bucket list so far. (auxiliar del Present Perfect)",
       "respuesta": "have"
     },
     {
       "tipo": "hueco",
-      "enunciado": "Maria ___ overcome many challenges over the years. (have / has)",
+      "enunciado": "Maria ___ overcome many challenges over the years. (auxiliar del Present Perfect)",
       "respuesta": "has"
     },
     {
       "tipo": "hueco",
-      "enunciado": "We have ___ two marathons in our city this year. (run)",
+      "enunciado": "We have ___ two marathons in our city this year. (verbo: correr, participio)",
       "respuesta": "run"
     },
     {
@@ -297,6 +297,56 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Sofia ___ volunteered at the city carnival several times. (auxiliar del Present Perfect)",
+      "respuesta": "has"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Liam has ___ in front of a huge audience before. (speak)",
+      "respuesta": "spoken"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ your classmates accomplished their bucket list goals so far?",
+      "opciones": [
+        "Have",
+        "Has",
+        "Did"
+      ],
+      "respuesta": "Have"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Has Mia won an award this year? — No, ___.",
+      "opciones": [
+        "she didn't",
+        "she haven't",
+        "she hasn't"
+      ],
+      "respuesta": "she hasn't"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ellos han superado muchos retos juntos.",
+      "opciones": [
+        "They",
+        "have",
+        "overcome",
+        "many",
+        "challenges",
+        "together"
+      ],
+      "respuesta": "They have overcome many challenges together"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My brother has gave up on his marathon training.",
+      "respuesta": "My brother has given up on his marathon training."
     }
   ]
 }

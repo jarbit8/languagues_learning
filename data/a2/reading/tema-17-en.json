@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Kevin's laptop froze twice yesterday morning while he tried to open his report folder.",
-          "respuesta": "true"
+          "enunciado": "Kevin paid forty dollars to buy a new charger cable at the campus store.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,7 +24,12 @@
           "tipo": "completar_dato",
           "enunciado": "At what time did Kevin call tech support from the campus library?",
           "respuesta": "ten o'clock",
-          "aceptadas": ["10", "ten", "10:00", "10 o'clock"]
+          "aceptadas": [
+            "10",
+            "ten",
+            "10:00",
+            "10 o'clock"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +48,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kevin paid forty dollars to buy a new charger cable at the campus store.",
-          "respuesta": "not given"
+          "enunciado": "Kevin's laptop froze twice yesterday morning while he tried to open his report folder.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where has Kevin turned on his laptop to back up all his data automatically?",
           "respuesta": "cloud storage",
-          "aceptadas": ["on cloud storage", "to cloud storage"]
+          "aceptadas": [
+            "on cloud storage",
+            "to cloud storage"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +88,25 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "People who used cloud storage lost months of important work during last year's bug.",
-          "respuesta": "false"
+          "enunciado": "Turning on cloud storage in your settings lets your phone upload photos automatically on wifi.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day of the week does the text say you should back up important documents?",
           "respuesta": "Sunday",
-          "aceptadas": ["sunday", "sundays", "sunday evening", "every sunday", "every sunday evening"]
+          "aceptadas": [
+            "sunday",
+            "sundays",
+            "sunday evening",
+            "every sunday",
+            "every sunday evening"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Turning on cloud storage in your settings lets your phone upload photos automatically on wifi.",
-          "respuesta": "true"
+          "enunciado": "People who used cloud storage lost months of important work during last year's bug.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -113,7 +127,9 @@
           "tipo": "completar_dato",
           "enunciado": "What should you not wait for your cell phone to run out of before organizing videos?",
           "respuesta": "storage",
-          "aceptadas": ["out of storage"]
+          "aceptadas": [
+            "out of storage"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +149,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Anna is writing her email to tech support from her cell phone.",
-          "respuesta": "true"
+          "enunciado": "None of Anna's coworkers on the fourth floor are connected to the office wifi either.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which floor is Anna's accounting office in Ottawa?",
           "respuesta": "fourth floor",
-          "aceptadas": ["fourth", "the fourth floor", "4th", "4th floor"]
+          "aceptadas": [
+            "fourth",
+            "the fourth floor",
+            "4th",
+            "4th floor"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,7 +175,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "None of Anna's coworkers on the fourth floor are connected to the office wifi either.",
+          "enunciado": "Anna lost all her important client files because she never backed them up.",
           "respuesta": "false"
         },
         {
@@ -169,14 +190,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Anna has worked in the Ottawa accounting office for six years.",
-          "respuesta": "not given"
+          "enunciado": "Anna is writing her email to tech support from her cell phone.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is Anna's desk number on the fourth floor?",
           "respuesta": "twelve",
-          "aceptadas": ["12", "desk 12", "desk twelve"]
+          "aceptadas": [
+            "12",
+            "desk 12",
+            "desk twelve"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +221,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "A strong winter storm brought a six-hour power outage in Eric's neighborhood last Saturday.",
-          "respuesta": "true"
+          "enunciado": "Eric's neighbor cooked warm chicken soup for lunch while they played chess.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +238,14 @@
           "tipo": "completar_dato",
           "enunciado": "What game did Eric play at his neighbor's house during the power outage?",
           "respuesta": "chess",
-          "aceptadas": ["played chess"]
+          "aceptadas": [
+            "played chess"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Eric felt thrilled and calm during the very first minute his phone went black.",
-          "respuesta": "false"
+          "enunciado": "A strong winter storm brought a six-hour power outage in Eric's neighborhood last Saturday.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +259,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Eric's neighbor cooked warm chicken soup for lunch while they played chess.",
-          "respuesta": "not given"
+          "enunciado": "Eric felt thrilled and calm during the very first minute his phone went black.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What has Eric bought for emergencies since last Saturday?",
           "respuesta": "backup charger",
-          "aceptadas": ["a backup charger", "a small backup charger", "charger"]
+          "aceptadas": [
+            "a backup charger",
+            "a small backup charger",
+            "charger"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +307,17 @@
           "tipo": "completar_dato",
           "enunciado": "How many old photos did Sarah upload to her cloud storage account?",
           "respuesta": "two thousand",
-          "aceptadas": ["2000", "2,000", "two thousand photos", "2000 photos"]
+          "aceptadas": [
+            "2000",
+            "2,000",
+            "two thousand photos",
+            "2000 photos"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sarah's camera froze two days ago while she tried to take a picture of her dog.",
-          "respuesta": "true"
+          "enunciado": "Sarah's brother Diego works as a computer programmer in Vancouver.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +331,20 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sarah's brother Diego works as a computer programmer in Vancouver.",
-          "respuesta": "not given"
+          "enunciado": "Sarah's camera froze two days ago while she tried to take a picture of her dog.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many dollars has Sarah saved by fixing her old phone?",
           "respuesta": "six hundred",
-          "aceptadas": ["600", "$600", "more than six hundred", "six hundred dollars", "600 dollars"]
+          "aceptadas": [
+            "600",
+            "$600",
+            "more than six hundred",
+            "six hundred dollars",
+            "600 dollars"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +364,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Mark arrived at his Halifax office thirty minutes early last Wednesday morning.",
-          "respuesta": "true"
+          "enunciado": "Mark had to wait for a tech support technician to fix his laptop after nine o'clock.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "At what time was Mark's important meeting on Wednesday morning?",
           "respuesta": "nine o'clock",
-          "aceptadas": ["9", "nine", "9:00", "9 o'clock"]
+          "aceptadas": [
+            "9",
+            "nine",
+            "9:00",
+            "9 o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +412,9 @@
           "tipo": "completar_dato",
           "enunciado": "When did the company move its cloud storage to a new website address?",
           "respuesta": "two weeks ago",
-          "aceptadas": ["two weeks"]
+          "aceptadas": [
+            "two weeks"
+          ]
         },
         {
           "tipo": "opcion_multiple",

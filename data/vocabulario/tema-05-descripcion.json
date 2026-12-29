@@ -7,217 +7,248 @@
       "es": "alto",
       "texto": "tall",
       "ejemplo": "My father is tall.",
-      "pron": "TOL"
+      "pron": "TOL",
+      "ipa": "/tɔːl/"
     },
     {
       "id": "a1-t05-002",
       "es": "bajo",
       "texto": "short",
       "ejemplo": "My sister is short.",
-      "pron": "SHORT"
+      "pron": "SHORT",
+      "ipa": "/ʃɔːrt/"
     },
     {
       "id": "a1-t05-003",
       "es": "joven",
       "texto": "young",
       "ejemplo": "She is very young.",
-      "pron": "YANG"
+      "pron": "YANG",
+      "ipa": "/jʌŋ/"
     },
     {
       "id": "a1-t05-004",
       "es": "viejo",
       "texto": "old",
       "ejemplo": "My grandfather is old.",
-      "pron": "OULD"
+      "pron": "OULD",
+      "ipa": "/oʊld/"
     },
     {
       "id": "a1-t05-005",
       "es": "bonito",
       "texto": "beautiful",
       "ejemplo": "The city is beautiful.",
-      "pron": "BIU-ti-ful"
+      "pron": "BIU-ti-ful",
+      "ipa": "/ˈbjuːtɪfəl/"
     },
     {
       "id": "a1-t05-006",
       "es": "guapo",
       "texto": "handsome",
       "ejemplo": "He is handsome.",
-      "pron": "JAN-som"
+      "pron": "JAN-som",
+      "ipa": "/ˈhænsəm/"
     },
     {
       "id": "a1-t05-007",
       "es": "delgado",
       "texto": "thin",
       "ejemplo": "My brother is thin.",
-      "pron": "ZIN"
+      "pron": "ZIN",
+      "ipa": "/θɪn/"
     },
     {
       "id": "a1-t05-008",
       "es": "gordo",
       "texto": "fat",
       "ejemplo": "The cat is fat.",
-      "pron": "FAT"
+      "pron": "FAT",
+      "ipa": "/fæt/"
     },
     {
       "id": "a1-t05-009",
       "es": "cabello",
       "texto": "hair",
       "ejemplo": "She has blond hair.",
-      "pron": "JER"
+      "pron": "JER",
+      "ipa": "/her/"
     },
     {
       "id": "a1-t05-010",
       "es": "ojos",
       "texto": "eyes",
       "ejemplo": "He has brown eyes.",
-      "pron": "AIS"
+      "pron": "AIS",
+      "ipa": "/aɪz/"
     },
     {
       "id": "a1-t05-011",
       "es": "amable",
       "texto": "kind",
       "ejemplo": "My mother is kind.",
-      "pron": "KAIND"
+      "pron": "KAIND",
+      "ipa": "/kaɪnd/"
     },
     {
       "id": "a1-t05-012",
       "es": "simpático",
       "texto": "nice",
       "ejemplo": "Your friend is nice.",
-      "pron": "NAIS"
+      "pron": "NAIS",
+      "ipa": "/naɪs/"
     },
     {
       "id": "a1-t05-013",
       "es": "gracioso",
       "texto": "funny",
       "ejemplo": "My cousin is funny.",
-      "pron": "FA-ni"
+      "pron": "FA-ni",
+      "ipa": "/ˈfʌni/"
     },
     {
       "id": "a1-t05-014",
       "es": "tímido",
       "texto": "shy",
       "ejemplo": "The baby is shy.",
-      "pron": "SHAI"
+      "pron": "SHAI",
+      "ipa": "/ʃaɪ/"
     },
     {
       "id": "a1-t05-015",
       "es": "inteligente",
       "texto": "smart",
       "ejemplo": "She is very smart.",
-      "pron": "SMART"
+      "pron": "SMART",
+      "ipa": "/smɑːrt/"
     },
     {
       "id": "a1-t05-016",
       "es": "feliz",
       "texto": "happy",
       "ejemplo": "I am happy with my family.",
-      "pron": "JA-pi"
+      "pron": "JA-pi",
+      "ipa": "/ˈhæpi/"
     },
     {
       "id": "a1-t05-017",
       "es": "triste",
       "texto": "sad",
       "ejemplo": "He is sad.",
-      "pron": "SAD"
+      "pron": "SAD",
+      "ipa": "/sæd/"
     },
     {
       "id": "a1-t05-018",
       "es": "cansado",
       "texto": "tired",
       "ejemplo": "I am tired.",
-      "pron": "TAIRD"
+      "pron": "TAIRD",
+      "ipa": "/ˈtaɪərd/"
     },
     {
       "id": "a1-t05-019",
       "es": "rubio",
       "texto": "blond",
       "ejemplo": "Her hair is blond.",
-      "pron": "BLAND"
+      "pron": "BLAND",
+      "ipa": "/blɑːnd/"
     },
     {
       "id": "a1-t05-021",
       "es": "fuerte",
       "texto": "strong",
       "ejemplo": "My uncle is strong.",
-      "pron": "STRANG"
+      "pron": "STRANG",
+      "ipa": "/strɔːŋ/"
     },
     {
       "id": "a1-t05-022",
       "es": "trabajador",
       "texto": "hardworking",
       "ejemplo": "She is hardworking.",
-      "pron": "jard-UER-king"
+      "pron": "jard-UER-king",
+      "ipa": "/ˌhɑːrdˈwɜːrkɪŋ/"
     },
     {
       "id": "a1-t05-023",
       "es": "tranquilo",
       "texto": "calm",
       "ejemplo": "My father is calm.",
-      "pron": "KAM"
+      "pron": "KAM",
+      "ipa": "/kɑːm/"
     },
     {
       "id": "a1-t05-024",
       "es": "serio",
       "texto": "serious",
       "ejemplo": "My father is serious.",
-      "pron": "SI-rios"
+      "pron": "SI-rios",
+      "ipa": "/ˈsɪriəs/"
     },
     {
       "id": "a1-t05-025",
       "es": "grande",
       "texto": "big",
       "ejemplo": "My family is big.",
-      "pron": "BIG"
+      "pron": "BIG",
+      "ipa": "/bɪɡ/"
     },
     {
       "id": "a1-t05-026",
       "es": "pequeño",
       "texto": "small",
       "ejemplo": "The dog is small.",
-      "pron": "SMOL"
+      "pron": "SMOL",
+      "ipa": "/smɔːl/"
     },
     {
       "id": "a1-t05-029",
       "es": "amigable",
       "texto": "friendly",
       "ejemplo": "My cousin is friendly.",
-      "pron": "FREND-li"
+      "pron": "FREND-li",
+      "ipa": "/ˈfrendli/"
     },
     {
       "id": "a1-t05-030",
       "es": "valiente",
       "texto": "brave",
       "ejemplo": "My sister is brave.",
-      "pron": "BREIV"
+      "pron": "BREIV",
+      "ipa": "/breɪv/"
     },
     {
       "id": "a1-t05-031",
       "es": "rizado",
       "texto": "curly",
       "ejemplo": "She has curly hair.",
-      "pron": "KER-li"
+      "pron": "KER-li",
+      "ipa": "/ˈkɜːrli/"
     },
     {
       "id": "a1-t05-032",
       "es": "calvo",
       "texto": "bald",
       "ejemplo": "My father is bald.",
-      "pron": "BOLD"
+      "pron": "BOLD",
+      "ipa": "/bɔːld/"
     },
     {
       "id": "a1-t05-033",
       "es": "perezoso",
       "texto": "lazy",
       "ejemplo": "He is a bit lazy.",
-      "pron": "LEI-zi"
+      "pron": "LEI-zi",
+      "ipa": "/ˈleɪzi/"
     },
     {
       "id": "a1-t05-034",
       "es": "enojado",
       "texto": "angry",
       "ejemplo": "My brother is angry.",
-      "pron": "AN-gri"
+      "pron": "AN-gri",
+      "ipa": "/ˈæŋɡri/"
     },
     {
       "id": "a1-t05-035",
@@ -225,6 +256,7 @@
       "texto": "really",
       "ejemplo": "She is really kind.",
       "pron": "RÍ-li",
+      "ipa": "/ˈrɪəli/",
       "rapido": "RI-li"
     },
     {
@@ -233,6 +265,7 @@
       "texto": "man",
       "ejemplo": "He is a tall man.",
       "pron": "MAN",
+      "ipa": "/mæn/",
       "nota": "Plural irregular: men (MEN)."
     },
     {
@@ -241,6 +274,7 @@
       "texto": "woman",
       "ejemplo": "She is a kind woman.",
       "pron": "UU-man",
+      "ipa": "/ˈwʊmən/",
       "nota": "Plural irregular: women, que se lee «UI-min»."
     },
     {
@@ -249,6 +283,7 @@
       "texto": "person",
       "ejemplo": "He is a nice person.",
       "pron": "PER-son",
+      "ipa": "/ˈpɜːrsən/",
       "nota": "Plural: people."
     },
     {
@@ -257,6 +292,7 @@
       "texto": "people",
       "ejemplo": "My friends are nice people.",
       "pron": "PI-pel",
+      "ipa": "/ˈpiːpəl/",
       "nota": "Es el plural de person y va con el verbo en plural: people ARE."
     },
     {
@@ -264,14 +300,16 @@
       "es": "bueno",
       "texto": "good",
       "ejemplo": "My brother is a good person.",
-      "pron": "GUD"
+      "pron": "GUD",
+      "ipa": "/ɡʊd/"
     },
     {
       "id": "a1-t05-042",
       "es": "largo",
       "texto": "long",
       "ejemplo": "She has long hair.",
-      "pron": "LANG"
+      "pron": "LANG",
+      "ipa": "/lɔːŋ/"
     },
     {
       "id": "a1-t05-043",
@@ -279,6 +317,7 @@
       "texto": "brown hair",
       "ejemplo": "She has brown hair.",
       "pron": "braun JER",
+      "ipa": "/braʊn her/",
       "nota": "En inglés se TIENE el pelo de un color: she has brown hair, no «she is brown hair»."
     },
     {
@@ -286,14 +325,16 @@
       "es": "pelo oscuro",
       "texto": "dark hair",
       "ejemplo": "My friend has dark hair.",
-      "pron": "dark JER"
+      "pron": "dark JER",
+      "ipa": "/dɑːrk her/"
     },
     {
       "id": "a1-t05-045",
       "es": "pelo rojo, pelirrojo",
       "texto": "red hair",
       "ejemplo": "She has red hair.",
-      "pron": "red JER"
+      "pron": "red JER",
+      "ipa": "/red her/"
     },
     {
       "id": "a1-t05-046",

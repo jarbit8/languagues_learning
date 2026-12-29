@@ -7,14 +7,16 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Paul woke up twenty minutes late on Monday.",
-          "respuesta": "true"
+          "enunciado": "Paul caught the eight o'clock bus to work.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Paul spill on the kitchen table?",
           "respuesta": "hot tea",
-          "aceptadas": ["tea"]
+          "aceptadas": [
+            "tea"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -28,8 +30,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul caught the eight o'clock bus to work.",
-          "respuesta": "false"
+          "enunciado": "Paul woke up twenty minutes late on Monday.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +45,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul's boss was angry because he arrived late.",
-          "respuesta": "not given"
+          "enunciado": "Paul spilled hot tea on his white shirt during breakfast.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who came out of a store near the corner to help Paul?",
           "respuesta": "a salesperson",
-          "aceptadas": ["salesperson", "a friendly salesperson"]
+          "aceptadas": [
+            "salesperson",
+            "a friendly salesperson"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +85,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "There was a big traffic jam at the start of their trip.",
-          "respuesta": "false"
+          "enunciado": "Laura paid forty dollars to the mechanic.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What were Laura and Emma also running out of?",
           "respuesta": "gas",
-          "aceptadas": ["running out of gas", "some gas"]
+          "aceptadas": [
+            "running out of gas",
+            "some gas"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -106,14 +114,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura paid forty dollars to the mechanic.",
-          "respuesta": "not given"
+          "enunciado": "There was a big traffic jam at the start of their trip.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How long did it take the mechanic to change the tire?",
           "respuesta": "twenty minutes",
-          "aceptadas": ["20 minutes", "twenty"]
+          "aceptadas": [
+            "20 minutes",
+            "twenty"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -135,12 +146,14 @@
           "tipo": "completar_dato",
           "enunciado": "What was Ben cooking when the storm hit?",
           "respuesta": "pasta",
-          "aceptadas": ["some pasta"]
+          "aceptadas": [
+            "some pasta"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The power outage happened at seven thirty.",
-          "respuesta": "true"
+          "enunciado": "Olivia broke the water glass in the kitchen.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +167,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Olivia broke the water glass in the kitchen.",
-          "respuesta": "false"
+          "enunciado": "Ben and Olivia ate cold salad after the lights came back.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +182,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Olivia ate cold salad after the lights came back.",
-          "respuesta": "not given"
+          "enunciado": "The power outage happened at seven thirty.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Olivia find a clean bandage?",
           "respuesta": "the bathroom",
-          "aceptadas": ["bathroom", "in the bathroom"]
+          "aceptadas": [
+            "bathroom",
+            "in the bathroom"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +229,16 @@
           "tipo": "completar_dato",
           "enunciado": "Where did Sofia get a bad bruise?",
           "respuesta": "her ankle",
-          "aceptadas": ["ankle", "right ankle", "her right ankle"]
+          "aceptadas": [
+            "ankle",
+            "right ankle",
+            "her right ankle"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "An ambulance took Sofia to the hospital.",
-          "respuesta": "false"
+          "enunciado": "Sofia's bike needed a new front tire.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +252,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia's bike needed a new front tire.",
-          "respuesta": "not given"
+          "enunciado": "A kind nurse cleaned Sofia's cut and put a bandage on it.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How did Sofia get back home?",
           "respuesta": "she walked",
-          "aceptadas": ["on foot", "walked", "walked slowly"]
+          "aceptadas": [
+            "on foot",
+            "walked",
+            "walked slowly"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -261,7 +285,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time did Joel stop at the red traffic light?",
           "respuesta": "eight fifteen",
-          "aceptadas": ["8:15", "at eight fifteen", "at 8:15", "quarter past eight"]
+          "aceptadas": [
+            "8:15",
+            "at eight fifteen",
+            "at 8:15",
+            "quarter past eight"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -275,13 +304,13 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel got hurt and called 911 right away.",
-          "respuesta": "false"
+          "enunciado": "The street was slippery because of heavy rain.",
+          "respuesta": "true"
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The street was slippery because of heavy rain.",
-          "respuesta": "true"
+          "enunciado": "The other driver was driving a red car.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +324,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The other driver was driving a red car.",
-          "respuesta": "not given"
+          "enunciado": "Joel got hurt and called 911 right away.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Joel take his car after work?",
           "respuesta": "a mechanic",
-          "aceptadas": ["mechanic", "to a mechanic"]
+          "aceptadas": [
+            "mechanic",
+            "to a mechanic"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,8 +354,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "The café was very crowded at noon on Saturday.",
-          "respuesta": "true"
+          "enunciado": "The little boy fell and got hurt.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -339,12 +371,16 @@
           "tipo": "completar_dato",
           "enunciado": "Where did Maria get a small burn?",
           "respuesta": "her hand",
-          "aceptadas": ["left hand", "her left hand", "hand"]
+          "aceptadas": [
+            "left hand",
+            "her left hand",
+            "hand"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The little boy fell and got hurt.",
-          "respuesta": "false"
+          "enunciado": "The café was very crowded at noon on Saturday.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +401,10 @@
           "tipo": "completar_dato",
           "enunciado": "How long did Maria rest in the kitchen?",
           "respuesta": "ten minutes",
-          "aceptadas": ["10 minutes", "ten"]
+          "aceptadas": [
+            "10 minutes",
+            "ten"
+          ]
         },
         {
           "tipo": "opcion_multiple",

@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "The writer trained for six months in Vancouver before running the marathon.",
-          "respuesta": "true"
+          "enunciado": "The writer gave up during the last hour of the marathon because of weak muscles.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,12 +24,16 @@
           "tipo": "completar_dato",
           "enunciado": "In which month did the writer start training for the marathon?",
           "respuesta": "October",
-          "aceptadas": ["october", "last october", "in october"]
+          "aceptadas": [
+            "october",
+            "last october",
+            "in october"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The writer gave up during the last hour of the marathon because of weak muscles.",
-          "respuesta": "false"
+          "enunciado": "The writer trained for six months in Vancouver before running the marathon.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The writer plans to run another marathon in Toronto next spring.",
-          "respuesta": "not given"
+          "enunciado": "The writer's sister Elena ran with the writer on weekends during training.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is the name of the writer's sister?",
           "respuesta": "Elena",
-          "aceptadas": ["elena"]
+          "aceptadas": [
+            "elena"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +86,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura won a spot on stage during her very first test two years ago.",
-          "respuesta": "false"
+          "enunciado": "Laura bought a new brown guitar with her award money.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many people were in the audience last Friday evening?",
           "respuesta": "three hundred",
-          "aceptadas": ["300", "three hundred people", "300 people"]
+          "aceptadas": [
+            "300",
+            "three hundred people",
+            "300 people"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -106,14 +116,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura bought a new brown guitar with her award money.",
-          "respuesta": "not given"
+          "enunciado": "Laura won a spot on stage during her very first test two years ago.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which city does Laura study at university?",
           "respuesta": "Montreal",
-          "aceptadas": ["montreal", "in montreal"]
+          "aceptadas": [
+            "montreal",
+            "in montreal"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +146,20 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Joel has accomplished five goals on his bucket list so far this year.",
-          "respuesta": "true"
+          "enunciado": "Joel's Canadian roommates hated the Peruvian dinner he cooked for them.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day of the week has Joel volunteered at the children's hospital?",
           "respuesta": "Sunday",
-          "aceptadas": ["sunday", "sundays", "sunday morning", "every sunday", "every sunday morning"]
+          "aceptadas": [
+            "sunday",
+            "sundays",
+            "sunday morning",
+            "every sunday",
+            "every sunday morning"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +173,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel's Canadian roommates hated the Peruvian dinner he cooked for them.",
-          "respuesta": "false"
+          "enunciado": "Maria has climbed three mountains in Peru with her brother.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +188,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria has climbed three mountains in Peru with her brother.",
-          "respuesta": "not given"
+          "enunciado": "Joel has accomplished five goals on his bucket list so far this year.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many chess games has Joel won recently?",
           "respuesta": "three",
-          "aceptadas": ["3", "three games", "3 games"]
+          "aceptadas": [
+            "3",
+            "three games",
+            "3 games"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +236,16 @@
           "tipo": "completar_dato",
           "enunciado": "What does overcoming small challenges help you grow step by step?",
           "respuesta": "stronger",
-          "aceptadas": ["stronger and more confident", "more confident", "confident"]
+          "aceptadas": [
+            "stronger and more confident",
+            "more confident",
+            "confident"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says real success always comes quickly without any mistakes.",
-          "respuesta": "false"
+          "enunciado": "The writer failed three math midterms during his first year at university.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +259,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The writer failed three math midterms during his first year at university.",
-          "respuesta": "not given"
+          "enunciado": "The text says overcoming small challenges helps people grow stronger and more confident.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who is mentioned as burning soup at a busy restaurant?",
           "respuesta": "a young cook",
-          "aceptadas": ["young cook", "cook", "a cook"]
+          "aceptadas": [
+            "young cook",
+            "cook",
+            "a cook"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +300,24 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "During her first two summers, Sofia led a big team of student volunteers.",
-          "respuesta": "false"
+          "enunciado": "A sudden storm broke two tents on Saturday afternoon.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many student volunteers were on Sofia's team this year?",
           "respuesta": "eight",
-          "aceptadas": ["8", "eight volunteers", "8 volunteers", "eight students"]
+          "aceptadas": [
+            "8",
+            "eight volunteers",
+            "8 volunteers",
+            "eight students"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "A sudden storm broke two tents on Saturday afternoon.",
-          "respuesta": "true"
+          "enunciado": "Sofia's parents drove from Toronto to watch the carnival on Sunday.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +331,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia's parents drove from Toronto to watch the carnival on Sunday.",
-          "respuesta": "not given"
+          "enunciado": "During her first two summers, Sofia led a big team of student volunteers.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "For how many minutes did the sudden storm last on Saturday afternoon?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+          "aceptadas": [
+            "20",
+            "twenty minutes",
+            "20 minutes"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +362,20 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Diego earned high grades on written exams when he was shy in high school.",
-          "respuesta": "true"
+          "enunciado": "Diego started high school in Montreal ten years ago.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day of the week did Diego practice reading essays with his study group?",
           "respuesta": "Thursday",
-          "aceptadas": ["thursday", "thursdays", "thursday afternoon", "every thursday", "every thursday afternoon"]
+          "aceptadas": [
+            "thursday",
+            "thursdays",
+            "thursday afternoon",
+            "every thursday",
+            "every thursday afternoon"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,8 +389,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Diego started high school in Montreal ten years ago.",
-          "respuesta": "false"
+          "enunciado": "Diego earned high grades on written exams when he was shy in high school.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +411,10 @@
           "tipo": "completar_dato",
           "enunciado": "How many students and professors were in the audience for Diego's speech?",
           "respuesta": "two hundred",
-          "aceptadas": ["200", "two hundred people"]
+          "aceptadas": [
+            "200",
+            "two hundred people"
+          ]
         },
         {
           "tipo": "opcion_multiple",

@@ -117,7 +117,8 @@
       "es": "número de pedido",
       "texto": "order number",
       "ejemplo": "Could you tell me your order number, please?",
-      "pron": "OR-der NAM-ber"
+      "pron": "OR-der NAM-ber",
+      "ipa": "/ˈɔːrdər ˈnʌmbər/"
     },
     {
       "id": "a2-t22-015",
@@ -246,6 +247,7 @@
       "texto": "to cancel an order",
       "es": "cancelar un pedido",
       "pron": "tu KAN-sel an OR-der",
+      "ipa": "/ˈkænsəl ən ˈɔːrdər/",
       "ejemplo": "I would like to cancel an order from yesterday."
     },
     {
@@ -264,6 +266,7 @@
       "texto": "Could you say that again?",
       "ejemplo": "Sorry, the phone line is bad. Could you say that again?",
       "pron": "kud yu sei dat a-GUEN",
+      "ipa": "/kʊd juː seɪ ðæt əˈɡen/",
       "rapido": "ku-ya sei da-da-GUEN"
     },
     {
@@ -272,6 +275,7 @@
       "texto": "I'd like to speak with...",
       "ejemplo": "Hello, I'd like to speak with the store manager, please.",
       "pron": "aid laik tu SPIK uiz",
+      "ipa": "/aɪd laɪk tə spiːk wɪð/",
       "rapido": "aid LAIK-ta spik uiz",
       "tambien": "I'd like to talk to..."
     },
@@ -292,6 +296,7 @@
       "texto": "Could you help me with...?",
       "ejemplo": "Could you help me with a refund for this ticket?",
       "pron": "kud yu JELP mi uiz",
+      "ipa": "/kʊd juː help mi wɪð/",
       "rapido": "ku-ya JELP mi uiz"
     },
     {
@@ -300,6 +305,7 @@
       "texto": "I'd like a full refund",
       "ejemplo": "The computer doesn't turn on, so I'd like a full refund.",
       "pron": "aid laik a ful RI-fand",
+      "ipa": "/aɪd laɪk ə fʊl ˈriːfʌnd/",
       "rapido": "aid lai-ka ful RI-fand"
     },
     {
@@ -308,6 +314,7 @@
       "texto": "there seems to be a mistake",
       "ejemplo": "Excuse me, there seems to be a mistake on my check.",
       "pron": "der SIMS tu bi a mis-TEIK",
+      "ipa": "/ðer siːmz tə bi ə mɪˈsteɪk/",
       "nota": "Mucho más cortés que decir directamente 'You made a mistake'."
     },
     {
@@ -315,14 +322,16 @@
       "es": "esto no es lo que pedí",
       "texto": "this isn't what I ordered",
       "ejemplo": "Sorry, this isn't what I ordered; I asked for chicken soup.",
-      "pron": "dis I-zent uat ai OR-derd"
+      "pron": "dis I-zent uat ai OR-derd",
+      "ipa": "/ðɪs ˈɪzənt wʌt aɪ ˈɔːrdərd/"
     },
     {
       "id": "a2-t22-038",
       "es": "disculpe las molestias",
       "texto": "sorry for the inconvenience",
       "ejemplo": "We'll fix it today—sorry for the inconvenience.",
-      "pron": "SA-ri for di in-kon-VI-niens"
+      "pron": "SA-ri for di in-kon-VI-niens",
+      "ipa": "/ˈsɑːri fɔːr ði ˌɪnkənˈviːnjəns/"
     },
     {
       "id": "a2-t22-039",
@@ -331,6 +340,7 @@
       "literal": "sostén encima, por favor",
       "ejemplo": "Hold on, please. I'll check the store policy right now.",
       "pron": "jould AN plis",
+      "ipa": "/hoʊld ɑːn pliːz/",
       "rapido": "joul-DAN plis"
     },
     {
@@ -340,6 +350,7 @@
       "literal": "te pondré en sostener",
       "ejemplo": "I'll put you on hold for one minute while I call the manager.",
       "pron": "ail put yu an JOULD",
+      "ipa": "/aɪl pʊt juː ɑːn hoʊld/",
       "rapido": "al pu-chu an JOULD"
     },
     {

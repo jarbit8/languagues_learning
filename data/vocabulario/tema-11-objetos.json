@@ -7,42 +7,48 @@
       "es": "cosa",
       "texto": "thing",
       "ejemplo": "What is this thing?",
-      "pron": "ZING"
+      "pron": "ZING",
+      "ipa": "/θɪŋ/"
     },
     {
       "id": "a1-t11-002",
       "es": "teléfono",
       "texto": "phone",
       "ejemplo": "My phone is black.",
-      "pron": "FOUN"
+      "pron": "FOUN",
+      "ipa": "/foʊn/"
     },
     {
       "id": "a1-t11-003",
       "es": "computadora",
       "texto": "computer",
       "ejemplo": "The computer is on the table.",
-      "pron": "kom-PIU-ter"
+      "pron": "kom-PIU-ter",
+      "ipa": "/kəmˈpjuːtər/"
     },
     {
       "id": "a1-t11-004",
       "es": "libro",
       "texto": "book",
       "ejemplo": "This book is interesting.",
-      "pron": "BUK"
+      "pron": "BUK",
+      "ipa": "/bʊk/"
     },
     {
       "id": "a1-t11-005",
       "es": "lapicero",
       "texto": "pen",
       "ejemplo": "I have a blue pen.",
-      "pron": "PEN"
+      "pron": "PEN",
+      "ipa": "/pen/"
     },
     {
       "id": "a1-t11-006",
       "es": "lápiz",
       "texto": "pencil",
       "ejemplo": "The pencil is yellow.",
-      "pron": "PEN-sil"
+      "pron": "PEN-sil",
+      "ipa": "/ˈpensəl/"
     },
     {
       "id": "a1-t11-007",
@@ -50,6 +56,7 @@
       "texto": "bag",
       "ejemplo": "My bag is black.",
       "pron": "BAG",
+      "ipa": "/bæɡ/",
       "nota": "La mochila del colegio es backpack, pero hablando muchos le dicen bag."
     },
     {
@@ -57,42 +64,48 @@
       "es": "reloj de pulsera",
       "texto": "watch",
       "ejemplo": "This watch is white.",
-      "pron": "UACH"
+      "pron": "UACH",
+      "ipa": "/wɑːtʃ/"
     },
     {
       "id": "a1-t11-010",
       "es": "lentes",
       "texto": "glasses",
       "ejemplo": "My glasses are here.",
-      "pron": "GLA-ses"
+      "pron": "GLA-ses",
+      "ipa": "/ˈɡlæsɪz/"
     },
     {
       "id": "a1-t11-011",
       "es": "dinero",
       "texto": "money",
       "ejemplo": "I have no money.",
-      "pron": "MA-ni"
+      "pron": "MA-ni",
+      "ipa": "/ˈmʌni/"
     },
     {
       "id": "a1-t11-012",
       "es": "billetera",
       "texto": "wallet",
       "ejemplo": "My wallet is in the bag.",
-      "pron": "UA-let"
+      "pron": "UA-let",
+      "ipa": "/ˈwɑːlɪt/"
     },
     {
       "id": "a1-t11-013",
       "es": "papel",
       "texto": "paper",
       "ejemplo": "The paper is white.",
-      "pron": "PEI-per"
+      "pron": "PEI-per",
+      "ipa": "/ˈpeɪpər/"
     },
     {
       "id": "a1-t11-014",
       "es": "cuaderno",
       "texto": "notebook",
       "ejemplo": "This notebook is mine.",
-      "pron": "NOUT-buk"
+      "pron": "NOUT-buk",
+      "ipa": "/ˈnoʊtbʊk/"
     },
     {
       "id": "a1-t11-015",
@@ -100,6 +113,7 @@
       "texto": "color",
       "ejemplo": "What color is it?",
       "pron": "KA-ler",
+      "ipa": "/ˈkʌlər/",
       "tambien": "colour, con u, es la grafía británica y canadiense — misma palabra"
     },
     {
@@ -107,56 +121,64 @@
       "es": "blanco",
       "texto": "white",
       "ejemplo": "The wall is white.",
-      "pron": "UAIT"
+      "pron": "UAIT",
+      "ipa": "/waɪt/"
     },
     {
       "id": "a1-t11-017",
       "es": "negro",
       "texto": "black",
       "ejemplo": "My phone is black.",
-      "pron": "BLAK"
+      "pron": "BLAK",
+      "ipa": "/blæk/"
     },
     {
       "id": "a1-t11-018",
       "es": "rojo",
       "texto": "red",
       "ejemplo": "The bag is red.",
-      "pron": "RED"
+      "pron": "RED",
+      "ipa": "/red/"
     },
     {
       "id": "a1-t11-019",
       "es": "azul",
       "texto": "blue",
       "ejemplo": "My bag is blue.",
-      "pron": "BLU"
+      "pron": "BLU",
+      "ipa": "/bluː/"
     },
     {
       "id": "a1-t11-020",
       "es": "verde",
       "texto": "green",
       "ejemplo": "The door is green.",
-      "pron": "GRIN"
+      "pron": "GRIN",
+      "ipa": "/ɡriːn/"
     },
     {
       "id": "a1-t11-021",
       "es": "amarillo",
       "texto": "yellow",
       "ejemplo": "The pencil is yellow.",
-      "pron": "YE-lou"
+      "pron": "YE-lou",
+      "ipa": "/ˈjeloʊ/"
     },
     {
       "id": "a1-t11-022",
       "es": "naranja",
       "texto": "orange",
       "ejemplo": "This pencil is orange.",
-      "pron": "O-rinch"
+      "pron": "O-rinch",
+      "ipa": "/ˈɔːrɪndʒ/"
     },
     {
       "id": "a1-t11-023",
       "es": "rosado",
       "texto": "pink",
       "ejemplo": "Her bag is pink.",
-      "pron": "PINK"
+      "pron": "PINK",
+      "ipa": "/pɪŋk/"
     },
     {
       "id": "a1-t11-024",
@@ -164,6 +186,7 @@
       "texto": "gray",
       "ejemplo": "My computer is gray.",
       "pron": "GREI",
+      "ipa": "/ɡreɪ/",
       "tambien": "En Reino Unido y Canadá se escribe \"grey\"; en EE.UU., \"gray\". Se pronuncian igual."
     },
     {
@@ -171,77 +194,88 @@
       "es": "marrón",
       "texto": "brown",
       "ejemplo": "Her eyes are brown.",
-      "pron": "BRAUN"
+      "pron": "BRAUN",
+      "ipa": "/braʊn/"
     },
     {
       "id": "a1-t11-026",
       "es": "morado",
       "texto": "purple",
       "ejemplo": "I have a purple pen.",
-      "pron": "PER-pel"
+      "pron": "PER-pel",
+      "ipa": "/ˈpɜːrpəl/"
     },
     {
       "id": "a1-t11-027",
       "es": "este",
       "texto": "this",
       "ejemplo": "This is my book.",
-      "pron": "DIS"
+      "pron": "DIS",
+      "ipa": "/ðɪs/"
     },
     {
       "id": "a1-t11-028",
       "es": "estos",
       "texto": "these",
       "ejemplo": "These are my pens.",
-      "pron": "DIIS"
+      "pron": "DIIS",
+      "ipa": "/ðiːz/"
     },
     {
       "id": "a1-t11-029",
       "es": "aquí",
       "texto": "here",
       "ejemplo": "My keys are here.",
-      "pron": "JIR"
+      "pron": "JIR",
+      "ipa": "/hɪr/"
     },
     {
       "id": "a1-t11-030",
       "es": "allí",
       "texto": "there",
       "ejemplo": "The bag is there.",
-      "pron": "DER"
+      "pron": "DER",
+      "ipa": "/ðer/"
     },
     {
       "id": "a1-t11-031",
       "es": "paraguas",
       "texto": "umbrella",
       "ejemplo": "The umbrella is black.",
-      "pron": "am-BRE-la"
+      "pron": "am-BRE-la",
+      "ipa": "/ʌmˈbrelə/"
     },
     {
       "id": "a1-t11-032",
       "es": "tijeras",
       "texto": "scissors",
       "ejemplo": "The scissors are in the bag.",
-      "pron": "SI-sors"
+      "pron": "SI-sors",
+      "ipa": "/ˈsɪzərz/"
     },
     {
       "id": "a1-t11-033",
       "es": "ese, eso, aquel",
       "texto": "that",
       "ejemplo": "That is my phone.",
-      "pron": "DAT"
+      "pron": "DAT",
+      "ipa": "/ðæt/"
     },
     {
       "id": "a1-t11-034",
       "es": "esos, aquellos",
       "texto": "those",
       "ejemplo": "Those pens are black.",
-      "pron": "DOUS"
+      "pron": "DOUS",
+      "ipa": "/ðoʊz/"
     },
     {
       "id": "a1-t11-035",
       "es": "interesante",
       "texto": "interesting",
       "ejemplo": "This notebook is interesting.",
-      "pron": "IN-tres-ting"
+      "pron": "IN-tres-ting",
+      "ipa": "/ˈɪntrəstɪŋ/"
     },
     {
       "id": "a1-t11-036",

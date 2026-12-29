@@ -330,6 +330,75 @@
           "respuesta": "a big stadium"
         }
       ]
+    },
+    {
+      "titulo": "El barrio de Ben",
+      "texto": "Ben lives in an apartment in a quiet street near the bridge. Next to his apartment there is a small hotel and a pharmacy. The pharmacy is open every day, also on Sunday. In front of the hotel there is a nice café where Ben has coffee every morning. On Friday Ben walks to the city center. First he goes to the post office, which is between the bank and the police station. The bank closes at four, so Ben goes there early at ten. Near the big square there is an old church and the city hall. On Saturday Ben visits the museum with his cousin Tom. The museum is near the theater and is free for students. On Sunday the library is closed, so Ben cannot study there. He walks to the big park near the hospital and visits the zoo. The airport is very far, so Ben never walks there.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben lives near the bridge.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the post office?",
+          "opciones": [
+            "between the bank and the police station",
+            "in front of the big park and the hospital",
+            "next to the small hotel and the pharmacy"
+          ],
+          "respuesta": "between the bank and the police station"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does the bank close?",
+          "respuesta": "at four",
+          "aceptadas": [
+            "four",
+            "4"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben can study in the library on Sunday.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is in front of the hotel?",
+          "opciones": [
+            "a bank",
+            "a café",
+            "a zoo"
+          ],
+          "respuesta": "a café"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Tom works at the hospital.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who visits the museum with Ben on Saturday?",
+          "respuesta": "his cousin Tom",
+          "aceptadas": [
+            "Tom",
+            "his cousin"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Ben never walk to the airport?",
+          "opciones": [
+            "it is closed on Sunday",
+            "it is expensive",
+            "it is very far"
+          ],
+          "respuesta": "it is very far"
+        }
+      ]
     }
   ]
 }

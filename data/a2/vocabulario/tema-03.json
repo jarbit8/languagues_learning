@@ -32,7 +32,8 @@
       "es": "carpa / tienda de campaña",
       "texto": "tent",
       "ejemplo": "We slept in a tent near the lake.",
-      "pron": "TENT"
+      "pron": "TENT",
+      "ipa": "/tent/"
     },
     {
       "id": "a2-t03-005",
@@ -138,6 +139,7 @@
       "texto": "flashlight",
       "ejemplo": "Bring a flashlight for the campsite at night.",
       "pron": "FLASH-lait",
+      "ipa": "/ˈflæʃlaɪt/",
       "tambien": "en Reino Unido dicen 'torch'"
     },
     {
@@ -146,6 +148,7 @@
       "texto": "sunscreen",
       "ejemplo": "It was sunny, so I put on sunscreen.",
       "pron": "SAN-skrin",
+      "ipa": "/ˈsʌnskriːn/",
       "tambien": "sunblock"
     },
     {
@@ -163,6 +166,7 @@
       "texto": "parking lot",
       "ejemplo": "We left our car in the parking lot near the trail.",
       "pron": "PAR-king lat",
+      "ipa": "/ˈpɑːrkɪŋ lɑːt/",
       "tambien": "en Reino Unido dicen 'car park'"
     },
     {
@@ -260,6 +264,7 @@
       "texto": "on my way",
       "ejemplo": "I am on my way to the train station now.",
       "pron": "on mai UEI",
+      "ipa": "/ɑːn maɪ weɪ/",
       "rapido": "on-mai-UEI",
       "tambien": "OMW (en chat)"
     },
@@ -268,7 +273,8 @@
       "es": "viaje por carretera",
       "texto": "road trip",
       "ejemplo": "Last summer, we took a road trip in Canada.",
-      "pron": "ROUD trip"
+      "pron": "ROUD trip",
+      "ipa": "/ˈroʊd trɪp/"
     },
     {
       "id": "a2-t03-032",
@@ -276,6 +282,7 @@
       "texto": "day trip",
       "ejemplo": "We took a day trip to a quiet town near Lima.",
       "pron": "DEI trip",
+      "ipa": "/ˈdeɪ trɪp/",
       "nota": "Ida y vuelta el mismo día, sin pasar la noche."
     },
     {
@@ -285,6 +292,7 @@
       "literal": "tomar imágenes",
       "ejemplo": "Tourists love to take pictures of the waterfall.",
       "pron": "teik PIK-cherz",
+      "ipa": "/teɪk ˈpɪktʃərz/",
       "tambien": "take photos"
     },
     {
@@ -292,14 +300,16 @@
       "es": "hacer turismo / recorrer lugares",
       "texto": "go sightseeing",
       "ejemplo": "We went sightseeing in Montreal on Saturday.",
-      "pron": "gou SAIT-si-ing"
+      "pron": "gou SAIT-si-ing",
+      "ipa": "/ɡoʊ ˈsaɪtsiːɪŋ/"
     },
     {
       "id": "a2-t03-035",
       "es": "ir de campamento / acampar",
       "texto": "go camping",
       "ejemplo": "My friends went camping in the forest last weekend.",
-      "pron": "gou KAM-ping"
+      "pron": "gou KAM-ping",
+      "ipa": "/ɡoʊ ˈkæmpɪŋ/"
     },
     {
       "id": "a2-t03-036",
@@ -307,6 +317,7 @@
       "texto": "round-trip ticket",
       "ejemplo": "I bought a round-trip ticket to Ottawa.",
       "pron": "raund-trip TI-ket",
+      "ipa": "/ˌraʊndˈtrɪp ˈtɪkɪt/",
       "tambien": "en Reino Unido dicen 'return ticket'"
     },
     {
@@ -315,6 +326,7 @@
       "texto": "one-way ticket",
       "ejemplo": "Ben only needed a one-way ticket to Toronto.",
       "pron": "uan-uei TI-ket",
+      "ipa": "/ˌwʌnˈweɪ ˈtɪkɪt/",
       "tambien": "en Reino Unido dicen 'single ticket'"
     },
     {
@@ -323,6 +335,7 @@
       "texto": "early in the morning",
       "ejemplo": "We woke up early in the morning to catch the ferry.",
       "pron": "ER-li in da MOR-ning",
+      "ipa": "/ˈɜːrli ɪn ðə ˈmɔːrnɪŋ/",
       "rapido": "er-li-in-da-MOR-ning"
     },
     {
@@ -331,6 +344,7 @@
       "texto": "in the middle of",
       "ejemplo": "Our cabin was in the middle of the forest.",
       "pron": "in da MI-del ov",
+      "ipa": "/ɪn ðə ˈmɪdəl əv/",
       "rapido": "in-da-MI-del-ov"
     },
     {
@@ -339,6 +353,7 @@
       "texto": "far away",
       "ejemplo": "The island was far away from the city.",
       "pron": "far a-UEI",
+      "ipa": "/fɑːr əˈweɪ/",
       "rapido": "fa-ra-UEI"
     },
     {
@@ -357,6 +372,7 @@
       "texto": "What a view!",
       "ejemplo": "Look at the valley and the lake. What a view!",
       "pron": "uat a VIU",
+      "ipa": "/wʌt ə vjuː/",
       "rapido": "wa-da-VIU — la t suena como d suave"
     }
   ]

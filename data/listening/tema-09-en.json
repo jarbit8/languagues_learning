@@ -399,6 +399,87 @@
      "respuesta": "she gets dressed"
     }
    ]
+  },
+  {
+   "titulo": "Examen · La rutina de David",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "What time do you wake up, David?"
+    },
+    {
+     "hablante": "B",
+     "texto": "At five thirty. Then I run quickly."
+    },
+    {
+     "hablante": "A",
+     "texto": "Do you shower at home?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! I shower, get dressed and have breakfast."
+    },
+    {
+     "hablante": "A",
+     "texto": "What time do you start work?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I start at eight fifteen and finish at four."
+    },
+    {
+     "hablante": "A",
+     "texto": "And after dinner?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I read or listen to music. I go to bed at ten."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora se despierta David?",
+     "respuesta": "5:30",
+     "aceptadas": [
+      "five thirty",
+      "half past five"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué hace David justo después de despertarse?",
+     "opciones": [
+      "has breakfast",
+      "takes a nap",
+      "runs quickly"
+     ],
+     "respuesta": "runs quickly"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora empieza a trabajar?",
+     "respuesta": "8:15",
+     "aceptadas": [
+      "eight fifteen",
+      "quarter past eight"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "David limpia la casa después de cenar.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora se acuesta David?",
+     "respuesta": "10:00",
+     "aceptadas": [
+      "ten",
+      "ten o'clock"
+     ]
+    }
+   ]
   }
  ]
 }

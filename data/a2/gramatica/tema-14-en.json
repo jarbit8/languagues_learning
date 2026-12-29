@@ -300,5 +300,57 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Has Olivia ___ wandered around a historic district alone? (alguna vez)",
+      "respuesta": "ever"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Where is Diego? He has ___ to Halifax on a day trip, so he isn't here. (está allá)",
+      "respuesta": "gone"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Noah ___ checked in with only a carry-on bag before.",
+      "opciones": [
+        "hasn't never",
+        "has never",
+        "never has"
+      ],
+      "respuesta": "has never"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Our family knows Quebec well because we ___ there twice.",
+      "opciones": [
+        "have been",
+        "have gone",
+        "went have"
+      ],
+      "respuesta": "have been"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿alguna vez has abordado un vuelo directo al extranjero?",
+      "opciones": [
+        "Have",
+        "you",
+        "ever",
+        "boarded",
+        "a",
+        "direct",
+        "flight",
+        "overseas"
+      ],
+      "respuesta": "Have you ever boarded a direct flight overseas"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My parents haven't never visited the coastal ruins.",
+      "respuesta": "My parents have never visited the coastal ruins."
+    }
   ]
 }

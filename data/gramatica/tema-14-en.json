@@ -29,7 +29,7 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "I ___ like a coffee. (would)",
+   "enunciado": "I ___ like a coffee. (petición cortés)",
    "respuesta": "would",
    "aceptadas": [
     "'d"
@@ -42,12 +42,12 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "I'd like ___ order. (to + verbo)",
+   "enunciado": "I'd like ___ order. (partícula antes del verbo)",
    "respuesta": "to"
   },
   {
    "tipo": "hueco",
-   "enunciado": "We'd ___ two waters. (like)",
+   "enunciado": "We'd ___ two waters. (verbo: desear/gustar tras 'd)",
    "respuesta": "like"
   },
   {
@@ -208,6 +208,60 @@
     15,
     17
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "I ___ like a glass of orange juice, please. (petición cortés)",
+   "respuesta": "would",
+   "aceptadas": [
+    "'d"
+   ]
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Carlos wants ___ drink cold water. (partícula antes del verbo)",
+   "respuesta": "to"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "___ you like a cup of hot tea?",
+   "opciones": [
+    "Does",
+    "Are",
+    "Would"
+   ],
+   "respuesta": "Would"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "We'd like ___ the delicious soup, please.",
+   "opciones": [
+    "ordering",
+    "to order",
+    "order"
+   ],
+   "respuesta": "to order"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: quisiéramos dos vasos de agua.",
+   "opciones": [
+    "We",
+    "would",
+    "like",
+    "two",
+    "glasses",
+    "of",
+    "water"
+   ],
+   "respuesta": "We would like two glasses of water"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Maria would like order ice cream.",
+   "respuesta": "Maria would like to order ice cream."
   }
  ]
 }

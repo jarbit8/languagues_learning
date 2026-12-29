@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "verificar": "node scripts/verificar-vocabulario.mjs && node scripts/verificar-nunca.mjs && node scripts/verificar-packs.mjs && node scripts/verificar-americano.mjs && node scripts/verificar-distractores.mjs"
+    "verificar": "node scripts/verificar-vocabulario.mjs && node scripts/verificar-nunca.mjs && node scripts/verificar-packs.mjs && node scripts/verificar-americano.mjs && node scripts/verificar-distractores.mjs && node scripts/verificar-integridad.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",

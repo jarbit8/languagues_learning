@@ -345,6 +345,75 @@
           "respuesta": "she turned off her phone and charged it"
         }
       ]
+    },
+    {
+      "titulo": "El trabajo de Alex ayer",
+      "texto": "Yesterday Alex worked from home on his computer. At eight he turned on the computer and opened his email, but the wifi was very slow. He turned off the network and turned it on again, and then the internet worked fast. His boss sent him three files and a long message about a new website for the company. Alex downloaded the files, searched online for six photos and saved everything on his computer. At noon his keyboard stopped working well, so he used his phone to text his boss and call his friend Mark. Mark helped him with another keyboard from the office. In the afternoon Alex watched two short videos for his work and clicked on a new app. At six he sent an email with the finished files to his boss, charged his phone battery and turned off the screen. Yesterday was a busy day, but Alex finished all his work.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why was Alex's work slow at eight?",
+          "opciones": [
+            "the battery was empty",
+            "the wifi was very slow",
+            "the screen was off"
+          ],
+          "respuesta": "the wifi was very slow"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Alex's boss sent him three files.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many photos did Alex search for online?",
+          "respuesta": "six",
+          "aceptadas": [
+            "6",
+            "six photos"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Alex's mouse stopped working at noon.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Who helped Alex with another keyboard?",
+          "opciones": [
+            "his boss at work",
+            "his sister at home",
+            "his friend Mark"
+          ],
+          "respuesta": "his friend Mark"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mark works at the same company as Alex.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time did Alex send the finished files to his boss?",
+          "respuesta": "at six",
+          "aceptadas": [
+            "six",
+            "6"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Alex watch in the afternoon?",
+          "opciones": [
+            "two short videos",
+            "a long movie",
+            "six old photos"
+          ],
+          "respuesta": "two short videos"
+        }
+      ]
     }
   ]
 }

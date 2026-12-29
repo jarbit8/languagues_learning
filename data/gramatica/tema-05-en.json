@@ -238,5 +238,54 @@
     17
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "One city, two ___. (plural)",
+   "respuesta": "cities"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Ben cannot talk; he is ___ tired. (demasiado)",
+   "respuesta": "too"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Elige la frase correcta:",
+   "opciones": [
+    "two women friendly",
+    "two friendly women",
+    "two friendlies women"
+   ],
+   "respuesta": "two friendly women"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "My uncle and my dad are strong ___.",
+   "opciones": [
+    "mans",
+    "man",
+    "men"
+   ],
+   "respuesta": "men"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: nuestra prima es realmente amigable.",
+   "opciones": [
+    "Our",
+    "cousin",
+    "is",
+    "really",
+    "friendly"
+   ],
+   "respuesta": "Our cousin is really friendly"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "My grandfather has two smarts dogs.",
+   "respuesta": "My grandfather has two smart dogs."
+  }
  ]
 }

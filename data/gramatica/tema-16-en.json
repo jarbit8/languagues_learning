@@ -37,7 +37,7 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "She can ___. (cook)",
+   "enunciado": "She can ___. (verbo: cocinar)",
    "respuesta": "cook"
   },
   {
@@ -176,6 +176,59 @@
     12,
     13
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "___ I visit the library on Sunday? (permiso)",
+   "respuesta": "Can"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "The pharmacy is closed, so we ___ buy anything there now. (negativo)",
+   "respuesta": "can't",
+   "aceptadas": [
+    "cannot"
+   ]
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "My sister ___ speak English and French very well.",
+   "opciones": [
+    "cans",
+    "can",
+    "can to"
+   ],
+   "respuesta": "can"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Can Paul ___ to the hotel with us?",
+   "opciones": [
+    "come",
+    "comes",
+    "coming"
+   ],
+   "respuesta": "come"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: podemos comer cerca del parque.",
+   "opciones": [
+    "We",
+    "can",
+    "eat",
+    "near",
+    "the",
+    "park"
+   ],
+   "respuesta": "We can eat near the park"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "David can't to come to the stadium today.",
+   "respuesta": "David can't come to the stadium today."
   }
  ]
 }

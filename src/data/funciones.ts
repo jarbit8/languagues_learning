@@ -59,19 +59,18 @@ export const funciones = funcionesA1
 
 export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Primeros pasos (Sem 1 · 3 días)',
-    2: 'Mi gente y fechas (Sem 2 · 4 días)',
-    3: 'Rutina, casa y ahora (Sem 3 · 5 días)',
-    4: 'Comida, compras y ciudad (Sem 4 · 5 días)',
-    5: 'Clima, salud y primer pasado (Sem 5 · 5 días)',
-    6: 'Viajes, futuro y cierre A1 (Sem 6)'
+    1: 'Primeros pasos y familia (Sem 1 · 4 días)',
+    2: 'Personas, fechas y rutina (Sem 2 · 5 días)',
+    3: 'Casa, ropa y comida (Sem 3 · 5 días)',
+    4: 'Compras, ciudad, clima y salud (Sem 4 · 5 días)',
+    5: 'Hobbies, pasado, viajes y futuro (Sem 5 · 5 días)'
   },
   A2: {
-    1: 'Pasado y recuerdos (Sem 7 · 4 días)',
-    2: 'Anécdotas, vivienda y salud (Sem 8 · 5 días)',
-    3: 'Dinero, trabajo y Present Perfect (Sem 9 · 5 días)',
-    4: 'Experiencias, cultura y planes (Sem 10 · 5 días)',
-    5: 'Futuro, condicional y Canadá (Sem 11 · 5 días)'
+    1: 'Pasado y recuerdos (Sem 6 · 4 días)',
+    2: 'Anécdotas, vivienda y salud (Sem 7 · 5 días)',
+    3: 'Dinero, trabajo y Present Perfect (Sem 8 · 5 días)',
+    4: 'Experiencias, cultura y planes (Sem 9 · 5 días)',
+    5: 'Futuro, condicional y Canadá (Sem 10 · 5 días)'
   }
 }
 
@@ -79,12 +78,11 @@ export const nombresBloque = nombresBloquePorNivel.A1
 
 export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Verbo to be, números, edad, países e idiomas (T1–T3)',
-    2: 'Familia, descripciones, trabajos, fechas y años (T4–T7)',
-    3: 'Hora, rutina en Present Simple, there is/are y Present Continuous (T8–T12)',
-    4: 'Some/any, would like, precios, can y direcciones (T13–T17)',
-    5: 'Clima, síntomas con have, like + -ing, pronombres y Past Simple base (T18–T22)',
-    6: 'Past Simple irregular, going to e integración final A1 (T23–T24)'
+    1: 'Verbo to be, números, edad, países, idiomas y familia (T1–T4)',
+    2: 'Descripciones, trabajos, fechas, años, hora y rutina Present Simple (T5–T9)',
+    3: 'There is/are, demostrativos, Present Continuous, some/any y would like (T10–T14)',
+    4: 'Precios, can, direcciones, clima y síntomas con have (T15–T19)',
+    5: 'Like + -ing, pronombres, Past Simple regular/irregular, going to y cierre A1 (T20–T24)'
   },
   A2: {
     1: 'Past Simple consolidado, was/were, ago, irregulares y Past Continuous (T1–T4)',

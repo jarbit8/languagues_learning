@@ -4,16 +4,46 @@
     {
       "titulo": "Informe casi terminado en la oficina",
       "lineas": [
-        { "hablante": "Ana", "texto": "Hi, Paul! Have you finished up the monthly client report yet?" },
-        { "hablante": "Paul", "texto": "Almost there, Ana! I have just double-checked the final budget numbers." },
-        { "hablante": "Ana", "texto": "Good job! Have you organized all the documents in the green folder?" },
-        { "hablante": "Paul", "texto": "Yes, I have already organized every file and printed the final version." },
-        { "hablante": "Ana", "texto": "Awesome! Has our manager Mrs. Smith put her signature on it yet?" },
-        { "hablante": "Paul", "texto": "Not yet! That is the only pending task left on our checklist." },
-        { "hablante": "Ana", "texto": "Wait, I just saw her walk back to her desk a minute ago!" },
-        { "hablante": "Paul", "texto": "Really? Let me take the folder to her right now!" },
-        { "hablante": "Ana", "texto": "We are ahead of schedule! The deadline isn't until four o'clock." },
-        { "hablante": "Paul", "texto": "Great! Once she signs it, we will be all done!" }
+        {
+          "hablante": "Ana",
+          "texto": "Hi, Paul! Have you finished up the monthly client report yet?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Almost there, Ana! I have just double-checked the final budget numbers."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Good job! Have you organized all the documents in the green folder?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, I have already organized every file and printed the final version."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Awesome! Has our manager Mrs. Smith put her signature on it yet?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Not yet! That is the only pending task left on our checklist."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Wait, I just saw her walk back to her desk a minute ago!"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Really? Let me take the folder to her right now!"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "We are ahead of schedule! The deadline isn't until four o'clock."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Great! Once she signs it, we will be all done!"
+        }
       ],
       "preguntas": [
         {
@@ -28,14 +58,17 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Mrs. Smith has already signed the monthly client report.",
-          "respuesta": "false"
+          "enunciado": "Paul has already printed the final version of the report.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What color is the folder with the organized documents?",
           "respuesta": "green",
-          "aceptadas": ["green folder", "the green folder"]
+          "aceptadas": [
+            "green folder",
+            "the green folder"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -49,36 +82,71 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul has already printed the final version of the report.",
-          "respuesta": "true"
+          "enunciado": "Mrs. Smith has already signed the monthly client report.",
+          "respuesta": "false"
         }
       ]
     },
     {
       "titulo": "Solicitud de beca universitaria",
       "lineas": [
-        { "hablante": "Lisa", "texto": "Hey, Alex! Have you completed your scholarship application form yet?" },
-        { "hablante": "Alex", "texto": "Yes, Lisa! I have already completed the form and checked every detail." },
-        { "hablante": "Lisa", "texto": "Awesome, you are really ahead of schedule! Have you written the essay yet?" },
-        { "hablante": "Alex", "texto": "I have just finished the final version after reviewing my first draft twice." },
-        { "hablante": "Lisa", "texto": "Has your advisor confirmed your grades and given you his signature?" },
-        { "hablante": "Alex", "texto": "Yes, he signed the document this morning! I felt so relieved." },
-        { "hablante": "Lisa", "texto": "Have you submitted the full application online yet?" },
-        { "hablante": "Alex", "texto": "Not yet! I want to print one paper version for my own folder first." },
-        { "hablante": "Lisa", "texto": "Smart plan! You have been so organized lately." },
-        { "hablante": "Alex", "texto": "Thanks! Using a daily to-do list has kept me right on track." }
+        {
+          "hablante": "Lisa",
+          "texto": "Hey, Alex! Have you completed your scholarship application form yet?"
+        },
+        {
+          "hablante": "Alex",
+          "texto": "Yes, Lisa! I have already completed the form and checked every detail."
+        },
+        {
+          "hablante": "Lisa",
+          "texto": "Awesome, you are really ahead of schedule! Have you written the essay yet?"
+        },
+        {
+          "hablante": "Alex",
+          "texto": "I have just finished the final version after reviewing my first draft twice."
+        },
+        {
+          "hablante": "Lisa",
+          "texto": "Has your advisor confirmed your grades and given you his signature?"
+        },
+        {
+          "hablante": "Alex",
+          "texto": "Yes, he signed the document this morning! I felt so relieved."
+        },
+        {
+          "hablante": "Lisa",
+          "texto": "Have you submitted the full application online yet?"
+        },
+        {
+          "hablante": "Alex",
+          "texto": "Not yet! I want to print one paper version for my own folder first."
+        },
+        {
+          "hablante": "Lisa",
+          "texto": "Smart plan! You have been so organized lately."
+        },
+        {
+          "hablante": "Alex",
+          "texto": "Thanks! Using a daily to-do list has kept me right on track."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Alex has already gotten his advisor's signature on the document.",
-          "respuesta": "true"
+          "enunciado": "Alex is behind schedule with his scholarship application.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many times did Alex review his first essay draft?",
           "respuesta": "twice",
-          "aceptadas": ["two", "2", "two times", "2 times"]
+          "aceptadas": [
+            "two",
+            "2",
+            "two times",
+            "2 times"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -102,31 +170,64 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Alex is behind schedule with his scholarship application.",
-          "respuesta": "false"
+          "enunciado": "Alex has already gotten his advisor's signature on the document.",
+          "respuesta": "true"
         }
       ]
     },
     {
       "titulo": "Escritorio ordenado antes de la reunión",
       "lineas": [
-        { "hablante": "Emma", "texto": "Lucas, your desk looks really tidy! Have you organized everything for the meeting?" },
-        { "hablante": "Lucas", "texto": "Thanks, Emma! I have just put all our notes into clean folders." },
-        { "hablante": "Emma", "texto": "Great! Have you sent the quick update to our Montreal team yet?" },
-        { "hablante": "Lucas", "texto": "Oh no, not yet! I got a little behind schedule this morning." },
-        { "hablante": "Emma", "texto": "No problem! I have already written a short draft you can check." },
-        { "hablante": "Lucas", "texto": "Thank you so much! Let me double-check the dates and results." },
-        { "hablante": "Emma", "texto": "Has Mark confirmed the meeting room on the third floor yet?" },
-        { "hablante": "Lucas", "texto": "Yes, he has just texted me! Everything is ready for ten o'clock." },
-        { "hablante": "Emma", "texto": "Awesome! Send that email now, and we will finish just in time." },
-        { "hablante": "Lucas", "texto": "I have just clicked send! Now we are completely ready!" }
+        {
+          "hablante": "Emma",
+          "texto": "Lucas, your desk looks really tidy! Have you organized everything for the meeting?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Thanks, Emma! I have just put all our notes into clean folders."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Great! Have you sent the quick update to our Montreal team yet?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Oh no, not yet! I got a little behind schedule this morning."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "No problem! I have already written a short draft you can check."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Thank you so much! Let me double-check the dates and results."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Has Mark confirmed the meeting room on the third floor yet?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Yes, he has just texted me! Everything is ready for ten o'clock."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Awesome! Send that email now, and we will finish just in time."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "I have just clicked send! Now we are completely ready!"
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "Which city is the other team in?",
           "respuesta": "Montreal",
-          "aceptadas": ["montreal", "in montreal"]
+          "aceptadas": [
+            "montreal",
+            "in montreal"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -163,16 +264,46 @@
     {
       "titulo": "Confirmando resultados del laboratorio",
       "lineas": [
-        { "hablante": "Maria", "texto": "Joel! Have you seen our science lab results yet?" },
-        { "hablante": "Joel", "texto": "Not yet! Has Professor Lee posted the grades online already?" },
-        { "hablante": "Maria", "texto": "Yes! She has just sent a quick update to the full class." },
-        { "hablante": "Joel", "texto": "Wait, let me check! Oh, we got ninety-five! What a great result!" },
-        { "hablante": "Maria", "texto": "Good job, Joel! Have we double-checked next week's task list yet?" },
-        { "hablante": "Joel", "texto": "I have already printed the checklist and put it on my study desk." },
-        { "hablante": "Maria", "texto": "Have you started the next research draft yet?" },
-        { "hablante": "Joel", "texto": "Not yet, because I finished our math quiz just now." },
-        { "hablante": "Maria", "texto": "Let's meet tomorrow at the library so we stay right on track." },
-        { "hablante": "Joel", "texto": "That sounds good! Together we always finish ahead of schedule!" }
+        {
+          "hablante": "Maria",
+          "texto": "Joel! Have you seen our science lab results yet?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Not yet! Has Professor Lee posted the grades online already?"
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Yes! She has just sent a quick update to the full class."
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Wait, let me check! Oh, we got ninety-five! What a great result!"
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Good job, Joel! Have we double-checked next week's task list yet?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "I have already printed the checklist and put it on my study desk."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Have you started the next research draft yet?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Not yet, because I finished our math quiz just now."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Let's meet tomorrow at the library so we stay right on track."
+        },
+        {
+          "hablante": "Joel",
+          "texto": "That sounds good! Together we always finish ahead of schedule!"
+        }
       ],
       "preguntas": [
         {
@@ -199,7 +330,10 @@
           "tipo": "completar_dato",
           "enunciado": "Where will Maria and Joel meet tomorrow to stay on track?",
           "respuesta": "the library",
-          "aceptadas": ["library", "at the library"]
+          "aceptadas": [
+            "library",
+            "at the library"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -216,16 +350,46 @@
     {
       "titulo": "Un hito importante del proyecto",
       "lineas": [
-        { "hablante": "Sofia", "texto": "Hi, Lee! I have a quick update about our summer festival project!" },
-        { "hablante": "Lee", "texto": "Tell me, Sofia! Have we achieved our first big milestone yet?" },
-        { "hablante": "Sofia", "texto": "Yes! We have just confirmed all twelve music groups right on time!" },
-        { "hablante": "Lee", "texto": "Awesome! Have you already printed the stage schedules for the volunteers?" },
-        { "hablante": "Sofia", "texto": "Yes, I have already organized every schedule in folders on the front desk." },
-        { "hablante": "Lee", "texto": "Have the local cooks sent their signed forms yet?" },
-        { "hablante": "Sofia", "texto": "Almost all of them! Eight have signed, and two forms are still pending." },
-        { "hablante": "Lee", "texto": "I will call those two cooks this afternoon to confirm every detail." },
-        { "hablante": "Sofia", "texto": "Thanks, Lee! We are almost there, and everything looks tidy and ready." },
-        { "hablante": "Lee", "texto": "Good job, Sofia! This festival is going to be amazing!" }
+        {
+          "hablante": "Sofia",
+          "texto": "Hi, Lee! I have a quick update about our summer festival project!"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Tell me, Sofia! Have we achieved our first big milestone yet?"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Yes! We have just confirmed all twelve music groups right on time!"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Awesome! Have you already printed the stage schedules for the volunteers?"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Yes, I have already organized every schedule in folders on the front desk."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Have the local cooks sent their signed forms yet?"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Almost all of them! Eight have signed, and two forms are still pending."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "I will call those two cooks this afternoon to confirm every detail."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Thanks, Lee! We are almost there, and everything looks tidy and ready."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Good job, Sofia! This festival is going to be amazing!"
+        }
       ],
       "preguntas": [
         {
@@ -247,7 +411,12 @@
           "tipo": "completar_dato",
           "enunciado": "Where has Sofia put the organized stage schedules?",
           "respuesta": "front desk",
-          "aceptadas": ["the front desk", "on the front desk", "desk", "on the desk"]
+          "aceptadas": [
+            "the front desk",
+            "on the front desk",
+            "desk",
+            "on the desk"
+          ]
         },
         {
           "tipo": "vf",
@@ -269,22 +438,52 @@
     {
       "titulo": "Preparando los documentos del viaje",
       "lineas": [
-        { "hablante": "Kate", "texto": "Mark, our flight to Vancouver leaves tomorrow! Are you ready yet?" },
-        { "hablante": "Mark", "texto": "Almost there, Kate! I have already packed my carry-on and travel bag." },
-        { "hablante": "Kate", "texto": "Nice! Have you printed our boarding passes and hotel details yet?" },
-        { "hablante": "Mark", "texto": "Yes, I have just printed both documents and put them in my blue folder." },
-        { "hablante": "Kate", "texto": "Have you double-checked our passports and checked the flight time?" },
-        { "hablante": "Mark", "texto": "I have already checked every detail on my travel checklist! No delays so far." },
-        { "hablante": "Kate", "texto": "Have you locked the balcony door and taken out the garbage yet?" },
-        { "hablante": "Mark", "texto": "Not yet! I am doing those two quick tasks right now." },
-        { "hablante": "Kate", "texto": "Good job! Once you finish up, we are completely all done!" },
-        { "hablante": "Mark", "texto": "We are right on time! Let's get some rest before tomorrow morning." }
+        {
+          "hablante": "Kate",
+          "texto": "Mark, our flight to Vancouver leaves tomorrow! Are you ready yet?"
+        },
+        {
+          "hablante": "Mark",
+          "texto": "Almost there, Kate! I have already packed my carry-on and travel bag."
+        },
+        {
+          "hablante": "Kate",
+          "texto": "Nice! Have you printed our boarding passes and hotel details yet?"
+        },
+        {
+          "hablante": "Mark",
+          "texto": "Yes, I have just printed both documents and put them in my blue folder."
+        },
+        {
+          "hablante": "Kate",
+          "texto": "Have you double-checked our passports and checked the flight time?"
+        },
+        {
+          "hablante": "Mark",
+          "texto": "I have already checked every detail on my travel checklist! No delays so far."
+        },
+        {
+          "hablante": "Kate",
+          "texto": "Have you locked the balcony door and taken out the garbage yet?"
+        },
+        {
+          "hablante": "Mark",
+          "texto": "Not yet! I am doing those two quick tasks right now."
+        },
+        {
+          "hablante": "Kate",
+          "texto": "Good job! Once you finish up, we are completely all done!"
+        },
+        {
+          "hablante": "Mark",
+          "texto": "We are right on time! Let's get some rest before tomorrow morning."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Mark has already locked the balcony door and taken out the garbage.",
-          "respuesta": "false"
+          "enunciado": "Mark has already printed their boarding passes and put them in his blue folder.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -300,7 +499,10 @@
           "tipo": "completar_dato",
           "enunciado": "Which city are Kate and Mark flying to tomorrow?",
           "respuesta": "Vancouver",
-          "aceptadas": ["vancouver", "to vancouver"]
+          "aceptadas": [
+            "vancouver",
+            "to vancouver"
+          ]
         },
         {
           "tipo": "opcion_multiple",

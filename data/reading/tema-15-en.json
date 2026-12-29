@@ -340,6 +340,76 @@
           "respuesta": "fish"
         }
       ]
+    },
+    {
+      "titulo": "De compras con Luis",
+      "texto": "Every Wednesday Elena and Luis go to the store with a shopping list. First they go to a clothes store near Luis's house. Today there is a big discount in the store. Luis needs a new sweater and brown shoes. The sweater is on sale for thirty dollars and the quality is great. The brown shoes cost ninety dollars, so Luis does not buy them: he does not want to spend a lot of money today. At the checkout he pays by card and asks for a receipt. Then they walk to a small market for food. Elena needs apples, cheese, eggs and bread. In the market all the customers pay in cash, because there is no card checkout. The food costs twenty dollars. Elena pays with a fifty-dollar bill, and the salesperson gives her thirty dollars change. The bags are free in the market, so Elena puts all the food in two big bags.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Luis buys the brown shoes.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What day do Elena and Luis go to the store?",
+          "respuesta": "Wednesday",
+          "aceptadas": [
+            "on wednesday",
+            "every wednesday"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How much does the sweater cost on sale?",
+          "opciones": [
+            "ninety dollars",
+            "thirty dollars",
+            "twenty dollars"
+          ],
+          "respuesta": "thirty dollars"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena buys a sweater in the store too.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How does Luis pay in the clothes store?",
+          "opciones": [
+            "by card",
+            "in cash",
+            "with coins"
+          ],
+          "respuesta": "by card"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The bags in the market are free.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How much change does the salesperson give Elena?",
+          "respuesta": "thirty dollars",
+          "aceptadas": [
+            "thirty",
+            "30 dollars",
+            "30"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why do customers pay in cash at the market?",
+          "opciones": [
+            "cash is cheaper in the market",
+            "the bags are not free today",
+            "there is no card checkout"
+          ],
+          "respuesta": "there is no card checkout"
+        }
+      ]
     }
   ]
 }

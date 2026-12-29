@@ -377,6 +377,80 @@
      "respuesta": "red"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Preparando la bolsa",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Is that your purple bag, Olivia?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! I keep my things here."
+    },
+    {
+     "hablante": "A",
+     "texto": "What is in the bag?"
+    },
+    {
+     "hablante": "B",
+     "texto": "My gray computer, an interesting book and two pencils."
+    },
+    {
+     "hablante": "A",
+     "texto": "Do you have a pen?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, an orange pen and a white notebook."
+    },
+    {
+     "hablante": "A",
+     "texto": "And your glasses and watch?"
+    },
+    {
+     "hablante": "B",
+     "texto": "My glasses are in the bag, and my watch is on the table."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿De qué color es la bolsa de Olivia?",
+     "opciones": [
+      "orange",
+      "purple",
+      "white"
+     ],
+     "respuesta": "purple"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿De qué color es su computadora?",
+     "respuesta": "gray"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Olivia lleva un cuaderno naranja.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Dónde está el reloj de Olivia?",
+     "opciones": [
+      "in the bag",
+      "near the door",
+      "on the table"
+     ],
+     "respuesta": "on the table"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Olivia dice que lleva un libro interesante.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

@@ -81,6 +81,7 @@
       "texto": "to-do list",
       "es": "lista de pendientes",
       "pron": "tu-DUU list",
+      "ipa": "/təˈduː lɪst/",
       "ejemplo": "I checked two tasks off my to-do list."
     },
     {
@@ -254,6 +255,7 @@
       "texto": "not yet",
       "ejemplo": "Have you packed your bag? Not yet.",
       "pron": "nat YET",
+      "ipa": "/nɑːt jet/",
       "rapido": "na-YET"
     },
     {
@@ -263,6 +265,7 @@
       "literal": "justo en tiempo",
       "ejemplo": "We submitted the project just in time.",
       "pron": "yast in TAIM",
+      "ipa": "/dʒʌst ɪn taɪm/",
       "rapido": "yas-tin-TAIM"
     },
     {
@@ -271,6 +274,7 @@
       "texto": "just now",
       "ejemplo": "Ana called the office just now.",
       "pron": "yast NAU",
+      "ipa": "/dʒʌst naʊ/",
       "rapido": "yas-NAU"
     },
     {
@@ -280,6 +284,7 @@
       "literal": "todo hecho",
       "ejemplo": "I have sent the files, so I am all done for today.",
       "pron": "ol DAN",
+      "ipa": "/ɔːl dʌn/",
       "tambien": "all set"
     },
     {
@@ -306,20 +311,23 @@
       "texto": "on track",
       "literal": "en la pista",
       "ejemplo": "Our project is on track for Friday.",
-      "pron": "an TRAK"
+      "pron": "an TRAK",
+      "ipa": "/ɑːn træk/"
     },
     {
       "id": "a2-t15-037",
       "es": "exactamente a tiempo",
       "texto": "right on time",
       "ejemplo": "The train arrived right on time.",
-      "pron": "rait an TAIM"
+      "pron": "rait an TAIM",
+      "ipa": "/raɪt ɑːn taɪm/"
     },
     {
       "id": "a2-t15-038",
       "texto": "task list",
       "es": "lista de tareas",
       "pron": "task list",
+      "ipa": "/tæsk lɪst/",
       "ejemplo": "I have already finished half of my task list."
     },
     {
@@ -335,7 +343,8 @@
       "es": "breve actualización / avance rápido",
       "texto": "quick update",
       "ejemplo": "Let me give you a quick update on our project.",
-      "pron": "kuik AP-deit"
+      "pron": "kuik AP-deit",
+      "ipa": "/kwɪk ˈʌpdeɪt/"
     },
     {
       "id": "a2-t15-041",
@@ -343,7 +352,8 @@
       "texto": "almost there",
       "literal": "casi allí",
       "ejemplo": "Keep going, we are almost there!",
-      "pron": "OL-moust der"
+      "pron": "OL-moust der",
+      "ipa": "/ˈɔːlmoʊst ðer/"
     },
     {
       "id": "a2-t15-042",
@@ -351,6 +361,7 @@
       "texto": "good job",
       "ejemplo": "Good job! You passed the exam with a great grade.",
       "pron": "gud YAB",
+      "ipa": "/ɡʊd dʒɑːb/",
       "tambien": "nice work · well done"
     }
   ]

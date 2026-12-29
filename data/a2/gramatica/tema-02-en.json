@@ -289,5 +289,56 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "There ___ a quiet village near the mountain back then. (había, singular)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "My cousins moved to Vancouver six years ___. (hace)",
+      "respuesta": "ago"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ there any comic books in your elementary school?",
+      "opciones": [
+        "Were",
+        "Was",
+        "Did"
+      ],
+      "respuesta": "Were"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "How do you say the year 2008 in English?",
+      "opciones": [
+        "twenty zero eight",
+        "two thousand eight",
+        "two thousand eighty"
+      ],
+      "respuesta": "two thousand eight"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: no había muchos juguetes en mi habitación.",
+      "opciones": [
+        "There",
+        "weren't",
+        "many",
+        "toys",
+        "in",
+        "my",
+        "bedroom"
+      ],
+      "respuesta": "There weren't many toys in my bedroom"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My mother was born on 1978 in Lima.",
+      "respuesta": "My mother was born in 1978 in Lima."
+    }
   ]
 }

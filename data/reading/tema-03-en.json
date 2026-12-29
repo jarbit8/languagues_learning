@@ -338,6 +338,57 @@
           "respuesta": "falso"
         }
       ]
+    },
+    {
+      "titulo": "Examen · Tres países y cuatro idiomas",
+      "texto": "David is American. He was born in the United States, a country in America, but he lives in Ottawa, the capital of Canada. He speaks English and French. He is a foreigner in Canada, but he speaks the language very well. Lisa comes from Germany, a country in Europe. She speaks German and English. Carlos was born in Lima, the capital of Peru, and he lives in Toronto. He is Peruvian and he speaks Spanish and English. Three different countries and four different languages in the same world!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué ciudad vive David?",
+          "opciones": [
+            "Toronto",
+            "Lima",
+            "Ottawa"
+          ],
+          "respuesta": "Ottawa"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David es canadiense.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿De qué país viene Lisa?",
+          "respuesta": "Germany"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué idiomas habla Carlos?",
+          "opciones": [
+            "Spanish and English",
+            "German and English",
+            "French and Spanish"
+          ],
+          "respuesta": "Spanish and English"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Lisa vive en Ottawa con David.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es la capital de Canadá según el texto?",
+          "respuesta": "Ottawa"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Alemania está en Europa.",
+          "respuesta": "verdadero"
+        }
+      ]
     }
   ]
 }

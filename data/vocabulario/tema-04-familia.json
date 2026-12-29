@@ -7,231 +7,264 @@
       "es": "familia",
       "texto": "family",
       "ejemplo": "My family lives in Peru.",
-      "pron": "FA-mi-li"
+      "pron": "FA-mi-li",
+      "ipa": "/ˈfæməli/"
     },
     {
       "id": "a1-t04-002",
       "es": "padre",
       "texto": "father",
       "ejemplo": "My father is from Peru.",
-      "pron": "FA-der"
+      "pron": "FA-der",
+      "ipa": "/ˈfɑːðər/"
     },
     {
       "id": "a1-t04-003",
       "es": "madre",
       "texto": "mother",
       "ejemplo": "My mother is Peruvian.",
-      "pron": "MA-der"
+      "pron": "MA-der",
+      "ipa": "/ˈmʌðər/"
     },
     {
       "id": "a1-t04-004",
       "es": "papá",
       "texto": "dad",
       "ejemplo": "My dad is forty.",
-      "pron": "DAD"
+      "pron": "DAD",
+      "ipa": "/dæd/"
     },
     {
       "id": "a1-t04-005",
       "es": "mamá",
       "texto": "mom",
       "ejemplo": "My mom speaks Spanish.",
-      "pron": "MAM"
+      "pron": "MAM",
+      "ipa": "/mɑːm/"
     },
     {
       "id": "a1-t04-006",
       "es": "padres",
       "texto": "parents",
       "ejemplo": "My parents live in Peru.",
-      "pron": "PE-rents"
+      "pron": "PE-rents",
+      "ipa": "/ˈperənts/"
     },
     {
       "id": "a1-t04-007",
       "es": "hermano",
       "texto": "brother",
       "ejemplo": "My brother lives in Canada.",
-      "pron": "BRA-der"
+      "pron": "BRA-der",
+      "ipa": "/ˈbrʌðər/"
     },
     {
       "id": "a1-t04-008",
       "es": "hermana",
       "texto": "sister",
       "ejemplo": "My sister is ten.",
-      "pron": "SIS-ter"
+      "pron": "SIS-ter",
+      "ipa": "/ˈsɪstər/"
     },
     {
       "id": "a1-t04-009",
       "es": "hijo",
       "texto": "son",
       "ejemplo": "Her son speaks English.",
-      "pron": "SAN"
+      "pron": "SAN",
+      "ipa": "/sʌn/"
     },
     {
       "id": "a1-t04-010",
       "es": "hija",
       "texto": "daughter",
       "ejemplo": "His daughter is five years old.",
-      "pron": "DA-ter"
+      "pron": "DA-ter",
+      "ipa": "/ˈdɔːtər/"
     },
     {
       "id": "a1-t04-011",
       "es": "esposo",
       "texto": "husband",
       "ejemplo": "Her husband is French.",
-      "pron": "JAS-band"
+      "pron": "JAS-band",
+      "ipa": "/ˈhʌzbənd/"
     },
     {
       "id": "a1-t04-012",
       "es": "esposa",
       "texto": "wife",
       "ejemplo": "His wife is French.",
-      "pron": "UAIF"
+      "pron": "UAIF",
+      "ipa": "/waɪf/"
     },
     {
       "id": "a1-t04-013",
       "es": "abuelo",
       "texto": "grandfather",
       "ejemplo": "My grandfather is old.",
-      "pron": "GRAND-fa-der"
+      "pron": "GRAND-fa-der",
+      "ipa": "/ˈɡrændˌfɑːðər/"
     },
     {
       "id": "a1-t04-014",
       "es": "abuela",
       "texto": "grandmother",
       "ejemplo": "My grandmother is eighty years old.",
-      "pron": "GRAND-ma-der"
+      "pron": "GRAND-ma-der",
+      "ipa": "/ˈɡrændˌmʌðər/"
     },
     {
       "id": "a1-t04-015",
       "es": "abuelos",
       "texto": "grandparents",
       "ejemplo": "My grandparents live here.",
-      "pron": "GRAND-pe-rents"
+      "pron": "GRAND-pe-rents",
+      "ipa": "/ˈɡrændˌperənts/"
     },
     {
       "id": "a1-t04-016",
       "es": "tío",
       "texto": "uncle",
       "ejemplo": "My uncle is in Canada.",
-      "pron": "AN-kel"
+      "pron": "AN-kel",
+      "ipa": "/ˈʌŋkəl/"
     },
     {
       "id": "a1-t04-017",
       "es": "tía",
       "texto": "aunt",
       "ejemplo": "My aunt lives in France.",
-      "pron": "ANT"
+      "pron": "ANT",
+      "ipa": "/ænt/"
     },
     {
       "id": "a1-t04-018",
       "es": "primo",
       "texto": "cousin",
       "ejemplo": "My cousin is my friend.",
-      "pron": "KA-sin"
+      "pron": "KA-sin",
+      "ipa": "/ˈkʌzən/"
     },
     {
       "id": "a1-t04-020",
       "es": "niño",
       "texto": "child",
       "ejemplo": "They have one child.",
-      "pron": "CHAILD"
+      "pron": "CHAILD",
+      "ipa": "/tʃaɪld/"
     },
     {
       "id": "a1-t04-021",
       "es": "niños",
       "texto": "children",
       "ejemplo": "The children are here.",
-      "pron": "CHIL-dren"
+      "pron": "CHIL-dren",
+      "ipa": "/ˈtʃɪldrən/"
     },
     {
       "id": "a1-t04-022",
       "es": "bebé",
       "texto": "baby",
       "ejemplo": "My sister has a baby.",
-      "pron": "BEI-bi"
+      "pron": "BEI-bi",
+      "ipa": "/ˈbeɪbi/"
     },
     {
       "id": "a1-t04-023",
       "es": "soltero",
       "texto": "single",
       "ejemplo": "My brother is single.",
-      "pron": "SIN-guel"
+      "pron": "SIN-guel",
+      "ipa": "/ˈsɪŋɡəl/"
     },
     {
       "id": "a1-t04-024",
       "es": "casado",
       "texto": "married",
       "ejemplo": "My sister is married.",
-      "pron": "MA-rid"
+      "pron": "MA-rid",
+      "ipa": "/ˈmerid/"
     },
     {
       "id": "a1-t04-025",
       "es": "amigo",
       "texto": "friend",
       "ejemplo": "He is my friend.",
-      "pron": "FREND"
+      "pron": "FREND",
+      "ipa": "/frend/"
     },
     {
       "id": "a1-t04-027",
       "es": "mascota",
       "texto": "pet",
       "ejemplo": "I have a pet.",
-      "pron": "PET"
+      "pron": "PET",
+      "ipa": "/pet/"
     },
     {
       "id": "a1-t04-028",
       "es": "perro",
       "texto": "dog",
       "ejemplo": "My pet is a dog.",
-      "pron": "DAG"
+      "pron": "DAG",
+      "ipa": "/dɔːɡ/"
     },
     {
       "id": "a1-t04-029",
       "es": "gato",
       "texto": "cat",
       "ejemplo": "My aunt has a cat.",
-      "pron": "KAT"
+      "pron": "KAT",
+      "ipa": "/kæt/"
     },
     {
       "id": "a1-t04-031",
       "es": "sobrino",
       "texto": "nephew",
       "ejemplo": "My nephew is five.",
-      "pron": "NE-fiu"
+      "pron": "NE-fiu",
+      "ipa": "/ˈnefjuː/"
     },
     {
       "id": "a1-t04-032",
       "es": "sobrina",
       "texto": "niece",
       "ejemplo": "My niece is three years old.",
-      "pron": "NIS"
+      "pron": "NIS",
+      "ipa": "/niːs/"
     },
     {
       "id": "a1-t04-033",
       "es": "divorciado",
       "texto": "divorced",
       "ejemplo": "My parents are divorced.",
-      "pron": "di-VORSD"
+      "pron": "di-VORSD",
+      "ipa": "/dɪˈvɔːrst/"
     },
     {
       "id": "a1-t04-034",
       "es": "gemelo",
       "texto": "twin",
       "ejemplo": "My brother is my twin.",
-      "pron": "TUIN"
+      "pron": "TUIN",
+      "ipa": "/twɪn/"
     },
     {
       "id": "a1-t04-035",
       "es": "niño, chico",
       "texto": "boy",
       "ejemplo": "Their baby is a boy.",
-      "pron": "BOI"
+      "pron": "BOI",
+      "ipa": "/bɔɪ/"
     },
     {
       "id": "a1-t04-036",
       "es": "niña, chica",
       "texto": "girl",
       "ejemplo": "My niece is a girl of five.",
-      "pron": "GERL"
+      "pron": "GERL",
+      "ipa": "/ɡɜːrl/"
     },
     {
       "id": "a1-t04-037",

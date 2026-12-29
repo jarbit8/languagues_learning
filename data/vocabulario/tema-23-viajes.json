@@ -7,21 +7,24 @@
       "es": "viaje",
       "texto": "trip",
       "ejemplo": "I had a good trip.",
-      "pron": "TRIP"
+      "pron": "TRIP",
+      "ipa": "/trɪp/"
     },
     {
       "id": "a1-t23-004",
       "es": "vuelo",
       "texto": "flight",
       "ejemplo": "My flight is at eight.",
-      "pron": "FLAIT"
+      "pron": "FLAIT",
+      "ipa": "/flaɪt/"
     },
     {
       "id": "a1-t23-006",
       "es": "pasaporte",
       "texto": "passport",
       "ejemplo": "Here is my passport.",
-      "pron": "PAS-port"
+      "pron": "PAS-port",
+      "ipa": "/ˈpæspɔːrt/"
     },
     {
       "id": "a1-t23-007",
@@ -29,6 +32,7 @@
       "texto": "luggage",
       "ejemplo": "My luggage is heavy.",
       "pron": "LA-guich",
+      "ipa": "/ˈlʌɡɪdʒ/",
       "tambien": "bags — en el aeropuerto se oye mas"
     },
     {
@@ -36,7 +40,8 @@
       "es": "maleta",
       "texto": "suitcase",
       "ejemplo": "I packed my suitcase.",
-      "pron": "SUT-keis"
+      "pron": "SUT-keis",
+      "ipa": "/ˈsuːtkeɪs/"
     },
     {
       "id": "a1-t23-011",
@@ -44,6 +49,7 @@
       "texto": "reservation",
       "ejemplo": "I have a reservation.",
       "pron": "re-ser-VEI-shon",
+      "ipa": "/ˌrezərˈveɪʃən/",
       "tambien": "booking — más británico, aunque sale en las webs de viajes"
     },
     {
@@ -62,14 +68,16 @@
       "es": "quedarse",
       "texto": "to stay",
       "ejemplo": "I stay three days.",
-      "pron": "tu STEI"
+      "pron": "tu STEI",
+      "ipa": "/steɪ/"
     },
     {
       "id": "a1-t23-017",
       "es": "al extranjero",
       "texto": "abroad",
       "ejemplo": "I want to go abroad.",
-      "pron": "a-BRAD"
+      "pron": "a-BRAD",
+      "ipa": "/əˈbrɔːd/"
     },
     {
       "id": "a1-t23-018",
@@ -77,6 +85,7 @@
       "texto": "vacation",
       "ejemplo": "I am on vacation.",
       "pron": "vei-KEI-shon",
+      "ipa": "/veɪˈkeɪʃən/",
       "tambien": "holiday es la británica; allá holiday es un feriado, no tus vacaciones"
     },
     {
@@ -84,7 +93,8 @@
       "es": "frontera",
       "texto": "border",
       "ejemplo": "We crossed the border.",
-      "pron": "BOR-der"
+      "pron": "BOR-der",
+      "ipa": "/ˈbɔːrdər/"
     },
     {
       "id": "a1-t23-020",
@@ -92,14 +102,16 @@
       "texto": "to pack",
       "literal": "empacar",
       "ejemplo": "I pack tonight.",
-      "pron": "tu PAK"
+      "pron": "tu PAK",
+      "ipa": "/pæk/"
     },
     {
       "id": "a1-t23-021",
       "es": "turista",
       "texto": "tourist",
       "ejemplo": "I am a tourist here.",
-      "pron": "TU-rist"
+      "pron": "TU-rist",
+      "ipa": "/ˈtʊrɪst/"
     },
     {
       "id": "a1-t23-022",
@@ -107,119 +119,138 @@
       "texto": "to fly",
       "literal": "volar",
       "ejemplo": "I fly to New York.",
-      "pron": "tu FLAI"
+      "pron": "tu FLAI",
+      "ipa": "/flaɪ/",
+      "pasado": "flew",
+      "participio": "flown"
     },
     {
       "id": "a1-t23-023",
       "es": "visa",
       "texto": "visa",
       "ejemplo": "I need a visa.",
-      "pron": "VI-sa"
+      "pron": "VI-sa",
+      "ipa": "/ˈviːzə/"
     },
     {
       "id": "a1-t23-024",
       "es": "aduana",
       "texto": "customs",
       "ejemplo": "We passed customs.",
-      "pron": "KAS-toms"
+      "pron": "KAS-toms",
+      "ipa": "/ˈkʌstəmz/"
     },
     {
       "id": "a1-t23-025",
       "es": "souvenir",
       "texto": "souvenir",
       "ejemplo": "I bought a souvenir.",
-      "pron": "su-ve-NIR"
+      "pron": "su-ve-NIR",
+      "ipa": "/ˌsuːvəˈnɪr/"
     },
     {
       "id": "a1-t23-026",
       "es": "guía",
       "texto": "guide",
       "ejemplo": "The guide is helpful.",
-      "pron": "GAID"
+      "pron": "GAID",
+      "ipa": "/ɡaɪd/"
     },
     {
       "id": "a1-t23-027",
       "es": "pasajero",
       "texto": "passenger",
       "ejemplo": "The passenger is waiting.",
-      "pron": "PA-sen-yer"
+      "pron": "PA-sen-yer",
+      "ipa": "/ˈpæsɪndʒər/"
     },
     {
       "id": "a1-t23-028",
       "es": "llegada",
       "texto": "arrival",
       "ejemplo": "The arrival is at noon.",
-      "pron": "a-RAI-val"
+      "pron": "a-RAI-val",
+      "ipa": "/əˈraɪvəl/"
     },
     {
       "id": "a1-t23-029",
       "es": "salida",
       "texto": "departure",
       "ejemplo": "The departure is early.",
-      "pron": "di-PAR-cher"
+      "pron": "di-PAR-cher",
+      "ipa": "/dɪˈpɑːrtʃər/"
     },
     {
       "id": "a1-t23-030",
       "es": "estadía",
       "texto": "stay",
       "ejemplo": "Have a nice stay!",
-      "pron": "STEI"
+      "pron": "STEI",
+      "ipa": "/steɪ/"
     },
     {
       "id": "a1-t23-031",
       "es": "inmigración",
       "texto": "immigration",
       "ejemplo": "We go through immigration at the airport.",
-      "pron": "i-mi-GREI-shon"
+      "pron": "i-mi-GREI-shon",
+      "ipa": "/ˌɪmɪˈɡreɪʃən/"
     },
     {
       "id": "a1-t23-032",
       "es": "residente permanente",
       "texto": "permanent resident",
       "ejemplo": "I want to be a permanent resident.",
-      "pron": "PER-ma-nent RE-si-dent"
+      "pron": "PER-ma-nent RE-si-dent",
+      "ipa": "/ˈpɜːrmənənt ˈrezɪdənt/"
     },
     {
       "id": "a1-t23-033",
       "es": "asiento",
       "texto": "seat",
       "ejemplo": "My seat is number ten.",
-      "pron": "SIT"
+      "pron": "SIT",
+      "ipa": "/siːt/"
     },
     {
       "id": "a1-t23-034",
       "es": "puerta de embarque",
       "texto": "gate",
       "ejemplo": "The gate is over there.",
-      "pron": "GUÉIT"
+      "pron": "GUÉIT",
+      "ipa": "/ɡeɪt/"
     },
     {
       "id": "a1-t23-035",
       "es": "retraso",
       "texto": "delay",
       "ejemplo": "There is a delay.",
-      "pron": "di-LÉI"
+      "pron": "di-LÉI",
+      "ipa": "/dɪˈleɪ/"
     },
     {
       "id": "a1-t23-036",
       "es": "aterrizar",
       "texto": "to land",
       "ejemplo": "The plane lands at six.",
-      "pron": "tu LAND"
+      "pron": "tu LAND",
+      "ipa": "/lænd/"
     },
     {
       "id": "a1-t23-037",
       "es": "reservar",
       "texto": "to book",
       "ejemplo": "I book a hotel.",
-      "pron": "tu BUK"
+      "pron": "tu BUK",
+      "ipa": "/bʊk/"
     },
     {
       "id": "a1-t23-038",
       "es": "pase de abordar",
       "texto": "boarding pass",
       "ejemplo": "Here is my boarding pass.",
-      "pron": "BOR-ding pas"
+      "pron": "BOR-ding pas",
+      "ipa": "/ˈbɔːrdɪŋ pæs/"
     }
   ]
 }

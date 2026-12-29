@@ -4,16 +4,46 @@
     {
       "titulo": "Entrevista para programador en Toronto",
       "lineas": [
-        { "hablante": "Ana", "texto": "Good morning, Paul! Thank you for coming to the interview." },
-        { "hablante": "Paul", "texto": "Good morning, Ana! I looked forward to meeting you." },
-        { "hablante": "Ana", "texto": "I read your resume. Could you tell me about your experience?" },
-        { "hablante": "Paul", "texto": "Sure! I worked as a programmer for three years and led a team." },
-        { "hablante": "Ana", "texto": "Great. What is your biggest strength in an office?" },
-        { "hablante": "Paul", "texto": "I am organized and reliable, and good at working with clients." },
-        { "hablante": "Ana", "texto": "Can you speak other languages with our Spanish clients?" },
-        { "hablante": "Paul", "texto": "Yes, I am fluent in Spanish and English, and know a little French." },
-        { "hablante": "Ana", "texto": "You are a great fit! Will you be able to start next Monday?" },
-        { "hablante": "Paul", "texto": "Yes, I can start Monday! Please let me know soon." }
+        {
+          "hablante": "Ana",
+          "texto": "Good morning, Paul! Thank you for coming to the interview."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Good morning, Ana! I looked forward to meeting you."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I read your resume. Could you tell me about your experience?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Sure! I worked as a programmer for three years and led a team."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Great. What is your biggest strength in an office?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "I am organized and reliable, and good at working with clients."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Can you speak other languages with our Spanish clients?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, I am fluent in Spanish and English, and know a little French."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "You are a great fit! Will you be able to start next Monday?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, I can start Monday! Please let me know soon."
+        }
       ],
       "preguntas": [
         {
@@ -28,14 +58,18 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul says he is fluent in Spanish and English.",
-          "respuesta": "true"
+          "enunciado": "Paul says he cannot start until next month.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When will Paul be able to start the new job?",
           "respuesta": "next Monday",
-          "aceptadas": ["monday", "on monday", "next monday"]
+          "aceptadas": [
+            "monday",
+            "on monday",
+            "next monday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -49,36 +83,71 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul says he cannot start until next month.",
-          "respuesta": "false"
+          "enunciado": "Paul says he is fluent in Spanish and English.",
+          "respuesta": "true"
         }
       ]
     },
     {
       "titulo": "Preparando el currículum para prácticas",
       "lineas": [
-        { "hablante": "Laura", "texto": "Ben, did you finish your resume to apply for the intern job?" },
-        { "hablante": "Ben", "texto": "Yes, Laura! Could you check it before I email the employer?" },
-        { "hablante": "Laura", "texto": "Of course! Your computer science skills and grades look strong." },
-        { "hablante": "Ben", "texto": "Thanks! I feel nervous about the interview question on my weakness." },
-        { "hablante": "Laura", "texto": "What are you going to say is your weakness?" },
-        { "hablante": "Ben", "texto": "Two years ago, I couldn't speak calmly in big meetings, so I practice weekly." },
-        { "hablante": "Laura", "texto": "Smart answer! Also, say that you are punctual and hardworking." },
-        { "hablante": "Ben", "texto": "Could I write about my part-time job at the university library?" },
-        { "hablante": "Laura", "texto": "Yes, write it! It shows you can handle customers and keep a schedule." },
-        { "hablante": "Ben", "texto": "Awesome! I will send my resume tonight." }
+        {
+          "hablante": "Laura",
+          "texto": "Ben, did you finish your resume to apply for the intern job?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes, Laura! Could you check it before I email the employer?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Of course! Your computer science skills and grades look strong."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Thanks! I feel nervous about the interview question on my weakness."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "What are you going to say is your weakness?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Two years ago, I couldn't speak calmly in big meetings, so I practice weekly."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Smart answer! Also, say that you are punctual and hardworking."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Could I write about my part-time job at the university library?"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Yes, write it! It shows you can handle customers and keep a schedule."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Awesome! I will send my resume tonight."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Ben is applying for a manager job at a bank.",
-          "respuesta": "false"
+          "enunciado": "Laura tells Ben to say that he is punctual and hardworking.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Ben have a part-time job?",
           "respuesta": "the library",
-          "aceptadas": ["library", "university library", "the university library", "at the library"]
+          "aceptadas": [
+            "library",
+            "university library",
+            "the university library",
+            "at the library"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -102,31 +171,65 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Laura tells Ben to say that he is punctual and hardworking.",
-          "respuesta": "true"
+          "enunciado": "Ben is applying for a manager job at a bank.",
+          "respuesta": "false"
         }
       ]
     },
     {
       "titulo": "Ascenso laboral y trabajo remoto",
       "lineas": [
-        { "hablante": "Emma", "texto": "Lucas, guess what? I got promoted to office manager this morning!" },
-        { "hablante": "Lucas", "texto": "Congratulations, Emma! You worked so hard for that promotion!" },
-        { "hablante": "Emma", "texto": "Thank you! I also got a raise and better health benefits." },
-        { "hablante": "Lucas", "texto": "Awesome! What will you be in charge of now?" },
-        { "hablante": "Emma", "texto": "I will manage six employees, train interns, and lead Monday meetings." },
-        { "hablante": "Lucas", "texto": "Will you still be able to do remote work from home?" },
-        { "hablante": "Emma", "texto": "Yes! I can work from home on Tuesdays and Thursdays." },
-        { "hablante": "Lucas", "texto": "Remote work is convenient! You will save time and bus money." },
-        { "hablante": "Emma", "texto": "Right! I look forward to leading the team." },
-        { "hablante": "Lucas", "texto": "Let's celebrate with coffee after your shift today!" }
+        {
+          "hablante": "Emma",
+          "texto": "Lucas, guess what? I got promoted to office manager this morning!"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Congratulations, Emma! You worked so hard for that promotion!"
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Thank you! I also got a raise and better health benefits."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Awesome! What will you be in charge of now?"
+        },
+        {
+          "hablante": "Emma",
+          "texto": "I will manage six employees, train interns, and lead Monday meetings."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Will you still be able to do remote work from home?"
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Yes! I can work from home on Tuesdays and Thursdays."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Remote work is convenient! You will save time and bus money."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Right! I look forward to leading the team."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Let's celebrate with coffee after your shift today!"
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "How many employees will Emma manage in her new job?",
           "respuesta": "six",
-          "aceptadas": ["6", "six employees", "6 employees"]
+          "aceptadas": [
+            "6",
+            "six employees",
+            "6 employees"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -145,8 +248,8 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Emma has to go to the office five days every week.",
-          "respuesta": "false"
+          "enunciado": "Emma can do remote work from home on Tuesdays and Thursdays.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -163,16 +266,46 @@
     {
       "titulo": "Turnos de medio tiempo y horas extra",
       "lineas": [
-        { "hablante": "Maria", "texto": "Hi, Joel! Are you still working the afternoon shift at the hotel?" },
-        { "hablante": "Joel", "texto": "No, I changed to the morning shift from seven to noon." },
-        { "hablante": "Maria", "texto": "Smart! Is it a part-time or full-time job?" },
-        { "hablante": "Joel", "texto": "Part-time, twenty hours a week. I couldn't work full-time during classes." },
-        { "hablante": "Maria", "texto": "Can you handle all the hotel guests in the morning?" },
-        { "hablante": "Joel", "texto": "Yes, I am good at talking to tourists in two languages." },
-        { "hablante": "Maria", "texto": "Did your manager ask you to work overtime last weekend?" },
-        { "hablante": "Joel", "texto": "Yes, on Saturday, but I couldn't because I had a math exam." },
-        { "hablante": "Maria", "texto": "Was your manager angry about that?" },
-        { "hablante": "Joel", "texto": "No! My coworker Carlos was able to take my extra hours." }
+        {
+          "hablante": "Maria",
+          "texto": "Hi, Joel! Are you still working the afternoon shift at the hotel?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "No, I changed to the morning shift from seven to noon."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Smart! Is it a part-time or full-time job?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Part-time, twenty hours a week. I couldn't work full-time during classes."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Can you handle all the hotel guests in the morning?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Yes, I am good at talking to tourists in two languages."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Did your manager ask you to work overtime last weekend?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Yes, on Saturday, but I couldn't because I had a math exam."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Was your manager angry about that?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "No! My coworker Carlos was able to take my extra hours."
+        }
       ],
       "preguntas": [
         {
@@ -199,7 +332,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many hours a week does Joel work?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty hours", "20 hours"]
+          "aceptadas": [
+            "20",
+            "twenty hours",
+            "20 hours"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -216,16 +353,46 @@
     {
       "titulo": "Dejando un empleo por una mejor oportunidad",
       "lineas": [
-        { "hablante": "Sofia", "texto": "Lee, did you really quit your old job at the store?" },
-        { "hablante": "Lee", "texto": "Yes, Sofia! Last Friday was my last day there." },
-        { "hablante": "Sofia", "texto": "Why did you quit? You worked there for two years." },
-        { "hablante": "Lee", "texto": "The employer never gave raises, and we worked overtime every weekend." },
-        { "hablante": "Sofia", "texto": "That is really hard! Did you find a new job?" },
-        { "hablante": "Lee", "texto": "Yes! A modern computer company hired me yesterday as a full-time employee." },
-        { "hablante": "Sofia", "texto": "Awesome! How did you get hired so quickly?" },
-        { "hablante": "Lee", "texto": "I showed them I can fix computers fast and handle hard deadlines." },
-        { "hablante": "Sofia", "texto": "Do you have to know everything on your first day?" },
-        { "hablante": "Lee", "texto": "No, a friendly manager will train me for two weeks!" }
+        {
+          "hablante": "Sofia",
+          "texto": "Lee, did you really quit your old job at the store?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes, Sofia! Last Friday was my last day there."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Why did you quit? You worked there for two years."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "The employer never gave raises, and we worked overtime every weekend."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "That is really hard! Did you find a new job?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes! A modern computer company hired me yesterday as a full-time employee."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Awesome! How did you get hired so quickly?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "I showed them I can fix computers fast and handle hard deadlines."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Do you have to know everything on your first day?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "No, a friendly manager will train me for two weeks!"
+        }
       ],
       "preguntas": [
         {
@@ -247,7 +414,12 @@
           "tipo": "completar_dato",
           "enunciado": "For how many weeks will the manager train Lee?",
           "respuesta": "two weeks",
-          "aceptadas": ["two", "2", "2 weeks", "for two weeks"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 weeks",
+            "for two weeks"
+          ]
         },
         {
           "tipo": "vf",
@@ -269,16 +441,46 @@
     {
       "titulo": "Coordinando antes de una fecha límite",
       "lineas": [
-        { "hablante": "Elena", "texto": "David, could you help with our client project? The deadline is Thursday." },
-        { "hablante": "David", "texto": "Sure, Elena! What do you need me to handle?" },
-        { "hablante": "Elena", "texto": "Could you answer three urgent client emails this morning?" },
-        { "hablante": "David", "texto": "No problem! I can finish them before eleven o'clock." },
-        { "hablante": "Elena", "texto": "Thanks! Will you be able to lead the nine o'clock meeting tomorrow?" },
-        { "hablante": "David", "texto": "Yes, I can lead it! Are you busy tomorrow morning?" },
-        { "hablante": "Elena", "texto": "Yes, I have to interview two people for our accountant team." },
-        { "hablante": "David", "texto": "Okay. What about training our new intern, Kate?" },
-        { "hablante": "Elena", "texto": "Could you train Kate after lunch? You are good at training interns." },
-        { "hablante": "David", "texto": "Happy to! Let me know if you need anything else." }
+        {
+          "hablante": "Elena",
+          "texto": "David, could you help with our client project? The deadline is Thursday."
+        },
+        {
+          "hablante": "David",
+          "texto": "Sure, Elena! What do you need me to handle?"
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Could you answer three urgent client emails this morning?"
+        },
+        {
+          "hablante": "David",
+          "texto": "No problem! I can finish them before eleven o'clock."
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Thanks! Will you be able to lead the nine o'clock meeting tomorrow?"
+        },
+        {
+          "hablante": "David",
+          "texto": "Yes, I can lead it! Are you busy tomorrow morning?"
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Yes, I have to interview two people for our accountant team."
+        },
+        {
+          "hablante": "David",
+          "texto": "Okay. What about training our new intern, Kate?"
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Could you train Kate after lunch? You are good at training interns."
+        },
+        {
+          "hablante": "David",
+          "texto": "Happy to! Let me know if you need anything else."
+        }
       ],
       "preguntas": [
         {
@@ -300,7 +502,9 @@
           "tipo": "completar_dato",
           "enunciado": "What is the name of the new intern David will train?",
           "respuesta": "Kate",
-          "aceptadas": ["kate"]
+          "aceptadas": [
+            "kate"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -314,8 +518,8 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "David says he can lead the nine o'clock meeting tomorrow.",
-          "respuesta": "true"
+          "enunciado": "David says he is too busy to answer the client emails or train Kate.",
+          "respuesta": "false"
         }
       ]
     }

@@ -24,7 +24,12 @@
           "tipo": "completar_dato",
           "enunciado": "How many dollars does Paul move into savings each month now?",
           "respuesta": "three hundred",
-          "aceptadas": ["300", "$300", "300 dollars", "three hundred dollars"]
+          "aceptadas": [
+            "300",
+            "$300",
+            "300 dollars",
+            "three hundred dollars"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +48,20 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul is saving money to buy a big house in Vancouver.",
-          "respuesta": "not given"
+          "enunciado": "Paul began moving three hundred dollars into his savings account every month.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day of the month does Paul move money into his savings account?",
           "respuesta": "first day",
-          "aceptadas": ["first", "the first", "the first day", "1st", "day one"]
+          "aceptadas": [
+            "first",
+            "the first",
+            "the first day",
+            "1st",
+            "day one"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +91,24 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paying your full credit card balance every month means you pay zero interest.",
-          "respuesta": "true"
+          "enunciado": "Canadian banks usually stay open until nine o'clock on Sundays.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How can you pay back a friend quickly from your phone without cash?",
           "respuesta": "bank transfer",
-          "aceptadas": ["transfer", "a transfer", "a bank transfer", "free bank transfer"]
+          "aceptadas": [
+            "transfer",
+            "a transfer",
+            "a bank transfer",
+            "free bank transfer"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Using an ATM from another bank is always free.",
-          "respuesta": "false"
+          "enunciado": "Paying your full credit card balance every month means you pay zero interest.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -106,14 +122,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Canadian banks usually stay open until nine o'clock on Sundays.",
-          "respuesta": "not given"
+          "enunciado": "Using an ATM from another bank is always free.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What does credit card debt have if you do not pay your full balance?",
           "respuesta": "high interest",
-          "aceptadas": ["interest", "very high interest"]
+          "aceptadas": [
+            "interest",
+            "very high interest"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +152,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Ana went to a French restaurant in Montreal with three classmates.",
-          "respuesta": "true"
+          "enunciado": "Ana and her classmates paid the restaurant bill using only cash.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How much did the pasta and salads cost on the menu before tax?",
           "respuesta": "eighty dollars",
-          "aceptadas": ["80", "eighty", "$80", "80 dollars"]
+          "aceptadas": [
+            "80",
+            "eighty",
+            "$80",
+            "80 dollars"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +178,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana and her classmates paid the restaurant bill using only cash.",
-          "respuesta": "false"
+          "enunciado": "Sofia is moving to Montreal next September to study engineering.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +193,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia is moving to Montreal next September to study engineering.",
-          "respuesta": "not given"
+          "enunciado": "Ana went to a French restaurant in Montreal with three classmates.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many dollars did the friends leave as a tip?",
           "respuesta": "fourteen",
-          "aceptadas": ["14", "$14", "14 dollars", "fourteen dollars"]
+          "aceptadas": [
+            "14",
+            "$14",
+            "14 dollars",
+            "fourteen dollars"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +225,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Maria lost more than forty dollars changing currency at the airport.",
-          "respuesta": "true"
+          "enunciado": "Maria visited three museums in Madrid with her cousin Elena.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +242,17 @@
           "tipo": "completar_dato",
           "enunciado": "Where did Maria change currency one week before her next trip?",
           "respuesta": "her bank",
-          "aceptadas": ["bank", "the bank", "at her bank", "at the bank"]
+          "aceptadas": [
+            "bank",
+            "the bank",
+            "at her bank",
+            "at the bank"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "On her next trip, Maria brought a lot of cash in her wallet for hotels.",
-          "respuesta": "false"
+          "enunciado": "Maria lost more than forty dollars changing currency at the airport.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +266,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria visited three museums in Madrid with her cousin Elena.",
-          "respuesta": "not given"
+          "enunciado": "On her next trip, Maria used a credit card without extra currency fees at hotels.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What currency did Maria buy for her trip to Spain?",
           "respuesta": "euros",
-          "aceptadas": ["euro", "the euro"]
+          "aceptadas": [
+            "euro",
+            "the euro"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +313,15 @@
           "tipo": "completar_dato",
           "enunciado": "What on the black lamp was badly broken?",
           "respuesta": "the switch",
-          "aceptadas": ["switch", "lamp switch"]
+          "aceptadas": [
+            "switch",
+            "lamp switch"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The big furniture store gave Ben a new black lamp on Sunday morning.",
-          "respuesta": "false"
+          "enunciado": "Ben also bought a new gray sofa at the neighborhood store.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +335,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben also bought a new gray sofa at the neighborhood store.",
-          "respuesta": "not given"
+          "enunciado": "The big furniture store gave Ben a new black lamp on Sunday morning.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many dollars did Ben save by buying the lamp at the neighborhood store?",
           "respuesta": "twenty-five",
-          "aceptadas": ["25", "$25", "25 dollars", "twenty-five dollars"]
+          "aceptadas": [
+            "25",
+            "$25",
+            "25 dollars",
+            "twenty-five dollars"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +367,17 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Elena and Lucas saved four thousand dollars before buying the car.",
-          "respuesta": "true"
+          "enunciado": "Elena and Lucas put three thousand dollars on their credit card.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which Canadian city do Elena and Lucas live?",
           "respuesta": "Calgary",
-          "aceptadas": ["calgary", "in calgary"]
+          "aceptadas": [
+            "calgary",
+            "in calgary"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,8 +391,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Elena and Lucas put three thousand dollars on their credit card.",
-          "respuesta": "false"
+          "enunciado": "Elena and Lucas saved four thousand dollars before buying the car.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +413,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many months early did they pay back their bank loan?",
           "respuesta": "two",
-          "aceptadas": ["2", "two months", "2 months"]
+          "aceptadas": [
+            "2",
+            "two months",
+            "2 months"
+          ]
         },
         {
           "tipo": "opcion_multiple",

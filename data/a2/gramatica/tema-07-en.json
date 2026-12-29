@@ -294,5 +294,57 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Our new basement laundry room is ___ than the old one. (cozy)",
+      "respuesta": "cozier"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "That studio on the second floor is the ___ expensive place in the neighborhood. (menos, superlativo)",
+      "respuesta": "least"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "The living room is not ___ the hallway.",
+      "opciones": [
+        "as dark than",
+        "as bright as",
+        "so bright than"
+      ],
+      "respuesta": "as bright as"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Living within walking distance of work is ___ for my schedule.",
+      "opciones": [
+        "more better",
+        "the goodest",
+        "much better"
+      ],
+      "respuesta": "much better"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: este departamento amoblado es por lejos el mejor.",
+      "opciones": [
+        "This",
+        "furnished",
+        "apartment",
+        "is",
+        "by",
+        "far",
+        "the",
+        "best"
+      ],
+      "respuesta": "This furnished apartment is by far the best"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "My roommate's bedroom is more big than mine.",
+      "respuesta": "My roommate's bedroom is bigger than mine."
+    }
   ]
 }

@@ -557,6 +557,60 @@
           "texto": "You're welcome. See you tomorrow!"
         }
       ]
+    },
+    {
+      "titulo": "Examen · Edades y teléfonos",
+      "texto": "Hello! My name is Emma and I am twenty-five years old. My birthday is in October. My phone number is three, eight, five, zero, two, seven. I have all the numbers for all of us here. Lucas is twenty-nine years old, and his birthday is in January. His phone number is six, one, four, nine, zero, two. Claudia is forty-three and Diego is thirty-eight. Mr. Smith is sixty-five years old and Mrs. Smith is sixty-two. And Elena? Elena is seventeen! Her birthday is in June. Thank you very much! Have a nice day!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos años tiene Emma?",
+          "opciones": [
+            "twenty-five",
+            "twenty-nine",
+            "thirty-eight"
+          ],
+          "respuesta": "twenty-five"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El cumpleaños de Lucas es en enero.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuál es el primer número del teléfono de Emma?",
+          "respuesta": "three",
+          "aceptadas": [
+            "3"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia y Diego tienen el mismo cumpleaños.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos años tiene Mrs. Smith?",
+          "opciones": [
+            "sixty-five",
+            "forty-three",
+            "sixty-two"
+          ],
+          "respuesta": "sixty-two"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena tiene setenta años.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿En qué mes es el cumpleaños de Elena?",
+          "respuesta": "June"
+        }
+      ]
     }
   ]
 }

@@ -176,5 +176,55 @@
         14
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "My dad works ___ Thursday. (preposición de tiempo)",
+      "respuesta": "on"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Our office is very busy ___ summer. (preposición de tiempo)",
+      "respuesta": "in"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "¿Cuál es el ordinal de 2?",
+      "opciones": [
+        "twoth",
+        "two",
+        "second"
+      ],
+      "respuesta": "second"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I study with my friend ___ the weekend.",
+      "opciones": [
+        "in",
+        "on",
+        "to"
+      ],
+      "respuesta": "on"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: su cumpleaños es el cinco de octubre.",
+      "opciones": [
+        "Her",
+        "birthday",
+        "is",
+        "on",
+        "October",
+        "fifth"
+      ],
+      "respuesta": "Her birthday is on October fifth"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We are in Canada on winter.",
+      "respuesta": "We are in Canada in winter."
+    }
   ]
 }

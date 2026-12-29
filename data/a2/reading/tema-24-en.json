@@ -24,12 +24,15 @@
           "tipo": "completar_dato",
           "enunciado": "In which month is Joel going to take his official English language test?",
           "respuesta": "October",
-          "aceptadas": ["october", "in october"]
+          "aceptadas": [
+            "october",
+            "in october"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel already spoke fluent English before starting university in Arequipa.",
-          "respuesta": "false"
+          "enunciado": "Joel's younger sister is also moving to Toronto next month.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +46,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel's younger sister is also moving to Toronto next month.",
-          "respuesta": "not given"
+          "enunciado": "Joel already spoke fluent English before starting university in Arequipa.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "To which Canadian city is Joel flying next month on a work permit?",
           "respuesta": "Toronto",
-          "aceptadas": ["toronto"]
+          "aceptadas": [
+            "toronto"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +85,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The passage compares building language fluency to running a marathon.",
-          "respuesta": "true"
+          "enunciado": "You will always notice huge improvement in fluency after just one single week.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many new flashcards does the passage mention reviewing after dinner?",
           "respuesta": "ten",
-          "aceptadas": ["10", "ten flashcards", "10 flashcards"]
+          "aceptadas": [
+            "10",
+            "ten flashcards",
+            "10 flashcards"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -101,14 +110,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "You will always notice huge improvement in fluency after just one single week.",
-          "respuesta": "false"
+          "enunciado": "Most students in the text study with a group at the public library on weekends.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "After how many months of steady practice will your speaking sound clearer?",
           "respuesta": "six months",
-          "aceptadas": ["6", "six", "6 months"]
+          "aceptadas": [
+            "6",
+            "six",
+            "6 months"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -133,14 +146,17 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Ana just signed a full-time programmer job offer at a clean-energy company.",
-          "respuesta": "true"
+          "enunciado": "Ana felt completely confident ordering coffee on her first day in Vancouver.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which month is Ana going to take her official language test?",
           "respuesta": "December",
-          "aceptadas": ["december", "in december"]
+          "aceptadas": [
+            "december",
+            "in december"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +170,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana felt completely confident ordering coffee on her first day in Vancouver.",
-          "respuesta": "false"
+          "enunciado": "Ana just signed a full-time programmer job offer at a clean-energy company.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -171,7 +187,11 @@
           "tipo": "completar_dato",
           "enunciado": "When is Ana starting her new full-time job downtown?",
           "respuesta": "Monday morning",
-          "aceptadas": ["monday", "on monday", "on monday morning"]
+          "aceptadas": [
+            "monday",
+            "on monday",
+            "on monday morning"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -206,14 +226,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kevin moved from Colombia to Ottawa three years ago.",
-          "respuesta": "true"
+          "enunciado": "Kevin's manager gave him a big raise last December.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Kevin register for a free weekly speaking group?",
           "respuesta": "community center",
-          "aceptadas": ["the community center", "local community center"]
+          "aceptadas": [
+            "the community center",
+            "local community center"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -232,14 +255,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kevin's manager gave him a big raise last December.",
-          "respuesta": "not given"
+          "enunciado": "Kevin moved from Colombia to Ottawa three years ago.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Kevin listen to during his morning bus commute?",
           "respuesta": "Canadian podcasts",
-          "aceptadas": ["podcasts"]
+          "aceptadas": [
+            "podcasts"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +301,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many full practice tests should you take two weeks beforehand?",
           "respuesta": "two",
-          "aceptadas": ["2", "at least two", "two tests"]
+          "aceptadas": [
+            "2",
+            "at least two",
+            "two tests"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "You should stay up studying all night right before your official language test.",
-          "respuesta": "false"
+          "enunciado": "Registering for the official English test costs more than three hundred dollars.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -302,7 +331,12 @@
           "tipo": "completar_dato",
           "enunciado": "How many hours should you sleep the night before your official test?",
           "respuesta": "eight hours",
-          "aceptadas": ["8", "eight", "eight full hours", "8 hours"]
+          "aceptadas": [
+            "8",
+            "eight",
+            "eight full hours",
+            "8 hours"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -339,7 +373,11 @@
           "tipo": "completar_dato",
           "enunciado": "At what pace should you continue practicing from now on?",
           "respuesta": "own pace",
-          "aceptadas": ["your own pace", "at your own pace", "my own pace"]
+          "aceptadas": [
+            "your own pace",
+            "at your own pace",
+            "my own pace"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -365,7 +403,9 @@
           "tipo": "completar_dato",
           "enunciado": "Which country's daily life does the passage mention managing?",
           "respuesta": "Canada",
-          "aceptadas": ["canada"]
+          "aceptadas": [
+            "canada"
+          ]
         },
         {
           "tipo": "opcion_multiple",

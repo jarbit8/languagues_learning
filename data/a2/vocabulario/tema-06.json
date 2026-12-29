@@ -114,6 +114,7 @@
       "texto": "gift",
       "ejemplo": "Paul opened his birthday gifts after lunch.",
       "pron": "GIFT",
+      "ipa": "/ɡɪft/",
       "tambien": "present"
     },
     {
@@ -121,7 +122,8 @@
       "es": "torta / pastel",
       "texto": "cake",
       "ejemplo": "First we ate dinner, and after that we had birthday cake.",
-      "pron": "KEIK"
+      "pron": "KEIK",
+      "ipa": "/keɪk/"
     },
     {
       "id": "a2-t06-016",
@@ -257,6 +259,7 @@
       "texto": "after that",
       "ejemplo": "First we had dinner, and after that we watched the fireworks.",
       "pron": "AF-ter dat",
+      "ipa": "/ˈæftər ðæt/",
       "rapido": "af-ter-DAT"
     },
     {
@@ -265,6 +268,7 @@
       "texto": "at first",
       "ejemplo": "At first I was shy, but then I talked with everyone.",
       "pron": "at FERST",
+      "ipa": "/æt fɜːrst/",
       "nota": "Ideal para contrastar el inicio de un evento con el cierre (in the end)."
     },
     {
@@ -273,6 +277,7 @@
       "texto": "in the end",
       "ejemplo": "We got lost on the way, but in the end we arrived on time.",
       "pron": "in di END",
+      "ipa": "/ɪn ði end/",
       "rapido": "in-di-END"
     },
     {
@@ -281,6 +286,7 @@
       "texto": "right after",
       "ejemplo": "Right after the ceremony, we took family pictures.",
       "pron": "rait AF-ter",
+      "ipa": "/raɪt ˈæftər/",
       "rapido": "rai-DAF-ter"
     },
     {
@@ -289,6 +295,7 @@
       "texto": "Happy Birthday!",
       "ejemplo": "Happy Birthday, Lucas! Have a great day!",
       "pron": "JA-pi BERZ-dei",
+      "ipa": "/ˈhæpi ˈbɜːrθdeɪ/",
       "rapido": "ja-pi BERZ-dei"
     },
     {
@@ -307,6 +314,7 @@
       "literal": "hacer un deseo",
       "ejemplo": "Close your eyes, make a wish, and blow out the candles.",
       "pron": "meik a UISH",
+      "ipa": "/meɪk ə wɪʃ/",
       "rapido": "mei-ka UISH",
       "nota": "En inglés los deseos se 'hacen' (make), nunca se 'piden' (ask)."
     },
@@ -317,6 +325,7 @@
       "literal": "hacer un pan tostado",
       "ejemplo": "Let's make a toast to the bride and groom!",
       "pron": "meik a TOUST",
+      "ipa": "/meɪk ə toʊst/",
       "rapido": "mei-ka TOUST"
     },
     {
@@ -326,6 +335,7 @@
       "literal": "lanzar una fiesta",
       "ejemplo": "We threw a surprise party for Ana last Saturday.",
       "pron": "zrou a PAR-ti",
+      "ipa": "/θroʊ ə ˈpɑːrti/",
       "nota": "En pasado cambia a threw a party."
     },
     {
@@ -335,6 +345,7 @@
       "literal": "ponerse casado",
       "ejemplo": "My cousin got married in Vancouver last summer.",
       "pron": "guet MA-rid",
+      "ipa": "/ɡet ˈmerid/",
       "rapido": "ge-MA-rid",
       "nota": "En pasado: got married. Para decir con quién, usa 'to': got married to Carlos."
     },

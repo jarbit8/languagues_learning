@@ -209,5 +209,55 @@
     17
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "How ___ dollars does this shirt cost? (contable)",
+   "respuesta": "many"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "I don't have ___ cash in my wallet today. (incontable)",
+   "respuesta": "much"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "How ___ milk do we need from the supermarket?",
+   "opciones": [
+    "much",
+    "many",
+    "lots"
+   ],
+   "respuesta": "much"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "There are ___ customers at the checkout right now.",
+   "opciones": [
+    "much",
+    "a little",
+    "a lot of"
+   ],
+   "respuesta": "a lot of"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿puedo tener el recibo, por favor?",
+   "opciones": [
+    "Can",
+    "I",
+    "have",
+    "the",
+    "receipt",
+    "please"
+   ],
+   "respuesta": "Can I have the receipt please"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "We need buy bread at the market.",
+   "respuesta": "We need to buy bread at the market."
+  }
  ]
 }

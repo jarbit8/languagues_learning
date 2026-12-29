@@ -24,6 +24,7 @@
       "texto": "kid",
       "ejemplo": "When I was a kid, I loved soccer.",
       "pron": "KID",
+      "ipa": "/kɪd/",
       "tambien": "child (más formal; en EE.UU. y Canadá se oye mucho más kid)"
     },
     {
@@ -50,6 +51,7 @@
       "texto": "high school",
       "ejemplo": "Paul played basketball in high school.",
       "pron": "JAI skul",
+      "ipa": "/ˈhaɪ skuːl/",
       "nota": "En EE.UU. y Canadá cubre los últimos 4 años antes de la universidad."
     },
     {
@@ -65,7 +67,8 @@
       "es": "juguete",
       "texto": "toy",
       "ejemplo": "My favorite toy was a small red car.",
-      "pron": "TOI"
+      "pron": "TOI",
+      "ipa": "/tɔɪ/"
     },
     {
       "id": "a2-t02-009",
@@ -88,7 +91,8 @@
       "es": "cómic / historieta",
       "texto": "comic book",
       "ejemplo": "Ben read comic books in his bedroom.",
-      "pron": "KA-mik buk"
+      "pron": "KA-mik buk",
+      "ipa": "/ˈkɑːmɪk bʊk/"
     },
     {
       "id": "a2-t02-012",
@@ -154,7 +158,8 @@
       "es": "estricto",
       "texto": "strict",
       "ejemplo": "Our math teacher was very strict, but kind.",
-      "pron": "STRIKT"
+      "pron": "STRIKT",
+      "ipa": "/strɪkt/"
     },
     {
       "id": "a2-t02-020",
@@ -186,7 +191,8 @@
       "es": "desordenado",
       "texto": "messy",
       "ejemplo": "My bedroom was always messy when I was ten.",
-      "pron": "ME-si"
+      "pron": "ME-si",
+      "ipa": "/ˈmesi/"
     },
     {
       "id": "a2-t02-024",
@@ -260,6 +266,7 @@
       "literal": "años atrás",
       "ejemplo": "We lived in that house ten years ago.",
       "pron": "yirz a-GOU",
+      "ipa": "/jɪrz əˈɡoʊ/",
       "nota": "ago siempre va AL FINAL: ten years ago (nunca 'ago ten years')."
     },
     {
@@ -268,6 +275,7 @@
       "texto": "when I was a kid",
       "ejemplo": "When I was a kid, I drew animals every day.",
       "pron": "uen ai uas a KID",
+      "ipa": "/wen aɪ wəz ə kɪd/",
       "rapido": "we-nai-wa-za-KID"
     },
     {
@@ -277,6 +285,7 @@
       "literal": "atrás entonces",
       "ejemplo": "We didn't have phones or wifi back then.",
       "pron": "bak DEN",
+      "ipa": "/bæk ðen/",
       "rapido": "bak-DEN"
     },
     {
@@ -284,14 +293,16 @@
       "es": "en el pasado",
       "texto": "in the past",
       "ejemplo": "Life in our town was slower in the past.",
-      "pron": "in da PAST"
+      "pron": "in da PAST",
+      "ipa": "/ɪn ðə pæst/"
     },
     {
       "id": "a2-t02-034",
       "es": "en ese momento / por aquel entonces",
       "texto": "at that time",
       "ejemplo": "My brother was only five years old at that time.",
-      "pron": "at dat TAIM"
+      "pron": "at dat TAIM",
+      "ipa": "/æt ðæt taɪm/"
     },
     {
       "id": "a2-t02-035",
@@ -299,6 +310,7 @@
       "texto": "good old days",
       "ejemplo": "My grandfather loves talking about the good old days.",
       "pron": "gud ould DEIZ",
+      "ipa": "/ɡʊd oʊld deɪz/",
       "rapido": "gu-doul DEIZ"
     },
     {
@@ -307,6 +319,7 @@
       "texto": "best friend",
       "ejemplo": "Ana was my best friend in elementary school.",
       "pron": "best FREND",
+      "ipa": "/best frend/",
       "rapido": "bes FREND — la t casi desaparece",
       "tambien": "BFF (en chat)"
     },
@@ -327,6 +340,7 @@
       "texto": "not anymore",
       "ejemplo": "We don't live in that apartment anymore.",
       "pron": "nat e-ni-MOR",
+      "ipa": "/nɑːt ˌeniˈmɔːr/",
       "nota": "anymore va al final de la frase negativa: I don't live there anymore."
     },
     {
@@ -335,6 +349,7 @@
       "texto": "for a long time",
       "ejemplo": "We were classmates for a long time.",
       "pron": "for a long TAIM",
+      "ipa": "/fɔːr ə lɔːŋ taɪm/",
       "rapido": "fer a long TAIM"
     },
     {
@@ -343,6 +358,7 @@
       "texto": "I remember when",
       "ejemplo": "I remember when we went to the beach every summer.",
       "pron": "ai ri-MEM-ber uen",
+      "ipa": "/aɪ rɪˈmembər wen/",
       "rapido": "ai ri-MEM-ber wen"
     },
     {
@@ -351,6 +367,7 @@
       "texto": "growing up",
       "ejemplo": "Growing up in a small town was quiet and safe.",
       "pron": "GROU-ing AP",
+      "ipa": "/ˈɡroʊɪŋ ʌp/",
       "rapido": "grou-ing-AP"
     },
     {
@@ -359,6 +376,7 @@
       "texto": "all the time",
       "ejemplo": "My cousins and I hung out in the backyard all the time.",
       "pron": "ol da TAIM",
+      "ipa": "/ɔːl ðə taɪm/",
       "rapido": "ol-da-TAIM"
     }
   ]

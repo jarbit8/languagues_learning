@@ -196,14 +196,18 @@ for (const niv of NIVELES) {
   for (const { archivo, pack } of packsEn(niv.base, niv.prefijo, 'gramatica', (f) => f.endsWith('-en.json'))) {
     const gTema = niv.offset + pack.tema
     pack.ejemplos.forEach((e, i) => push(archivo, gTema, `ejemplo ${i + 1}`, e.frase))
-    pack.ejercicios.forEach((e, i) => {
-      if (e.tipo !== 'traducir' && e.tipo !== 'ordenar') {
-        push(archivo, gTema, `ejercicio ${i + 1} enunciado`, sinParentesis(e.enunciado))
-      }
-      ;(e.opciones ?? []).forEach((o, j) =>
-        push(archivo, gTema, `ejercicio ${i + 1} opción ${j + 1}`, o))
-      push(archivo, gTema, `ejercicio ${i + 1} respuesta`, e.respuesta)
-    })
+    const revisarEjs = (lista, pref) => {
+      ;(lista ?? []).forEach((e, i) => {
+        if (e.tipo !== 'traducir' && e.tipo !== 'ordenar') {
+          push(archivo, gTema, `${pref} ${i + 1} enunciado`, sinParentesis(e.enunciado))
+        }
+        ;(e.opciones ?? []).forEach((o, j) =>
+          push(archivo, gTema, `${pref} ${i + 1} opción ${j + 1}`, o))
+        push(archivo, gTema, `${pref} ${i + 1} respuesta`, e.respuesta)
+      })
+    }
+    revisarEjs(pack.ejercicios, 'ejercicio')
+    revisarEjs(pack.ejerciciosExamen, 'ejercicioExamen')
   }
   for (const { archivo, pack } of packsEn(niv.base, niv.prefijo, 'listening', (f) => f.endsWith('-en.json'))) {
     const gTema = niv.offset + pack.tema

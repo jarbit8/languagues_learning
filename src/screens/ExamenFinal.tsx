@@ -1,16 +1,24 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Concepto, NivelCurso, Pregunta } from '../types'
+import { claveScopeUid } from '../db'
 import {
   construirVocabFinal,
   construirVocabFinalRepresentativo,
   construirGramaticaFinal,
   construirListeningFinal,
-  construirReadingFinal
+  construirReadingFinal,
+  type ModoExamenFinal
 } from '../lib/examenFinal'
 import { conceptoPorId } from '../data/packs'
 import { preguntaSignificadoEscrito } from '../lib/preguntas'
 import { registrarResultado } from '../lib/srs'
-import { evaluarFinal, registrarExamenFinal } from '../lib/progreso'
+import {
+  evaluarFinal,
+  formatPct,
+  nuevoAttemptId,
+  porcentajeExacto,
+  registrarExamenFinal
+} from '../lib/progreso'
 import { reproducirDialogo, detener } from '../lib/listening'
 import ExamRunner, { type EstadoRunner } from '../components/ExamRunner'
 import PasoWriting from '../components/PasoWriting'
@@ -19,28 +27,27 @@ import { tareaFinal } from '../data/tareasSpeaking'
 import TextoLeible from '../components/TextoLeible'
 
 type Paso = 'intro' | 'vocab' | 'gramatica' | 'listening' | 'reading' | 'writing' | 'speaking' | 'resultado'
-type ModoVocab = 'representativo' | 'completo'
 
-const claveGuardado = (nivel: NivelCurso) => `idiomas:examenFinal:progreso:${nivel}`
+const claveGuardado = (nivel: NivelCurso) => `idiomas:examenFinal:progreso:${claveScopeUid()}:${nivel}`
 
 interface GuardadoFinal {
+  attemptId: string
+  modo: ModoExamenFinal
   paso: Paso
   enPreguntas?: boolean
+  piezaIdx?: number
+  acumPiezas?: { aciertos: number; total: number }
   notaVocab: number | null
   notaGramatica: number | null
   notasHab: { listening?: number; reading?: number; writing?: number; speaking?: number }
   vocabIds: string[]
   gramaticaPreguntas?: Pregunta[]
-  listeningPreguntas?: Pregunta[]
-  readingPreguntas?: Pregunta[]
-  runner?: { paso: Paso; estado: EstadoRunner }
+  runner?: { paso: Paso; piezaIdx?: number; estado: EstadoRunner }
 }
 
 function leerGuardado(nivel: NivelCurso): GuardadoFinal | null {
   try {
-    const crudo =
-      localStorage.getItem(claveGuardado(nivel)) ??
-      (nivel === 'A1' ? localStorage.getItem('idiomas:examenFinal:progreso') : null)
+    const crudo = localStorage.getItem(claveGuardado(nivel))
     if (!crudo) return null
     const g = JSON.parse(crudo) as GuardadoFinal
     if (!g || g.paso === 'intro' || g.paso === 'resultado') return null
@@ -61,7 +68,6 @@ function escribirGuardado(nivel: NivelCurso, g: GuardadoFinal) {
 function borrarGuardado(nivel: NivelCurso) {
   try {
     localStorage.removeItem(claveGuardado(nivel))
-    if (nivel === 'A1') localStorage.removeItem('idiomas:examenFinal:progreso')
   } catch {
     // noop
   }
@@ -92,14 +98,23 @@ export default function ExamenFinal({
   const previo = useMemo(() => leerGuardado(nivel), [nivel])
 
   const [paso, setPaso] = useState<Paso>('intro')
-  const [modoVocab, setModoVocab] = useState<ModoVocab>('representativo')
+  const [modo, setModo] = useState<ModoExamenFinal>(previo?.modo ?? 'intensivo')
   const [notaVocab, setNotaVocab] = useState<number | null>(null)
   const [notaGramatica, setNotaGramatica] = useState<number | null>(null)
   const [notasHab, setNotasHab] = useState<{ listening?: number; reading?: number; writing?: number; speaking?: number }>({})
+  const [aprobadoFinal, setAprobadoFinal] = useState(false)
+
+  // Listening y Reading secuenciales pieza por pieza (escuchas 1 diálogo → respondes sus preguntas).
+  const [piezaIdx, setPiezaIdx] = useState(0)
   const [enPreguntas, setEnPreguntas] = useState(false)
-  const [runnerRestaurado, setRunnerRestaurado] = useState<{ paso: Paso; estado: EstadoRunner } | undefined>(undefined)
+  const [acumPiezas, setAcumPiezas] = useState({ aciertos: 0, total: 0 })
+
+  const [runnerRestaurado, setRunnerRestaurado] = useState<
+    { paso: Paso; piezaIdx?: number; estado: EstadoRunner } | undefined
+  >(undefined)
   const [semilla, setSemilla] = useState(0)
-  const ultimoRunnerRef = useRef<{ paso: Paso; estado: EstadoRunner } | undefined>(undefined)
+  const ultimoRunnerRef = useRef<{ paso: Paso; piezaIdx?: number; estado: EstadoRunner } | undefined>(undefined)
+  const attemptIdRef = useRef<string>(previo?.attemptId ?? nuevoAttemptId('final'))
 
   const [vocabPreguntas, setVocabPreguntas] = useState<Pregunta[]>(() => {
     if (previo?.vocabIds?.length) {
@@ -121,53 +136,55 @@ export default function ExamenFinal({
 
   const gramaticaPreguntas = useMemo(() => {
     if (previo?.gramaticaPreguntas?.length && semilla === 0) return previo.gramaticaPreguntas
-    return construirGramaticaFinal(40, nivel)
+    return construirGramaticaFinal(modo === 'intensivo' ? 24 : 40, nivel)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [semilla, nivel])
+  }, [semilla, nivel, modo])
 
-  const listening = useMemo(() => {
-    const base = construirListeningFinal(nivel)
-    if (previo?.listeningPreguntas?.length && semilla === 0) {
-      return { dialogos: base.dialogos, preguntas: previo.listeningPreguntas }
-    }
-    return base
+  const listening = useMemo(
+    () => construirListeningFinal(nivel, modo),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [semilla, nivel])
+    [semilla, nivel, modo]
+  )
 
-  const reading = useMemo(() => {
-    const base = construirReadingFinal(nivel)
-    if (previo?.readingPreguntas?.length && semilla === 0) {
-      return { textos: base.textos, preguntas: previo.readingPreguntas }
-    }
-    return base
+  const reading = useMemo(
+    () => construirReadingFinal(nivel, modo),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [semilla, nivel])
+    [semilla, nivel, modo]
+  )
 
-  function persistir(seccion: Paso, enPreg: boolean, runner?: { paso: Paso; estado: EstadoRunner }) {
+  function persistir(
+    seccion: Paso,
+    enPreg: boolean,
+    idxP: number,
+    acum: { aciertos: number; total: number },
+    runner?: { paso: Paso; piezaIdx?: number; estado: EstadoRunner }
+  ) {
     escribirGuardado(nivel, {
+      attemptId: attemptIdRef.current,
+      modo,
       paso: seccion,
       enPreguntas: enPreg,
+      piezaIdx: idxP,
+      acumPiezas: acum,
       notaVocab,
       notaGramatica,
       notasHab,
       vocabIds,
       gramaticaPreguntas,
-      listeningPreguntas: listening.preguntas,
-      readingPreguntas: reading.preguntas,
       runner: runner?.paso === seccion ? runner : undefined
     })
   }
 
   useEffect(() => {
     if (paso === 'intro' || paso === 'resultado') return
-    persistir(paso, enPreguntas, ultimoRunnerRef.current)
+    persistir(paso, enPreguntas, piezaIdx, acumPiezas, ultimoRunnerRef.current)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [paso, enPreguntas, notaVocab, notaGramatica, notasHab, vocabIds, gramaticaPreguntas, listening, reading])
+  }, [paso, enPreguntas, piezaIdx, acumPiezas, notaVocab, notaGramatica, notasHab, vocabIds, gramaticaPreguntas, modo])
 
-  function guardarAvanceSeccion(seccion: Paso, estado: EstadoRunner) {
-    const r = { paso: seccion, estado }
+  function guardarAvanceSeccion(seccion: Paso, estado: EstadoRunner, idxP?: number) {
+    const r = { paso: seccion, piezaIdx: idxP, estado }
     ultimoRunnerRef.current = r
-    persistir(seccion, enPreguntas, r)
+    persistir(seccion, enPreguntas, idxP ?? piezaIdx, acumPiezas, r)
   }
 
   function pausar() {
@@ -177,35 +194,40 @@ export default function ExamenFinal({
 
   function reanudarPrevio() {
     if (!previo) return
+    attemptIdRef.current = previo.attemptId || nuevoAttemptId('final')
+    setModo(previo.modo ?? 'intensivo')
     setNotaVocab(previo.notaVocab)
     setNotaGramatica(previo.notaGramatica)
     setNotasHab(previo.notasHab ?? {})
-    const tieneSorteo =
-      previo.paso === 'vocab' ||
-      (previo.paso === 'gramatica' && !!previo.gramaticaPreguntas?.length) ||
-      (previo.paso === 'listening' && !!previo.listeningPreguntas?.length) ||
-      (previo.paso === 'reading' && !!previo.readingPreguntas?.length)
-    const runnerValido = tieneSorteo ? previo.runner : undefined
+    setPiezaIdx(previo.piezaIdx ?? 0)
+    setAcumPiezas(previo.acumPiezas ?? { aciertos: 0, total: 0 })
+    const runnerValido = previo.runner?.paso === previo.paso ? previo.runner : undefined
     ultimoRunnerRef.current = runnerValido
     setRunnerRestaurado(runnerValido)
     if (previo.paso === 'listening' || previo.paso === 'reading') {
-      setEnPreguntas(Boolean(previo.enPreguntas && runnerValido?.paso === previo.paso))
+      setEnPreguntas(Boolean(previo.enPreguntas && runnerValido?.piezaIdx === (previo.piezaIdx ?? 0)))
     }
     setPaso(previo.paso)
   }
 
-  async function iniciarExamen(modo: ModoVocab) {
+  async function iniciarExamen(m: ModoExamenFinal) {
     borrarGuardado(nivel)
+    attemptIdRef.current = nuevoAttemptId('final')
     ultimoRunnerRef.current = undefined
+    setModo(m)
     setNotaVocab(null)
     setNotaGramatica(null)
     setNotasHab({})
+    setPiezaIdx(0)
+    setAcumPiezas({ aciertos: 0, total: 0 })
     setRunnerRestaurado(undefined)
     setEnPreguntas(false)
     const preguntas =
-      modo === 'representativo'
-        ? await construirVocabFinalRepresentativo(nivel, 200)
-        : construirVocabFinal(nivel)
+      m === 'intensivo'
+        ? await construirVocabFinalRepresentativo(nivel, 100)
+        : m === 'exhaustivo'
+          ? await construirVocabFinalRepresentativo(nivel, 200)
+          : construirVocabFinal(nivel)
     setVocabPreguntas(preguntas)
     setSemilla((s) => s + 1)
     setPaso('vocab')
@@ -216,38 +238,26 @@ export default function ExamenFinal({
     ultimoRunnerRef.current = undefined
     setRunnerRestaurado(undefined)
     setEnPreguntas(false)
+    setPiezaIdx(0)
+    setAcumPiezas({ aciertos: 0, total: 0 })
     setPaso(siguiente)
   }
 
   if (paso === 'intro') {
-    const totalPrevio =
-      previo?.paso === 'vocab'
-        ? vocabPreguntas.length
-        : previo?.paso === 'gramatica'
-          ? gramaticaPreguntas.length
-          : previo?.paso === 'listening'
-            ? listening.preguntas.length
-            : previo?.paso === 'reading'
-              ? reading.preguntas.length
-              : 0
-    const idxPrevio =
-      previo && previo.runner && previo.runner.paso === previo.paso ? previo.runner.estado.idx : undefined
-
     return (
       <div className="flex flex-col gap-4">
         <h1 className="text-2xl font-extrabold tracking-tight">Examen final {nivel}</h1>
         <div className="tarjeta flex flex-col gap-2 text-sm">
           <p>
-            Vocabulario del nivel + {gramaticaPreguntas.length} ejercicios de gramática de los 24 temas + las 4
-            habilidades en versión extendida.
+            Vocabulario balanceado de los 5 bloques + gramática de los 24 temas + las 4 habilidades (Listening y Reading
+            pieza por pieza).
           </p>
           <p>
-            Corte estricto: <b>85% vocabulario</b>, <b>80% gramática</b>, <b>mín. 70% en cada destreza</b> y{' '}
+            Corte estricto sin redondeo: <b>85% vocabulario</b>, <b>80% gramática</b>, <b>mín. 70% en cada destreza</b> y{' '}
             <b>80% promedio en habilidades</b>.
           </p>
           <p className="text-xs text-emerald-600 dark:text-emerald-400">
-            ✨ Con autoguardado: puedes pausar en cualquier momento (o dividirlo en 2 días) y retomar exactamente donde
-            ibas.
+            ✨ Con autoguardado por cuenta: puedes pausar en cualquier momento y retomar exactamente donde ibas.
           </p>
         </div>
 
@@ -256,19 +266,14 @@ export default function ExamenFinal({
             <div>
               <p className="text-sm font-extrabold text-indigo-600 dark:text-indigo-300">⏸️ Tienes un intento en pausa</p>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Sección: <b className="uppercase">{previo.paso}</b>
-                {idxPrevio !== undefined && totalPrevio > 0
-                  ? idxPrevio >= totalPrevio
-                    ? ` · ${totalPrevio}/${totalPrevio} (por cerrar)`
-                    : ` · pregunta ${idxPrevio + 1}/${totalPrevio}`
-                  : ''}
+                Sección: <b className="uppercase">{previo.paso}</b> · modalidad <b>{previo.modo ?? 'intensivo'}</b>
               </p>
             </div>
             <button onClick={reanudarPrevio} className="btn-primary">
               ▶️ Reanudar donde iba
             </button>
             <button
-              onClick={() => void iniciarExamen(modoVocab)}
+              onClick={() => void iniciarExamen(modo)}
               className="btn bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200"
             >
               🔄 Descartar pausa y empezar de cero
@@ -277,23 +282,39 @@ export default function ExamenFinal({
         )}
 
         <div className="tarjeta flex flex-col gap-2">
-          <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Modalidad de vocabulario</p>
+          <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Modalidad del examen final</p>
           <div className="grid grid-cols-1 gap-2">
             <button
-              onClick={() => setModoVocab('representativo')}
+              onClick={() => setModo('intensivo')}
               className={`rounded-xl px-3 py-2 text-left text-xs ring-1 transition ${
-                modoVocab === 'representativo'
+                modo === 'intensivo'
                   ? 'bg-indigo-50 text-indigo-900 ring-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-100'
                   : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800/60 dark:text-slate-300 dark:ring-white/10'
               }`}
             >
-              <p className="font-bold">⚡ Representativo · 200 palabras (Recomendado)</p>
-              <p className="mt-0.5 opacity-80">Balanceadas por bloque priorizando tus palabras más débiles (~65 min).</p>
+              <p className="font-bold">⚡ Intensivo · Recomendado (~2 h)</p>
+              <p className="mt-0.5 opacity-80">
+                100 palabras (5 bloques + débiles), 24 gramática (1 por tema), 3 diálogos, 3 lecturas, 1 Writing, 1
+                Speaking.
+              </p>
             </button>
             <button
-              onClick={() => setModoVocab('completo')}
+              onClick={() => setModo('exhaustivo')}
               className={`rounded-xl px-3 py-2 text-left text-xs ring-1 transition ${
-                modoVocab === 'completo'
+                modo === 'exhaustivo'
+                  ? 'bg-indigo-50 text-indigo-900 ring-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-100'
+                  : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800/60 dark:text-slate-300 dark:ring-white/10'
+              }`}
+            >
+              <p className="font-bold">🎯 Exhaustivo · 200 palabras</p>
+              <p className="mt-0.5 opacity-80">
+                200 palabras balanceadas, 40 gramática, 6 diálogos, 6 lecturas, 1 Writing, 1 Speaking.
+              </p>
+            </button>
+            <button
+              onClick={() => setModo('completo')}
+              className={`rounded-xl px-3 py-2 text-left text-xs ring-1 transition ${
+                modo === 'completo'
                   ? 'bg-indigo-50 text-indigo-900 ring-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-100'
                   : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800/60 dark:text-slate-300 dark:ring-white/10'
               }`}
@@ -305,7 +326,7 @@ export default function ExamenFinal({
         </div>
 
         {!previo && (
-          <button onClick={() => void iniciarExamen(modoVocab)} className="btn-primary">
+          <button onClick={() => void iniciarExamen(modo)} className="btn-primary">
             Empezar examen final {nivel}
           </button>
         )}
@@ -327,7 +348,7 @@ export default function ExamenFinal({
           onAvance={(est) => guardarAvanceSeccion('vocab', est)}
           onAnswer={onAnswerVocab}
           onFinish={(aciertos, total) => {
-            setNotaVocab(Math.round((aciertos / total) * 100))
+            setNotaVocab(porcentajeExacto(aciertos, total))
             avanzarSeccion('gramatica')
           }}
         />
@@ -343,12 +364,12 @@ export default function ExamenFinal({
           key={`${paso}-${semilla}`}
           preguntas={gramaticaPreguntas}
           etiqueta={`Gramática final ${nivel}`}
-          tiempoSegundos={gramaticaPreguntas.length * 45}
+          tiempoSegundos={gramaticaPreguntas.length * 40}
           ocultarPistas
           estadoInicial={runnerRestaurado?.paso === 'gramatica' ? runnerRestaurado.estado : undefined}
           onAvance={(est) => guardarAvanceSeccion('gramatica', est)}
           onFinish={(aciertos, total) => {
-            setNotaGramatica(Math.round((aciertos / total) * 100))
+            setNotaGramatica(porcentajeExacto(aciertos, total))
             avanzarSeccion('listening')
           }}
         />
@@ -357,21 +378,41 @@ export default function ExamenFinal({
   }
 
   if (paso === 'listening') {
+    const pieza = listening.bloquesPreguntas[piezaIdx]
+    if (!pieza) {
+      setNotasHab((n) => ({ ...n, listening: porcentajeExacto(acumPiezas.aciertos, acumPiezas.total) }))
+      avanzarSeccion('reading')
+      return null
+    }
     if (enPreguntas) {
       return (
         <div className="flex flex-col gap-4">
           <BarraPausa onPausar={pausar} />
           <ExamRunner
-            key={`${paso}-${semilla}`}
-            preguntas={listening.preguntas}
-            etiqueta={`Listening final ${nivel}`}
-            tiempoSegundos={listening.preguntas.length * 30}
+            key={`listening-${piezaIdx}-${semilla}`}
+            preguntas={pieza.preguntas}
+            etiqueta={`Listening final ${nivel} · Diálogo ${piezaIdx + 1}/${listening.bloquesPreguntas.length}`}
+            tiempoSegundos={pieza.preguntas.length * 30}
             ocultarPistas
-            estadoInicial={runnerRestaurado?.paso === 'listening' ? runnerRestaurado.estado : undefined}
-            onAvance={(est) => guardarAvanceSeccion('listening', est)}
+            estadoInicial={
+              runnerRestaurado?.paso === 'listening' && runnerRestaurado.piezaIdx === piezaIdx
+                ? runnerRestaurado.estado
+                : undefined
+            }
+            onAvance={(est) => guardarAvanceSeccion('listening', est, piezaIdx)}
             onFinish={(aciertos, total) => {
-              setNotasHab((n) => ({ ...n, listening: Math.round((aciertos / total) * 100) }))
-              avanzarSeccion('reading')
+              detener()
+              const nextAcum = { aciertos: acumPiezas.aciertos + aciertos, total: acumPiezas.total + total }
+              if (piezaIdx + 1 >= listening.bloquesPreguntas.length) {
+                setNotasHab((n) => ({ ...n, listening: porcentajeExacto(nextAcum.aciertos, nextAcum.total) }))
+                avanzarSeccion('reading')
+              } else {
+                ultimoRunnerRef.current = undefined
+                setRunnerRestaurado(undefined)
+                setAcumPiezas(nextAcum)
+                setPiezaIdx(piezaIdx + 1)
+                setEnPreguntas(false)
+              }
             }}
           />
         </div>
@@ -380,58 +421,93 @@ export default function ExamenFinal({
     return (
       <div className="flex flex-col gap-4">
         <BarraPausa onPausar={pausar} />
-        <h1 className="text-2xl font-extrabold tracking-tight">Listening final {nivel}</h1>
-        {listening.dialogos.map((d, i) => (
-          <div key={`${d.tema}-${i}`} className="tarjeta flex flex-col gap-3">
-            <h3 className="font-bold">{d.titulo}</h3>
-            <button onClick={() => reproducirDialogo(d.lineas, d.tema, {})} className="btn-primary self-start">
-              🔊 Escuchar
-            </button>
-          </div>
-        ))}
-        <button onClick={() => setEnPreguntas(true)} className="btn-primary">
-          Responder preguntas ({listening.preguntas.length})
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          Listening final {nivel} ({piezaIdx + 1}/{listening.bloquesPreguntas.length})
+        </h1>
+        <div className="tarjeta flex flex-col gap-3">
+          <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+            Diálogo {piezaIdx + 1} de {listening.bloquesPreguntas.length}
+          </p>
+          <h3 className="font-bold">{pieza.dialogo.titulo}</h3>
+          <button
+            onClick={() => reproducirDialogo(pieza.dialogo.lineas, pieza.dialogo.tema, { nivel })}
+            className="btn-primary self-start"
+          >
+            🔊 Escuchar diálogo {piezaIdx + 1}
+          </button>
+        </div>
+        <button
+          onClick={() => {
+            detener()
+            setEnPreguntas(true)
+          }}
+          className="btn-primary"
+        >
+          Responder preguntas ({pieza.preguntas.length})
         </button>
       </div>
     )
   }
 
   if (paso === 'reading') {
-    const textos = reading.textos.map((t, i) => (
-      <div key={i} className="tarjeta flex flex-col gap-2">
-        <h3 className="font-bold">{t.titulo}</h3>
-        <TextoLeible texto={t} />
+    const pieza = reading.bloquesPreguntas[piezaIdx]
+    if (!pieza) {
+      setNotasHab((n) => ({ ...n, reading: porcentajeExacto(acumPiezas.aciertos, acumPiezas.total) }))
+      avanzarSeccion('writing')
+      return null
+    }
+    const tarjetaTexto = (
+      <div className="tarjeta flex flex-col gap-2">
+        <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+          Lectura {piezaIdx + 1} de {reading.bloquesPreguntas.length}
+        </p>
+        <h3 className="font-bold">{pieza.texto.titulo}</h3>
+        <TextoLeible texto={pieza.texto} />
       </div>
-    ))
+    )
     if (enPreguntas) {
       return (
         <div className="flex flex-col gap-4">
           <BarraPausa onPausar={pausar} />
           <ExamRunner
-            key={`${paso}-${semilla}`}
-            preguntas={reading.preguntas}
-            etiqueta={`Reading final ${nivel}`}
-            tiempoSegundos={reading.preguntas.length * 40}
+            key={`reading-${piezaIdx}-${semilla}`}
+            preguntas={pieza.preguntas}
+            etiqueta={`Reading final ${nivel} · Lectura ${piezaIdx + 1}/${reading.bloquesPreguntas.length}`}
+            tiempoSegundos={pieza.preguntas.length * 40}
             ocultarPistas
-            estadoInicial={runnerRestaurado?.paso === 'reading' ? runnerRestaurado.estado : undefined}
-            onAvance={(est) => guardarAvanceSeccion('reading', est)}
+            estadoInicial={
+              runnerRestaurado?.paso === 'reading' && runnerRestaurado.piezaIdx === piezaIdx
+                ? runnerRestaurado.estado
+                : undefined
+            }
+            onAvance={(est) => guardarAvanceSeccion('reading', est, piezaIdx)}
             onFinish={(aciertos, total) => {
-              setNotasHab((n) => ({ ...n, reading: Math.round((aciertos / total) * 100) }))
-              avanzarSeccion('writing')
+              const nextAcum = { aciertos: acumPiezas.aciertos + aciertos, total: acumPiezas.total + total }
+              if (piezaIdx + 1 >= reading.bloquesPreguntas.length) {
+                setNotasHab((n) => ({ ...n, reading: porcentajeExacto(nextAcum.aciertos, nextAcum.total) }))
+                avanzarSeccion('writing')
+              } else {
+                ultimoRunnerRef.current = undefined
+                setRunnerRestaurado(undefined)
+                setAcumPiezas(nextAcum)
+                setPiezaIdx(piezaIdx + 1)
+                setEnPreguntas(false)
+              }
             }}
           />
-          <h2 className="text-sm font-bold uppercase tracking-wide text-slate-400">Los textos</h2>
-          {textos}
+          {tarjetaTexto}
         </div>
       )
     }
     return (
       <div className="flex flex-col gap-4">
         <BarraPausa onPausar={pausar} />
-        <h1 className="text-2xl font-extrabold tracking-tight">Reading final {nivel}</h1>
-        {textos}
+        <h1 className="text-2xl font-extrabold tracking-tight">
+          Reading final {nivel} ({piezaIdx + 1}/{reading.bloquesPreguntas.length})
+        </h1>
+        {tarjetaTexto}
         <button onClick={() => setEnPreguntas(true)} className="btn-primary">
-          Responder preguntas ({reading.preguntas.length})
+          Responder preguntas ({pieza.preguntas.length})
         </button>
       </div>
     )
@@ -446,9 +522,11 @@ export default function ExamenFinal({
           temaConsigna={20}
           tema={24}
           nivel={nivel}
+          oficial
+          notaMinima={70}
           meta={`si aprueba el examen final del nivel ${nivel}`}
-          onDone={(promedio) => {
-            setNotasHab((n) => ({ ...n, writing: promedio }))
+          onDone={(nota) => {
+            setNotasHab((n) => ({ ...n, writing: nota }))
             avanzarSeccion('speaking')
           }}
         />
@@ -465,6 +543,7 @@ export default function ExamenFinal({
           tarea={tareaFinal()}
           tema={24}
           nivel={nivel}
+          notaMinima={70}
           meta={`si ya está listo para dar por terminado el nivel ${nivel}`}
           onDone={async (nota) => {
             const habilidades = { ...notasHab, speaking: nota }
@@ -475,7 +554,7 @@ export default function ExamenFinal({
     )
   }
 
-  const { promedioHabilidades: notaHabilidadesFinal, aprobado } = evaluarFinal(
+  const { promedioHabilidades: notaHabilidadesFinal } = evaluarFinal(
     notaVocab ?? 0,
     notaGramatica ?? 0,
     notasHab
@@ -492,11 +571,11 @@ export default function ExamenFinal({
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-extrabold tracking-tight">Resultado — Examen final {nivel}</h1>
       <div className="tarjeta flex flex-col items-center gap-2 py-8">
-        <span className={`text-5xl font-black ${aprobado ? 'text-emerald-500' : 'text-rose-500'}`}>
-          {aprobado ? '¡Certificado! 🎓' : 'Aún no'}
+        <span className={`text-5xl font-black ${aprobadoFinal ? 'text-emerald-500' : 'text-rose-500'}`}>
+          {aprobadoFinal ? '¡Certificado! 🎓' : 'Aún no'}
         </span>
         <span className="text-center text-sm text-slate-500 dark:text-slate-400">
-          Promedio habilidades: {notaHabilidadesFinal}% (mín. 80%)
+          Promedio habilidades: {formatPct(notaHabilidadesFinal)} (mín. 80%)
         </span>
       </div>
       <div className="tarjeta grid grid-cols-2 gap-3 text-center text-sm">
@@ -504,12 +583,12 @@ export default function ExamenFinal({
           <div key={nombre}>
             <p className="text-slate-500 dark:text-slate-400">{nombre}</p>
             <p className={`text-xl font-bold ${(nota ?? 0) >= minimo ? 'text-emerald-500' : 'text-rose-500'}`}>
-              {nota ?? 0}%
+              {formatPct(nota)}
             </p>
           </div>
         ))}
       </div>
-      {aprobado ? (
+      {aprobadoFinal ? (
         <p className="tarjeta text-center text-sm text-emerald-600 dark:text-emerald-400">
           {nivel === 'A1'
             ? 'Nivel A1 certificado. ¡Nivel A2 desbloqueado! 🎓🚀'
@@ -531,7 +610,14 @@ export default function ExamenFinal({
     borrarGuardado(nivel)
     ultimoRunnerRef.current = undefined
     setNotasHab(habilidades)
-    await registrarExamenFinal(notaVocab ?? 0, notaGramatica ?? 0, habilidades, nivel)
+    const ok = await registrarExamenFinal(
+      notaVocab ?? 0,
+      notaGramatica ?? 0,
+      habilidades,
+      nivel,
+      attemptIdRef.current
+    )
+    setAprobadoFinal(ok)
     setPaso('resultado')
   }
 }

@@ -14,7 +14,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time did Ana wake up on Saturday?",
           "respuesta": "nine thirty",
-          "aceptadas": ["9:30", "at nine thirty", "at 9:30", "half past nine"]
+          "aceptadas": [
+            "9:30",
+            "at nine thirty",
+            "at 9:30",
+            "half past nine"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +48,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia went to a concert on Sunday night.",
-          "respuesta": "not given"
+          "enunciado": "Ana stayed in on Sunday instead of going downtown.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What snack did Ana eat on Sunday afternoon?",
           "respuesta": "popcorn",
-          "aceptadas": ["some popcorn"]
+          "aceptadas": [
+            "some popcorn"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +87,20 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul stayed at the mall for three hours.",
-          "respuesta": "false"
+          "enunciado": "Paul's cousins live near a lake.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did Paul meet up with Lee and Ben?",
           "respuesta": "four o'clock",
-          "aceptadas": ["4:00", "four", "4", "at four", "at four o'clock"]
+          "aceptadas": [
+            "4:00",
+            "four",
+            "4",
+            "at four",
+            "at four o'clock"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -106,14 +119,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul's cousins live near a lake.",
-          "respuesta": "not given"
+          "enunciado": "Paul stayed at the mall for three hours.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Paul and his friends eat after bowling?",
           "respuesta": "cheese pizza",
-          "aceptadas": ["pizza", "a cheese pizza", "a large cheese pizza"]
+          "aceptadas": [
+            "pizza",
+            "a cheese pizza",
+            "a large cheese pizza"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -150,7 +167,9 @@
           "tipo": "completar_dato",
           "enunciado": "What did Laura cook for lunch on Saturday?",
           "respuesta": "vegetable soup",
-          "aceptadas": ["soup"]
+          "aceptadas": [
+            "soup"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -176,7 +195,9 @@
           "tipo": "completar_dato",
           "enunciado": "What did Laura buy at the market?",
           "respuesta": "fruit",
-          "aceptadas": ["fresh fruit"]
+          "aceptadas": [
+            "fresh fruit"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -206,19 +227,21 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Emma spent two hours at the history museum.",
-          "respuesta": "true"
+          "enunciado": "Ben and Emma bought a song from the young man.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Emma eat at the café?",
           "respuesta": "a salad",
-          "aceptadas": ["salad"]
+          "aceptadas": [
+            "salad"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Emma paid twenty dollars for the concert.",
-          "respuesta": "false"
+          "enunciado": "Ben and Emma spent two hours at the history museum.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +255,20 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Emma bought a song from the young man.",
-          "respuesta": "not given"
+          "enunciado": "Ben and Emma went to a free concert outdoors near the park.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did they get back home?",
           "respuesta": "six o'clock",
-          "aceptadas": ["six", "6", "6:00", "at six", "at six o'clock"]
+          "aceptadas": [
+            "six",
+            "6",
+            "6:00",
+            "at six",
+            "at six o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -261,7 +290,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time did Maria get up on Sunday?",
           "respuesta": "seven thirty",
-          "aceptadas": ["7:30", "at seven thirty", "at 7:30", "half past seven"]
+          "aceptadas": [
+            "7:30",
+            "at seven thirty",
+            "at 7:30",
+            "half past seven"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -280,8 +314,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria's uncle cooked the meat and chicken.",
-          "respuesta": "false"
+          "enunciado": "Maria's grandmother brought sweet bread to lunch.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +329,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria's grandmother brought sweet bread to lunch.",
-          "respuesta": "not given"
+          "enunciado": "Maria's uncle cooked the meat and chicken.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did everyone leave?",
           "respuesta": "at seven",
-          "aceptadas": ["seven", "7", "7:00", "seven o'clock"]
+          "aceptadas": [
+            "seven",
+            "7",
+            "7:00",
+            "seven o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -339,12 +378,14 @@
           "tipo": "completar_dato",
           "enunciado": "Who did Lucas go to the beach with on Sunday?",
           "respuesta": "his brother",
-          "aceptadas": ["brother"]
+          "aceptadas": [
+            "brother"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas won all the bowling games.",
-          "respuesta": "not given"
+          "enunciado": "Sofia slept in until ten on Saturday.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -358,14 +399,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia slept in until ten on Saturday.",
-          "respuesta": "true"
+          "enunciado": "Lucas won all the bowling games.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Sofia do one small errand on Sunday?",
           "respuesta": "the pharmacy",
-          "aceptadas": ["pharmacy", "at the pharmacy"]
+          "aceptadas": [
+            "pharmacy",
+            "at the pharmacy"
+          ]
         },
         {
           "tipo": "opcion_multiple",

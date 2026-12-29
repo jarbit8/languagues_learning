@@ -10,14 +10,20 @@ function contarPalabras(texto: string): number {
 }
 
 // Escribir UNA consigna: textarea + contador + CORRECCIÓN POR IA con rúbrica numérica (0-100)
-// y pegado rápido de la respuesta de la IA para extraer puntaje e importar ERRORES_PARA_GUARDAR
-// automáticamente al cuaderno personal de errores.
+// y pegado rápido de la respuesta de la IA para extraer puntaje e importar ERRORES_PARA_GUARDAR.
+// En modalidad `oficial` (exámenes de tema, bloque y final):
+//   - exige mínimo real de palabras antes de enviar (impide entregar 1 sola palabra),
+//   - oculta la respuesta modelo antes de cerrar la calificación,
+//   - exige registrar un puntaje explícito 0–100 (pegado de la IA o ingresado) en lugar de un
+//     botón "LISTO" gratuito con 85%.
 export function EscribirConsigna({
   pack,
   tema,
   dia = 1,
   meta,
   nivel = 'A1',
+  oficial = false,
+  notaMinima = 75,
   onDone
 }: {
   pack: ConsignaWriting
@@ -25,6 +31,8 @@ export function EscribirConsigna({
   dia?: 1 | 2
   meta: string
   nivel?: NivelCurso
+  oficial?: boolean
+  notaMinima?: number
   onDone: (nota: number, aprobado: boolean) => void
 }) {
   const [texto, setTexto] = useState('')
@@ -34,6 +42,13 @@ export function EscribirConsigna({
   const [avisoImport, setAvisoImport] = useState<string | null>(null)
 
   const palabras = contarPalabras(texto)
+  const minEnvio = oficial ? Math.max(10, Math.floor(pack.minPalabras * 0.7)) : 1
+  const puedeEnviar = palabras >= minEnvio
+
+  const puntajeNumerico =
+    puntajeManual.trim() !== '' && Number.isFinite(Number(puntajeManual))
+      ? Math.min(100, Math.max(0, Math.round(Number(puntajeManual))))
+      : null
 
   async function aplicarRespuestaIA() {
     const { puntaje, aprobado } = parsearEvaluacionEscritura(respuestaIA)
@@ -43,16 +58,20 @@ export function EscribirConsigna({
     if (puntaje !== undefined) partes.push(`Puntaje detectado: ${puntaje}%`)
     if (aprobado !== undefined) partes.push(aprobado ? 'LISTO ✅' : 'AÚN NO ⏳')
     if (guardados > 0) partes.push(`${guardados} ${guardados === 1 ? 'error guardado' : 'errores guardados'} en tu cuaderno`)
-    setAvisoImport(partes.length ? partes.join(' · ') : 'No detecté PUNTAJE ni ERRORES_PARA_GUARDAR; elige abajo manualmente.')
+    setAvisoImport(
+      partes.length ? partes.join(' · ') : 'No detecté PUNTAJE ni ERRORES_PARA_GUARDAR; ingresa tu puntaje de la rúbrica abajo.'
+    )
   }
 
-  async function concluir(notaBase: number, aprobado: boolean) {
+  async function concluir(notaBase: number, aprobadoBase: boolean) {
     if (respuestaIA.trim()) await guardarErroresImportados(respuestaIA)
-    const parsed = Number(puntajeManual)
-    const nota = puntajeManual.trim() !== '' && Number.isFinite(parsed)
-      ? Math.min(100, Math.max(0, Math.round(parsed)))
-      : notaBase
-    onDone(nota, aprobado)
+    if (oficial) {
+      if (puntajeNumerico === null) return
+      onDone(puntajeNumerico, puntajeNumerico >= notaMinima)
+      return
+    }
+    const nota = puntajeNumerico !== null ? puntajeNumerico : notaBase
+    onDone(nota, aprobadoBase)
   }
 
   if (enviado) {
@@ -64,12 +83,16 @@ export function EscribirConsigna({
         />
 
         <div className="tarjeta flex flex-col gap-2 text-sm">
-          <p className="font-semibold">Pegar respuesta de la IA (opcional · importa errores y puntaje)</p>
+          <p className="font-semibold">
+            {oficial
+              ? 'Pegar corrección de la IA o registrar puntaje oficial (obligatorio)'
+              : 'Pegar respuesta de la IA (opcional · importa errores y puntaje)'}
+          </p>
           <textarea
             value={respuestaIA}
             onChange={(e) => setRespuestaIA(e.target.value)}
             rows={4}
-            placeholder="Pega aquí la corrección de la IA para guardar tus errores automáticamente y leer tu puntaje…"
+            placeholder="Pega aquí la corrección de la IA para leer PUNTAJE: NN/100 y guardar tus errores automáticamente…"
             className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
           />
           <div className="flex items-center gap-2">
@@ -96,31 +119,54 @@ export function EscribirConsigna({
           {avisoImport && <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">{avisoImport}</p>}
         </div>
 
-        <div className="tarjeta flex flex-col gap-2 text-sm">
-          <p className="font-semibold">Respuesta modelo</p>
-          <p className="italic text-slate-600 dark:text-slate-300">{pack.respuestaModelo}</p>
-          <p className="text-xs text-slate-400">
-            Míralo después de la corrección, no antes: es una forma de decirlo, no la única.
-          </p>
-        </div>
+        {!oficial && (
+          <div className="tarjeta flex flex-col gap-2 text-sm">
+            <p className="font-semibold">Respuesta modelo</p>
+            <p className="italic text-slate-600 dark:text-slate-300">{pack.respuestaModelo}</p>
+            <p className="text-xs text-slate-400">
+              Míralo después de la corrección, no antes: es una forma de decirlo, no la única.
+            </p>
+          </div>
+        )}
 
         <div className="tarjeta flex flex-col gap-2">
-          <p className="text-sm font-semibold">¿Qué veredicto te dio la IA?</p>
-          <button onClick={() => void concluir(85, true)} className="btn bg-emerald-500 text-white">
-            LISTO ✅ · me aprobó {puntajeManual ? `(${puntajeManual}%)` : ''}
-          </button>
-          <button
-            onClick={() => void concluir(50, false)}
-            className="btn bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200"
-          >
-            AÚN NO ⏳ · lo vuelvo a escribir {puntajeManual ? `(${puntajeManual}%)` : ''}
-          </button>
-          <button
-            onClick={() => setEnviado(false)}
-            className="self-center text-sm text-slate-500 underline dark:text-slate-400"
-          >
-            ← Corregir mi texto y volver a mandarlo
-          </button>
+          {oficial ? (
+            <>
+              <p className="text-sm font-semibold">Registrar calificación oficial de Writing</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Pega la respuesta de la IA arriba (o ingresa el puntaje exacto de la rúbrica 0–100 que te dio). Mínimo
+                para esta sección: {notaMinima}%.
+              </p>
+              <button
+                onClick={() => void concluir(0, false)}
+                disabled={puntajeNumerico === null}
+                className="btn-primary disabled:opacity-40"
+              >
+                {puntajeNumerico !== null
+                  ? `Confirmar nota de Writing (${puntajeNumerico}%)`
+                  : 'Ingresa o pega el puntaje de la IA para continuar'}
+              </button>
+            </>
+          ) : (
+            <>
+              <p className="text-sm font-semibold">¿Qué veredicto te dio la IA?</p>
+              <button onClick={() => void concluir(85, true)} className="btn bg-emerald-500 text-white">
+                LISTO ✅ · me aprobó {puntajeManual ? `(${puntajeManual}%)` : ''}
+              </button>
+              <button
+                onClick={() => void concluir(50, false)}
+                className="btn bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200"
+              >
+                AÚN NO ⏳ · lo vuelvo a escribir {puntajeManual ? `(${puntajeManual}%)` : ''}
+              </button>
+              <button
+                onClick={() => setEnviado(false)}
+                className="self-center text-sm text-slate-500 underline dark:text-slate-400"
+              >
+                ← Corregir mi texto y volver a mandarlo
+              </button>
+            </>
+          )}
         </div>
       </div>
     )
@@ -143,9 +189,10 @@ export function EscribirConsigna({
             : 'text-slate-500 dark:text-slate-400'
         }`}
       >
-        {palabras} palabras (objetivo: {pack.minPalabras}-{pack.maxPalabras})
+        {palabras} palabras (objetivo: {pack.minPalabras}-{pack.maxPalabras}
+        {oficial && palabras < minEnvio ? ` · mínimo para entregar: ${minEnvio}` : ''})
       </p>
-      <button onClick={() => setEnviado(true)} disabled={palabras === 0} className="btn-primary disabled:opacity-40">
+      <button onClick={() => setEnviado(true)} disabled={!puedeEnviar} className="btn-primary disabled:opacity-40">
         Enviar a corregir
       </button>
     </div>
@@ -157,16 +204,31 @@ export default function PasoWriting({
   tema,
   meta,
   nivel = 'A1',
+  oficial = true,
+  notaMinima = 65,
   onDone
 }: {
   temaConsigna: number
   tema: number
   meta: string
   nivel?: NivelCurso
+  oficial?: boolean
+  notaMinima?: number
   onDone: (nota: number, aprobado: boolean) => void
 }) {
   const consigna = consignaSinUsar(temaConsigna, nivel)
   if (!consigna) return null
 
-  return <EscribirConsigna pack={consigna} tema={tema} dia={2} meta={meta} nivel={nivel} onDone={onDone} />
+  return (
+    <EscribirConsigna
+      pack={consigna}
+      tema={tema}
+      dia={2}
+      meta={meta}
+      nivel={nivel}
+      oficial={oficial}
+      notaMinima={notaMinima}
+      onDone={onDone}
+    />
+  )
 }

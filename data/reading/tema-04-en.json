@@ -276,6 +276,63 @@
           ]
         }
       ]
+    },
+    {
+      "titulo": "Examen · Una familia grande",
+      "texto": "Noah lives in Montreal with his wife, Chloe. They are married and they have two children: one son and one daughter. Their son is a boy of ten, and their daughter is a baby girl of one. Noah's parents live in France. His father is sixty-one and his mother is fifty-eight. Noah has only one brother, Liam, and no sisters. Liam is single and lives in Toronto with his pet, a dog with the name Max. Noah's grandparents live in Spain. Both his uncle and his aunt are in Canada too, and Noah has three cousins there. Everyone in the family speaks French and English.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos hijos tienen Noah y Chloe?",
+          "opciones": [
+            "three children",
+            "two children",
+            "one child"
+          ],
+          "respuesta": "two children"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe es francesa.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántos años tiene el hijo de Noah?",
+          "respuesta": "ten",
+          "aceptadas": [
+            "10"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Liam está soltero.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Dónde viven los abuelos de Noah?",
+          "opciones": [
+            "in Montreal",
+            "in France",
+            "in Spain"
+          ],
+          "respuesta": "in Spain"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah tiene una hermana.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cuántos primos tiene Noah en Canadá?",
+          "respuesta": "three",
+          "aceptadas": [
+            "3"
+          ]
+        }
+      ]
     }
   ]
 }

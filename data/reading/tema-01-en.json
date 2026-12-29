@@ -651,6 +651,114 @@
           "texto": "Bye!"
         }
       ]
+    },
+    {
+      "titulo": "Examen · Conociendo a dos personas",
+      "texto": "Good afternoon! Excuse me, is Mrs. Smith here? Yes, Mrs. Smith is here. Hi! My name is Sarah. Hello, Sarah! I am Ben. Nice to meet you. Sorry, can you speak more slowly, please? No problem! My name is Ben. How are you, Sarah? I am fine, thank you. And you? Very well, thanks! Welcome, Mrs. Smith! Good afternoon, Ben. Nice to meet you! Thank you very much. You're welcome, Mrs. Smith! Excuse me, is Mr. Smith here too? Sorry, no. Mr. Smith is not here. No problem! See you later, Sarah. See you tomorrow, Mrs. Smith! Have a nice day, Ben! Take care! Goodbye, Ben!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿A quién busca Ben al principio?",
+          "opciones": [
+            "Mr. Smith",
+            "Mrs. Smith",
+            "Miss Sarah"
+          ],
+          "respuesta": "Mrs. Smith"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo se llama la primera mujer con la que habla Ben?",
+          "respuesta": "Sarah"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah y Mrs. Smith trabajan juntas.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué le pide Sarah a Ben?",
+          "opciones": [
+            "see you tomorrow",
+            "have a nice day",
+            "speak more slowly"
+          ],
+          "respuesta": "speak more slowly"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mr. Smith está allí con ellas.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué le responde Ben a Mrs. Smith cuando ella le da las gracias?",
+          "respuesta": "you're welcome",
+          "aceptadas": [
+            "youre welcome"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben dice que verá a Mrs. Smith mañana.",
+          "respuesta": "verdadero"
+        }
+      ],
+      "lineas": [
+        {
+          "hablante": "Ben",
+          "texto": "Good afternoon! Excuse me, is Mrs. Smith here?"
+        },
+        {
+          "hablante": "Sarah",
+          "texto": "Yes, Mrs. Smith is here. Hi! My name is Sarah."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Hello, Sarah! I am Ben. Nice to meet you."
+        },
+        {
+          "hablante": "Sarah",
+          "texto": "Sorry, can you speak more slowly, please?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "No problem! My name is Ben. How are you, Sarah?"
+        },
+        {
+          "hablante": "Sarah",
+          "texto": "I am fine, thank you. And you?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Very well, thanks! Welcome, Mrs. Smith!"
+        },
+        {
+          "hablante": "Mrs. Smith",
+          "texto": "Good afternoon, Ben. Nice to meet you! Thank you very much."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "You're welcome, Mrs. Smith! Excuse me, is Mr. Smith here too?"
+        },
+        {
+          "hablante": "Mrs. Smith",
+          "texto": "Sorry, no. Mr. Smith is not here."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "No problem! See you later, Sarah. See you tomorrow, Mrs. Smith!"
+        },
+        {
+          "hablante": "Sarah",
+          "texto": "Have a nice day, Ben! Take care!"
+        },
+        {
+          "hablante": "Mrs. Smith",
+          "texto": "Goodbye, Ben!"
+        }
+      ]
     }
   ]
 }

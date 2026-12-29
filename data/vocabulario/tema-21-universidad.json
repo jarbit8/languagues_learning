@@ -7,42 +7,48 @@
       "es": "universidad",
       "texto": "university",
       "ejemplo": "I study at the university.",
-      "pron": "yu-ni-VER-si-ti"
+      "pron": "yu-ni-VER-si-ti",
+      "ipa": "/ˌjuːnɪˈvɜːrsəti/"
     },
     {
       "id": "a1-t21-002",
       "es": "clase",
       "texto": "class",
       "ejemplo": "The class starts at nine.",
-      "pron": "KLAS"
+      "pron": "KLAS",
+      "ipa": "/klæs/"
     },
     {
       "id": "a1-t21-003",
       "es": "materia",
       "texto": "subject",
       "ejemplo": "My subject is difficult.",
-      "pron": "SAB-yekt"
+      "pron": "SAB-yekt",
+      "ipa": "/ˈsʌbdʒɪkt/"
     },
     {
       "id": "a1-t21-004",
       "es": "examen",
       "texto": "exam",
       "ejemplo": "I have an exam today.",
-      "pron": "ig-SAM"
+      "pron": "ig-SAM",
+      "ipa": "/ɪɡˈzæm/"
     },
     {
       "id": "a1-t21-006",
       "es": "nota (calificación)",
       "texto": "grade",
       "ejemplo": "I have a good grade.",
-      "pron": "GREID"
+      "pron": "GREID",
+      "ipa": "/ɡreɪd/"
     },
     {
       "id": "a1-t21-007",
       "es": "salón",
       "texto": "classroom",
       "ejemplo": "The classroom is big.",
-      "pron": "KLAS-rum"
+      "pron": "KLAS-rum",
+      "ipa": "/ˈklæsruːm/"
     },
     {
       "id": "a1-t21-008",
@@ -50,6 +56,7 @@
       "texto": "computer science",
       "ejemplo": "I study computer science.",
       "pron": "kom-PIU-ter SAI-ens",
+      "ipa": "/kəmˈpjuːtər ˈsaɪəns/",
       "nota": "Tu carrera."
     },
     {
@@ -58,6 +65,7 @@
       "texto": "math",
       "ejemplo": "Math is difficult.",
       "pron": "MAZ",
+      "ipa": "/mæθ/",
       "tambien": "maths, con s, es la británica"
     },
     {
@@ -65,7 +73,8 @@
       "es": "aprender",
       "texto": "to learn",
       "ejemplo": "I learn English.",
-      "pron": "tu LERN"
+      "pron": "tu LERN",
+      "ipa": "/lɜːrn/"
     },
     {
       "id": "a1-t21-011",
@@ -83,7 +92,8 @@
       "texto": "to pass",
       "literal": "pasar",
       "ejemplo": "I want to pass the exam.",
-      "pron": "tu PAS"
+      "pron": "tu PAS",
+      "ipa": "/pæs/"
     },
     {
       "id": "a1-t21-013",
@@ -91,21 +101,24 @@
       "texto": "to fail",
       "literal": "fallar",
       "ejemplo": "I don't want to fail.",
-      "pron": "tu FEIL"
+      "pron": "tu FEIL",
+      "ipa": "/feɪl/"
     },
     {
       "id": "a1-t21-014",
       "es": "difícil",
       "texto": "difficult",
       "ejemplo": "The exam is difficult.",
-      "pron": "DI-fi-kolt"
+      "pron": "DI-fi-kolt",
+      "ipa": "/ˈdɪfɪkəlt/"
     },
     {
       "id": "a1-t21-015",
       "es": "fácil",
       "texto": "easy",
       "ejemplo": "This subject is easy.",
-      "pron": "I-si"
+      "pron": "I-si",
+      "ipa": "/ˈiːzi/"
     },
     {
       "id": "a1-t21-016",
@@ -113,6 +126,7 @@
       "texto": "because",
       "ejemplo": "I study because I like it.",
       "pron": "bi-KAS",
+      "ipa": "/bɪˈkɔːz/",
       "rapido": "bi-KOZ y de ahi a KOZ ('cause)"
     },
     {
@@ -120,7 +134,8 @@
       "es": "entonces",
       "texto": "so",
       "ejemplo": "It's easy, so I like it.",
-      "pron": "SOU"
+      "pron": "SOU",
+      "ipa": "/soʊ/"
     },
     {
       "id": "a1-t21-018",
@@ -137,63 +152,72 @@
       "es": "carrera (título)",
       "texto": "degree",
       "ejemplo": "My degree is in computer science.",
-      "pron": "di-GRI"
+      "pron": "di-GRI",
+      "ipa": "/dɪˈɡriː/"
     },
     {
       "id": "a1-t21-021",
       "es": "pregunta",
       "texto": "question",
       "ejemplo": "I have a question.",
-      "pron": "KUES-chon"
+      "pron": "KUES-chon",
+      "ipa": "/ˈkwestʃən/"
     },
     {
       "id": "a1-t21-022",
       "es": "respuesta",
       "texto": "answer",
       "ejemplo": "The answer is easy.",
-      "pron": "AN-ser"
+      "pron": "AN-ser",
+      "ipa": "/ˈænsər/"
     },
     {
       "id": "a1-t21-023",
       "es": "ciencia",
       "texto": "science",
       "ejemplo": "I like science.",
-      "pron": "SAI-ens"
+      "pron": "SAI-ens",
+      "ipa": "/ˈsaɪəns/"
     },
     {
       "id": "a1-t21-024",
       "es": "historia",
       "texto": "history",
       "ejemplo": "History is interesting.",
-      "pron": "JIS-to-ri"
+      "pron": "JIS-to-ri",
+      "ipa": "/ˈhɪstəri/"
     },
     {
       "id": "a1-t21-025",
       "es": "compañero",
       "texto": "classmate",
       "ejemplo": "He is my classmate.",
-      "pron": "KLAS-meit"
+      "pron": "KLAS-meit",
+      "ipa": "/ˈklæsmeɪt/"
     },
     {
       "id": "a1-t21-027",
       "es": "apuntes",
       "texto": "notes",
       "ejemplo": "I take notes in class.",
-      "pron": "NOUTS"
+      "pron": "NOUTS",
+      "ipa": "/noʊts/"
     },
     {
       "id": "a1-t21-028",
       "es": "diccionario",
       "texto": "dictionary",
       "ejemplo": "The dictionary is on the table.",
-      "pron": "DIK-sho-ne-ri"
+      "pron": "DIK-sho-ne-ri",
+      "ipa": "/ˈdɪkʃəneri/"
     },
     {
       "id": "a1-t21-029",
       "es": "beca",
       "texto": "scholarship",
       "ejemplo": "I have a scholarship.",
-      "pron": "SKA-ler-ship"
+      "pron": "SKA-ler-ship",
+      "ipa": "/ˈskɑːlərʃɪp/"
     },
     {
       "id": "a1-t21-030",
@@ -201,6 +225,7 @@
       "texto": "to practice",
       "ejemplo": "I practice every day.",
       "pron": "tu PRAK-tis",
+      "ipa": "/ˈpræktɪs/",
       "tambien": "practise, con s, es como escriben el verbo en Canadá y Reino Unido"
     },
     {
@@ -208,28 +233,32 @@
       "es": "semestre",
       "texto": "semester",
       "ejemplo": "This semester is difficult.",
-      "pron": "se-MES-ter"
+      "pron": "se-MES-ter",
+      "ipa": "/səˈmestər/"
     },
     {
       "id": "a1-t21-032",
       "es": "graduarse",
       "texto": "to graduate",
       "ejemplo": "I want to graduate.",
-      "pron": "tu GRÁ-diu-eit"
+      "pron": "tu GRÁ-diu-eit",
+      "ipa": "/ˈɡrædʒueɪt/"
     },
     {
       "id": "a1-t21-033",
       "es": "campus",
       "texto": "campus",
       "ejemplo": "The campus is big.",
-      "pron": "CÁM-pas"
+      "pron": "CÁM-pas",
+      "ipa": "/ˈkæmpəs/"
     },
     {
       "id": "a1-t21-037",
       "es": "usar",
       "texto": "to use",
       "ejemplo": "I use a dictionary in class.",
-      "pron": "tu YUS"
+      "pron": "tu YUS",
+      "ipa": "/juːz/"
     },
     {
       "id": "a1-t21-038",

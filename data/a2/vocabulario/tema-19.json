@@ -23,6 +23,7 @@
       "texto": "get-together",
       "es": "reunión informal / junta",
       "pron": "GET-te-ge-der",
+      "ipa": "/ˈɡettəˌɡeðər/",
       "ejemplo": "We are having a small get-together on Saturday."
     },
     {
@@ -177,6 +178,7 @@
       "texto": "booked solid",
       "es": "totalmente ocupado (agenda llena)",
       "pron": "bukt SA-lid",
+      "ipa": "/bʊkt ˈsɑːlɪd/",
       "ejemplo": "My calendar is booked solid this week."
     },
     {
@@ -265,6 +267,7 @@
       "literal": "estoy mirando hacia adelante a eso",
       "ejemplo": "We're visiting Vancouver next month, and I'm looking forward to it!",
       "pron": "aim LU-king FOR-uerd tu it",
+      "ipa": "/aɪm ˈlʊkɪŋ ˈfɔːrwərd tuː ɪt/",
       "rapido": "aim lu-kin FOR-wer-du-it"
     },
     {
@@ -284,6 +287,7 @@
       "literal": "¿qué hora trabaja para ti?",
       "ejemplo": "We're meeting tomorrow. What time works for you?",
       "pron": "uat TAIM uerks for yu",
+      "ipa": "/wʌt taɪm wɜːrks fɔːr juː/",
       "rapido": "wa-TAIM uerks fer-yu"
     },
     {
@@ -293,6 +297,7 @@
       "literal": "eso trabaja para mí",
       "ejemplo": "Four o'clock at the café? Yes, that works for me.",
       "pron": "dat UERKS for mi",
+      "ipa": "/ðæt wɜːrks fɔːr mi/",
       "rapido": "da-TUERKS fer-mi",
       "tambien": "sounds good · works for me"
     },
@@ -303,6 +308,7 @@
       "literal": "pongámoslo con lápiz adentro",
       "ejemplo": "Let's pencil it in for Friday and confirm on Thursday.",
       "pron": "lets PEN-sil it IN",
+      "ipa": "/lets ˈpensəl ɪt ɪn/",
       "rapido": "lets PEN-se-li-DIN",
       "nota": "Como escribir con lápiz para poder borrar si cambia el horario."
     },
@@ -313,6 +319,7 @@
       "literal": "algo vino arriba",
       "ejemplo": "Sorry, something came up at work, so I need to reschedule.",
       "pron": "SAM-zing keim AP",
+      "ipa": "/ˈsʌmθɪŋ keɪm ʌp/",
       "rapido": "SAM-zin kei-MAP"
     },
     {
@@ -320,6 +327,7 @@
       "texto": "ahead of time",
       "es": "con anticipación",
       "pron": "a-JED ev taim",
+      "ipa": "/əˈhed əv taɪm/",
       "ejemplo": "Let us confirm the table ahead of time."
     },
     {
@@ -347,6 +355,7 @@
       "texto": "are you free on...?",
       "ejemplo": "Are you free on Saturday afternoon for coffee?",
       "pron": "ar yu FRI an",
+      "ipa": "/ɑːr juː friː ɑːn/",
       "rapido": "ar-ya FRI an"
     },
     {
@@ -355,7 +364,8 @@
       "texto": "save the date",
       "literal": "guarda la fecha",
       "ejemplo": "Save the date! My birthday party is on May tenth.",
-      "pron": "seiv de DEIT"
+      "pron": "seiv de DEIT",
+      "ipa": "/seɪv ðə deɪt/"
     },
     {
       "id": "a2-t19-042",
@@ -364,6 +374,7 @@
       "literal": "estoy corriendo tarde",
       "ejemplo": "I'm running late, so I'm going to arrive at seven fifteen.",
       "pron": "aim RA-ning LEIT",
+      "ipa": "/aɪm ˈrʌnɪŋ leɪt/",
       "rapido": "aim ra-nin LEIT",
       "tambien": "I'm behind schedule"
     }

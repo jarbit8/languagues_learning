@@ -296,5 +296,57 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Elena ___ a relaxing picnic at the park on Sunday. (have)",
+      "respuesta": "had"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ your brother stay in or go downtown last weekend? (auxiliar en pasado)",
+      "respuesta": "Did"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "After the pool, we ___ a tasty snack near the mall.",
+      "opciones": [
+        "grab",
+        "grabbed",
+        "grabbing"
+      ],
+      "respuesta": "grabbed"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Carlos didn't ___ up with his friends because he was exhausted.",
+      "opciones": [
+        "met",
+        "meeting",
+        "meet"
+      ],
+      "respuesta": "meet"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: nos relajamos y comimos pizza en el sofá.",
+      "opciones": [
+        "We",
+        "relaxed",
+        "and",
+        "ate",
+        "pizza",
+        "on",
+        "the",
+        "couch"
+      ],
+      "respuesta": "We relaxed and ate pizza on the couch"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did she slept in on Saturday morning?",
+      "respuesta": "Did she sleep in on Saturday morning?"
+    }
   ]
 }

@@ -7,14 +7,16 @@
       "es": "hola",
       "texto": "hello",
       "ejemplo": "Hello! How are you?",
-      "pron": "je-LOU"
+      "pron": "je-LOU",
+      "ipa": "/həˈloʊ/"
     },
     {
       "id": "a1-t01-002",
       "es": "hola (informal)",
       "texto": "hi",
       "ejemplo": "Hi! I'm Jarbit.",
-      "pron": "JAI"
+      "pron": "JAI",
+      "ipa": "/haɪ/"
     },
     {
       "id": "a1-t01-003",
@@ -22,6 +24,7 @@
       "texto": "good morning",
       "ejemplo": "Good morning, Mr. Lee!",
       "pron": "gud MOR-ning",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
       "rapido": "g'MOR-ning — la 'good' casi desaparece",
       "tambien": "morning! a secas",
       "nota": "good morning hasta el mediodía."
@@ -31,14 +34,16 @@
       "es": "buenas tardes",
       "texto": "good afternoon",
       "ejemplo": "Good afternoon, Ana!",
-      "pron": "gud af-ter-NUN"
+      "pron": "gud af-ter-NUN",
+      "ipa": "/ɡʊd ˌæftərˈnuːn/"
     },
     {
       "id": "a1-t01-005",
       "es": "buenas noches (al llegar)",
       "texto": "good evening",
       "ejemplo": "Good evening, madam.",
-      "pron": "gud IV-ning"
+      "pron": "gud IV-ning",
+      "ipa": "/ɡʊd ˈiːvnɪŋ/"
     },
     {
       "id": "a1-t01-006",
@@ -46,6 +51,7 @@
       "texto": "good night",
       "ejemplo": "Good night!",
       "pron": "gud NAIT",
+      "ipa": "/ɡʊd naɪt/",
       "tambien": "night!",
       "nota": "Solo al ir a dormir, no para saludar."
     },
@@ -55,6 +61,7 @@
       "texto": "goodbye",
       "ejemplo": "Goodbye, Mrs. Lee!",
       "pron": "gud-BAI",
+      "ipa": "/ˌɡʊdˈbaɪ/",
       "tambien": "bye · see ya"
     },
     {
@@ -62,7 +69,8 @@
       "es": "chau (informal)",
       "texto": "bye",
       "ejemplo": "Bye! See you later.",
-      "pron": "BAI"
+      "pron": "BAI",
+      "ipa": "/baɪ/"
     },
     {
       "id": "a1-t01-009",
@@ -71,6 +79,7 @@
       "literal": "te veo más tarde",
       "ejemplo": "See you later, Ana!",
       "pron": "si yu LEI-ter",
+      "ipa": "/siː juː ˈleɪtər/",
       "rapido": "si-ya LEI-der — la t suena d",
       "tambien": "later! · see ya!"
     },
@@ -80,6 +89,7 @@
       "texto": "see you soon",
       "ejemplo": "See you soon!",
       "pron": "si yu SUN",
+      "ipa": "/siː juː suːn/",
       "rapido": "si-ya SUN"
     },
     {
@@ -88,6 +98,7 @@
       "texto": "see you tomorrow",
       "ejemplo": "See you tomorrow!",
       "pron": "si yu tu-MA-rou",
+      "ipa": "/siː juː təˈmɑːroʊ/",
       "rapido": "si-ya tu-MA-rou"
     },
     {
@@ -95,7 +106,8 @@
       "es": "por favor",
       "texto": "please",
       "ejemplo": "Your name, please.",
-      "pron": "PLIS"
+      "pron": "PLIS",
+      "ipa": "/pliːz/"
     },
     {
       "id": "a1-t01-013",
@@ -103,6 +115,7 @@
       "texto": "thank you",
       "ejemplo": "Thank you, Maria!",
       "pron": "ZANK-yu",
+      "ipa": "/θæŋk juː/",
       "rapido": "ZENK-yu, casi ZENKS",
       "tambien": "thanks · thanks a lot"
     },
@@ -113,6 +126,7 @@
       "literal": "eres bienvenido",
       "ejemplo": "You're welcome!",
       "pron": "yor UEL-kem",
+      "ipa": "/jʊr ˈwelkəm/",
       "rapido": "yer-UEL-kem, y al hablar muy rápido casi y'UEL-kem",
       "tambien": "no problem · sure · you bet · uh-huh (a-JÁ, un gruñido, solo entre amigos)"
     },
@@ -122,6 +136,7 @@
       "texto": "sorry",
       "ejemplo": "Sorry!",
       "pron": "SA-ri",
+      "ipa": "/ˈsɑːri/",
       "tambien": "my bad — muy informal, entre amigos",
       "nota": "Para disculparte por algo."
     },
@@ -132,6 +147,7 @@
       "literal": "excúsame",
       "ejemplo": "Excuse me, sir.",
       "pron": "eks-KIUS mi",
+      "ipa": "/ɪkˈskjuːz mi/",
       "rapido": "s-KIUS-mi — se comen la e del principio",
       "nota": "Para llamar la atención o pasar."
     },
@@ -140,49 +156,56 @@
       "es": "no hay problema",
       "texto": "no problem",
       "ejemplo": "No problem!",
-      "pron": "nou PRA-blem"
+      "pron": "nou PRA-blem",
+      "ipa": "/noʊ ˈprɑːbləm/"
     },
     {
       "id": "a1-t01-018",
       "es": "sí",
       "texto": "yes",
       "ejemplo": "Yes, I am fine, thank you.",
-      "pron": "YES"
+      "pron": "YES",
+      "ipa": "/jes/"
     },
     {
       "id": "a1-t01-019",
       "es": "no",
       "texto": "no",
       "ejemplo": "No, thank you.",
-      "pron": "NOU"
+      "pron": "NOU",
+      "ipa": "/noʊ/"
     },
     {
       "id": "a1-t01-020",
       "es": "señor",
       "texto": "Mr.",
       "ejemplo": "Good morning, Mr. Smith!",
-      "pron": "MIS-ter"
+      "pron": "MIS-ter",
+      "ipa": "/ˈmɪstər/"
     },
     {
       "id": "a1-t01-021",
       "es": "señora",
       "texto": "Mrs.",
       "ejemplo": "Mrs. Lee is here.",
-      "pron": "MI-sis"
+      "pron": "MI-sis",
+      "ipa": "/ˈmɪsɪz/"
     },
     {
       "id": "a1-t01-022",
       "es": "señorita",
       "texto": "Miss",
       "ejemplo": "Welcome, Miss Ana!",
-      "pron": "MIS"
+      "pron": "MIS",
+      "ipa": "/mɪs/"
     },
     {
       "id": "a1-t01-023",
       "es": "nombre",
       "texto": "name",
       "ejemplo": "What is your name?",
-      "pron": "NEIM"
+      "pron": "NEIM",
+      "ipa": "/neɪm/"
     },
     {
       "id": "a1-t01-024",
@@ -190,6 +213,7 @@
       "texto": "my name is",
       "ejemplo": "My name is Joel.",
       "pron": "mai NEIM is",
+      "ipa": "/maɪ neɪm ɪz/",
       "tambien": "I'm… — es lo que dicen casi siempre"
     },
     {
@@ -199,6 +223,7 @@
       "literal": "agradable conocerte",
       "ejemplo": "Nice to meet you, Paul.",
       "pron": "nais tu MIT yu",
+      "ipa": "/naɪs tə miːt juː/",
       "rapido": "nais-tu-MI-chu — el to+you sale 'chu'",
       "tambien": "nice meeting you"
     },
@@ -209,6 +234,7 @@
       "literal": "¿cómo eres tú?",
       "ejemplo": "Hi! How are you?",
       "pron": "jau AR yu",
+      "ipa": "/haʊ ɑːr juː/",
       "rapido": "JAU-a-ya",
       "tambien": "how's it going? · how are ya?"
     },
@@ -218,6 +244,7 @@
       "texto": "and you?",
       "ejemplo": "I'm fine. And you?",
       "pron": "and YU",
+      "ipa": "/ænd juː/",
       "rapido": "an-YU",
       "tambien": "you?"
     },
@@ -226,7 +253,8 @@
       "es": "bien",
       "texto": "fine",
       "ejemplo": "I'm fine, thank you.",
-      "pron": "FAIN"
+      "pron": "FAIN",
+      "ipa": "/faɪn/"
     },
     {
       "id": "a1-t01-029",
@@ -234,6 +262,7 @@
       "texto": "very well",
       "ejemplo": "Very well, thanks!",
       "pron": "VE-ri UEL",
+      "ipa": "/ˈveri wel/",
       "tambien": "pretty good · good, thanks"
     },
     {
@@ -241,7 +270,8 @@
       "es": "bienvenido",
       "texto": "welcome",
       "ejemplo": "Welcome to Arequipa!",
-      "pron": "UEL-kem"
+      "pron": "UEL-kem",
+      "ipa": "/ˈwelkəm/"
     },
     {
       "id": "a1-t01-031",
@@ -250,6 +280,7 @@
       "literal": "ten un día agradable",
       "ejemplo": "Bye! Have a nice day.",
       "pron": "jav a nais DEI",
+      "ipa": "/hæv ə naɪs deɪ/",
       "rapido": "jav-a-NAIS-dei",
       "tambien": "have a good one"
     },
@@ -259,14 +290,16 @@
       "texto": "have a nice evening",
       "literal": "ten una tarde agradable",
       "ejemplo": "Bye! Have a nice evening.",
-      "pron": "jav a nais IV-ning"
+      "pron": "jav a nais IV-ning",
+      "ipa": "/hæv ə naɪs ˈiːvnɪŋ/"
     },
     {
       "id": "a1-t01-033",
       "es": "hola (muy informal)",
       "texto": "hey",
       "ejemplo": "Hey! How are you?",
-      "pron": "JEI"
+      "pron": "JEI",
+      "ipa": "/heɪ/"
     },
     {
       "id": "a1-t01-034",
@@ -274,7 +307,8 @@
       "texto": "take care",
       "literal": "toma cuidado",
       "ejemplo": "Bye, Ana! Take care.",
-      "pron": "teik KER"
+      "pron": "teik KER",
+      "ipa": "/teɪk ker/"
     },
     {
       "id": "a1-t01-035",
@@ -321,6 +355,7 @@
       "texto": "I don't understand",
       "es": "no entiendo",
       "pron": "ai dount an-der-STAND",
+      "ipa": "/aɪ doʊnt ˌʌndərˈstænd/",
       "ejemplo": "Sorry, I don't understand.",
       "nota": "Frase clave de supervivencia para pedir que te expliquen."
     },
@@ -329,6 +364,7 @@
       "texto": "Can you repeat that?",
       "es": "¿puedes repetir eso?",
       "pron": "kan iu ri-PIIT zat",
+      "ipa": "/kæn juː rɪˈpiːt ðæt/",
       "ejemplo": "Excuse me, can you repeat that, please?"
     },
     {
@@ -336,6 +372,7 @@
       "texto": "Can you speak more slowly?",
       "es": "¿puedes hablar más despacio?",
       "pron": "kan iu spik mor SLOU-li",
+      "ipa": "/kæn juː spiːk mɔːr ˈsloʊli/",
       "ejemplo": "Sorry, can you speak more slowly, please?"
     }
   ]

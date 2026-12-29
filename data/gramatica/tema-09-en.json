@@ -219,5 +219,59 @@
     18
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "My sister ___ home at six o'clock. (arrive)",
+   "respuesta": "arrives"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Paul ___ cook dinner on Friday. (negativo con contracción)",
+   "respuesta": "doesn't",
+   "aceptadas": [
+    "does not"
+   ]
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Does your dad ___ breakfast at seven?",
+   "opciones": [
+    "has",
+    "have",
+    "having"
+   ],
+   "respuesta": "have"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Do they wake up early? — No, ___.",
+   "opciones": [
+    "they don't",
+    "they aren't",
+    "they doesn't"
+   ],
+   "respuesta": "they don't"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿con qué frecuencia lees en casa?",
+   "opciones": [
+    "How",
+    "often",
+    "do",
+    "you",
+    "read",
+    "at",
+    "home"
+   ],
+   "respuesta": "How often do you read at home"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "My brother doesn't sleeps late.",
+   "respuesta": "My brother doesn't sleep late."
+  }
  ]
 }

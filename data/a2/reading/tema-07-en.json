@@ -24,12 +24,19 @@
           "tipo": "completar_dato",
           "enunciado": "How much was the monthly rent for the downtown studio?",
           "respuesta": "two thousand",
-          "aceptadas": ["2000", "2,000", "$2000", "$2,000", "two thousand dollars", "2000 dollars"]
+          "aceptadas": [
+            "2000",
+            "2,000",
+            "$2000",
+            "$2,000",
+            "two thousand dollars",
+            "2000 dollars"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The second apartment was on the third floor of a noisy street.",
-          "respuesta": "false"
+          "enunciado": "Utilities were included in the third apartment that Ana rented.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +50,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana's sister helped her bring furniture into the new apartment.",
-          "respuesta": "not given"
+          "enunciado": "The second apartment was on the third floor of a noisy street.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When did Ana sign her one-year lease?",
           "respuesta": "Monday morning",
-          "aceptadas": ["monday", "on monday", "on monday morning"]
+          "aceptadas": [
+            "monday",
+            "on monday",
+            "on monday morning"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +91,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas and Ben moved into the apartment on the first of May.",
-          "respuesta": "true"
+          "enunciado": "Joel is going to fly to Vancouver in July.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where do Lucas and Ben do their laundry on Sunday?",
           "respuesta": "the basement",
-          "aceptadas": ["basement", "in the basement"]
+          "aceptadas": [
+            "basement",
+            "in the basement"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas and Ben had to buy all their own furniture.",
-          "respuesta": "false"
+          "enunciado": "Lucas and Ben moved into the apartment on the first of May.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -106,14 +120,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel is going to fly to Vancouver in July.",
-          "respuesta": "not given"
+          "enunciado": "Lucas and Ben had to buy all their own furniture.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What color is the comfortable sofa in Lucas's apartment?",
           "respuesta": "gray",
-          "aceptadas": ["a gray sofa"]
+          "aceptadas": [
+            "a gray sofa"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +149,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Utilities for a huge house are usually higher in winter than for an apartment.",
-          "respuesta": "true"
+          "enunciado": "Cleaning a big house takes less time than cleaning an apartment.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where can children and dogs play outdoors in a house?",
           "respuesta": "the backyard",
-          "aceptadas": ["backyard", "a backyard", "a green backyard", "in the backyard"]
+          "aceptadas": [
+            "backyard",
+            "a backyard",
+            "a green backyard",
+            "in the backyard"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +175,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Cleaning a big house takes less time than cleaning an apartment.",
-          "respuesta": "false"
+          "enunciado": "Most Canadian university students own a house before they graduate.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +190,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Most Canadian university students own a house before they graduate.",
-          "respuesta": "not given"
+          "enunciado": "Utilities for a huge house are usually higher in winter than for an apartment.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which time of year are utilities for a huge house more expensive?",
           "respuesta": "winter",
-          "aceptadas": ["in winter"]
+          "aceptadas": [
+            "in winter"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +236,16 @@
           "tipo": "completar_dato",
           "enunciado": "What is the name of the writer's new landlord?",
           "respuesta": "Mrs. Smith",
-          "aceptadas": ["smith", "mrs smith", "mrs. smith"]
+          "aceptadas": [
+            "smith",
+            "mrs smith",
+            "mrs. smith"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The new living room is bigger than the writer's old living room.",
-          "respuesta": "false"
+          "enunciado": "The kitchen in the new apartment is brighter than the old one.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -239,7 +266,12 @@
           "tipo": "completar_dato",
           "enunciado": "Where does Max run every morning?",
           "respuesta": "the park",
-          "aceptadas": ["park", "a park", "in the park", "a huge green park"]
+          "aceptadas": [
+            "park",
+            "a park",
+            "in the park",
+            "a huge green park"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +308,15 @@
           "tipo": "completar_dato",
           "enunciado": "What should you sign only after comparing apartments carefully?",
           "respuesta": "a lease",
-          "aceptadas": ["lease", "the lease"]
+          "aceptadas": [
+            "lease",
+            "the lease"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "A furnished studio is always cheaper than an empty apartment.",
-          "respuesta": "false"
+          "enunciado": "Landlords in Canada always say yes to dogs and cats in studios.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +330,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Landlords in Canada always say yes to dogs and cats in studios.",
-          "respuesta": "not given"
+          "enunciado": "A furnished studio is always cheaper than an empty apartment.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What can make a quiet street much noisier at night?",
           "respuesta": "a highway",
-          "aceptadas": ["highway", "a busy highway", "busy highway"]
+          "aceptadas": [
+            "highway",
+            "a busy highway",
+            "busy highway"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +361,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Elena and David lived in the city center of Ottawa for three years.",
-          "respuesta": "true"
+          "enunciado": "Their old landlord always answered their messages quickly.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which month did Elena and David look for a new neighborhood?",
           "respuesta": "April",
-          "aceptadas": ["april", "last april", "in april"]
+          "aceptadas": [
+            "april",
+            "last april",
+            "in april"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,8 +386,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Their old landlord always answered their messages quickly.",
-          "respuesta": "false"
+          "enunciado": "Elena and David lived in the city center of Ottawa for three years.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +408,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many minutes does David drive to work from the new apartment?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+          "aceptadas": [
+            "20",
+            "twenty minutes",
+            "20 minutes"
+          ]
         },
         {
           "tipo": "opcion_multiple",

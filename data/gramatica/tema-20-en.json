@@ -29,22 +29,22 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "I like ___. (read + ing)",
+   "enunciado": "I like ___. (read)",
    "respuesta": "reading"
   },
   {
    "tipo": "hueco",
-   "enunciado": "I love ___. (swim → swimming)",
+   "enunciado": "I love ___. (swim)",
    "respuesta": "swimming"
   },
   {
    "tipo": "hueco",
-   "enunciado": "I ___ soccer. (play)",
+   "enunciado": "I ___ soccer. (verbo de deporte)",
    "respuesta": "play"
   },
   {
    "tipo": "hueco",
-   "enunciado": "I ___ swimming. (go)",
+   "enunciado": "I ___ swimming. (verbo de actividad -ing)",
    "respuesta": "go"
   },
   {
@@ -206,6 +206,57 @@
     16,
     17
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Sofia hates ___ in the rain. (wait)",
+   "respuesta": "waiting"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "We ___ basketball at the gym on Friday. (verbo de deporte)",
+   "respuesta": "play"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Every morning, my dad ___ running in the park.",
+   "opciones": [
+    "goes",
+    "plays",
+    "does"
+   ],
+   "respuesta": "goes"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "It is sunny! ___ go to the beach.",
+   "opciones": [
+    "Let",
+    "Let's",
+    "Let's to"
+   ],
+   "respuesta": "Let's"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: a ellos les encanta pintar en su tiempo libre.",
+   "opciones": [
+    "They",
+    "love",
+    "painting",
+    "in",
+    "their",
+    "free",
+    "time"
+   ],
+   "respuesta": "They love painting in their free time"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Let's to play chess after lunch.",
+   "respuesta": "Let's play chess after lunch."
   }
  ]
 }

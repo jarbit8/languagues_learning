@@ -13,7 +13,7 @@ import { join } from 'node:path'
 const DATA = 'data'
 // `patron` es la expresión regular de un grupo de pronunciación y lista A PROPÓSITO las dos
 // grafías (color|colour) para reconocer la palabra escrita de cualquiera de las dos formas.
-const IGNORAR_CAMPO = new Set(['pron', 'comoSeLee', 'tambien', 'nota', 'literal', 'rapido', 'patron'])
+const IGNORAR_CAMPO = new Set(['pron', 'ipa', 'comoSeLee', 'tambien', 'nota', 'literal', 'rapido', 'patron'])
 
 // [patrón, forma americana, categoría]
 const BRITANICO = [

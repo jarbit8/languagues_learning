@@ -309,5 +309,59 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "While Lucas ___ preparing for his language test, his friend sent him helpful flashcards. (verbo to be en pasado)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Over time, Mia ___ built strong consistency and natural fluency. (Present Perfect)",
+      "respuesta": "has"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Everything is booked: David ___ his certification exam next Friday at ten.",
+      "opciones": [
+        "is taking",
+        "will takes",
+        "takes to"
+      ],
+      "respuesta": "is taking"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Two years ago, our study group ___ a clear goal for our career path.",
+      "opciones": [
+        "has set",
+        "set",
+        "was set"
+      ],
+      "respuesta": "set"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: si te mantienes firme en tu plan, alcanzarás la fluidez.",
+      "opciones": [
+        "If",
+        "you",
+        "stick",
+        "to",
+        "your",
+        "plan",
+        "you",
+        "will",
+        "reach",
+        "fluency"
+      ],
+      "respuesta": "If you stick to your plan you will reach fluency"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We have finished our bachelor's degree last December.",
+      "respuesta": "We finished our bachelor's degree last December."
+    }
   ]
 }

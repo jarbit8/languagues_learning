@@ -21,10 +21,16 @@ export default function Vocabulario({ tema, nivel = 'A1' }: { tema: number; nive
 
   const marcada = (id: string) => {
     const e = estados?.[id]
-    return !!e && e.estado !== 'nueva'
+    return !!e && !e.descartada && e.estado !== 'nueva'
   }
   const aprendidas = pack.conceptos.filter((c) => marcada(c.id)).length
-  const hoy = estados ? Object.values(estados).filter((e) => e && esHoy(e.fechaAprendida)).length : 0
+  const hoy = estados
+    ? Object.values(estados).filter((e) => e && !e.descartada && e.estado !== 'nueva' && esHoy(e.fechaAprendida)).length
+    : 0
+  const estadoVisible = (id: string) => {
+    const e = estados?.[id]
+    return e && !e.descartada && e.estado !== 'nueva' ? e : undefined
+  }
   const pendientes = estados
     ? anteriores
         .map((p) => ({ ...p, conceptos: p.conceptos.filter((c) => !marcada(c.id)) }))
@@ -40,7 +46,7 @@ export default function Vocabulario({ tema, nivel = 'A1' }: { tema: number; nive
         <span>Hoy marcaste {hoy}</span>
       </div>
       {pack.conceptos.map((c) => (
-        <VocabCard key={c.id} concepto={c} estado={estados?.[c.id] ?? undefined} onToggle={toggleAprendida} />
+        <VocabCard key={c.id} concepto={c} estado={estadoVisible(c.id)} onToggle={toggleAprendida} />
       ))}
 
       {pendientes.map((p) => (
@@ -49,7 +55,7 @@ export default function Vocabulario({ tema, nivel = 'A1' }: { tema: number; nive
             Pendientes del tema {p.tema} ({nivel}) · {p.conceptos.length}
           </h2>
           {p.conceptos.map((c) => (
-            <VocabCard key={c.id} concepto={c} estado={estados?.[c.id] ?? undefined} onToggle={toggleAprendida} />
+            <VocabCard key={c.id} concepto={c} estado={estadoVisible(c.id)} onToggle={toggleAprendida} />
           ))}
         </div>
       ))}

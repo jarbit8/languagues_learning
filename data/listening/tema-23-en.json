@@ -338,7 +338,7 @@
     },
     {
      "hablante": "B",
-     "texto": "Seven hours. I never flew before."
+     "texto": "Seven hours. It was my first flight."
     },
     {
      "hablante": "A",
@@ -396,6 +396,89 @@
      "tipo": "vf",
      "enunciado": "Marie ya voló antes.",
      "respuesta": "falso"
+    }
+   ]
+  },
+  {
+   "titulo": "De vuelta de vacaciones",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Welcome back, Kevin! How was your vacation in Mexico?"
+    },
+    {
+     "hablante": "B",
+     "texto": "It was great, Sarah! I stayed there ten days."
+    },
+    {
+     "hablante": "A",
+     "texto": "Did your plane land on time yesterday?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, there was no delay. We landed at five o'clock."
+    },
+    {
+     "hablante": "A",
+     "texto": "Did you pack a lot of luggage?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, only one small suitcase and a bag."
+    },
+    {
+     "hablante": "A",
+     "texto": "And did you buy any souvenirs?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! I bought two souvenirs for my parents."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuántos días se quedó Kevin en México?",
+     "respuesta": "ten days",
+     "aceptadas": [
+      "ten",
+      "10 days",
+      "10"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El vuelo de Kevin tuvo retraso.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora aterrizó el avión?",
+     "respuesta": "5:00",
+     "aceptadas": [
+      "five",
+      "five o'clock"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué equipaje llevó Kevin?",
+     "opciones": [
+      "two suitcases and a bag",
+      "one suitcase and a bag",
+      "only one small suitcase"
+     ],
+     "respuesta": "one suitcase and a bag"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Para quién compró recuerdos Kevin?",
+     "opciones": [
+      "for his parents",
+      "for his sister",
+      "for Sarah"
+     ],
+     "respuesta": "for his parents"
     }
    ]
   }

@@ -292,5 +292,58 @@
     24
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Right now, Carlos is ___ a blue sweater. (wear)",
+   "respuesta": "wearing"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Elena ___ have a winter coat. (negativo, inglés americano)",
+   "respuesta": "doesn't",
+   "aceptadas": [
+    "does not"
+   ]
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Usually I wear sneakers, but today I ___ boots.",
+   "opciones": [
+    "am wear",
+    "am wearing",
+    "wear now"
+   ],
+   "respuesta": "am wearing"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Paul is ___ a letter to his mother right now.",
+   "opciones": [
+    "writeing",
+    "writting",
+    "writing"
+   ],
+   "respuesta": "writing"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿lleva puesta Laura una bufanda roja?",
+   "opciones": [
+    "Is",
+    "Laura",
+    "wearing",
+    "a",
+    "red",
+    "scarf"
+   ],
+   "respuesta": "Is Laura wearing a red scarf"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Does Ana has expensive shoes?",
+   "respuesta": "Does Ana have expensive shoes?"
+  }
  ]
 }

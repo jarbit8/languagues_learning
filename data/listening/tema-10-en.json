@@ -391,6 +391,83 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · El apartamento de Sam",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Is your apartment safe, Sam?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, it is very safe and clean."
+    },
+    {
+     "hablante": "A",
+     "texto": "What is in the living room?"
+    },
+    {
+     "hablante": "B",
+     "texto": "There is a sofa in front of the TV."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is there a picture on the wall?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, behind the sofa! And there is a small balcony."
+    },
+    {
+     "hablante": "A",
+     "texto": "Where is the fridge?"
+    },
+    {
+     "hablante": "B",
+     "texto": "It is in the kitchen, between the door and the table."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "vf",
+     "enunciado": "El apartamento de Sam es peligroso.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Dónde está el sofá?",
+     "opciones": [
+      "behind the table",
+      "in front of the TV",
+      "next to the fridge"
+     ],
+     "respuesta": "in front of the TV"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué hay en la pared detrás del sofá?",
+     "respuesta": "a picture",
+     "aceptadas": [
+      "picture"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El apartamento tiene un balcón pequeño.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Dónde está la nevera?",
+     "opciones": [
+      "between the door and the table",
+      "next to the window in the room",
+      "under the mirror near the sofa"
+     ],
+     "respuesta": "between the door and the table"
+    }
+   ]
   }
  ]
 }

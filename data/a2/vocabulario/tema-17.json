@@ -262,6 +262,7 @@
       "literal": "fuera de batería",
       "ejemplo": "My cell phone is out of battery right now.",
       "pron": "aut ov BA-te-ri",
+      "ipa": "/aʊt əv ˈbætəri/",
       "rapido": "au-da-BA-de-ri"
     },
     {
@@ -269,14 +270,16 @@
       "es": "batería baja",
       "texto": "low battery",
       "ejemplo": "My laptop has low battery, so I need the charger.",
-      "pron": "lou BA-te-ri"
+      "pron": "lou BA-te-ri",
+      "ipa": "/loʊ ˈbætəri/"
     },
     {
       "id": "a2-t17-032",
       "es": "actualización de software",
       "texto": "software update",
       "ejemplo": "I installed a software update last night.",
-      "pron": "SAFT-uer AP-deit"
+      "pron": "SAFT-uer AP-deit",
+      "ipa": "/ˈsɔːftwer ˈʌpdeɪt/"
     },
     {
       "id": "a2-t17-033",
@@ -292,21 +295,24 @@
       "es": "almacenamiento en la nube",
       "texto": "cloud storage",
       "ejemplo": "We use cloud storage for our family photos.",
-      "pron": "KLAUD STO-rich"
+      "pron": "KLAUD STO-rich",
+      "ipa": "/klaʊd ˈstɔːrɪdʒ/"
     },
     {
       "id": "a2-t17-035",
       "es": "soporte técnico",
       "texto": "tech support",
       "ejemplo": "Lucas called tech support when his laptop froze.",
-      "pron": "TEK sa-port"
+      "pron": "TEK sa-port",
+      "ipa": "/tek səˈpɔːrt/"
     },
     {
       "id": "a2-t17-036",
       "es": "sin señal",
       "texto": "no signal",
       "ejemplo": "There was no signal on the subway this morning.",
-      "pron": "nou SIG-nal"
+      "pron": "nou SIG-nal",
+      "ipa": "/noʊ ˈsɪɡnəl/"
     },
     {
       "id": "a2-t17-037",
@@ -314,28 +320,32 @@
       "texto": "out of storage",
       "literal": "fuera de almacenamiento",
       "ejemplo": "My phone is out of storage because of so many videos.",
-      "pron": "aut ov STO-rich"
+      "pron": "aut ov STO-rich",
+      "ipa": "/aʊt əv ˈstɔːrɪdʒ/"
     },
     {
       "id": "a2-t17-038",
       "es": "mensaje de error",
       "texto": "error message",
       "ejemplo": "Have you ever seen this error message before?",
-      "pron": "E-rer ME-sich"
+      "pron": "E-rer ME-sich",
+      "ipa": "/ˈerər ˈmesɪdʒ/"
     },
     {
       "id": "a2-t17-039",
       "es": "pantalla negra",
       "texto": "black screen",
       "ejemplo": "My computer showed a black screen, so I restarted it.",
-      "pron": "blak SKRIN"
+      "pron": "blak SKRIN",
+      "ipa": "/blæk skriːn/"
     },
     {
       "id": "a2-t17-040",
       "es": "de vuelta a la normalidad",
       "texto": "back to normal",
       "ejemplo": "After the update, the wifi is back to normal.",
-      "pron": "bak tu NOR-mal"
+      "pron": "bak tu NOR-mal",
+      "ipa": "/bæk tə ˈnɔːrməl/"
     },
     {
       "id": "a2-t17-041",
@@ -353,6 +363,7 @@
       "texto": "a few minutes ago",
       "ejemplo": "The system crashed a few minutes ago.",
       "pron": "a FIU MI-nits a-GOU",
+      "ipa": "/ə fjuː ˈmɪnɪts əˈɡoʊ/",
       "nota": "Con 'ago' se usa siempre Past Simple, nunca Present Perfect."
     }
   ]

@@ -246,5 +246,58 @@
     17
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "___ cross the street at the red traffic light! (negativo, imperativo)",
+   "respuesta": "Don't",
+   "aceptadas": [
+    "Do not"
+   ]
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Please walk ___; we are late! (rápidamente)",
+   "respuesta": "quickly"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Laura goes to the airport ___ subway.",
+   "opciones": [
+    "in",
+    "on",
+    "by"
+   ],
+   "respuesta": "by"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Our bus driver drives very ___.",
+   "opciones": [
+    "careful",
+    "carefully",
+    "more careful"
+   ],
+   "respuesta": "carefully"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: sigue recto después del semáforo.",
+   "opciones": [
+    "Continue",
+    "straight",
+    "after",
+    "the",
+    "traffic",
+    "light"
+   ],
+   "respuesta": "Continue straight after the traffic light"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Ana speaks English very good.",
+   "respuesta": "Ana speaks English very well."
+  }
  ]
 }

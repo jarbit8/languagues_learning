@@ -7,7 +7,8 @@
       "es": "pasatiempo",
       "texto": "hobby",
       "ejemplo": "My hobby is music.",
-      "pron": "JA-bi"
+      "pron": "JA-bi",
+      "ipa": "/ˈhɑːbi/"
     },
     {
       "id": "a1-t20-002",
@@ -15,6 +16,7 @@
       "texto": "sport",
       "ejemplo": "I like sports.",
       "pron": "SPORT",
+      "ipa": "/spɔːrt/",
       "nota": "Para hablar de los deportes en general se usa el plural: I like sports."
     },
     {
@@ -23,6 +25,7 @@
       "texto": "soccer",
       "ejemplo": "I play soccer.",
       "pron": "SA-ker",
+      "ipa": "/ˈsɑːkər/",
       "tambien": "football es la británica — y allá football es otro deporte, el del casco"
     },
     {
@@ -30,70 +33,82 @@
       "es": "básquet",
       "texto": "basketball",
       "ejemplo": "He plays basketball.",
-      "pron": "BAS-ket-bol"
+      "pron": "BAS-ket-bol",
+      "ipa": "/ˈbæskɪtbɔːl/"
     },
     {
       "id": "a1-t20-005",
       "es": "natación",
       "texto": "swimming",
       "ejemplo": "I like swimming.",
-      "pron": "SUI-ming"
+      "pron": "SUI-ming",
+      "ipa": "/ˈswɪmɪŋ/"
     },
     {
       "id": "a1-t20-006",
       "es": "correr",
       "texto": "running",
       "ejemplo": "Running is good.",
-      "pron": "RA-ning"
+      "pron": "RA-ning",
+      "ipa": "/ˈrʌnɪŋ/"
     },
     {
       "id": "a1-t20-007",
       "es": "música",
       "texto": "music",
       "ejemplo": "I love music.",
-      "pron": "MIU-sik"
+      "pron": "MIU-sik",
+      "ipa": "/ˈmjuːzɪk/"
     },
     {
       "id": "a1-t20-008",
       "es": "guitarra",
       "texto": "guitar",
       "ejemplo": "I play the guitar.",
-      "pron": "gui-TAR"
+      "pron": "gui-TAR",
+      "ipa": "/ɡɪˈtɑːr/"
     },
     {
       "id": "a1-t20-009",
       "es": "jugar",
       "texto": "to play",
       "ejemplo": "I play soccer on Sunday.",
-      "pron": "tu PLEI"
+      "pron": "tu PLEI",
+      "ipa": "/pleɪ/"
     },
     {
       "id": "a1-t20-010",
       "es": "cantar",
       "texto": "to sing",
       "ejemplo": "She sings well.",
-      "pron": "tu SING"
+      "pron": "tu SING",
+      "ipa": "/sɪŋ/",
+      "pasado": "sang",
+      "participio": "sung"
     },
     {
       "id": "a1-t20-011",
       "es": "bailar",
       "texto": "to dance",
       "ejemplo": "I like to dance.",
-      "pron": "tu DANS"
+      "pron": "tu DANS",
+      "ipa": "/dæns/"
     },
     {
       "id": "a1-t20-013",
       "es": "ver (mirar)",
       "texto": "to watch",
       "ejemplo": "I watch movies.",
-      "pron": "tu UACH"
+      "pron": "tu UACH",
+      "ipa": "/wɑːtʃ/"
     },
     {
       "id": "a1-t20-014",
       "es": "escuchar",
       "texto": "to listen",
       "ejemplo": "I listen to music.",
-      "pron": "tu LI-sen"
+      "pron": "tu LI-sen",
+      "ipa": "/ˈlɪsən/"
     },
     {
       "id": "a1-t20-015",
@@ -101,7 +116,8 @@
       "texto": "to like",
       "nota": "«Me gusta» se dice al revés: I like it, literalmente «yo gusto ello». El que gusta eres tú, no la cosa.",
       "ejemplo": "I like music.",
-      "pron": "tu LAIK"
+      "pron": "tu LAIK",
+      "ipa": "/laɪk/"
     },
     {
       "id": "a1-t20-016",
@@ -109,14 +125,16 @@
       "texto": "to love",
       "nota": "«Me encanta» se dice al revés: I love it, literalmente «yo amo ello».",
       "ejemplo": "I love music.",
-      "pron": "tu LAV"
+      "pron": "tu LAV",
+      "ipa": "/lʌv/"
     },
     {
       "id": "a1-t20-017",
       "es": "odiar",
       "texto": "to hate",
       "ejemplo": "I hate running.",
-      "pron": "tu JEIT"
+      "pron": "tu JEIT",
+      "ipa": "/heɪt/"
     },
     {
       "id": "a1-t20-018",
@@ -124,14 +142,16 @@
       "texto": "free time",
       "literal": "tiempo gratis",
       "ejemplo": "In my free time I read.",
-      "pron": "FRI TAIM"
+      "pron": "FRI TAIM",
+      "ipa": "/friː taɪm/"
     },
     {
       "id": "a1-t20-019",
       "es": "gimnasio",
       "texto": "gym",
       "ejemplo": "I go to the gym.",
-      "pron": "YIM"
+      "pron": "YIM",
+      "ipa": "/dʒɪm/"
     },
     {
       "id": "a1-t20-020",
@@ -139,6 +159,7 @@
       "texto": "movie",
       "ejemplo": "This movie is good.",
       "pron": "MU-vi",
+      "ipa": "/ˈmuːvi/",
       "tambien": "film es la británica"
     },
     {
@@ -146,14 +167,16 @@
       "es": "tenis",
       "texto": "tennis",
       "ejemplo": "I play tennis.",
-      "pron": "TE-nis"
+      "pron": "TE-nis",
+      "ipa": "/ˈtenɪs/"
     },
     {
       "id": "a1-t20-022",
       "es": "canción",
       "texto": "song",
       "ejemplo": "I like this song.",
-      "pron": "SANG"
+      "pron": "SANG",
+      "ipa": "/sɔːŋ/"
     },
     {
       "id": "a1-t20-023",
@@ -161,6 +184,7 @@
       "texto": "party",
       "ejemplo": "There is a party today.",
       "pron": "PAR-ti",
+      "ipa": "/ˈpɑːrti/",
       "rapido": "PAR-di"
     },
     {
@@ -168,21 +192,24 @@
       "es": "juego",
       "texto": "game",
       "ejemplo": "I like this game.",
-      "pron": "GUEIM"
+      "pron": "GUEIM",
+      "ipa": "/ɡeɪm/"
     },
     {
       "id": "a1-t20-025",
       "es": "equipo",
       "texto": "team",
       "ejemplo": "My team is good.",
-      "pron": "TIM"
+      "pron": "TIM",
+      "ipa": "/tiːm/"
     },
     {
       "id": "a1-t20-026",
       "es": "pelota",
       "texto": "ball",
       "ejemplo": "The ball is orange.",
-      "pron": "BOL"
+      "pron": "BOL",
+      "ipa": "/bɔːl/"
     },
     {
       "id": "a1-t20-027",
@@ -199,35 +226,42 @@
       "es": "pintar",
       "texto": "to paint",
       "ejemplo": "She likes to paint.",
-      "pron": "tu PEINT"
+      "pron": "tu PEINT",
+      "ipa": "/peɪnt/"
     },
     {
       "id": "a1-t20-029",
       "es": "viajar",
       "texto": "to travel",
       "ejemplo": "I love to travel.",
-      "pron": "tu TRA-vel"
+      "pron": "tu TRA-vel",
+      "ipa": "/ˈtrævəl/"
     },
     {
       "id": "a1-t20-030",
       "es": "divertido",
       "texto": "fun",
       "ejemplo": "Soccer is fun.",
-      "pron": "FAN"
+      "pron": "FAN",
+      "ipa": "/fʌn/"
     },
     {
       "id": "a1-t20-031",
       "es": "ajedrez",
       "texto": "chess",
       "ejemplo": "I like playing chess.",
-      "pron": "CHES"
+      "pron": "CHES",
+      "ipa": "/tʃes/"
     },
     {
       "id": "a1-t20-032",
       "es": "dibujar",
       "texto": "to draw",
       "ejemplo": "I love to draw.",
-      "pron": "tu DRO"
+      "pron": "tu DRO",
+      "ipa": "/drɔː/",
+      "pasado": "drew",
+      "participio": "drawn"
     },
     {
       "id": "a1-t20-033",

@@ -404,6 +404,83 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Después de correr",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "What is wrong, Sam? Do you feel sick?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, Alex, I do not have a fever or a cold."
+    },
+    {
+     "hablante": "A",
+     "texto": "Then where is the pain?"
+    },
+    {
+     "hablante": "B",
+     "texto": "My right knee and my foot hurt after running."
+    },
+    {
+     "hablante": "A",
+     "texto": "Does your back hurt too?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, my back and my shoulders are fine."
+    },
+    {
+     "hablante": "A",
+     "texto": "You must rest and see the doctor today."
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, I see the doctor at quarter past four."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué le duele a Sam?",
+     "opciones": [
+      "his head and his neck",
+      "his back and his arm",
+      "his knee and his foot"
+     ],
+     "respuesta": "his knee and his foot"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Sam tiene fiebre.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora ve Sam al doctor?",
+     "respuesta": "4:15",
+     "aceptadas": [
+      "quarter past four",
+      "four fifteen"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "A Sam le duele la espalda.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué debe hacer Sam según Alex?",
+     "respuesta": "rest and see the doctor",
+     "aceptadas": [
+      "rest",
+      "see the doctor"
+     ]
+    }
+   ]
   }
  ]
 }

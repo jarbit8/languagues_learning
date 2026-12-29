@@ -398,6 +398,85 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Cómo llegar al museo",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Excuse me, where is the museum?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Continue straight on this sidewalk for two minutes."
+    },
+    {
+     "hablante": "A",
+     "texto": "And then do I turn left?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, cross at the traffic light and turn right."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is the museum next to the bank?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, right at the corner of the park."
+    },
+    {
+     "hablante": "A",
+     "texto": "Can I go by bike or on foot?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Go on foot. It is only eight minutes."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Hacia dónde debe girar A después del semáforo?",
+     "opciones": [
+      "straight",
+      "left",
+      "right"
+     ],
+     "respuesta": "right"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El museo está al lado del banco.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuántos minutos tarda caminando hasta el museo?",
+     "respuesta": "eight minutes",
+     "aceptadas": [
+      "eight",
+      "8 minutes",
+      "8"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué recomienda B para ir al museo?",
+     "opciones": [
+      "go on foot",
+      "go by bike",
+      "take a bus"
+     ],
+     "respuesta": "go on foot"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "A debe girar a la izquierda en el semáforo.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

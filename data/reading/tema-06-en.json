@@ -355,6 +355,63 @@
           "respuesta": "secretary"
         }
       ]
+    },
+    {
+      "titulo": "Examen · Tres trabajos distintos",
+      "texto": "Ben is an architect and he works at a big company in Winnipeg. He is very busy, but his career is great and his job is not boring. His boss is Miss Kate, a smart and friendly woman. Ben's wife, Sarah, is a lawyer. Her office is small, but her salary is very good. Ben's brother, Sam, is a cook. He is always busy and strong. Their cousin Claudia is a student: she studies to be a dentist, and she also works as a salesperson. Claudia asks Ben: which job is a good idea? Ben says: a good job is not boring and has a good salary.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuál es la profesión de Ben?",
+          "opciones": [
+            "architect",
+            "accountant",
+            "salesperson"
+          ],
+          "respuesta": "architect"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El trabajo de Ben es aburrido.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo se llama la jefa de Ben?",
+          "respuesta": "Kate",
+          "aceptadas": [
+            "Miss Kate"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué trabaja la esposa de Ben?",
+          "opciones": [
+            "dentist",
+            "teacher",
+            "lawyer"
+          ],
+          "respuesta": "lawyer"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sam tiene su propio restaurante.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué estudia Claudia para ser?",
+          "respuesta": "dentist",
+          "aceptadas": [
+            "a dentist"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia también trabaja como vendedora.",
+          "respuesta": "verdadero"
+        }
+      ]
     }
   ]
 }

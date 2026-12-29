@@ -1,7 +1,7 @@
 {
  "tema": 1,
  "titulo": "Pronombres sujeto, to be y el orden de la oración",
- "regla": "El verbo 'to be' (ser/estar) cambia según el sujeto: I am, you are, he/she/it is, we are, you are, they are. Al hablar se usan contracciones: I'm, you're, he's, she's, it's, we're, they're. Muy importante: en inglés SIEMPRE se pone el pronombre sujeto (I, you, he...); no se omite como en español. Orden de la oración: sujeto + verbo + resto, siempre en ese orden (I am fine).",
+ "regla": "El verbo 'to be' (ser/estar) cambia según el sujeto: I am, you are, he/she/it is, we are, you are, they are. Al hablar se usan contracciones: I'm, you're, he's, she's, it's, we're, they're. Muy importante: las oraciones afirmativas y negativas en inglés normalmente llevan un sujeto explícito —que puede ser un pronombre (I, she, it...) o un sustantivo (Ana, the bus...)—; no se omite como en español. Orden de la oración: sujeto + verbo + resto, siempre en ese orden (I am fine).",
  "pronunciacion": "La 'h' de hello/how se pronuncia (aspirada), no es muda como en español.",
  "trampa": "No omitas el sujeto: se dice 'I am fine', nunca solo 'Am fine'.",
  "ejemplos": [
@@ -197,7 +197,7 @@
   },
   {
    "titulo": "El sujeto no se omite y el orden de la oración",
-   "regla": "En inglés SIEMPRE se pone el pronombre sujeto (I, you, he...); no se omite como en español. Orden de la oración: sujeto + verbo + resto, siempre en ese orden (I am fine).",
+   "regla": "En inglés, las oraciones afirmativas y negativas normalmente llevan un sujeto explícito —puede ser un pronombre (I, she, it...) o un sustantivo (Ana, the bus...)—; no se omite como en español. Orden de la oración: sujeto + verbo + resto, siempre en ese orden (I am fine).",
    "pronunciacion": "En 'How are you?' las tres palabras se pegan y sale JAU-a-ya. Dichas sueltas suenas a libro de texto.",
    "ejemplos": [
     1,
@@ -212,6 +212,62 @@
     14,
     15,
     16
+   ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "My name ___ Laura. (verbo to be)",
+   "respuesta": "is",
+   "aceptadas": [
+    "'s"
+   ]
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "___ is Mr. Smith. (pronombre: él)",
+   "respuesta": "He"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "¿Cuál es la contracción de 'we are'?",
+   "opciones": [
+    "we's",
+    "we'am",
+    "we're",
+    "we'is"
+   ],
+   "respuesta": "we're"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "¿Qué oración tiene el sujeto y el orden correctos?",
+   "opciones": [
+    "Paul is very well.",
+    "Very well Paul is.",
+    "Is very well Paul."
+   ],
+   "respuesta": "Paul is very well."
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ellos son Paul y Laura.",
+   "opciones": [
+    "They",
+    "are",
+    "Paul",
+    "and",
+    "Laura"
+   ],
+   "respuesta": "They are Paul and Laura"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Am very well, thank you.",
+   "respuesta": "I am very well, thank you.",
+   "aceptadas": [
+    "I'm very well, thank you."
    ]
   }
  ]

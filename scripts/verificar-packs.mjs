@@ -83,14 +83,15 @@ for (const niv of NIVELES) {
   for (const { archivo, pack } of packsEn(niv.base, niv.prefijo, 'gramatica', (f) => f.endsWith('-en.json'))) {
     if ((pack.ejercicios?.length ?? 0) < 15)
       mal(archivo, 'pack', `${pack.ejercicios?.length ?? 0} ejercicios (el mínimo es 15)`)
-    pack.ejercicios?.forEach((e, i) => {
-      const donde = `ejercicio ${i + 1}`
+    const revisarEj = (e, donde) => {
       if (!e.respuesta) return mal(archivo, donde, 'sin respuesta')
       if (e.tipo === 'opcion_multiple') revisarOpcionMultiple(archivo, donde, e)
       if (e.tipo === 'ordenar') revisarOrdenar(archivo, donde, e)
       if (e.tipo === 'hueco' && !e.enunciado.includes('___'))
         mal(archivo, donde, 'hueco sin ___ en el enunciado')
-    })
+    }
+    pack.ejercicios?.forEach((e, i) => revisarEj(e, `ejercicio ${i + 1}`))
+    pack.ejerciciosExamen?.forEach((e, i) => revisarEj(e, `ejercicioExamen ${i + 1}`))
     if (!pack.ejemplos?.length) mal(archivo, 'pack', 'sin ejemplos')
 
     if (pack.dias) {
@@ -208,8 +209,10 @@ for (const niv of NIVELES) {
     for (const t of pack.textos ?? []) for (const q of t.preguntas ?? []) contar(q)
   for (const { pack } of packsEn(niv.base, niv.prefijo, 'listening', (f) => f.endsWith('-en.json')))
     for (const d of pack.dialogos ?? []) for (const q of d.preguntas ?? []) contar(q)
-  for (const { pack } of packsEn(niv.base, niv.prefijo, 'gramatica', (f) => f.endsWith('-en.json')))
+  for (const { pack } of packsEn(niv.base, niv.prefijo, 'gramatica', (f) => f.endsWith('-en.json'))) {
     for (const e of pack.ejercicios ?? []) contar(e)
+    for (const e of pack.ejerciciosExamen ?? []) contar(e)
+  }
 
   const total = cuenta.reduce((a, b) => a + (b ?? 0), 0)
   if (total >= 50) {

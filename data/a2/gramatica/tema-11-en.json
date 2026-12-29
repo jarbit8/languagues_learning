@@ -57,7 +57,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "Could you ___ me your new resume by email? (send)",
+      "enunciado": "Could you ___ me your new resume by email? (verbo: enviar)",
       "respuesta": "send"
     },
     {
@@ -150,7 +150,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "We will ___ able to hire two new programmers next month. (be)",
+      "enunciado": "We will ___ able to hire two new programmers next month. (verbo ser/estar en infinitivo)",
       "respuesta": "be"
     },
     {
@@ -303,6 +303,56 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Before taking this job, Noah ___ handle difficult clients calmly. (habilidad pasada afirmativa)",
+      "respuesta": "could"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "After a long interview, Chloe ___ able to get the full-time job. (logro concreto en pasado)",
+      "respuesta": "was"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Next semester, I ___ work part-time in the afternoon.",
+      "opciones": [
+        "will be able to",
+        "will can to",
+        "am will able to"
+      ],
+      "respuesta": "will be able to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My coworker hopes ___ lead our next client meeting.",
+      "opciones": [
+        "to can",
+        "to be able to",
+        "being able to"
+      ],
+      "respuesta": "to be able to"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podrías trabajar horas extras el sábado?",
+      "opciones": [
+        "Could",
+        "you",
+        "work",
+        "overtime",
+        "on",
+        "Saturday"
+      ],
+      "respuesta": "Could you work overtime on Saturday"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "She will can start the morning shift next Tuesday.",
+      "respuesta": "She will be able to start the morning shift next Tuesday."
     }
   ]
 }

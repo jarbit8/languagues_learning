@@ -210,5 +210,59 @@
     17
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "We have ___ sugar for the dessert. (afirmativo)",
+   "respuesta": "some"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "There is ___ in the fridge; it is empty. (nada)",
+   "respuesta": "nothing"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "There aren't ___ tomatoes in the salad.",
+   "opciones": [
+    "some",
+    "any",
+    "much"
+   ],
+   "respuesta": "any"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "I am hungry! Is there ___ to eat?",
+   "opciones": [
+    "anything",
+    "nothing",
+    "some"
+   ],
+   "respuesta": "anything"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿hay algo de mantequilla en la mesa?",
+   "opciones": [
+    "Is",
+    "there",
+    "any",
+    "butter",
+    "on",
+    "the",
+    "table"
+   ],
+   "respuesta": "Is there any butter on the table"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "She eats a pasta for lunch.",
+   "respuesta": "She eats some pasta for lunch.",
+   "aceptadas": [
+    "She eats pasta for lunch."
+   ]
+  }
  ]
 }

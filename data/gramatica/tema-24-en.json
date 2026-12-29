@@ -44,12 +44,12 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "I'm going ___ move. (to)",
+   "enunciado": "I'm going ___ move. (futuro: going + ___)",
    "respuesta": "to"
   },
   {
    "tipo": "hueco",
-   "enunciado": "She ___ going to study. (is)",
+   "enunciado": "She ___ going to study. (verbo to be)",
    "respuesta": "is",
    "aceptadas": [
     "'s"
@@ -57,7 +57,7 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "I ___ going to travel. (am)",
+   "enunciado": "I ___ going to travel. (verbo to be)",
    "respuesta": "am",
    "aceptadas": [
     "'m"
@@ -184,7 +184,7 @@
     "I'm going to travel to the United States."
    ],
    "respuesta": "I'm going to travel to the United States.",
-   "pista": "plan ya decidido → going to"
+   "pista": "plan ya decidido de antemano"
   },
   {
    "tipo": "hueco",
@@ -294,6 +294,63 @@
     23,
     24
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "We ___ going to apply for a visa next month. (verbo to be)",
+   "respuesta": "are",
+   "aceptadas": [
+    "'re"
+   ]
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "It is very cloudy; I think it ___ rain soon. (predicción)",
+   "respuesta": "will",
+   "aceptadas": [
+    "'ll"
+   ]
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "David ___ going to change his job next year.",
+   "opciones": [
+    "aren't",
+    "isn't",
+    "not is"
+   ],
+   "respuesta": "isn't"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Will they remember the date? — No, ___.",
+   "opciones": [
+    "they won't",
+    "they don't",
+    "they aren't"
+   ],
+   "respuesta": "they won't"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿cuándo van a mudarse juntos?",
+   "opciones": [
+    "When",
+    "are",
+    "they",
+    "going",
+    "to",
+    "move",
+    "together"
+   ],
+   "respuesta": "When are they going to move together"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "We will to finish the project tomorrow.",
+   "respuesta": "We will finish the project tomorrow."
   }
  ]
 }

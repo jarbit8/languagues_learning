@@ -174,5 +174,55 @@
     14
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "My aunt is ___ architect in Lima. (artículo)",
+   "respuesta": "an"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "___ is your boss so busy? — Because it is a big company.",
+   "respuesta": "Why"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Lucas is ___ accountant at a Canadian company.",
+   "opciones": [
+    "an",
+    "the",
+    "a"
+   ],
+   "respuesta": "an"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "___ is the nice nurse? — She is Elena.",
+   "opciones": [
+    "What",
+    "Who",
+    "Where"
+   ],
+   "respuesta": "Who"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: mi padre es un buen abogado.",
+   "opciones": [
+    "My",
+    "father",
+    "is",
+    "a",
+    "good",
+    "lawyer"
+   ],
+   "respuesta": "My father is a good lawyer"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Paul is dentist in Arequipa.",
+   "respuesta": "Paul is a dentist in Arequipa."
+  }
  ]
 }

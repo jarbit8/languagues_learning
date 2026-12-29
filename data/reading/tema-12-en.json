@@ -391,6 +391,71 @@
           "respuesta": "the coat"
         }
       ]
+    },
+    {
+      "titulo": "Examen · El armario de Ben",
+      "texto": "Ben knows what clothes to wear in every season in Montreal. From Monday to Friday he works at an office, so he wears elegant clothes: gray pants, a white shirt, a brown belt and black shoes. On Saturday he puts on old blue jeans, a green t-shirt and cheap sneakers. On Sunday morning he buys new clothes with his sister Kate. Kate tries on a purple dress and a pink skirt, but the dress is very expensive, so she buys only the skirt and a yellow blouse. For winter, Ben has a big black coat, brown boots, a red scarf, gray gloves and a hat. When he comes back home, he takes off his boots and coat and puts on his old sweater. At night he always wears blue pajamas and white socks.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Ben wear to work?",
+          "opciones": [
+            "blue jeans and sneakers",
+            "gray pants and a shirt",
+            "shorts and a t-shirt"
+          ],
+          "respuesta": "gray pants and a shirt"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben's black shoes are expensive.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color is Ben's t-shirt on Saturday?",
+          "respuesta": "green"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Kate not buy the purple dress?",
+          "opciones": [
+            "it is not her size",
+            "it is not elegant",
+            "it is very expensive"
+          ],
+          "respuesta": "it is very expensive"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Kate buys a purple dress and a pink skirt.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Ben put on when he comes back home? Write two words.",
+          "respuesta": "old sweater",
+          "aceptadas": [
+            "his old sweater",
+            "sweater"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Ben wears white socks at night.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color is Ben's scarf?",
+          "opciones": [
+            "red",
+            "gray",
+            "black"
+          ],
+          "respuesta": "red"
+        }
+      ]
     }
   ]
 }

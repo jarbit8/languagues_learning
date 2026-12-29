@@ -375,6 +375,88 @@
      "respuesta": "falso"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Esperando en la oficina",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Excuse me, Emma, what time is it now?"
+    },
+    {
+     "hablante": "B",
+     "texto": "It is a quarter to four."
+    },
+    {
+     "hablante": "A",
+     "texto": "How often is Mr. Smith late?"
+    },
+    {
+     "hablante": "B",
+     "texto": "He is rarely late. He is usually on time."
+    },
+    {
+     "hablante": "A",
+     "texto": "And what time is his work after noon?"
+    },
+    {
+     "hablante": "B",
+     "texto": "From one thirty to five fifteen."
+    },
+    {
+     "hablante": "A",
+     "texto": "Can we wait a quarter of an hour?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, no problem. He is here right away!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿Qué hora es cuando pregunta Liam?",
+     "respuesta": "3:45",
+     "aceptadas": [
+      "a quarter to four",
+      "quarter to four",
+      "three forty-five"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Con qué frecuencia llega tarde Mr. Smith?",
+     "opciones": [
+      "always",
+      "often",
+      "rarely"
+     ],
+     "respuesta": "rarely"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora empieza el trabajo de la tarde de Mr. Smith?",
+     "respuesta": "1:30",
+     "aceptadas": [
+      "one thirty",
+      "half past one"
+     ]
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora termina Mr. Smith?",
+     "respuesta": "5:15",
+     "aceptadas": [
+      "five fifteen",
+      "quarter past five"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Van a esperar media hora.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

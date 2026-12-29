@@ -4,15 +4,42 @@
     {
       "titulo": "Recuerdos de la escuela primaria",
       "lineas": [
-        { "hablante": "Ana", "texto": "Paul, what was your elementary school like?" },
-        { "hablante": "Paul", "texto": "It was small, and my teachers were very strict back then." },
-        { "hablante": "Ana", "texto": "Did you wear a uniform every day?" },
-        { "hablante": "Paul", "texto": "Yes, a white shirt and blue pants. I hated it!" },
-        { "hablante": "Ana", "texto": "I remember when I was a kid. I loved recess at the playground." },
-        { "hablante": "Paul", "texto": "Me too! We used to run and hide behind the big trees." },
-        { "hablante": "Ana", "texto": "What did you do after school ten years ago?" },
-        { "hablante": "Paul", "texto": "I watched cartoons and ate a snack with my sister." },
-        { "hablante": "Ana", "texto": "Those were the good old days!" }
+        {
+          "hablante": "Ana",
+          "texto": "Paul, what was your elementary school like?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "It was small, and my teachers were very strict back then."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Did you wear a uniform every day?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, a white shirt and blue pants. I hated it!"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I remember when I was a kid. I loved recess at the playground."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Me too! We used to run and hide behind the big trees."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "What did you do after school ten years ago?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "I watched cartoons and ate a snack with my sister."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Those were the good old days!"
+        }
       ],
       "preguntas": [
         {
@@ -27,14 +54,17 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul loved wearing his school uniform.",
-          "respuesta": "falso"
+          "enunciado": "Paul used to hide behind trees during recess.",
+          "respuesta": "verdadero"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Ana love spending recess?",
           "respuesta": "the playground",
-          "aceptadas": ["playground", "at the playground"]
+          "aceptadas": [
+            "playground",
+            "at the playground"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -48,30 +78,62 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul used to hide behind trees during recess.",
-          "respuesta": "verdadero"
+          "enunciado": "Paul loved wearing his school uniform.",
+          "respuesta": "falso"
         }
       ]
     },
     {
       "titulo": "Viejas fotos en el álbum",
       "lineas": [
-        { "hablante": "Laura", "texto": "Look at this old album, Ben! Who is this little boy?" },
-        { "hablante": "Ben", "texto": "That was me twenty years ago in my hometown!" },
-        { "hablante": "Laura", "texto": "You had curly brown hair and happy eyes!" },
-        { "hablante": "Ben", "texto": "Yes, I was a very curious kid. I asked questions all the time." },
-        { "hablante": "Laura", "texto": "Look at your bedroom in this photo. It was so messy!" },
-        { "hablante": "Ben", "texto": "There were toys and comic books on the floor every day." },
-        { "hablante": "Laura", "texto": "What is that small house on your table?" },
-        { "hablante": "Ben", "texto": "I built it with my toys! I wanted to become an architect back then." },
-        { "hablante": "Laura", "texto": "What a sweet childhood memory." }
+        {
+          "hablante": "Laura",
+          "texto": "Look at this old album, Ben! Who is this little boy?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "That was me twenty years ago in my hometown!"
+        },
+        {
+          "hablante": "Laura",
+          "texto": "You had curly brown hair and happy eyes!"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes, I was a very curious kid. I asked questions all the time."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Look at your bedroom in this photo. It was so messy!"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "There were toys and comic books on the floor every day."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "What is that small house on your table?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "I built it with my toys! I wanted to become an architect back then."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "What a sweet childhood memory."
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "How many years ago was Ben's photo taken?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty years", "20 years", "twenty years ago"]
+          "aceptadas": [
+            "20",
+            "twenty years",
+            "20 years",
+            "twenty years ago"
+          ]
         },
         {
           "tipo": "vf",
@@ -108,15 +170,42 @@
     {
       "titulo": "Juegos de antes",
       "lineas": [
-        { "hablante": "Emma", "texto": "Lucas, did you play video games when you were a kid?" },
-        { "hablante": "Lucas", "texto": "Not really. We lived in a quiet village and had no internet." },
-        { "hablante": "Emma", "texto": "So what did you do for fun back then?" },
-        { "hablante": "Lucas", "texto": "My cousins and I used to play board games every Sunday." },
-        { "hablante": "Emma", "texto": "I used to play chess with my grandfather for a long time." },
-        { "hablante": "Lucas", "texto": "Do you still play chess now?" },
-        { "hablante": "Emma", "texto": "Not anymore. I am too busy with university and work." },
-        { "hablante": "Lucas", "texto": "I also read comic books all the time when I was a teenager." },
-        { "hablante": "Emma", "texto": "I miss those simple Sundays with family." }
+        {
+          "hablante": "Emma",
+          "texto": "Lucas, did you play video games when you were a kid?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Not really. We lived in a quiet village and had no internet."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "So what did you do for fun back then?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "My cousins and I used to play board games every Sunday."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "I used to play chess with my grandfather for a long time."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Do you still play chess now?"
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Not anymore. I am too busy with university and work."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "I also read comic books all the time when I was a teenager."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "I miss those simple Sundays with family."
+        }
       ],
       "preguntas": [
         {
@@ -138,12 +227,14 @@
           "tipo": "completar_dato",
           "enunciado": "Who did Emma play chess with?",
           "respuesta": "her grandfather",
-          "aceptadas": ["grandfather"]
+          "aceptadas": [
+            "grandfather"
+          ]
         },
         {
           "tipo": "vf",
-          "enunciado": "Emma still plays chess every weekend.",
-          "respuesta": "falso"
+          "enunciado": "Emma used to play chess with her grandfather, but she does not play anymore.",
+          "respuesta": "verdadero"
         },
         {
           "tipo": "opcion_multiple",
@@ -160,23 +251,55 @@
     {
       "titulo": "Mi mejor amigo de la infancia",
       "lineas": [
-        { "hablante": "Sofia", "texto": "Lee, do you remember your best friend from elementary school?" },
-        { "hablante": "Lee", "texto": "Yes! His name was Max. We lived on the same street." },
-        { "hablante": "Sofia", "texto": "Did you get along well?" },
-        { "hablante": "Lee", "texto": "All the time! We walked to school together every morning." },
-        { "hablante": "Sofia", "texto": "What did you do on the weekend back then?" },
-        { "hablante": "Lee", "texto": "We played soccer at the park and watched cartoons at his house." },
-        { "hablante": "Sofia", "texto": "Do you still see Max now?" },
-        { "hablante": "Lee", "texto": "Not anymore. His family moved to Vancouver twelve years ago." },
-        { "hablante": "Sofia", "texto": "Do you miss him?" },
-        { "hablante": "Lee", "texto": "Yes, I miss him, and I still keep our school photos." }
+        {
+          "hablante": "Sofia",
+          "texto": "Lee, do you remember your best friend from elementary school?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes! His name was Max. We lived on the same street."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Did you get along well?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "All the time! We walked to school together every morning."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "What did you do on the weekend back then?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "We played soccer at the park and watched cartoons at his house."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Do you still see Max now?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Not anymore. His family moved to Vancouver twelve years ago."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Do you miss him?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes, I miss him, and I still keep our school photos."
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "What was Lee's best friend's name?",
           "respuesta": "Max",
-          "aceptadas": ["max"]
+          "aceptadas": [
+            "max"
+          ]
         },
         {
           "tipo": "vf",
@@ -213,16 +336,46 @@
     {
       "titulo": "Cambios en el pueblo",
       "lineas": [
-        { "hablante": "Maria", "texto": "Joel, did you grow up in Lima?" },
-        { "hablante": "Joel", "texto": "No, I grew up in a small town near Arequipa." },
-        { "hablante": "Maria", "texto": "What was your hometown like in the past?" },
-        { "hablante": "Joel", "texto": "Fifteen years ago, it was very quiet and green." },
-        { "hablante": "Maria", "texto": "Were there many stores back then?" },
-        { "hablante": "Joel", "texto": "No, there was only one small market and a little playground." },
-        { "hablante": "Maria", "texto": "Did it change a lot over time?" },
-        { "hablante": "Joel", "texto": "Yes! It grew fast. Now it is noisy and crowded, with a big mall." },
-        { "hablante": "Maria", "texto": "Do you miss the quiet town?" },
-        { "hablante": "Joel", "texto": "I do. Growing up there was really great." }
+        {
+          "hablante": "Maria",
+          "texto": "Joel, did you grow up in Lima?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "No, I grew up in a small town near Arequipa."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "What was your hometown like in the past?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Fifteen years ago, it was very quiet and green."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Were there many stores back then?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "No, there was only one small market and a little playground."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Did it change a lot over time?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Yes! It grew fast. Now it is noisy and crowded, with a big mall."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Do you miss the quiet town?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "I do. Growing up there was really great."
+        }
       ],
       "preguntas": [
         {
@@ -244,7 +397,11 @@
           "tipo": "completar_dato",
           "enunciado": "What big building is in Joel's town now?",
           "respuesta": "a mall",
-          "aceptadas": ["mall", "a big mall", "big mall"]
+          "aceptadas": [
+            "mall",
+            "a big mall",
+            "big mall"
+          ]
         },
         {
           "tipo": "vf",
@@ -266,27 +423,58 @@
     {
       "titulo": "Un diario de la secundaria",
       "lineas": [
-        { "hablante": "Ana", "texto": "Ben, I found my old high school diary in my closet yesterday!" },
-        { "hablante": "Ben", "texto": "Really? How old is it?" },
-        { "hablante": "Ana", "texto": "I wrote it six years ago when I was a teenager." },
-        { "hablante": "Ben", "texto": "Were you different back then?" },
-        { "hablante": "Ana", "texto": "Very different! At that time, I was shy and quiet in class." },
-        { "hablante": "Ben", "texto": "That is funny, because now you talk with everyone." },
-        { "hablante": "Ana", "texto": "I also wanted to become a doctor, not a programmer." },
-        { "hablante": "Ben", "texto": "Why did you change your plan?" },
-        { "hablante": "Ana", "texto": "I took a computer science class and loved it right away!" }
+        {
+          "hablante": "Ana",
+          "texto": "Ben, I found my old high school diary in my closet yesterday!"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Really? How old is it?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I wrote it six years ago when I was a teenager."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Were you different back then?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Very different! At that time, I was shy and quiet in class."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "That is funny, because now you talk with everyone."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I also wanted to become a doctor, not a programmer."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Why did you change your plan?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "I took a computer science class and loved it right away!"
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "Where did Ana find her old diary?",
           "respuesta": "her closet",
-          "aceptadas": ["closet", "in her closet", "the closet"]
+          "aceptadas": [
+            "closet",
+            "in her closet",
+            "the closet"
+          ]
         },
         {
           "tipo": "vf",
-          "enunciado": "Ana wrote the diary six years ago.",
-          "respuesta": "verdadero"
+          "enunciado": "Ana was noisy and talked with everyone during high school classes.",
+          "respuesta": "falso"
         },
         {
           "tipo": "opcion_multiple",

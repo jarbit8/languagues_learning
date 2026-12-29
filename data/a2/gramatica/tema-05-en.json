@@ -155,7 +155,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "While Lucas was throwing the ball, it ___ the garage door. (hit)",
+      "enunciado": "While Lucas was throwing the ball, it ___ the garage door. (verbo: golpear, pasado)",
       "respuesta": "hit"
     },
     {
@@ -294,6 +294,57 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "I was telling a funny joke ___ my sister burst out laughing. (interrupción)",
+      "respuesta": "when"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ we were exploring the valley, we met an old classmate. (acción en progreso)",
+      "respuesta": "While"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Olivia was holding her phone when she ___ on the stairs.",
+      "opciones": [
+        "fell",
+        "falling",
+        "was falling"
+      ],
+      "respuesta": "fell"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "While Kevin was cooking dinner, Chloe ___ the table.",
+      "opciones": [
+        "cleaned",
+        "was cleaning",
+        "is cleaning"
+      ],
+      "respuesta": "was cleaning"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: cuando el teléfono sonó, yo estaba durmiendo.",
+      "opciones": [
+        "When",
+        "the",
+        "phone",
+        "rang",
+        "I",
+        "was",
+        "sleeping"
+      ],
+      "respuesta": "When the phone rang I was sleeping"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "David spilled his tea while he read a comic book.",
+      "respuesta": "David spilled his tea while he was reading a comic book."
     }
   ]
 }

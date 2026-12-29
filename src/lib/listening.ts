@@ -1,17 +1,16 @@
-import type { LineaDialogo } from '../types'
+import type { LineaDialogo, NivelCurso } from '../types'
 import { puntuarVoz, generoVoz } from './audio'
 
-function vocesPara(): SpeechSynthesisVoice[] {
+// Prioridad estrictamente escalonada: 1.º en-US (por calidad), 2.º en-CA (por calidad),
+// 3.º cualquier otra voz inglesa solo si el dispositivo no tiene ni en-US ni en-CA.
+export function vocesPara(): SpeechSynthesisVoice[] {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return []
-  const esNA = (v: SpeechSynthesisVoice) => {
-    const l = v.lang.toLowerCase().replace('_', '-')
-    return l.startsWith('en-us') || l.startsWith('en-ca')
-  }
-  const todas = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'))
-  // Prioriza voces norteamericanas (en-US / en-CA) para alinear el oído con EE.UU. y Canadá.
-  const na = todas.filter(esNA)
-  const base = na.length ? na : todas
-  return base.sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
+  const norm = (s: string) => s.toLowerCase().replace('_', '-')
+  const todas = window.speechSynthesis.getVoices().filter((v) => norm(v.lang).startsWith('en'))
+  const us = todas.filter((v) => norm(v.lang).startsWith('en-us')).sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
+  const ca = todas.filter((v) => norm(v.lang).startsWith('en-ca')).sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
+  if (us.length || ca.length) return [...us, ...ca]
+  return todas.sort((a, b) => puntuarVoz(b) - puntuarVoz(a))
 }
 
 // Elige las voces del diálogo: idealmente UNA FEMENINA y UNA MASCULINA (así se distinguen los
@@ -78,22 +77,23 @@ export function hablantesDe(lineas: LineaDialogo[]): string[] {
   return [...new Set(lineas.map((l) => l.hablante))]
 }
 
-// Reproduce el diálogo línea por línea, cada personaje con su perfil de voz.
+// Reproduce el diálogo línea por línea, cada personaje con su perfil de voz y velocidad del nivel.
 export function reproducirDialogo(
   lineas: LineaDialogo[],
   tema: number,
-  opts: { lento?: boolean; onLinea?: (i: number) => void; onFin?: () => void } = {}
+  opts: { nivel?: NivelCurso; lento?: boolean; onLinea?: (i: number) => void; onFin?: () => void } = {}
 ) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return
   window.speechSynthesis.cancel()
   const hablantes = hablantesDe(lineas)
-  const rate = opts.lento ? Math.max(0.5, rateListening(tema) - 0.25) : rateListening(tema)
+  const baseRate = rateListening(tema, opts.nivel ?? 'A1')
+  const rate = opts.lento ? Math.max(0.5, baseRate - 0.25) : baseRate
 
   lineas.forEach((linea, i) => {
     const u = new SpeechSynthesisUtterance(linea.texto)
-    u.lang = 'en-US'
     const perfil = perfilVoz(hablantes.indexOf(linea.hablante), rate)
     if (perfil.voz) u.voice = perfil.voz
+    u.lang = perfil.voz?.lang || 'en-US'
     u.pitch = perfil.pitch
     u.rate = perfil.rate
     u.onstart = () => opts.onLinea?.(i)
@@ -106,14 +106,15 @@ export function reproducirDialogo(
 export function reproducirLinea(
   texto: string,
   tema: number,
-  opts: { lento?: boolean; idxHablante?: number } = {}
+  opts: { nivel?: NivelCurso; lento?: boolean; idxHablante?: number } = {}
 ) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return
-  const rate = opts.lento ? Math.max(0.5, rateListening(tema) - 0.25) : rateListening(tema)
+  const baseRate = rateListening(tema, opts.nivel ?? 'A1')
+  const rate = opts.lento ? Math.max(0.5, baseRate - 0.25) : baseRate
   const perfil = perfilVoz(opts.idxHablante ?? 0, rate)
   const u = new SpeechSynthesisUtterance(texto)
-  u.lang = 'en-US'
   if (perfil.voz) u.voice = perfil.voz
+  u.lang = perfil.voz?.lang || 'en-US'
   u.pitch = perfil.pitch
   u.rate = perfil.rate
   window.speechSynthesis.cancel()

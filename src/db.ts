@@ -12,7 +12,9 @@ import type {
   ErrorPropio
 } from './types'
 
-// Base local del progreso. Sin backend ni auth: todo vive en el dispositivo.
+// Base local del progreso. Invitados usan 'idiomas'; cada cuenta Google usa su propia
+// IndexedDB aislada ('idiomas_u_<uid>') para que cerrar sesión o cambiar de cuenta JAMÁS
+// exponga ni mezcle ni borre progreso local de otra persona.
 export class IdiomasDB extends Dexie {
   palabras!: Table<PalabraEstado, string>
   progresoTema!: Table<ProgresoTema, number | string>
@@ -25,8 +27,8 @@ export class IdiomasDB extends Dexie {
   hojasVocab!: Table<HojaVocab, string>
   erroresPropios!: Table<ErrorPropio, string>
 
-  constructor() {
-    super('idiomas')
+  constructor(nombre = 'idiomas') {
+    super(nombre)
     this.version(1).stores({
       palabras: 'id, estado, proximoRepaso, fechaAprendida',
       progresoTema: 'temaId, estado'
@@ -294,7 +296,226 @@ export class IdiomasDB extends Dexie {
             if (!b.nivel && typeof b.bloqueId === 'number') b.nivel = 'A1'
           })
       })
+    // v13 (2026-12-29): plan 10 semanas (28 dic 2026 → 7 mar 2027) con 5 bloques por nivel
+    // (4+5+5+5+5). Actualiza planes semanales previos que aún arrancaban el 21–22 dic y evita
+    // que una aprobación de un bloque viejo de A1 (de 3 o 6 temas) se aplique a otro rango.
+    this.version(13)
+      .stores({
+        palabras: 'id, estado, proximoRepaso, fechaAprendida',
+        progresoTema: 'temaId, estado, nivel',
+        progresoBloque: 'bloqueId, estado, nivel',
+        progresoNivel: 'id, estado',
+        historialExamenes: '++id, tipo, fecha',
+        practicaPron: 'id',
+        plan: 'id',
+        abreviaciones: 'id',
+        hojasVocab: 'id',
+        erroresPropios: 'id, fecha'
+      })
+      .upgrade(async (tx) => {
+        const NUEVO_INICIO = new Date(2026, 11, 28).getTime()
+        const VIEJOS_INICIOS = new Set([
+          new Date(2026, 11, 21).getTime(),
+          new Date(2026, 11, 22).getTime()
+        ])
+        const PAUSAS_V2 = [
+          { desde: new Date(2027, 0, 1).getTime(), hasta: new Date(2027, 0, 1).getTime(), motivo: 'Año Nuevo' },
+          { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
+        ]
+        await tx
+          .table('plan')
+          .toCollection()
+          .modify((p: PlanEstudio) => {
+            if ((p.versionPlan ?? 1) >= 2) return
+            if (p.id === 'a1' && p.diasPorTema === 1 && p.findesSoloVocab && VIEJOS_INICIOS.has(p.fechaInicio)) {
+              p.fechaInicio = NUEVO_INICIO
+              p.pausas = PAUSAS_V2
+              p.actualizado = Date.now()
+            }
+            p.versionPlan = 2
+          })
+
+        const NUEVOS_BLOQUES_A1: Record<number, number[]> = {
+          1: [1, 2, 3, 4],
+          2: [5, 6, 7, 8, 9],
+          3: [10, 11, 12, 13, 14],
+          4: [15, 16, 17, 18, 19],
+          5: [20, 21, 22, 23, 24]
+        }
+        const temasA1 = await tx.table('progresoTema').toArray()
+        const aprobadosA1 = new Set(
+          temasA1
+            .filter((t: ProgresoTema) => t.estado === 'aprobado' && typeof t.temaId === 'number')
+            .map((t: ProgresoTema) => t.temaId as number)
+        )
+        const bloques = (await tx.table('progresoBloque').toArray()) as ProgresoBloque[]
+        for (const b of bloques) {
+          if ((b.versionBloques ?? 1) >= 2) continue
+          if (typeof b.bloqueId === 'number') {
+            const requeridos = NUEVOS_BLOQUES_A1[b.bloqueId]
+            if (!requeridos) {
+              // Bloque 6 ya no existe en A1 (5 bloques).
+              await tx.table('progresoBloque').delete(b.bloqueId)
+              continue
+            }
+            const cubreTodos = requeridos.every((t) => aprobadosA1.has(t))
+            await tx.table('progresoBloque').put({
+              ...b,
+              estado: b.estado === 'aprobado' && cubreTodos ? 'aprobado' : 'en_curso',
+              notas: b.estado === 'aprobado' && cubreTodos ? b.notas : undefined,
+              versionBloques: 2
+            })
+          } else {
+            await tx.table('progresoBloque').put({ ...b, versionBloques: 2 })
+          }
+        }
+      })
   }
 }
 
-export const db = new IdiomasDB()
+const NOMBRE_INVITADO = 'idiomas'
+const nombreBaseDe = (uid: string | null) => (uid ? `idiomas_u_${uid}` : NOMBRE_INVITADO)
+
+const instancias = new Map<string, IdiomasDB>()
+function obtenerInstancia(nombre: string): IdiomasDB {
+  let inst = instancias.get(nombre)
+  if (!inst) {
+    inst = new IdiomasDB(nombre)
+    instancias.set(nombre, inst)
+  }
+  return inst
+}
+
+let uidActual: string | null = null
+let instanciaActual: IdiomasDB = obtenerInstancia(NOMBRE_INVITADO)
+
+export function uidActivo(): string | null {
+  return uidActual
+}
+
+export function claveScopeUid(): string {
+  return uidActual ?? 'guest'
+}
+
+export function dbActual(): IdiomasDB {
+  return instanciaActual
+}
+
+const CLAVE_UID_LEGADO = 'idiomas:uidLocal'
+const claveMigrado = (uid: string) => `idiomas:migradoBase:${uid}`
+
+async function contarRegistros(base: IdiomasDB): Promise<number> {
+  const cuentas = await Promise.all([
+    base.palabras.count(),
+    base.progresoTema.count(),
+    base.progresoBloque.count(),
+    base.progresoNivel.count(),
+    base.historialExamenes.count()
+  ])
+  return cuentas.reduce((a, b) => a + b, 0)
+}
+
+async function copiarBase(origen: IdiomasDB, destino: IdiomasDB): Promise<number> {
+  const [
+    palabras,
+    progresoTema,
+    progresoBloque,
+    progresoNivel,
+    historialExamenes,
+    practicaPron,
+    plan,
+    abreviaciones,
+    hojasVocab,
+    erroresPropios
+  ] = await Promise.all([
+    origen.palabras.toArray(),
+    origen.progresoTema.toArray(),
+    origen.progresoBloque.toArray(),
+    origen.progresoNivel.toArray(),
+    origen.historialExamenes.toArray(),
+    origen.practicaPron.toArray(),
+    origen.plan.toArray(),
+    origen.abreviaciones.toArray(),
+    origen.hojasVocab.toArray(),
+    origen.erroresPropios.toArray()
+  ])
+  await destino.transaction('rw', destino.tables, async () => {
+    if (palabras.length) await destino.palabras.bulkPut(palabras)
+    if (progresoTema.length) await destino.progresoTema.bulkPut(progresoTema)
+    if (progresoBloque.length) await destino.progresoBloque.bulkPut(progresoBloque)
+    if (progresoNivel.length) await destino.progresoNivel.bulkPut(progresoNivel)
+    if (practicaPron.length) await destino.practicaPron.bulkPut(practicaPron)
+    if (plan.length) await destino.plan.bulkPut(plan)
+    if (abreviaciones.length) await destino.abreviaciones.bulkPut(abreviaciones)
+    if (hojasVocab.length) await destino.hojasVocab.bulkPut(hojasVocab)
+    if (erroresPropios.length) await destino.erroresPropios.bulkPut(erroresPropios)
+    if (historialExamenes.length) {
+      await destino.historialExamenes.bulkAdd(
+        historialExamenes.map(({ id: _id, ...resto }) => resto as HistorialExamen)
+      )
+    }
+  })
+  return palabras.length + progresoTema.length + progresoBloque.length + historialExamenes.length
+}
+
+// Cambia la base IndexedDB activa según la cuenta autenticada (o invitado).
+// NUNCA mezcla automáticamente datos de invitado sin dueño en una cuenta de Google:
+// solo migra la vieja base única `'idiomas'` si estaba explícitamente etiquetada con
+// `idiomas:uidLocal === uid`, protegiendo así cuentas compartidas en el mismo navegador.
+export async function activarBaseDeCuenta(uid: string | null): Promise<void> {
+  const destinoNombre = nombreBaseDe(uid)
+  const destino = obtenerInstancia(destinoNombre)
+  await destino.open()
+
+  if (uid && !localStorage.getItem(claveMigrado(uid))) {
+    const uidLegado = localStorage.getItem(CLAVE_UID_LEGADO)
+    if (uidLegado === uid) {
+      const legado = obtenerInstancia(NOMBRE_INVITADO)
+      await legado.open()
+      const [nLegado, nDest] = await Promise.all([contarRegistros(legado), contarRegistros(destino)])
+      if (nLegado > 0 && nDest === 0) {
+        await copiarBase(legado, destino)
+        // Limpia la base compartida vieja para que al cerrar sesión no quede expuesta a invitados ni a otra cuenta.
+        await legado.transaction('rw', legado.tables, async () => {
+          await Promise.all(legado.tables.map((t) => t.clear()))
+        })
+      }
+      localStorage.removeItem(CLAVE_UID_LEGADO)
+    }
+    localStorage.setItem(claveMigrado(uid), '1')
+  }
+
+  uidActual = uid
+  instanciaActual = destino
+}
+
+export async function hayDatosInvitado(): Promise<boolean> {
+  if (!uidActual) return false
+  const invitado = obtenerInstancia(NOMBRE_INVITADO)
+  await invitado.open()
+  return (await contarRegistros(invitado)) > 0
+}
+
+// Importación explícita (solo cuando el usuario pulsa el botón en Cuenta).
+export async function importarDatosInvitadoACuentaActual(): Promise<number> {
+  if (!uidActual) return 0
+  const invitado = obtenerInstancia(NOMBRE_INVITADO)
+  await invitado.open()
+  const copiados = await copiarBase(invitado, instanciaActual)
+  await invitado.transaction('rw', invitado.tables, async () => {
+    await Promise.all(invitado.tables.map((t) => t.clear()))
+  })
+  return copiados
+}
+
+// Proxy transparente hacia la instancia Dexie activa (invitado o `idiomas_u_<uid>`).
+// Conserva `import { db } from '../db'` intacto en toda la app y mantiene la reactividad de Dexie.
+export const db: IdiomasDB = new Proxy({} as IdiomasDB, {
+  get(_target, prop) {
+    const valor = Reflect.get(instanciaActual as object, prop, instanciaActual)
+    return typeof valor === 'function' ? valor.bind(instanciaActual) : valor
+  },
+  set(_target, prop, value) {
+    return Reflect.set(instanciaActual as object, prop, value, instanciaActual)
+  }
+})

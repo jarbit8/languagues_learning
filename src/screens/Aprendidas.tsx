@@ -40,7 +40,8 @@ function cuando(p: PalabraEstado): string {
 }
 
 export default function Aprendidas() {
-  const palabras = useLiveQuery(() => db.palabras.toArray(), [], [])
+  const palabrasTodas = useLiveQuery(() => db.palabras.toArray(), [], [])
+  const palabras = palabrasTodas.filter((p) => !p.descartada && p.estado !== 'nueva')
   const marcadas = useLiveQuery(() => db.abreviaciones.toArray(), [], [])
   const erroresTodos = useLiveQuery(() => db.erroresPropios.orderBy('fecha').reverse().toArray(), [], [])
   const errores = erroresTodos.filter((e) => !e.descartado)

@@ -8,6 +8,7 @@
       "texto": "water",
       "ejemplo": "A glass of water, please.",
       "pron": "UA-ter",
+      "ipa": "/ˈwɔːtər/",
       "rapido": "UA-der — la t entre vocales suena d"
     },
     {
@@ -15,42 +16,48 @@
       "es": "café",
       "texto": "coffee",
       "ejemplo": "I drink coffee in the morning.",
-      "pron": "KA-fi"
+      "pron": "KA-fi",
+      "ipa": "/ˈkɔːfi/"
     },
     {
       "id": "a1-t14-003",
       "es": "té",
       "texto": "tea",
       "ejemplo": "Would you like tea?",
-      "pron": "TI"
+      "pron": "TI",
+      "ipa": "/tiː/"
     },
     {
       "id": "a1-t14-004",
       "es": "jugo",
       "texto": "juice",
       "ejemplo": "I want orange juice.",
-      "pron": "YUS"
+      "pron": "YUS",
+      "ipa": "/dʒuːs/"
     },
     {
       "id": "a1-t14-005",
       "es": "vino",
       "texto": "wine",
       "ejemplo": "French wine is good.",
-      "pron": "UAIN"
+      "pron": "UAIN",
+      "ipa": "/waɪn/"
     },
     {
       "id": "a1-t14-006",
       "es": "cerveza",
       "texto": "beer",
       "ejemplo": "A cold beer, please.",
-      "pron": "BIR"
+      "pron": "BIR",
+      "ipa": "/bɪr/"
     },
     {
       "id": "a1-t14-007",
       "es": "menú",
       "texto": "menu",
       "ejemplo": "The menu, please.",
-      "pron": "ME-niu"
+      "pron": "ME-niu",
+      "ipa": "/ˈmenjuː/"
     },
     {
       "id": "a1-t14-008",
@@ -58,6 +65,7 @@
       "texto": "check",
       "ejemplo": "The check, please.",
       "pron": "CHEK",
+      "ipa": "/tʃek/",
       "tambien": "the bill es la británica — y ojo, en EE.UU. a bill es un billete de dinero"
     },
     {
@@ -65,14 +73,16 @@
       "es": "plato",
       "texto": "plate",
       "ejemplo": "The plate is on the table.",
-      "pron": "PLEIT"
+      "pron": "PLEIT",
+      "ipa": "/pleɪt/"
     },
     {
       "id": "a1-t14-010",
       "es": "vaso",
       "texto": "glass",
       "ejemplo": "A glass of water.",
-      "pron": "GLAS"
+      "pron": "GLAS",
+      "ipa": "/ɡlæs/"
     },
     {
       "id": "a1-t14-011",
@@ -80,7 +90,10 @@
       "texto": "to be thirsty",
       "literal": "ser sediento",
       "ejemplo": "I am thirsty.",
-      "pron": "tu bi ZERS-ti"
+      "pron": "tu bi ZERS-ti",
+      "ipa": "/biː ˈθɜːrsti/",
+      "pasado": "was thirsty",
+      "participio": "been thirsty"
     },
     {
       "id": "a1-t14-012",
@@ -97,7 +110,8 @@
       "es": "pedir",
       "texto": "to order",
       "ejemplo": "I order a coffee.",
-      "pron": "tu OR-der"
+      "pron": "tu OR-der",
+      "ipa": "/ˈɔːrdər/"
     },
     {
       "id": "a1-t14-014",
@@ -105,6 +119,7 @@
       "texto": "to want",
       "ejemplo": "I want a salad.",
       "pron": "tu UANT",
+      "ipa": "/wɑːnt/",
       "rapido": "want to suena UO-na (wanna)"
     },
     {
@@ -114,6 +129,7 @@
       "literal": "yo gustaría",
       "ejemplo": "I would like a coffee.",
       "pron": "ai uud LAIK",
+      "ipa": "/aɪ wʊd laɪk/",
       "rapido": "aid-LAIK",
       "tambien": "I'll have… · can I get…",
       "nota": "Forma cortés para pedir."
@@ -123,84 +139,96 @@
       "es": "restaurante",
       "texto": "restaurant",
       "ejemplo": "This restaurant is good.",
-      "pron": "RES-to-rant"
+      "pron": "RES-to-rant",
+      "ipa": "/ˈrestərɑːnt/"
     },
     {
       "id": "a1-t14-018",
       "es": "tenedor",
       "texto": "fork",
       "ejemplo": "The fork is on the napkin.",
-      "pron": "FORK"
+      "pron": "FORK",
+      "ipa": "/fɔːrk/"
     },
     {
       "id": "a1-t14-019",
       "es": "cuchillo",
       "texto": "knife",
       "ejemplo": "The knife is here.",
-      "pron": "NAIF"
+      "pron": "NAIF",
+      "ipa": "/naɪf/"
     },
     {
       "id": "a1-t14-020",
       "es": "cuchara",
       "texto": "spoon",
       "ejemplo": "A spoon for the soup.",
-      "pron": "SPUN"
+      "pron": "SPUN",
+      "ipa": "/spuːn/"
     },
     {
       "id": "a1-t14-021",
       "es": "servilleta",
       "texto": "napkin",
       "ejemplo": "Can I have a napkin?",
-      "pron": "NAP-kin"
+      "pron": "NAP-kin",
+      "ipa": "/ˈnæpkɪn/"
     },
     {
       "id": "a1-t14-022",
       "es": "taza",
       "texto": "cup",
       "ejemplo": "A cup of tea.",
-      "pron": "KAP"
+      "pron": "KAP",
+      "ipa": "/kʌp/"
     },
     {
       "id": "a1-t14-023",
       "es": "propina",
       "texto": "tip",
       "ejemplo": "The tip is on the table.",
-      "pron": "TIP"
+      "pron": "TIP",
+      "ipa": "/tɪp/"
     },
     {
       "id": "a1-t14-024",
       "es": "delicioso",
       "texto": "delicious",
       "ejemplo": "The food is delicious.",
-      "pron": "di-LI-shos"
+      "pron": "di-LI-shos",
+      "ipa": "/dɪˈlɪʃəs/"
     },
     {
       "id": "a1-t14-026",
       "es": "caliente",
       "texto": "hot",
       "ejemplo": "The coffee is hot.",
-      "pron": "JAT"
+      "pron": "JAT",
+      "ipa": "/hɑːt/"
     },
     {
       "id": "a1-t14-027",
       "es": "frío (bebida)",
       "texto": "cold",
       "ejemplo": "The water is cold.",
-      "pron": "KOULD"
+      "pron": "KOULD",
+      "ipa": "/koʊld/"
     },
     {
       "id": "a1-t14-028",
       "es": "dulce",
       "texto": "sweet",
       "ejemplo": "The dessert is sweet.",
-      "pron": "SUIT"
+      "pron": "SUIT",
+      "ipa": "/swiːt/"
     },
     {
       "id": "a1-t14-029",
       "es": "salado",
       "texto": "salty",
       "ejemplo": "The soup is salty.",
-      "pron": "SOL-ti"
+      "pron": "SOL-ti",
+      "ipa": "/ˈsɔːlti/"
     },
     {
       "id": "a1-t14-031",
@@ -209,6 +237,7 @@
       "literal": "bebida suave",
       "ejemplo": "I would like a soft drink.",
       "pron": "saft DRINK",
+      "ipa": "/sɔːft drɪŋk/",
       "tambien": "soda en EE.UU. · pop en Canada"
     },
     {
@@ -217,7 +246,8 @@
       "texto": "ice cream",
       "literal": "crema de hielo",
       "ejemplo": "For dessert, ice cream please.",
-      "pron": "AIS krim"
+      "pron": "AIS krim",
+      "ipa": "/ˈaɪs kriːm/"
     },
     {
       "id": "a1-t14-033",

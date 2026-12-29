@@ -395,6 +395,80 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Examen · Saludos por la tarde",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Good afternoon! Excuse me, are you Miss Elena?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! My name is Elena. And you?"
+    },
+    {
+     "hablante": "A",
+     "texto": "I'm David. Nice to meet you."
+    },
+    {
+     "hablante": "B",
+     "texto": "Sorry, I don't understand. Can you repeat that?"
+    },
+    {
+     "hablante": "A",
+     "texto": "No problem! My name is David."
+    },
+    {
+     "hablante": "B",
+     "texto": "Oh, hi David! How are you?"
+    },
+    {
+     "hablante": "A",
+     "texto": "Fine, thanks! Is Mr. Smith here?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, Mr. Smith is here. Welcome!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿En qué momento del día hablan?",
+     "opciones": [
+      "good morning",
+      "good evening",
+      "good afternoon"
+     ],
+     "respuesta": "good afternoon"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cómo se llama el hombre?",
+     "respuesta": "David"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Elena entiende el nombre de David a la primera.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Por quién pregunta David?",
+     "opciones": [
+      "Mr. Smith",
+      "Mrs. Smith",
+      "Miss Elena"
+     ],
+     "respuesta": "Mr. Smith"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Mr. Smith está allí.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

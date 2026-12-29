@@ -296,5 +296,56 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Our study group decided ___ together before the midterm. (meet)",
+      "respuesta": "to meet"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "After ___ the morning lecture, Sarah reviewed her notes. (attend)",
+      "respuesta": "attending"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ good notes in class helps every student catch up.",
+      "opciones": [
+        "Take",
+        "To taking",
+        "Taking"
+      ],
+      "respuesta": "Taking"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I promised ___ behind in my computer science major.",
+      "opciones": [
+        "not to fall",
+        "to not falling",
+        "not falling"
+      ],
+      "respuesta": "not to fall"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: disfruto practicar inglés con mis compañeros de clase.",
+      "opciones": [
+        "I",
+        "enjoy",
+        "practicing",
+        "English",
+        "with",
+        "my",
+        "classmates"
+      ],
+      "respuesta": "I enjoy practicing English with my classmates"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Keep to practice little by little every day.",
+      "respuesta": "Keep practicing little by little every day."
+    }
   ]
 }

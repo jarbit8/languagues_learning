@@ -243,5 +243,54 @@
     20
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Paul and Ana are married. ___ son is Lucas. (de ellos)",
+   "respuesta": "Their"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "That dog is not mine; it is ___. (de ellos, pronombre posesivo)",
+   "respuesta": "theirs"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "El perro de mi primo = my ___ dog.",
+   "opciones": [
+    "cousins",
+    "cousin",
+    "cousin's"
+   ],
+   "respuesta": "cousin's"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "___ daughter is Maria? — She is my aunt's daughter.",
+   "opciones": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "respuesta": "Whose"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: la esposa de mi tío es canadiense.",
+   "opciones": [
+    "My",
+    "uncle's",
+    "wife",
+    "is",
+    "Canadian"
+   ],
+   "respuesta": "My uncle's wife is Canadian"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "This pet is your.",
+   "respuesta": "This pet is yours."
+  }
  ]
 }

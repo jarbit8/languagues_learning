@@ -401,6 +401,90 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Oferta de ropa y zapatos",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Excuse me, how much are these black sneakers?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Today they are on sale: forty dollars."
+    },
+    {
+     "hablante": "A",
+     "texto": "That is a good price! And this gray sweater?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Thirty dollars, and the quality is very good."
+    },
+    {
+     "hablante": "A",
+     "texto": "I want the sneakers, not the sweater."
+    },
+    {
+     "hablante": "B",
+     "texto": "How do you want to pay, cash or card?"
+    },
+    {
+     "hablante": "A",
+     "texto": "Cash, please. Here is a fifty-dollar bill."
+    },
+    {
+     "hablante": "B",
+     "texto": "Here is your ten dollars change and your receipt."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuánto cuestan las zapatillas en oferta?",
+     "respuesta": "forty dollars",
+     "aceptadas": [
+      "forty",
+      "40 dollars",
+      "40"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "A compra el suéter gris.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuánto cuesta el suéter gris?",
+     "opciones": [
+      "thirty dollars",
+      "forty dollars",
+      "fifty dollars"
+     ],
+     "respuesta": "thirty dollars"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cómo paga A?",
+     "opciones": [
+      "with a card",
+      "with coins",
+      "with cash"
+     ],
+     "respuesta": "with cash"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuánto cambio recibe A?",
+     "respuesta": "ten dollars",
+     "aceptadas": [
+      "ten",
+      "10 dollars",
+      "10"
+     ]
+    }
+   ]
   }
  ]
 }

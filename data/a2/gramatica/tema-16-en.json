@@ -39,22 +39,22 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "I have trusted my buddy Diego ___ twelve years. (for / since)",
+      "enunciado": "I have trusted my buddy Diego ___ twelve years. (duración o punto de inicio)",
       "respuesta": "for"
     },
     {
       "tipo": "hueco",
-      "enunciado": "We have been close friends ___ childhood. (for / since)",
+      "enunciado": "We have been close friends ___ childhood. (duración o punto de inicio)",
       "respuesta": "since"
     },
     {
       "tipo": "hueco",
-      "enunciado": "My aunt and uncle have lived in Calgary ___ 2018. (for / since)",
+      "enunciado": "My aunt and uncle have lived in Calgary ___ 2018. (duración o punto de inicio)",
       "respuesta": "since"
     },
     {
       "tipo": "hueco",
-      "enunciado": "Elena hasn't seen her old friend in person ___ ages. (for / since)",
+      "enunciado": "Elena hasn't seen her old friend in person ___ ages. (duración o punto de inicio)",
       "respuesta": "for"
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "How long ___ David and Mia been married? (have / has)",
+      "enunciado": "How long ___ David and Mia been married? (auxiliar del Present Perfect)",
       "respuesta": "have"
     },
     {
@@ -302,6 +302,57 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Anna and Mia have shared a strong bond ___ elementary school. (punto de inicio)",
+      "respuesta": "since"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Eric has relied on his loyal buddy ___ six months. (duración)",
+      "respuesta": "for"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ has your cousin lived in Ottawa?",
+      "opciones": [
+        "How long",
+        "How much",
+        "How many"
+      ],
+      "respuesta": "How long"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Carlos and his girlfriend ___ each other since 2021.",
+      "opciones": [
+        "know",
+        "are knowing",
+        "have known"
+      ],
+      "respuesta": "have known"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿cuánto tiempo hace que son amigos cercanos?",
+      "opciones": [
+        "How",
+        "long",
+        "have",
+        "they",
+        "been",
+        "close",
+        "friends"
+      ],
+      "respuesta": "How long have they been close friends"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We have stayed in touch with our relatives since ten years.",
+      "respuesta": "We have stayed in touch with our relatives for ten years."
     }
   ]
 }

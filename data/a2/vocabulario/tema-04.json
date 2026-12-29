@@ -107,6 +107,7 @@
       "texto": "flat tire",
       "ejemplo": "We were driving on the highway when we got a flat tire.",
       "pron": "flat TAI-er",
+      "ipa": "/flæt ˈtaɪər/",
       "tambien": "a flat · en Reino Unido se escribe 'tyre'"
     },
     {
@@ -115,6 +116,7 @@
       "texto": "gas station",
       "ejemplo": "Paul stopped at a gas station near the highway.",
       "pron": "GAS STEI-shon",
+      "ipa": "/ˈɡæs ˌsteɪʃən/",
       "tambien": "en Reino Unido dicen 'petrol station'"
     },
     {
@@ -131,7 +133,8 @@
       "es": "desastre / reguero",
       "texto": "mess",
       "ejemplo": "I spilled milk and made a big mess in the kitchen.",
-      "pron": "MES"
+      "pron": "MES",
+      "ipa": "/mes/"
     },
     {
       "id": "a2-t04-017",
@@ -261,6 +264,7 @@
       "literal": "no signifiqué",
       "ejemplo": "Sorry! I didn't mean to break your cup.",
       "pron": "ai DI-dent min tu",
+      "ipa": "/aɪ ˈdɪdənt miːn tuː/",
       "rapido": "ai di-den MIN-tu"
     },
     {
@@ -270,6 +274,7 @@
       "literal": "mira afuera",
       "ejemplo": "Watch out! The stairs are slippery.",
       "pron": "uach AUT",
+      "ipa": "/wɑːtʃ aʊt/",
       "rapido": "wa-CHAUT",
       "tambien": "Look out! · Be careful!"
     },
@@ -279,6 +284,7 @@
       "texto": "Are you okay?",
       "ejemplo": "You fell on the ice! Are you okay?",
       "pron": "ar yu ou-KEI",
+      "ipa": "/ɑːr juː oʊˈkeɪ/",
       "rapido": "ar-yu-ou-KEI",
       "tambien": "Are you all right? · You okay?"
     },
@@ -289,6 +295,7 @@
       "literal": "mi malo",
       "ejemplo": "Oh, I spilled water on your bag. My bad!",
       "pron": "mai BAD",
+      "ipa": "/maɪ bæd/",
       "nota": "Disculpa informal súper común en EE.UU. y Canadá por un error pequeño."
     },
     {
@@ -298,6 +305,7 @@
       "literal": "correr fuera de",
       "ejemplo": "We were driving to the lake when we ran out of gas.",
       "pron": "ran AUT ov",
+      "ipa": "/rʌn aʊt əv/",
       "rapido": "ra-NAU-tov"
     },
     {
@@ -306,7 +314,8 @@
       "texto": "break down",
       "literal": "romper abajo",
       "ejemplo": "Our car broke down in the middle of the highway.",
-      "pron": "breik DAUN"
+      "pron": "breik DAUN",
+      "ipa": "/breɪk daʊn/"
     },
     {
       "id": "a2-t04-036",
@@ -314,6 +323,7 @@
       "texto": "call 911",
       "ejemplo": "After the car crash, someone called 911.",
       "pron": "kol nain uan UAN",
+      "ipa": "/kɔːl naɪn wʌn wʌn/",
       "nota": "En EE.UU. y Canadá siempre se dice dígito por dígito: nine-one-one."
     },
     {
@@ -331,7 +341,8 @@
       "texto": "traffic jam",
       "literal": "mermelada de tráfico",
       "ejemplo": "I was late for work because of a big traffic jam.",
-      "pron": "TRA-fik yam"
+      "pron": "TRA-fik yam",
+      "ipa": "/ˈtræfɪk dʒæm/"
     },
     {
       "id": "a2-t04-039",
@@ -339,6 +350,7 @@
       "texto": "at the last minute",
       "ejemplo": "We caught the flight at the last minute.",
       "pron": "at da last MI-nit",
+      "ipa": "/æt ðə læst ˈmɪnɪt/",
       "rapido": "at-da-las-MI-nit"
     },
     {
@@ -348,6 +360,7 @@
       "literal": "fuera de ningún lugar",
       "ejemplo": "A storm started out of nowhere while we were hiking.",
       "pron": "aut ov NOU-uer",
+      "ipa": "/aʊt əv ˈnoʊwer/",
       "rapido": "au-tov NOU-wer"
     },
     {
@@ -356,6 +369,7 @@
       "texto": "What happened?",
       "ejemplo": "Your phone screen is broken! What happened?",
       "pron": "uat JA-pend",
+      "ipa": "/wʌt ˈhæpənd/",
       "rapido": "wat JA-pend"
     },
     {
@@ -365,6 +379,7 @@
       "literal": "gracias bondad",
       "ejemplo": "Everyone was safe after the crash. Thank goodness!",
       "pron": "zank GUD-nes",
+      "ipa": "/θæŋk ˈɡʊdnəs/",
       "tambien": "Thank God!"
     }
   ]

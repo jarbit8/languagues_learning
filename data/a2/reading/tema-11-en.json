@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "In Canada, you should not put a photo or your age on your resume.",
-          "respuesta": "true"
+          "enunciado": "Most Canadian managers call new people on Monday mornings.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,7 +24,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many resumes can a manager often read in one afternoon?",
           "respuesta": "fifty",
-          "aceptadas": ["50", "fifty resumes", "50 resumes"]
+          "aceptadas": [
+            "50",
+            "fifty resumes",
+            "50 resumes"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +47,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Most Canadian managers call new people on Monday mornings.",
-          "respuesta": "not given"
+          "enunciado": "In Canada, you should not put a photo or your age on your resume.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is the first thing an employer sees when you apply for a job?",
           "respuesta": "your resume",
-          "aceptadas": ["resume", "the resume", "a resume"]
+          "aceptadas": [
+            "resume",
+            "the resume",
+            "a resume"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -87,7 +95,11 @@
           "tipo": "completar_dato",
           "enunciado": "What is the name of the manager who interviewed Joel?",
           "respuesta": "Mr. Smith",
-          "aceptadas": ["smith", "mr smith", "mr. smith"]
+          "aceptadas": [
+            "smith",
+            "mr smith",
+            "mr. smith"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +125,11 @@
           "tipo": "completar_dato",
           "enunciado": "On which day did Mr. Smith call Joel to hire him?",
           "respuesta": "Friday",
-          "aceptadas": ["friday", "friday morning", "on friday"]
+          "aceptadas": [
+            "friday",
+            "friday morning",
+            "on friday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -140,7 +156,9 @@
           "tipo": "completar_dato",
           "enunciado": "Which coworker will train Maria during her first two weeks?",
           "respuesta": "David",
-          "aceptadas": ["david"]
+          "aceptadas": [
+            "david"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +187,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria's apartment is within walking distance of the Toronto office.",
-          "respuesta": "not given"
+          "enunciado": "Maria will get her paycheck in cash at the end of every month.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many weeks of paid vacation does Maria get every year?",
           "respuesta": "two weeks",
-          "aceptadas": ["two", "2", "2 weeks"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 weeks"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +218,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Working fifteen or twenty hours a week can help students pay for rent and food.",
-          "respuesta": "true"
+          "enunciado": "Campus libraries always pay more an hour than neighborhood stores.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +235,17 @@
           "tipo": "completar_dato",
           "enunciado": "What can go wrong if a student works thirty-five hours a week?",
           "respuesta": "fail exams",
-          "aceptadas": ["feel exhausted", "exhausted", "fail their exams", "they can fail exams"]
+          "aceptadas": [
+            "feel exhausted",
+            "exhausted",
+            "fail their exams",
+            "they can fail exams"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says students should work forty hours a week during university.",
-          "respuesta": "false"
+          "enunciado": "Working fifteen or twenty hours a week can help students pay for rent and food.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +259,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Campus libraries always pay more an hour than neighborhood stores.",
-          "respuesta": "not given"
+          "enunciado": "The text says students should work forty hours a week during university.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What does a part-time paycheck help students not take?",
           "respuesta": "big loans",
-          "aceptadas": ["loans", "debt", "too much money"]
+          "aceptadas": [
+            "loans",
+            "debt",
+            "too much money"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +300,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The company hired Emma as a full-time employee after six months.",
-          "respuesta": "true"
+          "enunciado": "Emma loved leading big team meetings on her very first week.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which busy tax month did Emma sometimes work overtime?",
           "respuesta": "April",
-          "aceptadas": ["april", "in april"]
+          "aceptadas": [
+            "april",
+            "in april"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Emma loved leading big team meetings on her very first week.",
-          "respuesta": "false"
+          "enunciado": "Emma plans to move to Toronto next year to open her own company.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +329,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Emma plans to move to Toronto next year to open her own company.",
-          "respuesta": "not given"
+          "enunciado": "The company hired Emma as a full-time employee after six months.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which morning does Emma lead team meetings now?",
           "respuesta": "Monday",
-          "aceptadas": ["monday", "monday morning", "on monday"]
+          "aceptadas": [
+            "monday",
+            "monday morning",
+            "on monday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -322,14 +360,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos worked at a downtown restaurant in Halifax for two years.",
-          "respuesta": "true"
+          "enunciado": "Carlos will train three new hotel interns during his first month.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many office jobs did Carlos apply for online?",
           "respuesta": "five",
-          "aceptadas": ["5", "five jobs", "five office jobs", "5 jobs"]
+          "aceptadas": [
+            "5",
+            "five jobs",
+            "five office jobs",
+            "5 jobs"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,7 +386,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos quit his restaurant job first and started searching two months later.",
+          "enunciado": "Carlos's restaurant employer always paid extra money for Saturday night overtime.",
           "respuesta": "false"
         },
         {
@@ -358,14 +401,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos will train three new hotel interns during his first month.",
-          "respuesta": "not given"
+          "enunciado": "Carlos quit his restaurant job first and started searching two months later.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where will Carlos start his new full-time career next Monday?",
           "respuesta": "a hotel",
-          "aceptadas": ["hotel", "downtown hotel", "a downtown hotel"]
+          "aceptadas": [
+            "hotel",
+            "downtown hotel",
+            "a downtown hotel"
+          ]
         },
         {
           "tipo": "opcion_multiple",

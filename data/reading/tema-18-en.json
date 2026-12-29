@@ -334,6 +334,76 @@
           "respuesta": "on the mountains"
         }
       ]
+    },
+    {
+      "titulo": "Dos ciudades, dos climas",
+      "texto": "Emma lives in Vancouver and her cousin Diego lives in Lima. The weather in their two cities is very different. In winter Vancouver is colder and rainier than Lima. There are many gray clouds in the sky, fog in the morning and snow on the mountains near the city. Sometimes there is ice on the road. In summer Vancouver is warm and sunny, about twenty-three degrees. Emma walks in the forest near the lake or sits on the beach with her friends. In Lima there is never snow and rarely a storm. Summer in Lima is hotter than in Vancouver: twenty-nine degrees, and the sea is much warmer. In winter Lima is cloudy and cool, about sixteen degrees, with a little wind near the sea. Both cities have beautiful parks with tall trees and yellow and red flowers. At night Emma looks at the moon and the stars when the sky is blue.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "In winter Vancouver is colder than Lima.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is the weather like in Vancouver in summer?",
+          "opciones": [
+            "hot and windy",
+            "warm and sunny",
+            "cool and cloudy"
+          ],
+          "respuesta": "warm and sunny"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is snow in Lima in winter.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many degrees is it in Lima in summer?",
+          "respuesta": "twenty-nine",
+          "aceptadas": [
+            "twenty nine",
+            "29",
+            "twenty-nine degrees"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does Emma walk in summer?",
+          "opciones": [
+            "in the forest near the lake",
+            "on the mountains with snow",
+            "in the city center near the sea"
+          ],
+          "respuesta": "in the forest near the lake"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego prefers winter in Lima.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Emma look at when the sky is blue at night?",
+          "respuesta": "the moon and the stars",
+          "aceptadas": [
+            "moon and stars",
+            "the moon and stars"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is near the sea in Lima in winter?",
+          "opciones": [
+            "a big storm",
+            "snow and ice",
+            "a little wind"
+          ],
+          "respuesta": "a little wind"
+        }
+      ]
     }
   ]
 }

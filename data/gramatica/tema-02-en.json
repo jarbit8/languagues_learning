@@ -213,5 +213,57 @@
     17
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Paul ___ forty years old. (negativo con contracción)",
+   "respuesta": "isn't",
+   "aceptadas": [
+    "is not"
+   ]
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "Is Marc eighteen? Yes, he ___.",
+   "respuesta": "is"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Laura ___ sixteen years old.",
+   "opciones": [
+    "has",
+    "is",
+    "are"
+   ],
+   "respuesta": "is"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Are they fifteen? — No, ___.",
+   "opciones": [
+    "they not",
+    "they isn't",
+    "they aren't"
+   ],
+   "respuesta": "they aren't"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿tiene Sofía treinta años?",
+   "opciones": [
+    "Is",
+    "Sofia",
+    "thirty",
+    "years",
+    "old"
+   ],
+   "respuesta": "Is Sofia thirty years old"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Maria have twelve years old.",
+   "respuesta": "Maria is twelve years old."
+  }
  ]
 }

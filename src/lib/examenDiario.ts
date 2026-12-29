@@ -10,7 +10,7 @@ export async function idsExamenDiario(): Promise<string[]> {
   const todas = await db.palabras.toArray()
   const ids = new Set<string>()
   for (const p of todas) {
-    if (!existeConcepto(p.id)) continue
+    if (p.descartada || p.estado === 'nueva' || !existeConcepto(p.id)) continue
     const marcadaHoy = esHoy(p.fechaAprendida) && !esHoy(p.ultimoExamen)
     const repasoVencido = p.proximoRepaso !== undefined && p.proximoRepaso <= ahora
     if (marcadaHoy || repasoVencido) ids.add(p.id)

@@ -373,6 +373,80 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Conociendo a un compañero",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Hi! Where are you from?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Hello! I'm from Mexico, from the capital."
+    },
+    {
+     "hablante": "A",
+     "texto": "Oh, nice! Do you live in Mexico?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, I live in Vancouver, in Canada."
+    },
+    {
+     "hablante": "A",
+     "texto": "Do you speak French too?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, I speak Spanish and English. And you?"
+    },
+    {
+     "hablante": "A",
+     "texto": "I'm American. I was born in the United States."
+    },
+    {
+     "hablante": "B",
+     "texto": "Oh, nice to meet you!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿De dónde es la persona B?",
+     "opciones": [
+      "Canada",
+      "Mexico",
+      "Spain"
+     ],
+     "respuesta": "Mexico"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿En qué ciudad vive B ahora?",
+     "respuesta": "Vancouver"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "B habla francés.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Dónde nació la persona A?",
+     "opciones": [
+      "in Vancouver, Canada",
+      "in Lima, Peru",
+      "in the United States"
+     ],
+     "respuesta": "in the United States"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "B habla español e inglés.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

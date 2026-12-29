@@ -39,7 +39,7 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "If we ___ the traffic jam, we will arrive on time. (avoid)",
+      "enunciado": "If we ___ the traffic jam, we will arrive on time. (verbo: evitar)",
       "respuesta": "avoid"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "If you notice a gas leak in the kitchen, ___ the apartment right away! (leave — imperativo)",
+      "enunciado": "If you notice a gas leak in the kitchen, ___ the apartment right away! (verbo: salir, imperativo)",
       "respuesta": "leave"
     },
     {
@@ -307,6 +307,60 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "If Mark ___ that shortcut, he will save ten minutes. (take)",
+      "respuesta": "takes"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Bring your backup charger just in ___ your battery runs out. (por si acaso)",
+      "respuesta": "case"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "We will solve this tricky issue as long as everyone ___ calm.",
+      "opciones": [
+        "stays",
+        "will stay",
+        "stayed"
+      ],
+      "respuesta": "stays"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "If you click a risky link, the software ___ you right away.",
+      "opciones": [
+        "will warns",
+        "warns",
+        "warning"
+      ],
+      "respuesta": "warns"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: si verificamos el horario, no perderemos el ferri.",
+      "opciones": [
+        "If",
+        "we",
+        "verify",
+        "the",
+        "schedule",
+        "we",
+        "won't",
+        "miss",
+        "the",
+        "ferry"
+      ],
+      "respuesta": "If we verify the schedule we won't miss the ferry"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "If you will take that detour, you will arrive late.",
+      "respuesta": "If you take that detour, you will arrive late."
     }
   ]
 }

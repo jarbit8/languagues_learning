@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos ordered a warm black winter coat from a Toronto store ten days ago.",
-          "respuesta": "true"
+          "enunciado": "Carlos asks customer service for store credit instead of a refund.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,12 +24,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many days late did Carlos's shipping arrive?",
           "respuesta": "three days",
-          "aceptadas": ["3", "three", "3 days"]
+          "aceptadas": [
+            "3",
+            "three",
+            "3 days"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos asks customer service for store credit instead of a refund.",
-          "respuesta": "false"
+          "enunciado": "Carlos ordered a warm black winter coat from a Toronto store ten days ago.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Carlos paid two hundred fifty dollars for the black winter coat.",
-          "respuesta": "not given"
+          "enunciado": "The paper receipt was missing from the damaged package when it arrived.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When does Carlos plan to send the damaged package back?",
           "respuesta": "tomorrow",
-          "aceptadas": ["the next day"]
+          "aceptadas": [
+            "the next day"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +86,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laptops, cell phones, and home devices have a one-year warranty at this store.",
-          "respuesta": "true"
+          "enunciado": "The Vancouver store closes at six every Sunday evening.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which city is Canada Tech and Home?",
           "respuesta": "Vancouver",
-          "aceptadas": ["vancouver"]
+          "aceptadas": [
+            "vancouver"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -101,19 +109,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Customers must pay shipping fees when a package arrives defective.",
-          "respuesta": "false"
+          "enunciado": "Laptops, cell phones, and home devices have a one-year warranty at this store.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Within how many days can customers get store credit for final-sale clothes?",
           "respuesta": "fourteen days",
-          "aceptadas": ["14", "fourteen", "14 days"]
+          "aceptadas": [
+            "14",
+            "fourteen",
+            "14 days"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The Vancouver store closes at six every Sunday evening.",
-          "respuesta": "not given"
+          "enunciado": "Customers must pay shipping fees when a package arrives defective.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +145,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "The bedroom mirror arrived safely and looked amazing on Anna's wall.",
-          "respuesta": "true"
+          "enunciado": "Anna had to wait three full weeks for the replacement lamp to arrive.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many minutes did Anna wait on the customer service phone line?",
           "respuesta": "three minutes",
-          "aceptadas": ["3", "three", "3 minutes"]
+          "aceptadas": [
+            "3",
+            "three",
+            "3 minutes"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +170,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Anna had to wait three full weeks for the replacement lamp to arrive.",
-          "respuesta": "false"
+          "enunciado": "Anna's roommate helped her carry the bedroom mirror up the stairs.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -171,12 +187,14 @@
           "tipo": "completar_dato",
           "enunciado": "What was the helpful customer service representative's name?",
           "respuesta": "Sam",
-          "aceptadas": ["sam"]
+          "aceptadas": [
+            "sam"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Anna's roommate helped her carry the bedroom mirror up the stairs.",
-          "respuesta": "not given"
+          "enunciado": "The bedroom mirror arrived safely and looked amazing on Anna's wall.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +231,15 @@
           "tipo": "completar_dato",
           "enunciado": "What should you take good photos of beforehand if a package arrives broken?",
           "respuesta": "any damage",
-          "aceptadas": ["damage", "the damage"]
+          "aceptadas": [
+            "damage",
+            "the damage"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "You should never ask to speak with a manager if the first employee cannot help.",
-          "respuesta": "false"
+          "enunciado": "Phone complaints usually get solved faster than email complaints in Canada.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +253,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Phone complaints usually get solved faster than email complaints in Canada.",
-          "respuesta": "not given"
+          "enunciado": "Employees are usually more helpful when customers speak calmly and kindly.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who can you politely ask to speak with if the first representative cannot solve a tricky complaint?",
           "respuesta": "the manager",
-          "aceptadas": ["manager", "your manager", "a manager"]
+          "aceptadas": [
+            "manager",
+            "your manager",
+            "a manager"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +301,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many minutes did Lisa put Eric on hold to check the shipping details?",
           "respuesta": "two minutes",
-          "aceptadas": ["2", "two", "2 minutes"]
+          "aceptadas": [
+            "2",
+            "two",
+            "2 minutes"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Eric missed his Saturday flight because the right suitcase arrived too late.",
-          "respuesta": "false"
+          "enunciado": "Eric was flying to Halifax to visit his aunt and uncle for a week.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +324,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Eric was flying to Halifax to visit his aunt and uncle for a week.",
-          "respuesta": "not given"
+          "enunciado": "Eric missed his Saturday flight because the right suitcase arrived too late.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day at noon did Eric's black suitcase finally arrive?",
           "respuesta": "Thursday",
-          "aceptadas": ["on thursday", "thursday noon"]
+          "aceptadas": [
+            "on thursday",
+            "thursday noon"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -332,19 +364,24 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Rosa traveled to Ottawa and Calgary for work last winter.",
-          "respuesta": "true"
+          "enunciado": "The front desk employee in Ottawa quickly moved Rosa to a warm room.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which floor was Rosa's new spacious room in Calgary on?",
           "respuesta": "fourth floor",
-          "aceptadas": ["fourth", "the fourth floor", "4th", "4th floor"]
+          "aceptadas": [
+            "fourth",
+            "the fourth floor",
+            "4th",
+            "4th floor"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The front desk employee in Ottawa quickly moved Rosa to a warm room.",
-          "respuesta": "false"
+          "enunciado": "Rosa traveled to Ottawa and Calgary for work last winter.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +402,9 @@
           "tipo": "completar_dato",
           "enunciado": "What free food did the Calgary hotel manager offer Rosa the next morning?",
           "respuesta": "breakfast",
-          "aceptadas": ["free breakfast"]
+          "aceptadas": [
+            "free breakfast"
+          ]
         },
         {
           "tipo": "opcion_multiple",

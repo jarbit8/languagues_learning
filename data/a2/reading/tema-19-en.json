@@ -24,7 +24,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time is Ana's dentist appointment on Thursday?",
           "respuesta": "noon",
-          "aceptadas": ["12", "12:00", "at noon", "twelve"]
+          "aceptadas": [
+            "12",
+            "12:00",
+            "at noon",
+            "twelve"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +48,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana's roommate Sofia studies history at the same Toronto university.",
-          "respuesta": "not given"
+          "enunciado": "Ana plans to cook chicken soup for her roommate Sofia on Friday evening.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who is Ana going to buy a birthday gift for on Saturday?",
           "respuesta": "her mom",
-          "aceptadas": ["mom", "her mother", "mother"]
+          "aceptadas": [
+            "mom",
+            "her mother",
+            "mother"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +89,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul's sister Claudia is visiting him from Calgary this weekend.",
-          "respuesta": "true"
+          "enunciado": "Ben and Laura are bringing two board games from their apartment.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "By which day does Paul ask his friends to send a confirmation?",
           "respuesta": "Thursday afternoon",
-          "aceptadas": ["thursday", "by thursday", "by thursday afternoon"]
+          "aceptadas": [
+            "thursday",
+            "by thursday",
+            "by thursday afternoon"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -101,19 +114,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paul is going to cook chicken pasta himself at seven o'clock.",
-          "respuesta": "false"
+          "enunciado": "Paul's sister Claudia is visiting him from Calgary this weekend.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is Claudia going to make beforehand for the gathering?",
           "respuesta": "apple dessert",
-          "aceptadas": ["dessert", "sweet apple dessert"]
+          "aceptadas": [
+            "dessert",
+            "sweet apple dessert"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Laura are bringing two board games from their apartment.",
-          "respuesta": "not given"
+          "enunciado": "Paul is going to cook chicken pasta himself at seven o'clock.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +149,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Maria and Diego invited sixty relatives and close friends to their wedding.",
-          "respuesta": "true"
+          "enunciado": "Maria had to change the wedding date to the next weekend.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many days before the wedding did the garden venue cancel?",
           "respuesta": "five days",
-          "aceptadas": ["5", "five", "5 days"]
+          "aceptadas": [
+            "5",
+            "five",
+            "5 days"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +174,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria had to change the wedding date to the next weekend.",
-          "respuesta": "false"
+          "enunciado": "Diego's grandfather gave a funny speech during the wedding dinner.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -171,12 +191,14 @@
           "tipo": "completar_dato",
           "enunciado": "In which Canadian city did Maria and Diego celebrate their wedding?",
           "respuesta": "Montreal",
-          "aceptadas": ["montreal"]
+          "aceptadas": [
+            "montreal"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Diego's grandfather gave a funny speech during the wedding dinner.",
-          "respuesta": "not given"
+          "enunciado": "Maria and Diego invited sixty relatives and close friends to their wedding.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -206,19 +228,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas and Kevin have a guided walking tour on Saturday morning at nine thirty.",
-          "respuesta": "true"
+          "enunciado": "Kevin is bringing his big camera to take pictures near the harbor.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who are Lucas and Kevin meeting for lunch on Saturday at noon?",
           "respuesta": "cousin Alex",
-          "aceptadas": ["alex", "lucas's cousin", "his cousin alex"]
+          "aceptadas": [
+            "alex",
+            "lucas's cousin",
+            "his cousin alex"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Saturday afternoon is booked solid with museum tours and meetings.",
-          "respuesta": "false"
+          "enunciado": "Lucas and Kevin have a guided walking tour on Saturday morning at nine thirty.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +258,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kevin is bringing his big camera to take pictures near the harbor.",
-          "respuesta": "not given"
+          "enunciado": "Lucas and Kevin have a flexible schedule on Saturday afternoon so they can take it easy.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time does their Sunday train back to Montreal leave?",
           "respuesta": "four",
-          "aceptadas": ["4", "4:00", "four o'clock", "at four"]
+          "aceptadas": [
+            "4",
+            "4:00",
+            "four o'clock",
+            "at four"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +307,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many flexible weekday evenings should you leave open each week?",
           "respuesta": "one",
-          "aceptadas": ["1", "at least one", "one evening"]
+          "aceptadas": [
+            "1",
+            "at least one",
+            "one evening"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The guide says you should schedule all meetings back to back every day.",
-          "respuesta": "false"
+          "enunciado": "Paper planners are much more expensive than phone calendar apps.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +330,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Paper planners are much more expensive than phone calendar apps.",
-          "respuesta": "not given"
+          "enunciado": "The guide says you should schedule all meetings back to back every day.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How far in advance should you confirm important outings?",
           "respuesta": "one day",
-          "aceptadas": ["1 day", "a day"]
+          "aceptadas": [
+            "1 day",
+            "a day"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -332,19 +370,24 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel is meeting his math tutor on Wednesday at two o'clock.",
-          "respuesta": "true"
+          "enunciado": "Joel works full-time at a big downtown bank in Ottawa.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many hours is each of Joel's shifts on Thursday and Friday?",
           "respuesta": "six hours",
-          "aceptadas": ["6", "six", "6 hours", "six-hour"]
+          "aceptadas": [
+            "6",
+            "six",
+            "6 hours",
+            "six-hour"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel works full-time at a big downtown bank in Ottawa.",
-          "respuesta": "false"
+          "enunciado": "Joel is meeting his math tutor on Wednesday at two o'clock.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +408,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many classmates is Joel hosting for Sunday's barbecue?",
           "respuesta": "five",
-          "aceptadas": ["5", "five classmates", "5 classmates"]
+          "aceptadas": [
+            "5",
+            "five classmates",
+            "5 classmates"
+          ]
         },
         {
           "tipo": "opcion_multiple",

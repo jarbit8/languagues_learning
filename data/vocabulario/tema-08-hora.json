@@ -1,36 +1,291 @@
-{ "tema": 8, "titulo": "La hora y la frecuencia", "conceptos": [
-{"id":"a1-t08-001","es":"hora","texto":"time","ejemplo":"What time is it?","pron":"TAIM"},
-{"id":"a1-t08-002","es":"hora (60 minutos)","texto":"hour","ejemplo":"One hour, please.","pron":"AUR"},
-{"id":"a1-t08-003","es":"minuto","texto":"minute","ejemplo":"Wait one minute.","pron":"MI-nit"},
-{"id":"a1-t08-004","es":"en punto","texto":"o'clock","ejemplo":"It's ten o'clock.","pron":"a-KLAK"},
-{"id":"a1-t08-005","es":"y media","texto":"half past","literal":"media pasada","ejemplo":"It's half past seven.","pron":"JAF PAST","tambien":"seven thirty — en EE.UU. se dice más así, como en el reloj digital"},
-{"id":"a1-t08-006","es":"y cuarto","texto":"quarter past","literal":"cuarto pasado","ejemplo":"It's quarter past six.","pron":"KUOR-ter PAST","tambien":"a quarter after six · six fifteen — en EE.UU. es lo más común"},
-{"id":"a1-t08-007","es":"menos cuarto","texto":"quarter to","literal":"cuarto hacia","ejemplo":"It's quarter to nine.","pron":"KUOR-ter TU","tambien":"a quarter of nine · eight forty-five"},
-{"id":"a1-t08-008","es":"mediodía","texto":"noon","ejemplo":"At noon I am at work.","pron":"NUN"},
-{"id":"a1-t08-009","es":"medianoche","texto":"midnight","ejemplo":"It is midnight now.","pron":"MID-nait"},
-{"id":"a1-t08-010","es":"mañana (parte del día)","texto":"morning","ejemplo":"I study in the morning.","pron":"MOR-ning"},
-{"id":"a1-t08-011","es":"tarde","texto":"afternoon","ejemplo":"In the afternoon I work.","pron":"af-ter-NUN"},
-{"id":"a1-t08-012","es":"tarde-noche","texto":"evening","ejemplo":"Good evening!","pron":"IV-ning"},
-{"id":"a1-t08-013","es":"noche","texto":"night","ejemplo":"Good night!","pron":"NAIT"},
-{"id":"a1-t08-014","es":"siempre","texto":"always","ejemplo":"I always study.","pron":"OL-ueis"},
-{"id":"a1-t08-015","es":"normalmente","texto":"usually","ejemplo":"I am usually on time.","pron":"YU-shua-li","rapido":"YU-zhu-li y de ahi YU-zhli"},
-{"id":"a1-t08-016","es":"a menudo","texto":"often","ejemplo":"I am often late.","pron":"A-fen"},
-{"id":"a1-t08-017","es":"a veces","texto":"sometimes","ejemplo":"Sometimes I cook.","pron":"SAM-taims"},
-{"id":"a1-t08-018","es":"nunca","texto":"never","ejemplo":"I never work at night.","pron":"NE-ver"},
-{"id":"a1-t08-019","es":"temprano","texto":"early","ejemplo":"I am early today.","pron":"ER-li"},
-{"id":"a1-t08-020","es":"tarde (adverbio)","texto":"late","ejemplo":"You are late.","pron":"LEIT"},
-{"id":"a1-t08-021","es":"ahora","texto":"now","ejemplo":"I study now.","pron":"NAU"},
-{"id":"a1-t08-022","es":"segundo","texto":"second","ejemplo":"Wait a second.","pron":"SE-kond"},
-{"id":"a1-t08-023","es":"¿qué hora es?","texto":"what time is it?","literal":"¿qué hora es ello?","ejemplo":"Excuse me, what time is it?","pron":"uat TAIM is it","rapido":"ua-TAI-miz-it","tambien":"got the time?"},
-{"id":"a1-t08-024","es":"media hora","texto":"half an hour","ejemplo":"In half an hour.","pron":"jaf an AUR"},
-{"id":"a1-t08-025","es":"antes","texto":"before","ejemplo":"Before noon.","pron":"bi-FOR"},
-{"id":"a1-t08-026","es":"después","texto":"after","ejemplo":"After midnight.","pron":"AF-ter"},
-{"id":"a1-t08-027","es":"pronto","texto":"soon","ejemplo":"See you soon.","pron":"SUN"},
-{"id":"a1-t08-028","es":"reloj","texto":"clock","ejemplo":"The clock is very old.","pron":"KLAK"},
-{"id":"a1-t08-029","es":"puntual","texto":"on time","literal":"sobre tiempo","ejemplo":"I am always on time.","pron":"an TAIM"},
-{"id":"a1-t08-030","es":"cuarto de hora","texto":"quarter of an hour","ejemplo":"A quarter of an hour.","pron":"KUOR-ter ov an AUR"},
-{"id":"a1-t08-031","es":"rara vez","texto":"rarely","ejemplo":"I rarely work at night.","pron":"RER-li"},
-{"id":"a1-t08-032","es":"enseguida","texto":"right away","literal":"derecha lejos","ejemplo":"I'm coming right away.","pron":"rait a-UEI","tambien":"right now · ASAP (ei-es-ei-PI)"},
-{"id":"a1-t08-033","es":"¿con qué frecuencia?","texto":"how often","ejemplo":"How often are you late?","pron":"jau A-fen"},
-{"id":"a1-t08-034","es":"esperar","texto":"to wait","ejemplo":"Wait a minute, please.","pron":"tu UEIT"}
-] }
+{
+  "tema": 8,
+  "titulo": "La hora y la frecuencia",
+  "conceptos": [
+    {
+      "id": "a1-t08-001",
+      "es": "hora",
+      "texto": "time",
+      "ejemplo": "What time is it?",
+      "pron": "TAIM",
+      "ipa": "/taɪm/"
+    },
+    {
+      "id": "a1-t08-002",
+      "es": "hora (60 minutos)",
+      "texto": "hour",
+      "ejemplo": "One hour, please.",
+      "pron": "AUR",
+      "ipa": "/ˈaʊər/"
+    },
+    {
+      "id": "a1-t08-003",
+      "es": "minuto",
+      "texto": "minute",
+      "ejemplo": "Wait one minute.",
+      "pron": "MI-nit",
+      "ipa": "/ˈmɪnɪt/"
+    },
+    {
+      "id": "a1-t08-004",
+      "es": "en punto",
+      "texto": "o'clock",
+      "ejemplo": "It's ten o'clock.",
+      "pron": "a-KLAK",
+      "ipa": "/əˈklɑːk/"
+    },
+    {
+      "id": "a1-t08-005",
+      "es": "y media",
+      "texto": "half past",
+      "literal": "media pasada",
+      "ejemplo": "It's half past seven.",
+      "pron": "JAF PAST",
+      "ipa": "/hæf pæst/",
+      "tambien": "seven thirty — en EE.UU. se dice más así, como en el reloj digital"
+    },
+    {
+      "id": "a1-t08-006",
+      "es": "y cuarto",
+      "texto": "quarter past",
+      "literal": "cuarto pasado",
+      "ejemplo": "It's quarter past six.",
+      "pron": "KUOR-ter PAST",
+      "ipa": "/ˈkwɔːrtər pæst/",
+      "tambien": "a quarter after six · six fifteen — en EE.UU. es lo más común"
+    },
+    {
+      "id": "a1-t08-007",
+      "es": "menos cuarto",
+      "texto": "quarter to",
+      "literal": "cuarto hacia",
+      "ejemplo": "It's quarter to nine.",
+      "pron": "KUOR-ter TU",
+      "ipa": "/ˈkwɔːrtər tuː/",
+      "tambien": "a quarter of nine · eight forty-five"
+    },
+    {
+      "id": "a1-t08-008",
+      "es": "mediodía",
+      "texto": "noon",
+      "ejemplo": "At noon I am at work.",
+      "pron": "NUN",
+      "ipa": "/nuːn/"
+    },
+    {
+      "id": "a1-t08-009",
+      "es": "medianoche",
+      "texto": "midnight",
+      "ejemplo": "It is midnight now.",
+      "pron": "MID-nait",
+      "ipa": "/ˈmɪdnaɪt/"
+    },
+    {
+      "id": "a1-t08-010",
+      "es": "mañana (parte del día)",
+      "texto": "morning",
+      "ejemplo": "I study in the morning.",
+      "pron": "MOR-ning",
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    {
+      "id": "a1-t08-011",
+      "es": "tarde",
+      "texto": "afternoon",
+      "ejemplo": "In the afternoon I work.",
+      "pron": "af-ter-NUN",
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    {
+      "id": "a1-t08-012",
+      "es": "tarde-noche",
+      "texto": "evening",
+      "ejemplo": "Good evening!",
+      "pron": "IV-ning",
+      "ipa": "/ˈiːvnɪŋ/"
+    },
+    {
+      "id": "a1-t08-013",
+      "es": "noche",
+      "texto": "night",
+      "ejemplo": "Good night!",
+      "pron": "NAIT",
+      "ipa": "/naɪt/"
+    },
+    {
+      "id": "a1-t08-014",
+      "es": "siempre",
+      "texto": "always",
+      "ejemplo": "I always study.",
+      "pron": "OL-ueis",
+      "ipa": "/ˈɔːlweɪz/"
+    },
+    {
+      "id": "a1-t08-015",
+      "es": "normalmente",
+      "texto": "usually",
+      "ejemplo": "I am usually on time.",
+      "pron": "YU-shua-li",
+      "ipa": "/ˈjuːʒuəli/",
+      "rapido": "YU-zhu-li y de ahi YU-zhli"
+    },
+    {
+      "id": "a1-t08-016",
+      "es": "a menudo",
+      "texto": "often",
+      "ejemplo": "I am often late.",
+      "pron": "A-fen",
+      "ipa": "/ˈɔːfən/"
+    },
+    {
+      "id": "a1-t08-017",
+      "es": "a veces",
+      "texto": "sometimes",
+      "ejemplo": "Sometimes I cook.",
+      "pron": "SAM-taims",
+      "ipa": "/ˈsʌmtaɪmz/"
+    },
+    {
+      "id": "a1-t08-018",
+      "es": "nunca",
+      "texto": "never",
+      "ejemplo": "I never work at night.",
+      "pron": "NE-ver",
+      "ipa": "/ˈnevər/"
+    },
+    {
+      "id": "a1-t08-019",
+      "es": "temprano",
+      "texto": "early",
+      "ejemplo": "I am early today.",
+      "pron": "ER-li",
+      "ipa": "/ˈɜːrli/"
+    },
+    {
+      "id": "a1-t08-020",
+      "es": "tarde (adverbio)",
+      "texto": "late",
+      "ejemplo": "You are late.",
+      "pron": "LEIT",
+      "ipa": "/leɪt/"
+    },
+    {
+      "id": "a1-t08-021",
+      "es": "ahora",
+      "texto": "now",
+      "ejemplo": "I study now.",
+      "pron": "NAU",
+      "ipa": "/naʊ/"
+    },
+    {
+      "id": "a1-t08-022",
+      "es": "segundo",
+      "texto": "second",
+      "ejemplo": "Wait a second.",
+      "pron": "SE-kond",
+      "ipa": "/ˈsekənd/"
+    },
+    {
+      "id": "a1-t08-023",
+      "es": "¿qué hora es?",
+      "texto": "what time is it?",
+      "literal": "¿qué hora es ello?",
+      "ejemplo": "Excuse me, what time is it?",
+      "pron": "uat TAIM is it",
+      "ipa": "/wʌt taɪm ɪz ɪt/",
+      "rapido": "ua-TAI-miz-it",
+      "tambien": "got the time?"
+    },
+    {
+      "id": "a1-t08-024",
+      "es": "media hora",
+      "texto": "half an hour",
+      "ejemplo": "In half an hour.",
+      "pron": "jaf an AUR",
+      "ipa": "/hæf ən ˈaʊər/"
+    },
+    {
+      "id": "a1-t08-025",
+      "es": "antes",
+      "texto": "before",
+      "ejemplo": "Before noon.",
+      "pron": "bi-FOR",
+      "ipa": "/bɪˈfɔːr/"
+    },
+    {
+      "id": "a1-t08-026",
+      "es": "después",
+      "texto": "after",
+      "ejemplo": "After midnight.",
+      "pron": "AF-ter",
+      "ipa": "/ˈæftər/"
+    },
+    {
+      "id": "a1-t08-027",
+      "es": "pronto",
+      "texto": "soon",
+      "ejemplo": "See you soon.",
+      "pron": "SUN",
+      "ipa": "/suːn/"
+    },
+    {
+      "id": "a1-t08-028",
+      "es": "reloj",
+      "texto": "clock",
+      "ejemplo": "The clock is very old.",
+      "pron": "KLAK",
+      "ipa": "/klɑːk/"
+    },
+    {
+      "id": "a1-t08-029",
+      "es": "puntual",
+      "texto": "on time",
+      "literal": "sobre tiempo",
+      "ejemplo": "I am always on time.",
+      "pron": "an TAIM",
+      "ipa": "/ɑːn taɪm/"
+    },
+    {
+      "id": "a1-t08-030",
+      "es": "cuarto de hora",
+      "texto": "quarter of an hour",
+      "ejemplo": "A quarter of an hour.",
+      "pron": "KUOR-ter ov an AUR",
+      "ipa": "/ˈkwɔːrtər əv ən ˈaʊər/"
+    },
+    {
+      "id": "a1-t08-031",
+      "es": "rara vez",
+      "texto": "rarely",
+      "ejemplo": "I rarely work at night.",
+      "pron": "RER-li",
+      "ipa": "/ˈrerli/"
+    },
+    {
+      "id": "a1-t08-032",
+      "es": "enseguida",
+      "texto": "right away",
+      "literal": "derecha lejos",
+      "ejemplo": "I'm coming right away.",
+      "pron": "rait a-UEI",
+      "ipa": "/raɪt əˈweɪ/",
+      "tambien": "right now · ASAP (ei-es-ei-PI)"
+    },
+    {
+      "id": "a1-t08-033",
+      "es": "¿con qué frecuencia?",
+      "texto": "how often",
+      "ejemplo": "How often are you late?",
+      "pron": "jau A-fen",
+      "ipa": "/haʊ ˈɔːfən/"
+    },
+    {
+      "id": "a1-t08-034",
+      "es": "esperar",
+      "texto": "to wait",
+      "ejemplo": "Wait a minute, please.",
+      "pron": "tu UEIT",
+      "ipa": "/weɪt/"
+    }
+  ]
+}

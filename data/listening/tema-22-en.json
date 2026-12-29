@@ -385,6 +385,85 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Tarea de anoche",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Diego, did you finish the homework last night?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, Kate! I searched a science website."
+    },
+    {
+     "hablante": "A",
+     "texto": "Did you find good notes and videos?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I found a great video and saved the file."
+    },
+    {
+     "hablante": "A",
+     "texto": "I texted you at nine, but you did not answer."
+    },
+    {
+     "hablante": "B",
+     "texto": "Sorry! I turned off my phone to study."
+    },
+    {
+     "hablante": "A",
+     "texto": "Can you send me the file today?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, I sent it by email ten minutes ago!"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué buscó Diego anoche?",
+     "opciones": [
+      "a science website",
+      "a music video app",
+      "a new password"
+     ],
+     "respuesta": "a science website"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Diego respondió el mensaje de Kate a las nueve.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Por qué no respondió Diego el teléfono?",
+     "respuesta": "he turned off his phone",
+     "aceptadas": [
+      "turned off his phone",
+      "he turned it off",
+      "to study"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuándo envió Diego el archivo por correo?",
+     "opciones": [
+      "two hours ago",
+      "last night at nine",
+      "ten minutes ago"
+     ],
+     "respuesta": "ten minutes ago"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Diego encontró un video y guardó el archivo.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

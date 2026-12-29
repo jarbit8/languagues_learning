@@ -34,17 +34,17 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "What's the weather ___? (like)",
+   "enunciado": "What's the weather ___? (¿cómo está el clima?)",
    "respuesta": "like"
   },
   {
    "tipo": "hueco",
-   "enunciado": "It's ___. (lloviendo: rain + ing)",
+   "enunciado": "It's ___. (lloviendo)",
    "respuesta": "raining"
   },
   {
    "tipo": "hueco",
-   "enunciado": "It ___ cold in winter. (is)",
+   "enunciado": "It ___ cold in winter. (verbo to be)",
    "respuesta": "is",
    "aceptadas": [
     "'s"
@@ -234,6 +234,60 @@
     17,
     18,
     19
+   ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Look at the sky! It is ___ now. (snow)",
+   "respuesta": "snowing"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "January is the ___ month of the year here. (hot)",
+   "respuesta": "hottest"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "The weather today is ___ than yesterday.",
+   "opciones": [
+    "worse",
+    "badder",
+    "more bad"
+   ],
+   "respuesta": "worse"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "This beach is ___ place in the country.",
+   "opciones": [
+    "the goodest",
+    "the better",
+    "the best"
+   ],
+   "respuesta": "the best"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: las montañas son más frías que el mar.",
+   "opciones": [
+    "The",
+    "mountains",
+    "are",
+    "colder",
+    "than",
+    "the",
+    "sea"
+   ],
+   "respuesta": "The mountains are colder than the sea"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Is very windy near the lake today.",
+   "respuesta": "It is very windy near the lake today.",
+   "aceptadas": [
+    "It's very windy near the lake today."
    ]
   }
  ]

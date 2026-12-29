@@ -131,6 +131,7 @@
       "texto": "travel bag",
       "es": "bolso de viaje",
       "pron": "TRA-vel bag",
+      "ipa": "/ˈtrævəl bæɡ/",
       "ejemplo": "I packed two sweaters in my travel bag."
     },
     {
@@ -286,7 +287,8 @@
       "es": "nunca antes",
       "texto": "never before",
       "ejemplo": "I have never before traveled alone by plane.",
-      "pron": "NE-ver bi-FOR"
+      "pron": "NE-ver bi-FOR",
+      "ipa": "/ˈnevər bɪˈfɔːr/"
     },
     {
       "id": "a2-t14-034",
@@ -295,6 +297,7 @@
       "literal": "viaje redondo",
       "ejemplo": "Ben bought a round trip ticket to Ottawa.",
       "pron": "RAUND trip",
+      "ipa": "/ˈraʊnd trɪp/",
       "tambien": "return ticket (Reino Unido)"
     },
     {
@@ -302,6 +305,7 @@
       "texto": "direct flight",
       "es": "vuelo directo",
       "pron": "di-REKT flait",
+      "ipa": "/dəˈrekt flaɪt/",
       "ejemplo": "We found a direct flight to Vancouver."
     },
     {
@@ -309,6 +313,7 @@
       "texto": "guided tour",
       "es": "recorrido guiado",
       "pron": "GAI-ded tur",
+      "ipa": "/ˈɡaɪdɪd tʊr/",
       "ejemplo": "We took a guided tour of the museum."
     },
     {
@@ -325,6 +330,7 @@
       "texto": "checked bag",
       "ejemplo": "We waited twenty minutes for our checked bag at the airport.",
       "pron": "CHEKT bag",
+      "ipa": "/tʃekt bæɡ/",
       "tambien": "checked luggage"
     },
     {
@@ -349,14 +355,16 @@
       "es": "por todo el mundo",
       "texto": "all around the world",
       "ejemplo": "Tourists come to Peru from all around the world.",
-      "pron": "ol a-RAUND de UERLD"
+      "pron": "ol a-RAUND de UERLD",
+      "ipa": "/ɔːl əˈraʊnd ðə wɜːrld/"
     },
     {
       "id": "a2-t14-042",
       "es": "de vuelta en casa",
       "texto": "back home",
       "ejemplo": "Lee has been to Japan, and now he is back home.",
-      "pron": "BAK joum"
+      "pron": "BAK joum",
+      "ipa": "/bæk hoʊm/"
     }
   ]
 }

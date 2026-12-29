@@ -383,6 +383,72 @@
           ]
         }
       ]
+    },
+    {
+      "titulo": "Examen · La puntualidad de Diego",
+      "texto": "Diego is an engineer in Ottawa. He is always early for work, and he is never late. His work is from eight thirty in the morning to four forty-five in the afternoon. Before work, at seven fifteen, he talks with his mother in Peru. In Peru it is the same time in summer, or one hour before in winter. At noon Diego has half an hour, and he often sits with his friend Alex. In the evening he usually studies English from six o'clock to seven o'clock. He rarely works at night. Sometimes he waits a quarter of an hour for his friend, and at ten thirty it is night and Diego is always tired. Right now it is nine forty, and Diego's clock is always on time.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora empieza a trabajar Diego?",
+          "respuesta": "8:30",
+          "aceptadas": [
+            "eight thirty",
+            "half past eight"
+          ]
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora habla Diego con su madre?",
+          "respuesta": "7:15",
+          "aceptadas": [
+            "seven fifteen",
+            "quarter past seven"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego llega tarde a veces.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿A qué hora termina su trabajo?",
+          "respuesta": "4:45",
+          "aceptadas": [
+            "four forty-five",
+            "quarter to five"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Alex trabaja en la misma oficina que Diego.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Con qué frecuencia trabaja Diego de noche?",
+          "opciones": [
+            "always",
+            "rarely",
+            "usually"
+          ],
+          "respuesta": "rarely"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "¿Qué hora es ahora mismo en el texto?",
+          "respuesta": "9:40",
+          "aceptadas": [
+            "nine forty"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Por la noche Diego estudia inglés durante una hora.",
+          "respuesta": "verdadero"
+        }
+      ]
     }
   ]
 }

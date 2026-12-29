@@ -7,6 +7,7 @@
       "texto": "bucket list",
       "es": "lista de metas por cumplir en la vida",
       "pron": "BA-ket list",
+      "ipa": "/ˈbʌkɪt lɪst/",
       "ejemplo": "Visiting Canada is on my bucket list."
     },
     {
@@ -268,7 +269,8 @@
       "es": "en mi vida",
       "texto": "in my life",
       "ejemplo": "I have met many kind people in my life.",
-      "pron": "in mai LAIF"
+      "pron": "in mai LAIF",
+      "ipa": "/ɪn maɪ laɪf/"
     },
     {
       "id": "a2-t13-032",
@@ -276,6 +278,7 @@
       "texto": "for the first time",
       "ejemplo": "Lee has seen snow for the first time in Vancouver.",
       "pron": "for de FERST taim",
+      "ipa": "/fɔːr ðə fɜːrst taɪm/",
       "rapido": "fer-da-FERST-taim"
     },
     {
@@ -309,6 +312,7 @@
       "texto": "proud of",
       "ejemplo": "I am very proud of my sister.",
       "pron": "PRAUD ov",
+      "ipa": "/praʊd əv/",
       "rapido": "PRAU-dav"
     },
     {
@@ -326,7 +330,8 @@
       "es": "un sueño hecho realidad",
       "texto": "a dream come true",
       "ejemplo": "Getting a job in Canada is a dream come true.",
-      "pron": "a DRIM kam TRU"
+      "pron": "a DRIM kam TRU",
+      "ipa": "/ə driːm kʌm truː/"
     },
     {
       "id": "a2-t13-039",
@@ -341,14 +346,16 @@
       "es": "trabajo duro / esfuerzo constante",
       "texto": "hard work",
       "ejemplo": "Her success comes from years of hard work.",
-      "pron": "JARD uerk"
+      "pron": "JARD uerk",
+      "ipa": "/hɑːrd wɜːrk/"
     },
     {
       "id": "a2-t13-041",
       "es": "paso a paso",
       "texto": "step by step",
       "ejemplo": "We have built this skill step by step.",
-      "pron": "STEP bai STEP"
+      "pron": "STEP bai STEP",
+      "ipa": "/step baɪ step/"
     },
     {
       "id": "a2-t13-042",
@@ -356,7 +363,8 @@
       "texto": "over the years",
       "literal": "sobre los años",
       "ejemplo": "My city has changed a lot over the years.",
-      "pron": "OU-ver de YIRS"
+      "pron": "OU-ver de YIRS",
+      "ipa": "/ˈoʊvər ðə jɪrz/"
     }
   ]
 }

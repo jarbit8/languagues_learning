@@ -11,19 +11,64 @@ export function baraja<T>(arr: T[]): T[] {
 }
 
 // Variantes válidas de un significado en español, para no exigir tipear el texto exacto:
-// "hola (informal)" acepta "hola"; "que tengas buena tarde/noche" acepta cada rama.
+//   "hola (informal)"               → acepta "hola"
+//   "para / por"                    → acepta "para", "por"
+//   "parrillada / asado"            → acepta "parrillada", "asado"
+//   "que tengas buena tarde/noche"  → acepta "que tengas buena tarde", "que tengas buena noche"
+//   "amigo/a"                       → acepta "amigo", "amiga"
 // La corrección ya ignora tildes, mayúsculas y puntuación (normaliza.ts).
-function variantesEs(es: string): string[] {
-  const sinParentesis = es.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
-  const expandeBarras = (v: string): string[] => {
-    const palabras = v.split(' ')
-    const i = palabras.findIndex((w) => w.includes('/'))
-    if (i === -1) return [v]
-    return palabras[i]
-      .split('/')
-      .map((op) => [...palabras.slice(0, i), op, ...palabras.slice(i + 1)].join(' '))
+export function variantesEs(es: string): string[] {
+  const limpiar = (s: string) => s.replace(/\s+/g, ' ').trim()
+  const sinParentesis = limpiar(es.replace(/\([^)]*\)/g, ' '))
+
+  // Expande una palabra con barra pegada ("tarde/noche", "amigo/a", "bueno/buena").
+  const expandirTokenBarra = (token: string): string[] => {
+    const partes = token.split('/').filter(Boolean)
+    if (partes.length <= 1) return [token]
+    const base = partes[0]
+    const out = [base]
+    for (let i = 1; i < partes.length; i++) {
+      const suf = partes[i]
+      // Terminaciones de género/número tipo "amigo/a", "chico/a", "cansado/a", "todos/as".
+      if (suf.length <= 2 && /^[aoe]s?$/i.test(suf) && base.length > suf.length + 1) {
+        out.push(base.slice(0, -suf.length) + suf)
+      } else {
+        out.push(suf)
+      }
+    }
+    return out
   }
-  const ramas = [es, sinParentesis].flatMap(expandeBarras)
+
+  const expandirBarrasInternas = (frase: string, limite = 32): string[] => {
+    const cola = [limpiar(frase)]
+    const res: string[] = []
+    while (cola.length > 0 && res.length < limite) {
+      const actual = cola.shift()!
+      const palabras = actual.split(' ')
+      const idx = palabras.findIndex((w) => w.includes('/') && w !== '/')
+      if (idx === -1) {
+        if (actual) res.push(actual)
+        continue
+      }
+      for (const op of expandirTokenBarra(palabras[idx])) {
+        cola.push(limpiar([...palabras.slice(0, idx), op, ...palabras.slice(idx + 1)].join(' ')))
+      }
+    }
+    return res
+  }
+
+  // 1) Separa alternativas separadas por " / " (ej. "para / por", "todo / todos", "dar un paseo / caminar").
+  // 2) Expande barras pegadas a palabras dentro de cada alternativa.
+  const bases = [limpiar(es), sinParentesis].filter(Boolean)
+  const ramas: string[] = []
+  for (const base of bases) {
+    const opcionesFrase = base.includes('/')
+      ? base.split(/\s+\/\s+/).map(limpiar).filter(Boolean)
+      : [base]
+    for (const op of opcionesFrase) {
+      ramas.push(...expandirBarrasInternas(op))
+    }
+  }
   return [...new Set(ramas)].filter((v) => v && v !== es)
 }
 

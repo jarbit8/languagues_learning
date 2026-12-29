@@ -1,227 +1,258 @@
 {
- "tema": 18,
- "titulo": "Clima y naturaleza",
- "conceptos": [
-  {
-   "id": "a1-t18-001",
-   "es": "clima",
-   "texto": "weather",
-   "ejemplo": "The weather is nice.",
-   "pron": "UE-der"
-  },
-  {
-   "id": "a1-t18-002",
-   "es": "sol",
-   "texto": "sun",
-   "ejemplo": "The sun is hot.",
-   "pron": "SAN"
-  },
-  {
-   "id": "a1-t18-003",
-   "es": "lluvia",
-   "texto": "rain",
-   "ejemplo": "I don't like the rain.",
-   "pron": "REIN"
-  },
-  {
-   "id": "a1-t18-004",
-   "es": "viento",
-   "texto": "wind",
-   "ejemplo": "The wind is cold.",
-   "pron": "UIND"
-  },
-  {
-   "id": "a1-t18-005",
-   "es": "nieve",
-   "texto": "snow",
-   "ejemplo": "There is snow in winter.",
-   "pron": "SNOU"
-  },
-  {
-   "id": "a1-t18-006",
-   "es": "nube",
-   "texto": "cloud",
-   "ejemplo": "There is a big cloud.",
-   "pron": "KLAUD"
-  },
-  {
-   "id": "a1-t18-007",
-   "es": "calor (hace calor)",
-   "texto": "hot",
-   "ejemplo": "It is hot today.",
-   "pron": "JAT"
-  },
-  {
-   "id": "a1-t18-008",
-   "es": "frío (hace frío)",
-   "texto": "cold",
-   "ejemplo": "It is cold in winter.",
-   "pron": "KOULD"
-  },
-  {
-   "id": "a1-t18-009",
-   "es": "templado",
-   "texto": "warm",
-   "ejemplo": "It is warm in spring.",
-   "pron": "UORM"
-  },
-  {
-   "id": "a1-t18-010",
-   "es": "fresco",
-   "texto": "cool",
-   "ejemplo": "It is cool in the fall.",
-   "pron": "KUL"
-  },
-  {
-   "id": "a1-t18-011",
-   "es": "soleado",
-   "texto": "sunny",
-   "ejemplo": "It's sunny today.",
-   "pron": "SA-ni"
-  },
-  {
-   "id": "a1-t18-012",
-   "es": "lluvioso",
-   "texto": "rainy",
-   "ejemplo": "It's a rainy day.",
-   "pron": "REI-ni"
-  },
-  {
-   "id": "a1-t18-013",
-   "es": "ventoso",
-   "texto": "windy",
-   "ejemplo": "It's windy today.",
-   "pron": "UIN-di"
-  },
-  {
-   "id": "a1-t18-014",
-   "es": "nublado",
-   "texto": "cloudy",
-   "ejemplo": "The sky is cloudy.",
-   "pron": "KLAU-di"
-  },
-  {
-   "id": "a1-t18-015",
-   "es": "mar",
-   "texto": "sea",
-   "ejemplo": "The sea is blue.",
-   "pron": "SI"
-  },
-  {
-   "id": "a1-t18-016",
-   "es": "montaña",
-   "texto": "mountain",
-   "ejemplo": "The mountain is high.",
-   "pron": "MAUN-ten"
-  },
-  {
-   "id": "a1-t18-017",
-   "es": "río",
-   "texto": "river",
-   "ejemplo": "The river is long.",
-   "pron": "RI-ver"
-  },
-  {
-   "id": "a1-t18-018",
-   "es": "árbol",
-   "texto": "tree",
-   "ejemplo": "The tree is green.",
-   "pron": "TRI"
-  },
-  {
-   "id": "a1-t18-019",
-   "es": "cielo",
-   "texto": "sky",
-   "ejemplo": "The sky is gray.",
-   "pron": "SKAI"
-  },
-  {
-   "id": "a1-t18-020",
-   "es": "playa",
-   "texto": "beach",
-   "ejemplo": "The beach is beautiful.",
-   "pron": "BICH"
-  },
-  {
-   "id": "a1-t18-021",
-   "es": "luna",
-   "texto": "moon",
-   "ejemplo": "The moon is white.",
-   "pron": "MUN"
-  },
-  {
-   "id": "a1-t18-022",
-   "es": "estrella",
-   "texto": "star",
-   "ejemplo": "I see a star.",
-   "pron": "STAR"
-  },
-  {
-   "id": "a1-t18-023",
-   "es": "flor",
-   "texto": "flower",
-   "ejemplo": "The flower is red.",
-   "pron": "FLAU-er"
-  },
-  {
-   "id": "a1-t18-024",
-   "es": "bosque",
-   "texto": "forest",
-   "ejemplo": "The forest is big.",
-   "pron": "FO-rest"
-  },
-  {
-   "id": "a1-t18-025",
-   "es": "lago",
-   "texto": "lake",
-   "ejemplo": "The lake is cold.",
-   "pron": "LEIK"
-  },
-  {
-   "id": "a1-t18-026",
-   "es": "tormenta",
-   "texto": "storm",
-   "ejemplo": "There is a storm.",
-   "pron": "STORM"
-  },
-  {
-   "id": "a1-t18-027",
-   "es": "hielo",
-   "texto": "ice",
-   "ejemplo": "There is ice on the road.",
-   "pron": "AIS"
-  },
-  {
-   "id": "a1-t18-028",
-   "es": "grados",
-   "texto": "degrees",
-   "ejemplo": "It's twenty degrees.",
-   "pron": "di-GRIS",
-   "nota": "En EE.UU. se mide en grados Fahrenheit: allí «twenty degrees» es bajo cero. Arequipa a 20 °C serían unos 68 °F."
-  },
-  {
-   "id": "a1-t18-029",
-   "es": "¿qué tiempo hace?",
-   "texto": "what's the weather like?",
-   "literal": "¿qué es el clima como?",
-   "ejemplo": "What's the weather like?",
-   "pron": "uats de UE-der laik",
-   "rapido": "uats-de-UE-der-laik",
-   "tambien": "how's the weather?"
-  },
-  {
-   "id": "a1-t18-031",
-   "es": "neblina",
-   "texto": "fog",
-   "ejemplo": "There is fog this morning.",
-   "pron": "FOG"
-  },
-  {
-   "id": "a1-t18-032",
-   "es": "malo",
-   "texto": "bad",
-   "ejemplo": "The weather is bad today.",
-   "pron": "BAD"
-  }
- ]
+  "tema": 18,
+  "titulo": "Clima y naturaleza",
+  "conceptos": [
+    {
+      "id": "a1-t18-001",
+      "es": "clima",
+      "texto": "weather",
+      "ejemplo": "The weather is nice.",
+      "pron": "UE-der",
+      "ipa": "/ˈweðər/"
+    },
+    {
+      "id": "a1-t18-002",
+      "es": "sol",
+      "texto": "sun",
+      "ejemplo": "The sun is hot.",
+      "pron": "SAN",
+      "ipa": "/sʌn/"
+    },
+    {
+      "id": "a1-t18-003",
+      "es": "lluvia",
+      "texto": "rain",
+      "ejemplo": "I don't like the rain.",
+      "pron": "REIN",
+      "ipa": "/reɪn/"
+    },
+    {
+      "id": "a1-t18-004",
+      "es": "viento",
+      "texto": "wind",
+      "ejemplo": "The wind is cold.",
+      "pron": "UIND",
+      "ipa": "/wɪnd/"
+    },
+    {
+      "id": "a1-t18-005",
+      "es": "nieve",
+      "texto": "snow",
+      "ejemplo": "There is snow in winter.",
+      "pron": "SNOU",
+      "ipa": "/snoʊ/"
+    },
+    {
+      "id": "a1-t18-006",
+      "es": "nube",
+      "texto": "cloud",
+      "ejemplo": "There is a big cloud.",
+      "pron": "KLAUD",
+      "ipa": "/klaʊd/"
+    },
+    {
+      "id": "a1-t18-007",
+      "es": "calor (hace calor)",
+      "texto": "hot",
+      "ejemplo": "It is hot today.",
+      "pron": "JAT",
+      "ipa": "/hɑːt/"
+    },
+    {
+      "id": "a1-t18-008",
+      "es": "frío (hace frío)",
+      "texto": "cold",
+      "ejemplo": "It is cold in winter.",
+      "pron": "KOULD",
+      "ipa": "/koʊld/"
+    },
+    {
+      "id": "a1-t18-009",
+      "es": "templado",
+      "texto": "warm",
+      "ejemplo": "It is warm in spring.",
+      "pron": "UORM",
+      "ipa": "/wɔːrm/"
+    },
+    {
+      "id": "a1-t18-010",
+      "es": "fresco",
+      "texto": "cool",
+      "ejemplo": "It is cool in the fall.",
+      "pron": "KUL",
+      "ipa": "/kuːl/"
+    },
+    {
+      "id": "a1-t18-011",
+      "es": "soleado",
+      "texto": "sunny",
+      "ejemplo": "It's sunny today.",
+      "pron": "SA-ni",
+      "ipa": "/ˈsʌni/"
+    },
+    {
+      "id": "a1-t18-012",
+      "es": "lluvioso",
+      "texto": "rainy",
+      "ejemplo": "It's a rainy day.",
+      "pron": "REI-ni",
+      "ipa": "/ˈreɪni/"
+    },
+    {
+      "id": "a1-t18-013",
+      "es": "ventoso",
+      "texto": "windy",
+      "ejemplo": "It's windy today.",
+      "pron": "UIN-di",
+      "ipa": "/ˈwɪndi/"
+    },
+    {
+      "id": "a1-t18-014",
+      "es": "nublado",
+      "texto": "cloudy",
+      "ejemplo": "The sky is cloudy.",
+      "pron": "KLAU-di",
+      "ipa": "/ˈklaʊdi/"
+    },
+    {
+      "id": "a1-t18-015",
+      "es": "mar",
+      "texto": "sea",
+      "ejemplo": "The sea is blue.",
+      "pron": "SI",
+      "ipa": "/siː/"
+    },
+    {
+      "id": "a1-t18-016",
+      "es": "montaña",
+      "texto": "mountain",
+      "ejemplo": "The mountain is high.",
+      "pron": "MAUN-ten",
+      "ipa": "/ˈmaʊntən/"
+    },
+    {
+      "id": "a1-t18-017",
+      "es": "río",
+      "texto": "river",
+      "ejemplo": "The river is long.",
+      "pron": "RI-ver",
+      "ipa": "/ˈrɪvər/"
+    },
+    {
+      "id": "a1-t18-018",
+      "es": "árbol",
+      "texto": "tree",
+      "ejemplo": "The tree is green.",
+      "pron": "TRI",
+      "ipa": "/triː/"
+    },
+    {
+      "id": "a1-t18-019",
+      "es": "cielo",
+      "texto": "sky",
+      "ejemplo": "The sky is gray.",
+      "pron": "SKAI",
+      "ipa": "/skaɪ/"
+    },
+    {
+      "id": "a1-t18-020",
+      "es": "playa",
+      "texto": "beach",
+      "ejemplo": "The beach is beautiful.",
+      "pron": "BICH",
+      "ipa": "/biːtʃ/"
+    },
+    {
+      "id": "a1-t18-021",
+      "es": "luna",
+      "texto": "moon",
+      "ejemplo": "The moon is white.",
+      "pron": "MUN",
+      "ipa": "/muːn/"
+    },
+    {
+      "id": "a1-t18-022",
+      "es": "estrella",
+      "texto": "star",
+      "ejemplo": "I see a star.",
+      "pron": "STAR",
+      "ipa": "/stɑːr/"
+    },
+    {
+      "id": "a1-t18-023",
+      "es": "flor",
+      "texto": "flower",
+      "ejemplo": "The flower is red.",
+      "pron": "FLAU-er",
+      "ipa": "/ˈflaʊər/"
+    },
+    {
+      "id": "a1-t18-024",
+      "es": "bosque",
+      "texto": "forest",
+      "ejemplo": "The forest is big.",
+      "pron": "FO-rest",
+      "ipa": "/ˈfɔːrɪst/"
+    },
+    {
+      "id": "a1-t18-025",
+      "es": "lago",
+      "texto": "lake",
+      "ejemplo": "The lake is cold.",
+      "pron": "LEIK",
+      "ipa": "/leɪk/"
+    },
+    {
+      "id": "a1-t18-026",
+      "es": "tormenta",
+      "texto": "storm",
+      "ejemplo": "There is a storm.",
+      "pron": "STORM",
+      "ipa": "/stɔːrm/"
+    },
+    {
+      "id": "a1-t18-027",
+      "es": "hielo",
+      "texto": "ice",
+      "ejemplo": "There is ice on the road.",
+      "pron": "AIS",
+      "ipa": "/aɪs/"
+    },
+    {
+      "id": "a1-t18-028",
+      "es": "grados",
+      "texto": "degrees",
+      "ejemplo": "It's twenty degrees.",
+      "pron": "di-GRIS",
+      "ipa": "/dɪˈɡriːz/",
+      "nota": "En EE.UU. se mide en grados Fahrenheit: allí «twenty degrees» es bajo cero. Arequipa a 20 °C serían unos 68 °F."
+    },
+    {
+      "id": "a1-t18-029",
+      "es": "¿qué tiempo hace?",
+      "texto": "what's the weather like?",
+      "literal": "¿qué es el clima como?",
+      "ejemplo": "What's the weather like?",
+      "pron": "uats de UE-der laik",
+      "ipa": "/wʌts ðə ˈweðər laɪk/",
+      "rapido": "uats-de-UE-der-laik",
+      "tambien": "how's the weather?"
+    },
+    {
+      "id": "a1-t18-031",
+      "es": "neblina",
+      "texto": "fog",
+      "ejemplo": "There is fog this morning.",
+      "pron": "FOG",
+      "ipa": "/fɔːɡ/"
+    },
+    {
+      "id": "a1-t18-032",
+      "es": "malo",
+      "texto": "bad",
+      "ejemplo": "The weather is bad today.",
+      "pron": "BAD",
+      "ipa": "/bæd/"
+    }
+  ]
 }

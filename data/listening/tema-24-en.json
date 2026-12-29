@@ -389,6 +389,83 @@
      "respuesta": "falso"
     }
    ]
+  },
+  {
+   "titulo": "Una beca en Canadá",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Claudia, what are you going to do next year?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I'm going to apply for a scholarship in Ottawa."
+    },
+    {
+     "hablante": "A",
+     "texto": "Great! Will you emigrate with your family?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Only with my brother. We'll move together."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is the exam going to be hard?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, so I'll practice English every morning."
+    },
+    {
+     "hablante": "A",
+     "texto": "When will you decide about the apartment?"
+    },
+    {
+     "hablante": "B",
+     "texto": "In October. First we must get the visa."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿A qué va a postular Claudia el próximo año?",
+     "opciones": [
+      "a new job in Lima",
+      "a scholarship in Ottawa",
+      "citizenship in Canada"
+     ],
+     "respuesta": "a scholarship in Ottawa"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Claudia se va a mudar con su hermano.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuándo va a practicar inglés Claudia?",
+     "respuesta": "every morning",
+     "aceptadas": [
+      "in the morning"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿En qué mes van a decidir sobre el apartamento?",
+     "opciones": [
+      "in October",
+      "in July",
+      "in June"
+     ],
+     "respuesta": "in October"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Primero deben conseguir la visa.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

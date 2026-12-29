@@ -334,6 +334,76 @@
           "respuesta": "it is very expensive"
         }
       ]
+    },
+    {
+      "titulo": "El camino de Claudia",
+      "texto": "Claudia is a nurse and works at a big hospital in the city center. Every morning she walks five minutes on the sidewalk, crosses the street at the traffic light and turns left at the corner of the bank. There is a bus stop right there. Claudia usually takes the bus because the ticket is cheap and she can read her book. On Monday morning the road is very busy with many cars and motorcycles, so the bus is very slow. When Claudia is late, she takes the subway: the subway is fast and arrives near the hospital in ten minutes. Her brother Diego drives his car to his office every day, and he drives very well. On Saturday Claudia and Diego go to another city by train, and there they take a small boat for two hours. Claudia always has a map in her bag and never takes a taxi because it is too expensive.",
+      "preguntas": [
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where does Claudia work?",
+          "respuesta": "at a big hospital",
+          "aceptadas": [
+            "a hospital",
+            "in a hospital",
+            "hospital"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia drives a car to work.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where does Claudia turn left in the morning?",
+          "opciones": [
+            "at the corner of the park",
+            "at the corner of the station",
+            "at the corner of the bank"
+          ],
+          "respuesta": "at the corner of the bank"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Diego has a blue car.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Claudia take when she is late?",
+          "opciones": [
+            "the subway",
+            "a taxi",
+            "her bike"
+          ],
+          "respuesta": "the subway"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long is the boat on Saturday?",
+          "respuesta": "two hours",
+          "aceptadas": [
+            "two",
+            "2 hours"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Claudia always has a map in her bag.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Claudia never take a taxi?",
+          "opciones": [
+            "it is very slow",
+            "it is too expensive",
+            "there is no taxi stop"
+          ],
+          "respuesta": "it is too expensive"
+        }
+      ]
     }
   ]
 }

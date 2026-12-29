@@ -401,6 +401,89 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "El clima en las montañas",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Emma, what is the weather like in the mountains today?"
+    },
+    {
+     "hablante": "B",
+     "texto": "It is very cold, Lucas. Only six degrees!"
+    },
+    {
+     "hablante": "A",
+     "texto": "Is there snow on the road?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, there is snow and ice near the trees."
+    },
+    {
+     "hablante": "A",
+     "texto": "Here in the city it is warmer: eighteen degrees."
+    },
+    {
+     "hablante": "B",
+     "texto": "Is it sunny in the city?"
+    },
+    {
+     "hablante": "A",
+     "texto": "No, it is cloudy, with a little wind."
+    },
+    {
+     "hablante": "B",
+     "texto": "Wait for Saturday! The sky is blue on Saturday."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Cuántos grados hace en las montañas?",
+     "respuesta": "six",
+     "aceptadas": [
+      "6",
+      "six degrees",
+      "6 degrees"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cómo está el clima en la ciudad hoy?",
+     "opciones": [
+      "sunny and hot",
+      "cloudy and windy",
+      "rainy and cold"
+     ],
+     "respuesta": "cloudy and windy"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Hay nieve y hielo cerca de los árboles en las montañas.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuántos grados hace en la ciudad?",
+     "opciones": [
+      "eighteen degrees",
+      "sixteen degrees",
+      "eight degrees"
+     ],
+     "respuesta": "eighteen degrees"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué día estará el cielo azul?",
+     "respuesta": "Saturday",
+     "aceptadas": [
+      "on saturday",
+      "saturday"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -391,6 +391,88 @@
      "respuesta": "tennis"
     }
    ]
+  },
+  {
+   "titulo": "Una tarde de viernes",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Noah, do you want to play basketball on Friday?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, Mia! I love playing basketball with our team."
+    },
+    {
+     "hablante": "A",
+     "texto": "Great. What time does the game begin?"
+    },
+    {
+     "hablante": "B",
+     "texto": "At half past five in the park."
+    },
+    {
+     "hablante": "A",
+     "texto": "And after the game, do you like playing chess?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, I hate chess. Let's watch a movie!"
+    },
+    {
+     "hablante": "A",
+     "texto": "Good idea! Can I bring my sister?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes! Watching movies with friends is fun."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué deporte van a jugar el viernes y dónde?",
+     "opciones": [
+      "basketball in the park",
+      "soccer at the stadium",
+      "tennis at the gym"
+     ],
+     "respuesta": "basketball in the park"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora empieza el partido?",
+     "respuesta": "5:30",
+     "aceptadas": [
+      "half past five",
+      "five thirty"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "A Noah le gusta jugar ajedrez.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué propone hacer Noah después del partido?",
+     "opciones": [
+      "play the guitar",
+      "watch a movie",
+      "go swimming"
+     ],
+     "respuesta": "watch a movie"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿A quién quiere traer Mia?",
+     "respuesta": "her sister",
+     "aceptadas": [
+      "sister",
+      "my sister"
+     ]
+    }
+   ]
   }
  ]
 }

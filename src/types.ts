@@ -56,6 +56,12 @@ export interface PalabraEstado {
   aciertosSeguidos: number
   fallosTotales: number
   ultimoExamen?: number
+  /** Timestamp de la última mutación (marcar, desmarcar o examinar) para sync determinista. */
+  actualizado?: number
+  /** Borrado lógico (tombstone) cuando el usuario desmarca una palabra, evitando resurrección en sync. */
+  descartada?: boolean
+  /** Medianoche local del último ascenso de caja SRS: evita subir 2 cajas el mismo día. */
+  ultimoAscensoDia?: number
 }
 
 // --- Gramática (packs en /data/gramatica) ---
@@ -93,6 +99,8 @@ export interface GramaticaPack {
   trampa: string
   ejemplos: { frase: string; traduccion: string; comoSeLee?: string }[]
   ejercicios: Ejercicio[]
+  /** Ejercicios inéditos reservados a exámenes (tema, bloque y final) para evitar memorización. */
+  ejerciciosExamen?: Ejercicio[]
   /** Sin esto la lección se enseña entera de una vez, como hasta ahora. */
   dias?: DiaGramatica[]
 }
@@ -180,9 +188,11 @@ export interface PlanEstudio {
   diasPorTema: number
   /** Sábados y domingos dedicados solo a repaso de vocabulario (no avanzan tema ni bloque). */
   findesSoloVocab?: boolean
-  /** En modo intensivo, el examen de bloque se rinde integrado en el día del 6.º tema. */
+  /** En modo intensivo, el examen de bloque se rinde integrado en el día del último tema. */
   bloqueEnDiaTema?: boolean
   pausas?: PausaPlan[]
+  /** Versión del esquema de calendario (2 = 10 sem: 28 dic → 7 mar, 5 bloques por nivel). */
+  versionPlan?: number
   /** Cuándo se guardó por última vez. Lo usa la sincronización para decidir qué copia gana:
    *  el cronograma es una sola fila que se edita a mano, así que aquí sí manda la más reciente. */
   actualizado?: number
@@ -205,8 +215,14 @@ export interface ProgresoTema {
   notaExamenTema?: number
   intentos: number
   gramaticaCompletada?: boolean
-  // Desde 2026-08-29 el examen de tema mide las 6 secciones, no solo vocab y gramática.
+  /** Notas exactas del último intento completo (o del intento aprobatorio). Nunca mezcla intentos. */
   notas?: NotasBloque
+  /** Mejor nota histórica por sección (solo informativa; jamás se usa para decidir aprobación). */
+  mejorNotas?: NotasBloque
+  /** Notas exactas del intento único con el que se aprobó el tema. */
+  notasAprobacion?: NotasBloque
+  attemptId?: string
+  ultimaFecha?: number
   // Actividades del tema ya hechas, como claves 'modulo:n' (ver lib/avance.ts). Es una lista
   // y no un puñado de booleanos porque cada módulo tiene un número distinto de piezas y ese
   // número cambia con el contenido: así el avance se calcula contra lo que hay hoy en /data.
@@ -217,11 +233,20 @@ export interface ProgresoTema {
 
 
 export interface ProgresoBloque {
-  /** En A1 es número (1..4); en A2+ es 'A2:1'..'A2:4'. */
+  /** En A1 es número (1..5); en A2+ es 'A2:1'..'A2:5'. */
   bloqueId: number | string
   nivel?: NivelCurso
   estado: EstadoTema
+  /** Notas exactas del último intento completo (o del intento aprobatorio). Nunca mezcla intentos. */
   notas?: NotasBloque
+  /** Mejor nota histórica por sección (solo informativa; jamás se usa para decidir aprobación). */
+  mejorNotas?: NotasBloque
+  /** Notas exactas del intento único con el que se aprobó el bloque. */
+  notasAprobacion?: NotasBloque
+  attemptId?: string
+  ultimaFecha?: number
+  /** Versión de distribución de bloques (2 = 5 bloques de 4+5+5+5+5). */
+  versionBloques?: number
   intentos: number
 }
 
@@ -232,6 +257,10 @@ export interface ProgresoNivel {
   notaGramatica?: number
   notaHabilidades?: number
   notasHab?: { listening?: number; reading?: number; writing?: number; speaking?: number }
+  /** Mejor marca histórica por sección (informativa). */
+  mejorNotas?: NotasBloque
+  attemptId?: string
+  ultimaFecha?: number
   intentos: number
 }
 
@@ -244,6 +273,8 @@ export interface HistorialExamen {
   fecha: number
   nota: number
   aprobado: boolean
+  /** Identificador único de intento para deduplicación exacta en sincronización. */
+  attemptId?: string
 }
 
 // --- Reading (packs en /data/reading) ---

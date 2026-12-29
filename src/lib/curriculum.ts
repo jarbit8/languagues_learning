@@ -40,19 +40,21 @@ export function enunciadoListeningEnIngles(nivel: NivelCurso): boolean {
   return nivel !== 'A1'
 }
 
-// Bloques semanales del plan verano 2026–2027 (11 semanas: 22 dic → 7 mar):
-//   - A1 (6 bloques = 24 temas, Semanas 1–6): 3 + 4 + 5 + 5 + 5 + 2
-//     (Sem 1: 22–24 dic [25 dic libre], Sem 2: 28–31 dic [1 ene libre], Sem 3–5: 5 días, Sem 6: T23–T24 + Final A1)
-//   - A2 (5 bloques = 24 temas, Semanas 7–11): 4 + 5 + 5 + 5 + 5
-//     (Sem 7: 1–5 feb [2 feb cumpleaños libre], Sem 8–11: 5 días, cierre Final A2 el 7 mar)
+// Versión actual del mapa de bloques (2 = 5 bloques por nivel: 4+5+5+5+5, 2026-12-29).
+export const VERSION_BLOQUES = 2
+
+// Bloques semanales del plan verano 2026–2027 (10 semanas exactas: lun 28 dic → dom 7 mar):
+//   - A1 (5 bloques = 24 temas, Semanas 1–5 · 28 dic → 31 ene): 4 + 5 + 5 + 5 + 5
+//     (Sem 1: 28–31 dic [1 ene libre], Sem 2–4: 5 días + Sáb repaso + Dom examen, Sem 5: T20–T24 + Sáb Repaso/B5 + Dom 31 ene Final A1)
+//   - A2 (5 bloques = 24 temas, Semanas 6–10 · 1 feb → 7 mar): 4 + 5 + 5 + 5 + 5
+//     (Sem 6: 1, 3–5 feb [2 feb cumpleaños libre], Sem 7–9: 5 días + Sáb repaso + Dom examen, Sem 10: T20–T24 + Sáb Repaso/B5 + Dom 7 mar Final A2)
 export const BLOQUES_POR_NIVEL: Record<NivelCurso, number[][]> = {
   A1: [
-    [1, 2, 3],
-    [4, 5, 6, 7],
-    [8, 9, 10, 11, 12],
-    [13, 14, 15, 16, 17],
-    [18, 19, 20, 21, 22],
-    [23, 24]
+    [1, 2, 3, 4],
+    [5, 6, 7, 8, 9],
+    [10, 11, 12, 13, 14],
+    [15, 16, 17, 18, 19],
+    [20, 21, 22, 23, 24]
   ],
   A2: [
     [1, 2, 3, 4],
@@ -79,6 +81,18 @@ export function bloqueDeTema(tema: number, nivel: NivelCurso = 'A1'): number {
   const lista = BLOQUES_POR_NIVEL[nivel]
   const idx = lista.findIndex((temas) => temas.includes(tema))
   return idx >= 0 ? idx + 1 : lista.length
+}
+
+// Reserva dinámica de temas cuya consigna secundaria (índice 1 en A1 de 3 consignas)
+// la usan el Examen de Bloque (último tema de cada bloque) o el Examen Final (tema 20).
+// Así cambiar los bloques nunca deja visibles consignas oficiales en práctica libre.
+export function temasReservadosWritingExamen(nivel: NivelCurso = 'A1'): Set<number> {
+  const reservados = new Set<number>([20])
+  for (const b of bloquesDeNivel(nivel)) {
+    const ultimo = temasDeBloque(b, nivel).at(-1)
+    if (ultimo) reservados.add(ultimo)
+  }
+  return reservados
 }
 
 // Los archivos físicos /data/writing/bloque-1..4-en.json siguen organizados de 6 en 6.

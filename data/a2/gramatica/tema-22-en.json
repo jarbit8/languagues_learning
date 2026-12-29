@@ -39,8 +39,11 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "___ you help me with this damaged package, please? (petición educada: Could)",
-      "respuesta": "Could"
+      "enunciado": "___ you help me with this damaged package, please? (petición educada: ¿podrías?)",
+      "respuesta": "Could",
+      "aceptadas": [
+        "Would"
+      ]
     },
     {
       "tipo": "hueco",
@@ -49,8 +52,11 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "___ you explain the return policy for online orders? (petición educada: Would)",
-      "respuesta": "Would"
+      "enunciado": "___ you explain the return policy for online orders? (petición educada: ¿querrías / podrías?)",
+      "respuesta": "Would",
+      "aceptadas": [
+        "Could"
+      ]
     },
     {
       "tipo": "hueco",
@@ -301,6 +307,59 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Excuse me, I'd ___ a replacement for this defective cable, please. (petición cortés de un sustantivo)",
+      "respuesta": "like"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Would you mind ___ my shipping confirmation one more time? (check)",
+      "respuesta": "checking"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ explain why this delivery was delayed, please?",
+      "opciones": [
+        "Could you to",
+        "You would",
+        "Would you"
+      ],
+      "respuesta": "Would you"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Would you mind holding on for a moment? — ___, take your time!",
+      "opciones": [
+        "Not at all",
+        "Yes, I mind",
+        "Yes, please"
+      ],
+      "respuesta": "Not at all"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿le importaría enviarme un comprobante de compra?",
+      "opciones": [
+        "Would",
+        "you",
+        "mind",
+        "sending",
+        "me",
+        "a",
+        "proof",
+        "of",
+        "purchase"
+      ],
+      "respuesta": "Would you mind sending me a proof of purchase"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Would you mind to reply to my complaint before Friday?",
+      "respuesta": "Would you mind replying to my complaint before Friday?"
     }
   ]
 }

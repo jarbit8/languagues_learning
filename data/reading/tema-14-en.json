@@ -333,6 +333,75 @@
           "respuesta": "the money and a tip"
         }
       ]
+    },
+    {
+      "titulo": "Cena en un restaurante nuevo",
+      "texto": "On Thursday evening David and Sofia go to a new restaurant near the office. The waiter gives them the menu and two glasses of cold water. Sofia is very thirsty after work, so she orders an orange juice. David wants a hot tea with sugar. On the table there are two plates, two forks, two knives, two spoons and two napkins. David is hungry and orders hot soup and chicken with rice. Sofia does not eat chicken, so she would like the fish with a salad. The soup is very tasty and not salty. The fish is delicious too. For dessert David wants an ice cream, because he wants something sweet. Sofia does not want dessert; she orders a small cup of coffee with milk. At nine David asks for the check. The dinner is not expensive, so they put the money and a good tip on the table before they go home.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Sofia order to drink first?",
+          "opciones": [
+            "a hot tea with sugar",
+            "an orange juice",
+            "a cold beer"
+          ],
+          "respuesta": "an orange juice"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David orders soup and chicken with rice.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David's brother works in the restaurant.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Sofia order to eat?",
+          "respuesta": "fish with a salad",
+          "aceptadas": [
+            "the fish with a salad",
+            "fish"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Sofia order after dinner?",
+          "opciones": [
+            "a small cup of coffee",
+            "a sweet ice cream",
+            "another orange juice"
+          ],
+          "respuesta": "a small cup of coffee"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The dinner is very expensive.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What time does David ask for the check?",
+          "respuesta": "at nine",
+          "aceptadas": [
+            "nine",
+            "9"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How is the soup?",
+          "opciones": [
+            "cold and very salty",
+            "sweet and not hot",
+            "tasty and not salty"
+          ],
+          "respuesta": "tasty and not salty"
+        }
+      ]
     }
   ]
 }

@@ -24,12 +24,16 @@
           "tipo": "completar_dato",
           "enunciado": "What did the doctor say Ben had?",
           "respuesta": "the flu",
-          "aceptadas": ["flu", "winter flu", "the winter flu"]
+          "aceptadas": [
+            "flu",
+            "winter flu",
+            "the winter flu"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The doctor prescribed strong pills for a serious ear infection.",
-          "respuesta": "false"
+          "enunciado": "Ben went bowling with his friends on Saturday night.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben went bowling with his friends on Saturday night.",
-          "respuesta": "not given"
+          "enunciado": "The doctor prescribed strong pills for a serious ear infection.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "By which day was Ben's fever gone?",
           "respuesta": "Friday",
-          "aceptadas": ["friday", "friday morning", "by friday"]
+          "aceptadas": [
+            "friday",
+            "friday morning",
+            "by friday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +88,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Patients should arrive fifteen minutes early so a nurse can check their temperature.",
-          "respuesta": "true"
+          "enunciado": "The Ottawa Clinic is open until eight o'clock on Sunday evenings.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is the only thing you should drink before a morning blood test?",
           "respuesta": "water",
-          "aceptadas": ["cold water", "only water"]
+          "aceptadas": [
+            "cold water",
+            "only water"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Patients should eat a big breakfast before a morning blood test.",
-          "respuesta": "false"
+          "enunciado": "Dr. Smith has worked at the Ottawa Clinic for twelve years.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -106,14 +117,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Dr. Smith has worked at the Ottawa Clinic for twelve years.",
-          "respuesta": "not given"
+          "enunciado": "Patients should eat a big breakfast before a morning blood test.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which time of year does Dr. Smith say is great for a yearly checkup?",
           "respuesta": "spring",
-          "aceptadas": ["in spring"]
+          "aceptadas": [
+            "in spring"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +146,17 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Taking some pills on an empty stomach can make a patient feel nauseous.",
-          "respuesta": "true"
+          "enunciado": "The pharmacist says you can share your prescription pills with your family.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "In which city does the pharmacist work?",
           "respuesta": "Toronto",
-          "aceptadas": ["toronto", "in toronto"]
+          "aceptadas": [
+            "toronto",
+            "in toronto"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +170,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The pharmacist says you can share your prescription pills with your family.",
-          "respuesta": "false"
+          "enunciado": "Taking some pills on an empty stomach can make a patient feel nauseous.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -176,7 +192,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many easy health tips does the pharmacist share?",
           "respuesta": "four",
-          "aceptadas": ["4", "four tips", "4 tips"]
+          "aceptadas": [
+            "4",
+            "four tips",
+            "4 tips"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +216,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Joel fell on a slippery park trail while running.",
-          "respuesta": "true"
+          "enunciado": "Dr. Ana prescribed strong pain pills for Joel to take at night.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,7 +233,12 @@
           "tipo": "completar_dato",
           "enunciado": "For how many weeks should Joel not run or play soccer?",
           "respuesta": "two weeks",
-          "aceptadas": ["two", "2", "2 weeks", "for two weeks"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 weeks",
+            "for two weeks"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -232,14 +257,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Dr. Ana prescribed strong pain pills for Joel to take at night.",
-          "respuesta": "not given"
+          "enunciado": "Joel fell on a slippery park trail while running.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which day did Joel visit Dr. Ana at the clinic?",
           "respuesta": "Monday",
-          "aceptadas": ["monday", "on monday"]
+          "aceptadas": [
+            "monday",
+            "on monday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +297,25 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria drank four cups of coffee a day during that busy semester.",
-          "respuesta": "true"
+          "enunciado": "Maria goes to a downtown gym three mornings every week now.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "After what time should you not drink coffee?",
           "respuesta": "three",
-          "aceptadas": ["3", "3:00", "three o'clock", "3 pm", "three in the afternoon"]
+          "aceptadas": [
+            "3",
+            "3:00",
+            "three o'clock",
+            "3 pm",
+            "three in the afternoon"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says you should forget breakfast to save time.",
-          "respuesta": "false"
+          "enunciado": "Kate studies medicine at the same university as Maria.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +329,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kate studies medicine at the same university as Maria.",
-          "respuesta": "not given"
+          "enunciado": "Maria drank four cups of coffee a day during that busy semester.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who saw that Maria looked exhausted?",
           "respuesta": "Kate",
-          "aceptadas": ["kate", "her friend kate", "her friend"]
+          "aceptadas": [
+            "kate",
+            "her friend kate",
+            "her friend"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -329,7 +367,9 @@
           "tipo": "completar_dato",
           "enunciado": "What animal is Sofia also allergic to?",
           "respuesta": "cats",
-          "aceptadas": ["cat"]
+          "aceptadas": [
+            "cat"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +405,11 @@
           "tipo": "completar_dato",
           "enunciado": "Who is Sofia's doctor at the neighborhood clinic?",
           "respuesta": "Dr. David",
-          "aceptadas": ["david", "dr david", "dr. david"]
+          "aceptadas": [
+            "david",
+            "dr david",
+            "dr. david"
+          ]
         },
         {
           "tipo": "opcion_multiple",

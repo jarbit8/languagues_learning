@@ -39,7 +39,7 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "The shower drain is clogged, so we ___ to call a plumber. (need)",
+      "enunciado": "The shower drain is clogged, so we ___ to call a plumber. (verbo: necesitar)",
       "respuesta": "need"
     },
     {
@@ -307,6 +307,61 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Last Friday the air conditioning broke down, so we ___ to call a technician. (obligación en pasado)",
+      "respuesta": "had"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "You ___ plug in a broken heater near water! (prohibición estricta)",
+      "respuesta": "mustn't",
+      "aceptadas": [
+        "must not"
+      ]
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "The utilities are included, so tenants ___ pay more for water.",
+      "opciones": [
+        "don't have to",
+        "must not have",
+        "don't must to"
+      ],
+      "respuesta": "don't have to"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ your landlord have to repair the kitchen sink?",
+      "opciones": [
+        "Is",
+        "Does",
+        "Must"
+      ],
+      "respuesta": "Does"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: el plomero tiene que inspeccionar la tubería hoy.",
+      "opciones": [
+        "The",
+        "plumber",
+        "has",
+        "to",
+        "inspect",
+        "the",
+        "pipe",
+        "today"
+      ],
+      "respuesta": "The plumber has to inspect the pipe today"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Everyone must to shut off the faucet properly.",
+      "respuesta": "Everyone must shut off the faucet properly."
     }
   ]
 }

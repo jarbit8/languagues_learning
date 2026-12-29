@@ -9,26 +9,25 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 // Sigue siendo una GUÍA: nunca bloquea ni desbloquea temas ni exámenes (regla 1: avance por dominio).
 //
 // Soporta dos ritmos editables desde Progreso → Temario:
-//   - Semanal 11 sem (por defecto, 2026-12-21): arranca martes 22 dic 2026 con bloques exactos por semana:
-//       * A1 (Sem 1–6 · 22 dic → 31 ene): 6 bloques (3+4+5+5+5+2 = 24 temas), Sáb = Repaso total del bloque + Vocab,
-//         Dom = Examen del bloque + Vocab, y Semana 6 cierra con Examen Final A1 (28–29 ene).
-//       * A2 (Sem 7–11 · 1 feb → 7 mar): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab, Dom = Examen + Vocab,
-//         cerrando B5 el sáb 6 mar y Examen Final A2 el dom 7 mar (justo antes de clases UCSP).
-//       * 3 únicos descansos: 25 dic (Navidad), 1 ene (Año Nuevo) y 2 feb (Cumpleaños 🎂).
-//       * Rutina diaria L–V: 1 h gramática + 1 h práctica (L/R/W/S) + 30 min con tu mamá + vocabulario a lo largo del día;
-//         examen del tema al despertar al día siguiente.
+//   - Semanal 10 sem (por defecto, 2026-12-29): arranca lunes 28 dic 2026 con 5 bloques por nivel:
+//       * A1 (Sem 1–5 · 28 dic → 31 ene): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab,
+//         Dom = Examen del bloque + Vocab; Sem 5 cierra B5 el sáb 30 ene y Final A1 el dom 31 ene.
+//       * A2 (Sem 6–10 · 1 feb → 7 mar): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab,
+//         Dom = Examen + Vocab; Sem 10 cierra B5 el sáb 6 mar y Final A2 el dom 7 mar.
+//       * 2 únicos descansos absolutos: 1 ene (Año Nuevo) y 2 feb (Cumpleaños 🎂).
+//       * Rutina diaria L–V (3 h): 35 m examen frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m mamá.
 //   - Normal (para tu mamá o semestre UCSP): 2 días/tema, examen de bloque en día aparte y todos los días activos.
 
 export const ID_PLAN = 'a1'
+export const VERSION_PLAN = 2
 
-// Arranque por defecto del plan verano de 11 semanas: martes 22 de diciembre de 2026.
-export const INICIO_A1 = new Date(2026, 11, 22).getTime()
+// Arranque por defecto del plan verano de 10 semanas: lunes 28 de diciembre de 2026.
+export const INICIO_A1 = new Date(2026, 11, 28).getTime()
 
 export const DIAS_POR_TEMA = 1
 export const DIAS_FINAL = 2
 
 export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
-  { desde: new Date(2026, 11, 25).getTime(), hasta: new Date(2026, 11, 25).getTime(), motivo: 'Navidad' },
   { desde: new Date(2027, 0, 1).getTime(), hasta: new Date(2027, 0, 1).getTime(), motivo: 'Año Nuevo' },
   { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
 ]
@@ -76,7 +75,8 @@ export const PLAN_POR_DEFECTO: PlanEstudio = {
   diasPorTema: 1,
   findesSoloVocab: true,
   bloqueEnDiaTema: false,
-  pausas: PAUSAS_VERANO_POR_DEFECTO
+  pausas: PAUSAS_VERANO_POR_DEFECTO,
+  versionPlan: VERSION_PLAN
 }
 
 export function esFinDeSemana(t: number): boolean {
@@ -284,6 +284,7 @@ export async function fijarInicio(fecha: number, nivel: NivelCurso = 'A1') {
     id: idPlanDe(nivel),
     fechaInicio,
     pausas: (plan.pausas ?? []).filter((p) => inicioDeHoy(p.hasta) >= fechaInicio),
+    versionPlan: VERSION_PLAN,
     actualizado: Date.now()
   })
   sincronizarPronto()
@@ -302,6 +303,7 @@ export async function aplicarModoPlan(
           diasPorTema: 1,
           findesSoloVocab: true,
           bloqueEnDiaTema: false,
+          versionPlan: VERSION_PLAN,
           actualizado: Date.now()
         }
       : {
@@ -310,6 +312,7 @@ export async function aplicarModoPlan(
           diasPorTema: 2,
           findesSoloVocab: false,
           bloqueEnDiaTema: false,
+          versionPlan: VERSION_PLAN,
           actualizado: Date.now()
         }
   await db.plan.put(nuevo)
@@ -321,7 +324,7 @@ export async function anadirPausa(desde: number, hasta: number, motivo?: string,
   const pausa: PausaPlan = { desde: inicioDeHoy(desde), hasta: inicioDeHoy(hasta) }
   if (motivo) pausa.motivo = motivo
   const pausas = [...(plan.pausas ?? []), pausa].sort((a, b) => a.desde - b.desde)
-  await db.plan.put({ ...plan, id: idPlanDe(nivel), pausas, actualizado: Date.now() })
+  await db.plan.put({ ...plan, id: idPlanDe(nivel), pausas, versionPlan: VERSION_PLAN, actualizado: Date.now() })
   sincronizarPronto()
 }
 
@@ -331,6 +334,7 @@ export async function quitarPausa(desde: number, nivel: NivelCurso = 'A1') {
     ...plan,
     id: idPlanDe(nivel),
     pausas: (plan.pausas ?? []).filter((p) => p.desde !== desde),
+    versionPlan: VERSION_PLAN,
     actualizado: Date.now()
   })
   sincronizarPronto()

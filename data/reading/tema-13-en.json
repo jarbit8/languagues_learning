@@ -334,6 +334,77 @@
           "respuesta": "apples, milk and sugar"
         }
       ]
+    },
+    {
+      "titulo": "El almuerzo de Carlos",
+      "texto": "Carlos works in a small office and he cooks his food at home. Every morning he has two eggs, bread with butter and some milk. At ten he is hungry again, so he eats a banana or a yogurt. For lunch he eats with his sister Elena. They often eat chicken with rice, or fish with potatoes and carrots. Carlos does not eat meat every day, because meat is very expensive. Elena makes a big salad with tomatoes and onions. Carlos puts pepper in his salad, but he never puts salt. In the afternoon they eat an apple or an orange. On Friday evening Carlos is tired and does not cook: he has some soup and a cheese sandwich. On Saturday morning there is nothing in the fridge, so Carlos buys food for the week. On Sunday Elena makes a tasty dessert with fruit, milk and sugar for all the family.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena works in the same office as Carlos.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Carlos eat at ten in the morning?",
+          "opciones": [
+            "a banana or a yogurt",
+            "bread and two eggs",
+            "chicken with rice"
+          ],
+          "respuesta": "a banana or a yogurt"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos puts pepper in his salad.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Why does Carlos not eat meat every day?",
+          "respuesta": "because it is very expensive",
+          "aceptadas": [
+            "meat is very expensive",
+            "it is expensive",
+            "because meat is expensive"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Carlos have on Friday evening?",
+          "opciones": [
+            "fish with potatoes",
+            "pasta and a yogurt",
+            "soup and a sandwich"
+          ],
+          "respuesta": "soup and a sandwich"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "On Saturday morning the fridge is full.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Who makes the dessert on Sunday?",
+          "respuesta": "Elena",
+          "aceptadas": [
+            "elena",
+            "his sister",
+            "his sister elena"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is in the Sunday dessert?",
+          "opciones": [
+            "fruit, milk and sugar",
+            "bread, butter and eggs",
+            "carrots, onions and salt"
+          ],
+          "respuesta": "fruit, milk and sugar"
+        }
+      ]
     }
   ]
 }

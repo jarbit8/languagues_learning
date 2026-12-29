@@ -305,5 +305,59 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Excuse me, do you know what time the community center ___ on Saturday? (close)",
+      "respuesta": "closes"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Could you tell me ___ this bus route goes to the suburb? (si)",
+      "respuesta": "if"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Could you tell me where ___?",
+      "opciones": [
+        "is the nearest recycling bin",
+        "the nearest recycling bin is",
+        "does the recycling bin be"
+      ],
+      "respuesta": "the nearest recycling bin is"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I'm wondering if ___ my driver's license at this office.",
+      "opciones": [
+        "can I renew",
+        "do I renew",
+        "I can renew"
+      ],
+      "respuesta": "I can renew"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ¿podría decirme cuánto cuesta un pase de transporte?",
+      "opciones": [
+        "Could",
+        "you",
+        "tell",
+        "me",
+        "how",
+        "much",
+        "a",
+        "transit",
+        "pass",
+        "costs"
+      ],
+      "respuesta": "Could you tell me how much a transit pass costs"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Do you know where does the public transit bus stop?",
+      "respuesta": "Do you know where the public transit bus stops?"
+    }
   ]
 }

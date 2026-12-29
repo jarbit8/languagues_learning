@@ -179,7 +179,15 @@ export default function Examen() {
               Disponible · 5 secciones · 80% gramática, mín. 60% cada destreza, 75% promedio
             </p>
           ) : (
-            <p className="text-sm text-slate-500 dark:text-slate-400">Falta: terminar la gramática del tema</p>
+            <p className="text-sm text-slate-500 dark:text-slate-400">
+              Falta:{' '}
+              {[
+                gt.faltaGramatica && 'terminar la gramática del tema',
+                gt.faltaVocab && `marcar al menos ${gt.minimoVocab} palabras (${gt.aprendidas}/${gt.minimoVocab})`
+              ]
+                .filter(Boolean)
+                .join(' y ')}
+            </p>
           )}
         </div>
         <span className="text-slate-400">›</span>

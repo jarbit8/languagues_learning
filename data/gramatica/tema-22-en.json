@@ -39,22 +39,22 @@
   "ejercicios": [
     {
       "tipo": "hueco",
-      "enunciado": "I ___ at home. (was/were)",
+      "enunciado": "I ___ at home. (to be en pasado)",
       "respuesta": "was"
     },
     {
       "tipo": "hueco",
-      "enunciado": "They ___ happy. (was/were)",
+      "enunciado": "They ___ happy. (to be en pasado)",
       "respuesta": "were"
     },
     {
       "tipo": "hueco",
-      "enunciado": "I ___ the app yesterday. (download + ed)",
+      "enunciado": "I ___ the app yesterday. (download)",
       "respuesta": "downloaded"
     },
     {
       "tipo": "hueco",
-      "enunciado": "She ___ a video. (watch + ed)",
+      "enunciado": "She ___ a video. (watch)",
       "respuesta": "watched"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "tipo": "opcion_multiple",
-      "enunciado": "We ___ at school. (was/were)",
+      "enunciado": "We ___ at school. (to be en pasado)",
       "opciones": [
         "is",
         "were",
@@ -79,7 +79,7 @@
     },
     {
       "tipo": "opcion_multiple",
-      "enunciado": "He ___ tired. (was/were)",
+      "enunciado": "He ___ tired. (to be en pasado)",
       "opciones": [
         "is",
         "were",
@@ -241,6 +241,56 @@
         19,
         20
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Carlos ___ my email two days ago. (open)",
+      "respuesta": "opened"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___ your parents at home last night? (to be en pasado)",
+      "respuesta": "Were"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I called Paul three hours ___.",
+      "opciones": [
+        "last",
+        "ago",
+        "after"
+      ],
+      "respuesta": "ago"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Elena ___ text me last week.",
+      "opciones": [
+        "wasn't",
+        "don't",
+        "didn't"
+      ],
+      "respuesta": "didn't"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: guardamos las fotos anoche.",
+      "opciones": [
+        "We",
+        "saved",
+        "the",
+        "photos",
+        "last",
+        "night"
+      ],
+      "respuesta": "We saved the photos last night"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Did you charged the battery yesterday?",
+      "respuesta": "Did you charge the battery yesterday?"
     }
   ]
 }

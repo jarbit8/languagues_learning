@@ -394,6 +394,85 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Almuerzo en el restaurante",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Good afternoon! Are you ready to order?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes. I would like the soup and chicken with rice."
+    },
+    {
+     "hablante": "A",
+     "texto": "And what would you like to drink?"
+    },
+    {
+     "hablante": "B",
+     "texto": "A cold tea, please. No sugar, thank you."
+    },
+    {
+     "hablante": "A",
+     "texto": "Here is a spoon and a napkin for your soup."
+    },
+    {
+     "hablante": "B",
+     "texto": "Thank you. Is the soup very hot?"
+    },
+    {
+     "hablante": "A",
+     "texto": "Yes, it is hot and delicious today."
+    },
+    {
+     "hablante": "B",
+     "texto": "Great! And after lunch, a small cup of coffee."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué quiere beber B?",
+     "opciones": [
+      "a hot coffee",
+      "a cold juice",
+      "a cold tea"
+     ],
+     "respuesta": "a cold tea"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "B quiere azúcar en su bebida.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué pide B para después del almuerzo?",
+     "respuesta": "a small cup of coffee",
+     "aceptadas": [
+      "a cup of coffee",
+      "coffee",
+      "a coffee"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué le da A para la sopa?",
+     "opciones": [
+      "a fork and a knife",
+      "a spoon and a napkin",
+      "a plate and a glass"
+     ],
+     "respuesta": "a spoon and a napkin"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "La sopa está fría hoy.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

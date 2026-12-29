@@ -1,14 +1,14 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
 import type { NivelCurso, NotasBloque } from '../types'
-import { construirExamenTema } from '../lib/examenTema'
+import { construirExamenTema, type ModoExamenTema } from '../lib/examenTema'
 import { listeningDeTema, readingDeTema, consignaDeTema, promptHablarExamen } from '../lib/examenHabilidades'
-import { evaluarTema, registrarExamenTema } from '../lib/progreso'
+import { evaluarTema, formatPct, nuevoAttemptId, porcentajeExacto, registrarExamenTema } from '../lib/progreso'
 import { reproducirDialogo, detener } from '../lib/listening'
 import ExamRunner from '../components/ExamRunner'
 import CopiarPrompt from '../components/CopiarPrompt'
-import Autoevaluacion from '../components/Autoevaluacion'
+import { EvaluacionSpeakingExamen } from '../components/PasoSpeakingExamen'
 import { EscribirConsigna } from '../components/PasoWriting'
 import TextoLeible from '../components/TextoLeible'
 
@@ -22,14 +22,6 @@ const SIGUIENTE: Record<Exclude<Paso, 'resultado'>, Paso> = {
   speaking: 'resultado'
 }
 
-const CHECKLIST_HABLAR = [
-  'Respondí a lo que me preguntaba, sin irme por las ramas',
-  'Hablé en frases completas, no en palabras sueltas',
-  'Usé el vocabulario y la gramática de este tema',
-  'Hablé todo el rato en inglés, sin cambiar al español',
-  'La IA me dio el veredicto LISTO ✅'
-]
-
 export default function ExamenTema({
   tema,
   nivel = 'A1',
@@ -39,13 +31,15 @@ export default function ExamenTema({
   nivel?: NivelCurso
   onSalir: () => void
 }) {
+  const [modo] = useState<ModoExamenTema>('intensivo')
   const [paso, setPaso] = useState<Paso>('gramatica')
   const [notas, setNotas] = useState<NotasBloque>({})
   const [enPreguntas, setEnPreguntas] = useState(false)
   const [aprobado, setAprobado] = useState(false)
+  const attemptIdRef = useRef(nuevoAttemptId('tema'))
   const errores = useLiveQuery(() => db.erroresPropios.orderBy('fecha').reverse().toArray(), [], [])
 
-  const examen = useMemo(() => construirExamenTema(tema, nivel), [tema, nivel])
+  const examen = useMemo(() => construirExamenTema(tema, nivel, modo), [tema, nivel, modo])
   const listening = useMemo(() => listeningDeTema(tema, nivel), [tema, nivel])
   const reading = useMemo(() => readingDeTema(tema, nivel), [tema, nivel])
   const consigna = useMemo(() => consignaDeTema(tema, nivel), [tema, nivel])
@@ -56,7 +50,7 @@ export default function ExamenTema({
     setEnPreguntas(false)
     detener()
     if (seccion === 'speaking') {
-      setAprobado(await registrarExamenTema(tema, nuevas, nivel))
+      setAprobado(await registrarExamenTema(tema, nuevas, nivel, attemptIdRef.current))
       setPaso('resultado')
       return
     }
@@ -71,7 +65,7 @@ export default function ExamenTema({
         etiqueta={`${nivel} · Tema ${tema} · Gramática`}
         tiempoSegundos={examen.gramatica.length * 30}
         ocultarPistas
-        onFinish={(aciertos, total) => guardarNota('gramatica', Math.round((aciertos / total) * 100))}
+        onFinish={(aciertos, total) => guardarNota('gramatica', porcentajeExacto(aciertos, total))}
       />
     )
   }
@@ -86,7 +80,7 @@ export default function ExamenTema({
           etiqueta={`${nivel} · Tema ${tema} · Listening`}
           tiempoSegundos={listening.preguntas.length * 30}
           ocultarPistas
-          onFinish={(aciertos, total) => guardarNota('listening', Math.round((aciertos / total) * 100))}
+          onFinish={(aciertos, total) => guardarNota('listening', porcentajeExacto(aciertos, total))}
         />
       )
     }
@@ -97,10 +91,13 @@ export default function ExamenTema({
         </h1>
         <div className="tarjeta flex flex-col gap-3">
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Un diálogo que no has practicado. En el examen no hay transcripción: escucha las veces que necesites y luego
+            Un diálogo inédito de examen. En el examen no hay transcripción: escucha las veces que necesites y luego
             responde.
           </p>
-          <button onClick={() => reproducirDialogo(listening.lineas, tema, {})} className="btn-primary self-start">
+          <button
+            onClick={() => reproducirDialogo(listening.lineas, tema, { nivel })}
+            className="btn-primary self-start"
+          >
             🔊 Escuchar el audio
           </button>
         </div>
@@ -129,7 +126,7 @@ export default function ExamenTema({
             etiqueta={`${nivel} · Tema ${tema} · Reading`}
             tiempoSegundos={reading.preguntas.length * 40}
             ocultarPistas
-            onFinish={(aciertos, total) => guardarNota('reading', Math.round((aciertos / total) * 100))}
+            onFinish={(aciertos, total) => guardarNota('reading', porcentajeExacto(aciertos, total))}
           />
         </div>
       )
@@ -159,6 +156,8 @@ export default function ExamenTema({
           tema={tema}
           dia={2}
           nivel={nivel}
+          oficial
+          notaMinima={60}
           meta={`si ya domina escribiendo el tema ${tema} (${nivel}), o si necesita practicarlo más`}
           onDone={(nota) => guardarNota('writing', nota)}
         />
@@ -174,14 +173,13 @@ export default function ExamenTema({
         </h1>
         <CopiarPrompt
           prompt={promptHablarExamen(tema, nivel, errores)}
-          descripcion="Pega esto en una IA con voz (ChatGPT voz, Gemini Live…) y habla con ella del tema. Al final te dirá VEREDICTO: LISTO ✅ o AÚN NO ⏳."
+          descripcion="Pega esto en una IA con voz (ChatGPT voz, Gemini Live…) y habla con ella del tema. Al final te dará PUNTAJE: NN/100, VEREDICTO y ERRORES_PARA_GUARDAR."
         />
-        <Autoevaluacion checklist={CHECKLIST_HABLAR} onDone={(nota) => guardarNota('speaking', nota)} />
+        <EvaluacionSpeakingExamen notaMinima={60} onDone={(nota) => guardarNota('speaking', nota)} />
       </div>
     )
   }
 
-  // resultado: usa exactamente la misma evaluación que se guardó en DB
   const { promedioHabilidades } = evaluarTema(notas)
   const FILAS: [string, number | undefined, number][] = [
     ['Gramática (mín. 80%)', notas.gramatica, 80],
@@ -210,12 +208,14 @@ export default function ExamenTema({
           <div key={nombre}>
             <p className="text-slate-500 dark:text-slate-400">{nombre}</p>
             <p className={`text-xl font-bold ${(nota ?? 0) >= minimo ? 'text-emerald-500' : 'text-rose-500'}`}>
-              {nota ?? 0}%
+              {formatPct(nota)}
             </p>
           </div>
         ))}
       </div>
-      <p className="text-center text-xs text-slate-400">Promedio de destrezas: {promedioHabilidades}% (mín. 75%)</p>
+      <p className="text-center text-xs text-slate-400">
+        Promedio de destrezas: {formatPct(promedioHabilidades)} (mín. 75%)
+      </p>
       {!aprobado && (
         <p className="text-center text-sm text-slate-500 dark:text-slate-400">Puedes repetirlo cuando quieras.</p>
       )}

@@ -7,126 +7,144 @@
       "es": "cuerpo",
       "texto": "body",
       "ejemplo": "My body is tired.",
-      "pron": "BA-di"
+      "pron": "BA-di",
+      "ipa": "/ˈbɑːdi/"
     },
     {
       "id": "a1-t19-002",
       "es": "cabeza",
       "texto": "head",
       "ejemplo": "My head hurts.",
-      "pron": "JED"
+      "pron": "JED",
+      "ipa": "/hed/"
     },
     {
       "id": "a1-t19-003",
       "es": "ojo",
       "texto": "eye",
       "ejemplo": "I have brown eyes.",
-      "pron": "AI"
+      "pron": "AI",
+      "ipa": "/aɪ/"
     },
     {
       "id": "a1-t19-004",
       "es": "oreja",
       "texto": "ear",
       "ejemplo": "My ear hurts.",
-      "pron": "IR"
+      "pron": "IR",
+      "ipa": "/ɪr/"
     },
     {
       "id": "a1-t19-005",
       "es": "nariz",
       "texto": "nose",
       "ejemplo": "The nose is small.",
-      "pron": "NOUS"
+      "pron": "NOUS",
+      "ipa": "/noʊz/"
     },
     {
       "id": "a1-t19-006",
       "es": "boca",
       "texto": "mouth",
       "ejemplo": "Open your mouth.",
-      "pron": "MAUZ"
+      "pron": "MAUZ",
+      "ipa": "/maʊθ/"
     },
     {
       "id": "a1-t19-007",
       "es": "diente",
       "texto": "tooth",
       "ejemplo": "My tooth hurts.",
-      "pron": "TUZ"
+      "pron": "TUZ",
+      "ipa": "/tuːθ/"
     },
     {
       "id": "a1-t19-008",
       "es": "cuello",
       "texto": "neck",
       "ejemplo": "My neck is stiff.",
-      "pron": "NEK"
+      "pron": "NEK",
+      "ipa": "/nek/"
     },
     {
       "id": "a1-t19-009",
       "es": "brazo",
       "texto": "arm",
       "ejemplo": "My arm is strong.",
-      "pron": "ARM"
+      "pron": "ARM",
+      "ipa": "/ɑːrm/"
     },
     {
       "id": "a1-t19-010",
       "es": "mano",
       "texto": "hand",
       "ejemplo": "Give me your hand.",
-      "pron": "JAND"
+      "pron": "JAND",
+      "ipa": "/hænd/"
     },
     {
       "id": "a1-t19-011",
       "es": "pierna",
       "texto": "leg",
       "ejemplo": "My leg hurts.",
-      "pron": "LEG"
+      "pron": "LEG",
+      "ipa": "/leɡ/"
     },
     {
       "id": "a1-t19-012",
       "es": "pie",
       "texto": "foot",
       "ejemplo": "My foot is cold.",
-      "pron": "FUT"
+      "pron": "FUT",
+      "ipa": "/fʊt/"
     },
     {
       "id": "a1-t19-013",
       "es": "estómago",
       "texto": "stomach",
       "ejemplo": "My stomach hurts.",
-      "pron": "STA-mek"
+      "pron": "STA-mek",
+      "ipa": "/ˈstʌmək/"
     },
     {
       "id": "a1-t19-014",
       "es": "espalda",
       "texto": "back",
       "ejemplo": "My back hurts.",
-      "pron": "BAK"
+      "pron": "BAK",
+      "ipa": "/bæk/"
     },
     {
       "id": "a1-t19-015",
       "es": "corazón",
       "texto": "heart",
       "ejemplo": "The heart is strong.",
-      "pron": "JART"
+      "pron": "JART",
+      "ipa": "/hɑːrt/"
     },
     {
       "id": "a1-t19-016",
       "es": "enfermo",
       "texto": "sick",
       "ejemplo": "I am sick today.",
-      "pron": "SIK"
+      "pron": "SIK",
+      "ipa": "/sɪk/"
     },
     {
       "id": "a1-t19-017",
       "es": "dolor",
       "texto": "pain",
       "ejemplo": "I have a pain here.",
-      "pron": "PEIN"
+      "pron": "PEIN",
+      "ipa": "/peɪn/"
     },
     {
       "id": "a1-t19-019",
       "es": "medicina",
       "texto": "medicine",
       "ejemplo": "I take the medicine.",
-      "pron": "MED-sin"
+      "pron": "MED-sin",
+      "ipa": "/ˈmedɪsən/"
     },
     {
       "id": "a1-t19-020",
@@ -135,91 +153,108 @@
       "literal": "herir",
       "nota": "«Me duele la cabeza» se dice al revés: my head hurts, literalmente «mi cabeza duele».",
       "ejemplo": "My head hurts.",
-      "pron": "tu JERT"
+      "pron": "tu JERT",
+      "ipa": "/hɜːrt/",
+      "pasado": "hurt",
+      "participio": "hurt"
     },
     {
       "id": "a1-t19-021",
       "es": "dedo",
       "texto": "finger",
       "ejemplo": "My finger hurts.",
-      "pron": "FIN-guer"
+      "pron": "FIN-guer",
+      "ipa": "/ˈfɪŋɡər/"
     },
     {
       "id": "a1-t19-022",
       "es": "rodilla",
       "texto": "knee",
       "ejemplo": "My knee hurts.",
-      "pron": "NI"
+      "pron": "NI",
+      "ipa": "/niː/"
     },
     {
       "id": "a1-t19-023",
       "es": "hombro",
       "texto": "shoulder",
       "ejemplo": "My shoulder hurts.",
-      "pron": "SHOUL-der"
+      "pron": "SHOUL-der",
+      "ipa": "/ˈʃoʊldər/"
     },
     {
       "id": "a1-t19-024",
       "es": "resfriado",
       "texto": "cold",
       "ejemplo": "I have a cold.",
-      "pron": "KOULD"
+      "pron": "KOULD",
+      "ipa": "/koʊld/"
     },
     {
       "id": "a1-t19-025",
       "es": "fiebre",
       "texto": "fever",
       "ejemplo": "She has a fever.",
-      "pron": "FI-ver"
+      "pron": "FI-ver",
+      "ipa": "/ˈfiːvər/"
     },
     {
       "id": "a1-t19-026",
       "es": "sano",
       "texto": "healthy",
       "ejemplo": "I am healthy.",
-      "pron": "JEL-zi"
+      "pron": "JEL-zi",
+      "ipa": "/ˈhelθi/"
     },
     {
       "id": "a1-t19-027",
       "es": "tos",
       "texto": "cough",
       "ejemplo": "I have a cough.",
-      "pron": "KAF"
+      "pron": "KAF",
+      "ipa": "/kɔːf/"
     },
     {
       "id": "a1-t19-028",
       "es": "dolor de cabeza",
       "texto": "headache",
       "ejemplo": "I have a headache.",
-      "pron": "JED-eik"
+      "pron": "JED-eik",
+      "ipa": "/ˈhedeɪk/"
     },
     {
       "id": "a1-t19-029",
       "es": "deber (obligación)",
       "texto": "must",
       "ejemplo": "I must rest.",
-      "pron": "MAST"
+      "pron": "MAST",
+      "ipa": "/mʌst/"
     },
     {
       "id": "a1-t19-030",
       "es": "sentirse bien",
       "texto": "to feel well",
       "ejemplo": "I feel well today.",
-      "pron": "tu fil UEL"
+      "pron": "tu fil UEL",
+      "ipa": "/fiːl wel/",
+      "pasado": "felt well",
+      "participio": "felt well"
     },
     {
       "id": "a1-t19-031",
       "es": "alergia",
       "texto": "allergy",
       "ejemplo": "I have an allergy.",
-      "pron": "A-ler-yi"
+      "pron": "A-ler-yi",
+      "ipa": "/ˈælərdʒi/"
     },
     {
       "id": "a1-t19-032",
       "es": "ambulancia",
       "texto": "ambulance",
       "ejemplo": "The ambulance is at the hospital.",
-      "pron": "AM-biu-lans"
+      "pron": "AM-biu-lans",
+      "ipa": "/ˈæmbjələns/"
     },
     {
       "id": "a1-t19-033",

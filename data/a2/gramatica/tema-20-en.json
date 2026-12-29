@@ -49,12 +49,12 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "___ you help me carry these big bags? Yes, no worries! (pregunta con will)",
+      "enunciado": "___ you help me carry these big bags? Yes, no worries! (petición en futuro simple)",
       "respuesta": "Will"
     },
     {
       "tipo": "hueco",
-      "enunciado": "I expect our city's population will ___ fast in the near future. (grow)",
+      "enunciado": "I expect our city's population will ___ fast in the near future. (verbo: crecer)",
       "respuesta": "grow"
     },
     {
@@ -300,6 +300,59 @@
         23,
         24
       ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "Wait, your hands are full! I ___ open the door for you. (oferta espontánea)",
+      "respuesta": "will",
+      "aceptadas": [
+        "'ll"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "The outcome is uncertain, so the weather ___ not improve this afternoon. (posibilidad negativa)",
+      "respuesta": "might"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "With this warm climate trend, it ___ snow on Thursday night.",
+      "opciones": [
+        "won't definitely",
+        "definitely won't",
+        "not will definitely"
+      ],
+      "respuesta": "definitely won't"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "I expect clean energy ___ fast in the near future.",
+      "opciones": [
+        "to grow",
+        "grows",
+        "will grow"
+      ],
+      "respuesta": "will grow"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: probablemente llueva mañana por la tarde.",
+      "opciones": [
+        "It",
+        "will",
+        "probably",
+        "rain",
+        "tomorrow",
+        "afternoon"
+      ],
+      "respuesta": "It will probably rain tomorrow afternoon"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Our team won't probably finish the draft before noon.",
+      "respuesta": "Our team probably won't finish the draft before noon."
     }
   ]
 }

@@ -21,9 +21,9 @@ import { porDia } from '../lib/porDia'
 import { marcarHecho, claveEscuchar, claveDeletreo } from '../lib/avance'
 
 // Estima la duración del audio TTS (aprox — la velocidad real depende de la voz del dispositivo).
-function duracionAprox(dialogo: DialogoListening, tema: number): number {
+function duracionAprox(dialogo: DialogoListening, tema: number, nivel: NivelCurso): number {
   const palabras = dialogo.lineas.reduce((n, l) => n + l.texto.trim().split(/\s+/).length, 0)
-  const rate = rateListening(tema)
+  const rate = rateListening(tema, nivel)
   return Math.round(palabras / (rate * 2.4) + dialogo.lineas.length * 0.35)
 }
 
@@ -36,11 +36,13 @@ function DialogoCard({
   dialogo,
   indice,
   tema,
+  nivel,
   onExamen
 }: {
   dialogo: DialogoListening
   indice: number
   tema: number
+  nivel: NivelCurso
   onExamen: (indice: number) => void
 }) {
   const [transcripcion, setTranscripcion] = useState(false)
@@ -64,7 +66,7 @@ function DialogoCard({
         </span>
         <h2 className="flex-1 font-bold">{dialogo.titulo}</h2>
         <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-500 dark:bg-slate-700 dark:text-slate-300">
-          🕐 {formatoDuracion(duracionAprox(dialogo, tema))}
+          🕐 {formatoDuracion(duracionAprox(dialogo, tema, nivel))}
         </span>
       </div>
 
@@ -72,6 +74,7 @@ function DialogoCard({
         <button
           onClick={() =>
             reproducirDialogo(dialogo.lineas, tema, {
+              nivel,
               onLinea: setLineaActiva,
               onFin: () => setLineaActiva(-1)
             })
@@ -83,6 +86,7 @@ function DialogoCard({
         <button
           onClick={() =>
             reproducirDialogo(dialogo.lineas, tema, {
+              nivel,
               lento: true,
               onLinea: setLineaActiva,
               onFin: () => setLineaActiva(-1)
@@ -124,6 +128,7 @@ function DialogoCard({
               onClick={() => {
                 setLineaShadow(i)
                 reproducirLinea(l.texto, tema, {
+                  nivel,
                   idxHablante: [...new Set(dialogo.lineas.map((x) => x.hablante))].indexOf(l.hablante)
                 })
               }}
@@ -268,7 +273,7 @@ export default function Listening() {
         // Si el tema aún no tiene los cuatro, se reparte lo que haya sin dejar el día vacío.
         porDia(pack.dialogos, dia).map((d) => {
           const i = pack.dialogos.indexOf(d)
-          return <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} onExamen={setExamenDialogo} />
+          return <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} nivel={nivel} onExamen={setExamenDialogo} />
         })
       )}
 
@@ -283,7 +288,9 @@ export default function Listening() {
           {verExtra &&
             porDia(pack.dialogos, 2).map((d) => {
               const i = pack.dialogos.indexOf(d)
-              return <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} onExamen={setExamenDialogo} />
+              return (
+                <DialogoCard key={i} dialogo={d} indice={i} tema={temaSel} nivel={nivel} onExamen={setExamenDialogo} />
+              )
             })}
         </div>
       )}

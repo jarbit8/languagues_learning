@@ -44,7 +44,7 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "My head ___. (hurt + s)",
+   "enunciado": "My head ___. (verbo: doler, 3.ª persona)",
    "respuesta": "hurts"
   },
   {
@@ -221,6 +221,56 @@
     17,
     18
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Paul has ___ bad cough today. (artículo)",
+   "respuesta": "a"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "___ your sister have a fever today? (pregunta, inglés americano)",
+   "respuesta": "Does"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "My knees ___ after running in the park.",
+   "opciones": [
+    "hurting",
+    "hurts",
+    "hurt"
+   ],
+   "respuesta": "hurt"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Carlos is healthy; he ___ a cold.",
+   "opciones": [
+    "doesn't has",
+    "doesn't have",
+    "not has"
+   ],
+   "respuesta": "doesn't have"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿tiene tu hermano una alergia?",
+   "opciones": [
+    "Does",
+    "your",
+    "brother",
+    "have",
+    "an",
+    "allergy"
+   ],
+   "respuesta": "Does your brother have an allergy"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "My back hurt a lot today.",
+   "respuesta": "My back hurts a lot today."
   }
  ]
 }

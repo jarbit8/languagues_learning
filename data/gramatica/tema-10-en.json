@@ -176,5 +176,56 @@
     14
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "___ there any chairs in the kitchen? (pregunta, plural)",
+   "respuesta": "Are"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "The sofa is ___ the window and the door. (entre)",
+   "respuesta": "between"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "There ___ a balcony in my apartment.",
+   "opciones": [
+    "aren't",
+    "not is",
+    "isn't"
+   ],
+   "respuesta": "isn't"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "The key is ___ the fridge. (detrás de)",
+   "opciones": [
+    "between",
+    "behind",
+    "under"
+   ],
+   "respuesta": "behind"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: no hay cuatro camas en el dormitorio.",
+   "opciones": [
+    "There",
+    "aren't",
+    "four",
+    "beds",
+    "in",
+    "the",
+    "bedroom"
+   ],
+   "respuesta": "There aren't four beds in the bedroom"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Are there a mirror in the bathroom?",
+   "respuesta": "Is there a mirror in the bathroom?"
+  }
  ]
 }

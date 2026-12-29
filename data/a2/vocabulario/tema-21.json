@@ -269,6 +269,7 @@
       "literal": "haz seguro",
       "ejemplo": "Make sure you charge your phone before the trip.",
       "pron": "meik SHUR",
+      "ipa": "/meɪk ʃʊr/",
       "rapido": "meik SHER"
     },
     {
@@ -278,6 +279,7 @@
       "literal": "tan largo como",
       "ejemplo": "We'll be on time as long as there's no traffic jam.",
       "pron": "as LONG as",
+      "ipa": "/æz lɔːŋ æz/",
       "rapido": "ez LONG ez"
     },
     {
@@ -287,6 +289,7 @@
       "literal": "mejor seguro que arrepentido",
       "ejemplo": "Let's bring cash too—better safe than sorry.",
       "pron": "BE-ter seif dan SA-ri",
+      "ipa": "/ˈbetər seɪf ðən ˈsɑːri/",
       "rapido": "BE-der seif den SA-ri"
     },
     {
@@ -295,6 +298,7 @@
       "texto": "what if...?",
       "ejemplo": "What if the store is closed when we get there?",
       "pron": "uat IF",
+      "ipa": "/wʌt ɪf/",
       "rapido": "wa-DIF"
     },
     {
@@ -303,7 +307,8 @@
       "texto": "if all goes well",
       "literal": "si todo va bien",
       "ejemplo": "If all goes well, we'll arrive in Toronto before noon.",
-      "pron": "if OL gous uel"
+      "pron": "if OL gous uel",
+      "ipa": "/ɪf ɔːl ɡoʊz wel/"
     },
     {
       "id": "a2-t21-036",
@@ -328,13 +333,15 @@
       "texto": "on the safe side",
       "literal": "en el lado seguro",
       "ejemplo": "Let's leave ten minutes early, just to be on the safe side.",
-      "pron": "an de SEIF said"
+      "pron": "an de SEIF said",
+      "ipa": "/ɑːn ðə seɪf saɪd/"
     },
     {
       "id": "a2-t21-039",
       "texto": "just in case",
       "es": "por si acaso",
       "pron": "yast in keis",
+      "ipa": "/dʒʌst ɪn keɪs/",
       "ejemplo": "Bring a jacket just in case it gets cold."
     },
     {

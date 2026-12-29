@@ -7,7 +7,8 @@
       "es": "trabajo",
       "texto": "job",
       "ejemplo": "I have a good job.",
-      "pron": "YAB"
+      "pron": "YAB",
+      "ipa": "/dʒɑːb/"
     },
     {
       "id": "a1-t06-002",
@@ -15,6 +16,7 @@
       "texto": "to work",
       "ejemplo": "Where do you work?",
       "pron": "tu UERK",
+      "ipa": "/wɜːrk/",
       "nota": "Where do you work? es una fórmula fija: el do de las preguntas se explica en el tema 9."
     },
     {
@@ -22,35 +24,40 @@
       "es": "estudiante",
       "texto": "student",
       "ejemplo": "I am a student.",
-      "pron": "STIU-dent"
+      "pron": "STIU-dent",
+      "ipa": "/ˈstuːdənt/"
     },
     {
       "id": "a1-t06-004",
       "es": "profesor",
       "texto": "teacher",
       "ejemplo": "She is a teacher.",
-      "pron": "TI-cher"
+      "pron": "TI-cher",
+      "ipa": "/ˈtiːtʃər/"
     },
     {
       "id": "a1-t06-005",
       "es": "médico",
       "texto": "doctor",
       "ejemplo": "My father is a doctor.",
-      "pron": "DAK-ter"
+      "pron": "DAK-ter",
+      "ipa": "/ˈdɑːktər/"
     },
     {
       "id": "a1-t06-006",
       "es": "enfermero",
       "texto": "nurse",
       "ejemplo": "He is a nurse.",
-      "pron": "NERS"
+      "pron": "NERS",
+      "ipa": "/nɜːrs/"
     },
     {
       "id": "a1-t06-007",
       "es": "ingeniero",
       "texto": "engineer",
       "ejemplo": "She is an engineer.",
-      "pron": "en-yi-NIR"
+      "pron": "en-yi-NIR",
+      "ipa": "/ˌendʒɪˈnɪr/"
     },
     {
       "id": "a1-t06-008",
@@ -58,6 +65,7 @@
       "texto": "programmer",
       "ejemplo": "I am a programmer.",
       "pron": "PROU-gra-mer",
+      "ipa": "/ˈproʊɡræmər/",
       "nota": "Tu carrera: Ciencia de la Computación."
     },
     {
@@ -65,28 +73,32 @@
       "es": "mesero",
       "texto": "waiter",
       "ejemplo": "The waiter is nice.",
-      "pron": "UEI-ter"
+      "pron": "UEI-ter",
+      "ipa": "/ˈweɪtər/"
     },
     {
       "id": "a1-t06-010",
       "es": "chofer",
       "texto": "driver",
       "ejemplo": "My uncle is a driver.",
-      "pron": "DRAI-ver"
+      "pron": "DRAI-ver",
+      "ipa": "/ˈdraɪvər/"
     },
     {
       "id": "a1-t06-011",
       "es": "policía",
       "texto": "police officer",
       "ejemplo": "She is a police officer.",
-      "pron": "po-LIS A-fi-ser"
+      "pron": "po-LIS A-fi-ser",
+      "ipa": "/pəˈliːs ˈɔːfɪsər/"
     },
     {
       "id": "a1-t06-012",
       "es": "cocinero",
       "texto": "cook",
       "ejemplo": "He is a good cook.",
-      "pron": "KUK"
+      "pron": "KUK",
+      "ipa": "/kʊk/"
     },
     {
       "id": "a1-t06-013",
@@ -94,6 +106,7 @@
       "texto": "salesperson",
       "ejemplo": "The salesperson is friendly.",
       "pron": "SEILS-per-son",
+      "ipa": "/ˈseɪlzˌpɜːrsən/",
       "tambien": "salesman · saleswoman · en una tienda también sales clerk"
     },
     {
@@ -101,77 +114,88 @@
       "es": "oficina",
       "texto": "office",
       "ejemplo": "I work in an office.",
-      "pron": "A-fis"
+      "pron": "A-fis",
+      "ipa": "/ˈɔːfɪs/"
     },
     {
       "id": "a1-t06-015",
       "es": "empresa",
       "texto": "company",
       "ejemplo": "The company is big.",
-      "pron": "KAM-pa-ni"
+      "pron": "KAM-pa-ni",
+      "ipa": "/ˈkʌmpəni/"
     },
     {
       "id": "a1-t06-016",
       "es": "estudiar",
       "texto": "to study",
       "ejemplo": "I study and I work.",
-      "pron": "tu STA-di"
+      "pron": "tu STA-di",
+      "ipa": "/ˈstʌdi/"
     },
     {
       "id": "a1-t06-017",
       "es": "qué",
       "texto": "what",
       "ejemplo": "What do you do?",
-      "pron": "UAT"
+      "pron": "UAT",
+      "ipa": "/wʌt/"
     },
     {
       "id": "a1-t06-018",
       "es": "quién",
       "texto": "who",
       "ejemplo": "Who is your teacher?",
-      "pron": "JU"
+      "pron": "JU",
+      "ipa": "/huː/"
     },
     {
       "id": "a1-t06-020",
       "es": "bombero",
       "texto": "firefighter",
       "ejemplo": "He is a firefighter.",
-      "pron": "FAIR-fai-ter"
+      "pron": "FAIR-fai-ter",
+      "ipa": "/ˈfaɪərˌfaɪtər/"
     },
     {
       "id": "a1-t06-021",
       "es": "agricultor",
       "texto": "farmer",
       "ejemplo": "My grandfather is a farmer.",
-      "pron": "FAR-mer"
+      "pron": "FAR-mer",
+      "ipa": "/ˈfɑːrmər/"
     },
     {
       "id": "a1-t06-022",
       "es": "secretaria",
       "texto": "secretary",
       "ejemplo": "She is a secretary.",
-      "pron": "SE-kre-te-ri"
+      "pron": "SE-kre-te-ri",
+      "ipa": "/ˈsekrəteri/"
     },
     {
       "id": "a1-t06-023",
       "es": "jefe",
       "texto": "boss",
       "ejemplo": "My boss is serious.",
-      "pron": "BAS"
+      "pron": "BAS",
+      "ipa": "/bɔːs/"
     },
     {
       "id": "a1-t06-024",
       "es": "dentista",
       "texto": "dentist",
       "ejemplo": "The dentist is kind.",
-      "pron": "DEN-tist"
+      "pron": "DEN-tist",
+      "ipa": "/ˈdentɪst/"
     },
     {
       "id": "a1-t06-025",
       "es": "abogado",
       "texto": "lawyer",
       "ejemplo": "Her mother is a lawyer.",
-      "pron": "LO-yer"
+      "pron": "LO-yer",
+      "ipa": "/ˈlɔːjər/"
     },
     {
       "id": "a1-t06-028",
@@ -179,6 +203,7 @@
       "texto": "what do you do?",
       "ejemplo": "What do you do?",
       "pron": "uat du yu DU",
+      "ipa": "/wʌt duː juː duː/",
       "rapido": "UA-da-ya-DU",
       "tambien": "what do you do for work?"
     },
@@ -187,56 +212,64 @@
       "es": "trabajo en",
       "texto": "I work at",
       "ejemplo": "I work at a company.",
-      "pron": "ai UERK at"
+      "pron": "ai UERK at",
+      "ipa": "/aɪ wɜːrk æt/"
     },
     {
       "id": "a1-t06-030",
       "es": "carrera",
       "texto": "career",
       "ejemplo": "It is a good career.",
-      "pron": "ka-RIR"
+      "pron": "ka-RIR",
+      "ipa": "/kəˈrɪr/"
     },
     {
       "id": "a1-t06-031",
       "es": "arquitecto",
       "texto": "architect",
       "ejemplo": "My uncle is an architect.",
-      "pron": "AR-ki-tekt"
+      "pron": "AR-ki-tekt",
+      "ipa": "/ˈɑːrkɪtekt/"
     },
     {
       "id": "a1-t06-032",
       "es": "contador",
       "texto": "accountant",
       "ejemplo": "She is an accountant.",
-      "pron": "a-KAUN-tant"
+      "pron": "a-KAUN-tant",
+      "ipa": "/əˈkaʊntənt/"
     },
     {
       "id": "a1-t06-033",
       "es": "salario",
       "texto": "salary",
       "ejemplo": "The salary is good.",
-      "pron": "SA-la-ri"
+      "pron": "SA-la-ri",
+      "ipa": "/ˈsæləri/"
     },
     {
       "id": "a1-t06-034",
       "es": "desempleado",
       "texto": "unemployed",
       "ejemplo": "My uncle is unemployed.",
-      "pron": "an-em-PLOID"
+      "pron": "an-em-PLOID",
+      "ipa": "/ˌʌnɪmˈplɔɪd/"
     },
     {
       "id": "a1-t06-035",
       "es": "cómo",
       "texto": "how",
       "ejemplo": "How is your family?",
-      "pron": "JAU"
+      "pron": "JAU",
+      "ipa": "/haʊ/"
     },
     {
       "id": "a1-t06-036",
       "es": "cuál",
       "texto": "which",
       "ejemplo": "Which is your office?",
-      "pron": "UICH"
+      "pron": "UICH",
+      "ipa": "/wɪtʃ/"
     },
     {
       "id": "a1-t06-037",
@@ -244,6 +277,7 @@
       "texto": "why",
       "ejemplo": "Why is he tired?",
       "pron": "UAI",
+      "ipa": "/waɪ/",
       "nota": "La respuesta suele empezar con because (porque), que se ve en el tema 21."
     },
     {
@@ -251,14 +285,16 @@
       "es": "genial, muy bueno",
       "texto": "great",
       "ejemplo": "Your job is great!",
-      "pron": "GREIT"
+      "pron": "GREIT",
+      "ipa": "/ɡreɪt/"
     },
     {
       "id": "a1-t06-039",
       "es": "preguntar",
       "texto": "to ask",
       "ejemplo": "She asks: What do you do?",
-      "pron": "tu ASK"
+      "pron": "tu ASK",
+      "ipa": "/æsk/"
     },
     {
       "id": "a1-t06-040",

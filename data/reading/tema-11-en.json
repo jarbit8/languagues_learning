@@ -453,6 +453,70 @@
           "respuesta": "orange"
         }
       ]
+    },
+    {
+      "titulo": "Examen · Las cosas de Noah",
+      "texto": "Noah is a student in Toronto, and he writes stories in his bedroom every evening. On his table there is a gray computer, a white lamp and a very interesting blue book. Next to the computer there are three things: a yellow notebook, a black pen and a green pencil. Those scissors behind the lamp are old, and there is white paper under the book. Noah's phone is red and it is always near his watch. His wallet is brown, and he keeps his money and his house key in it. His glasses are on the sofa in the living room, not on the table. Near the door there is a big purple umbrella and a black bag.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color is Noah's computer?",
+          "opciones": [
+            "gray",
+            "blue",
+            "black"
+          ],
+          "respuesta": "gray"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah's glasses are on the table.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Noah write every evening? Write one word.",
+          "respuesta": "stories",
+          "aceptadas": [
+            "story"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the white paper?",
+          "opciones": [
+            "behind the lamp",
+            "on the big sofa",
+            "under the book"
+          ],
+          "respuesta": "under the book"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah's red phone is old.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What color is the umbrella near the door?",
+          "respuesta": "purple"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah keeps his house key in his wallet.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What color is Noah's pen?",
+          "opciones": [
+            "green",
+            "black",
+            "yellow"
+          ],
+          "respuesta": "black"
+        }
+      ]
     }
   ]
 }

@@ -236,5 +236,54 @@
     13
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "It is a quarter ___ eight. (8:15)",
+   "respuesta": "past"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "My brother ___ works on Saturday. (a veces)",
+   "respuesta": "sometimes"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Elige el orden correcto con el adverbio de frecuencia:",
+   "opciones": [
+    "He is usually on time.",
+    "He usually is on time.",
+    "Usually is he on time."
+   ],
+   "respuesta": "He is usually on time."
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "¿Cómo se dice 9:45 como en un reloj digital?",
+   "opciones": [
+    "nine fifteen",
+    "ten forty-five",
+    "nine forty-five"
+   ],
+   "respuesta": "nine forty-five"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: mi madre a menudo llega temprano.",
+   "opciones": [
+    "My",
+    "mother",
+    "is",
+    "often",
+    "early"
+   ],
+   "respuesta": "My mother is often early"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "We work usually in the morning.",
+   "respuesta": "We usually work in the morning."
+  }
  ]
 }

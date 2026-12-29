@@ -8,6 +8,7 @@
       "texto": "internet",
       "ejemplo": "I need internet.",
       "pron": "IN-ter-net",
+      "ipa": "/ˈɪntərnet/",
       "rapido": "IN-er-net — se comen la t"
     },
     {
@@ -15,49 +16,56 @@
       "es": "correo electrónico",
       "texto": "email",
       "ejemplo": "I opened the email.",
-      "pron": "I-meil"
+      "pron": "I-meil",
+      "ipa": "/ˈiːmeɪl/"
     },
     {
       "id": "a1-t22-003",
       "es": "mensaje",
       "texto": "message",
       "ejemplo": "I answered your message.",
-      "pron": "ME-sich"
+      "pron": "ME-sich",
+      "ipa": "/ˈmesɪdʒ/"
     },
     {
       "id": "a1-t22-004",
       "es": "aplicación",
       "texto": "app",
       "ejemplo": "This app is useful.",
-      "pron": "AP"
+      "pron": "AP",
+      "ipa": "/æp/"
     },
     {
       "id": "a1-t22-005",
       "es": "sitio web",
       "texto": "website",
       "ejemplo": "The website is slow.",
-      "pron": "UEB-sait"
+      "pron": "UEB-sait",
+      "ipa": "/ˈwebsaɪt/"
     },
     {
       "id": "a1-t22-006",
       "es": "pantalla",
       "texto": "screen",
       "ejemplo": "The screen is big.",
-      "pron": "SKRIN"
+      "pron": "SKRIN",
+      "ipa": "/skriːn/"
     },
     {
       "id": "a1-t22-007",
       "es": "contraseña",
       "texto": "password",
       "ejemplo": "My password is long.",
-      "pron": "PAS-uerd"
+      "pron": "PAS-uerd",
+      "ipa": "/ˈpæswɜːrd/"
     },
     {
       "id": "a1-t22-008",
       "es": "descargar",
       "texto": "to download",
       "ejemplo": "I downloaded the app.",
-      "pron": "tu DAUN-loud"
+      "pron": "tu DAUN-loud",
+      "ipa": "/ˈdaʊnloʊd/"
     },
     {
       "id": "a1-t22-009",
@@ -74,133 +82,152 @@
       "es": "llamar",
       "texto": "to call",
       "ejemplo": "I call my mother.",
-      "pron": "tu KOL"
+      "pron": "tu KOL",
+      "ipa": "/kɔːl/"
     },
     {
       "id": "a1-t22-011",
       "es": "mandar un mensaje de texto",
       "texto": "to text",
       "ejemplo": "I text my friend.",
-      "pron": "tu TEKST"
+      "pron": "tu TEKST",
+      "ipa": "/tekst/"
     },
     {
       "id": "a1-t22-012",
       "es": "hacer clic",
       "texto": "to click",
       "ejemplo": "Click here, please.",
-      "pron": "tu KLIK"
+      "pron": "tu KLIK",
+      "ipa": "/klɪk/"
     },
     {
       "id": "a1-t22-013",
       "es": "abrir",
       "texto": "to open",
       "ejemplo": "Open the app.",
-      "pron": "tu OU-pen"
+      "pron": "tu OU-pen",
+      "ipa": "/ˈoʊpən/"
     },
     {
       "id": "a1-t22-014",
       "es": "en línea",
       "texto": "online",
       "ejemplo": "I am online now.",
-      "pron": "an-LAIN"
+      "pron": "an-LAIN",
+      "ipa": "/ˌɑːnˈlaɪn/"
     },
     {
       "id": "a1-t22-015",
       "es": "red",
       "texto": "network",
       "ejemplo": "The network is slow.",
-      "pron": "NET-uerk"
+      "pron": "NET-uerk",
+      "ipa": "/ˈnetwɜːrk/"
     },
     {
       "id": "a1-t22-016",
       "es": "archivo",
       "texto": "file",
       "ejemplo": "I opened the file.",
-      "pron": "FAIL"
+      "pron": "FAIL",
+      "ipa": "/faɪl/"
     },
     {
       "id": "a1-t22-017",
       "es": "foto",
       "texto": "photo",
       "ejemplo": "I saved the photo.",
-      "pron": "FOU-tou"
+      "pron": "FOU-tou",
+      "ipa": "/ˈfoʊtoʊ/"
     },
     {
       "id": "a1-t22-018",
       "es": "video",
       "texto": "video",
       "ejemplo": "I watched a video.",
-      "pron": "VI-di-ou"
+      "pron": "VI-di-ou",
+      "ipa": "/ˈvɪdioʊ/"
     },
     {
       "id": "a1-t22-019",
       "es": "ayer",
       "texto": "yesterday",
       "ejemplo": "I called you yesterday.",
-      "pron": "YES-ter-dei"
+      "pron": "YES-ter-dei",
+      "ipa": "/ˈjestərdeɪ/"
     },
     {
       "id": "a1-t22-020",
       "es": "pasado (último)",
       "texto": "last",
       "ejemplo": "Last week I studied a lot.",
-      "pron": "LAST"
+      "pron": "LAST",
+      "ipa": "/læst/"
     },
     {
       "id": "a1-t22-021",
       "es": "guardar",
       "texto": "to save",
       "ejemplo": "I save the file.",
-      "pron": "tu SEIV"
+      "pron": "tu SEIV",
+      "ipa": "/seɪv/"
     },
     {
       "id": "a1-t22-022",
       "es": "buscar",
       "texto": "to search",
       "ejemplo": "I search on the internet.",
-      "pron": "tu SERCH"
+      "pron": "tu SERCH",
+      "ipa": "/sɜːrtʃ/"
     },
     {
       "id": "a1-t22-023",
       "es": "teclado",
       "texto": "keyboard",
       "ejemplo": "The keyboard is black.",
-      "pron": "KI-bord"
+      "pron": "KI-bord",
+      "ipa": "/ˈkiːbɔːrd/"
     },
     {
       "id": "a1-t22-024",
       "es": "ratón (mouse)",
       "texto": "mouse",
       "ejemplo": "The mouse is here.",
-      "pron": "MAUS"
+      "pron": "MAUS",
+      "ipa": "/maʊs/"
     },
     {
       "id": "a1-t22-025",
       "es": "wifi",
       "texto": "wifi",
       "ejemplo": "Is there wifi here?",
-      "pron": "UAI-fai"
+      "pron": "UAI-fai",
+      "ipa": "/ˈwaɪfaɪ/"
     },
     {
       "id": "a1-t22-026",
       "es": "cámara",
       "texto": "camera",
       "ejemplo": "The camera is good.",
-      "pron": "KA-me-ra"
+      "pron": "KA-me-ra",
+      "ipa": "/ˈkæmərə/"
     },
     {
       "id": "a1-t22-027",
       "es": "batería",
       "texto": "battery",
       "ejemplo": "The battery is low.",
-      "pron": "BA-te-ri"
+      "pron": "BA-te-ri",
+      "ipa": "/ˈbætəri/"
     },
     {
       "id": "a1-t22-028",
       "es": "cargar",
       "texto": "to charge",
       "ejemplo": "I charge my phone.",
-      "pron": "tu CHARCH"
+      "pron": "tu CHARCH",
+      "ipa": "/tʃɑːrdʒ/"
     },
     {
       "id": "a1-t22-029",
@@ -209,6 +236,7 @@
       "literal": "girar fuera",
       "ejemplo": "Turn off the computer.",
       "pron": "tu tern AF",
+      "ipa": "/tɜːrn ɔːf/",
       "rapido": "ter-NAF"
     },
     {
@@ -218,6 +246,7 @@
       "literal": "girar sobre",
       "ejemplo": "Turn on the light.",
       "pron": "tu tern AN",
+      "ipa": "/tɜːrn ɑːn/",
       "rapido": "ter-NAN"
     },
     {
@@ -225,7 +254,8 @@
       "es": "redes sociales",
       "texto": "social media",
       "ejemplo": "I use social media every day.",
-      "pron": "SOU-shal MI-dia"
+      "pron": "SOU-shal MI-dia",
+      "ipa": "/ˈsoʊʃəl ˈmiːdiə/"
     },
     {
       "id": "a1-t22-032",
@@ -251,6 +281,7 @@
       "texto": "last night",
       "es": "anoche",
       "pron": "last nait",
+      "ipa": "/læst naɪt/",
       "ejemplo": "My internet stopped working last night."
     },
     {
@@ -258,6 +289,7 @@
       "texto": "last week",
       "es": "la semana pasada",
       "pron": "last uiik",
+      "ipa": "/læst wiːk/",
       "ejemplo": "I used my computer last week."
     }
   ]

@@ -302,5 +302,60 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "___ the graduation speech, every guest clapped and smiled. (justo después de)",
+      "respuesta": "Right after"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "___, the host made a warm toast and everyone said Cheers! (al final de la secuencia)",
+      "respuesta": "Finally"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ we felt nervous at the wedding, but then we relaxed.",
+      "opciones": [
+        "In first",
+        "Firstly",
+        "At first"
+      ],
+      "respuesta": "At first"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "The cake was late, but ___ the anniversary celebration was unforgettable.",
+      "opciones": [
+        "in the end",
+        "on the end",
+        "at the end of"
+      ],
+      "respuesta": "in the end"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: primero cenamos y después de eso abrimos los regalos.",
+      "opciones": [
+        "First",
+        "we",
+        "had",
+        "dinner",
+        "and",
+        "after",
+        "that",
+        "we",
+        "opened",
+        "the",
+        "gifts"
+      ],
+      "respuesta": "First we had dinner and after that we opened the gifts"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We watched the parade, and after we walked to the festival.",
+      "respuesta": "We watched the parade, and after that we walked to the festival."
+    }
   ]
 }

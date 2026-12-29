@@ -24,12 +24,16 @@
           "tipo": "completar_dato",
           "enunciado": "For how many minutes should you review your class notes every evening?",
           "respuesta": "fifteen",
-          "aceptadas": ["15", "fifteen minutes", "15 minutes"]
+          "aceptadas": [
+            "15",
+            "fifteen minutes",
+            "15 minutes"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Studying for six hours the night before an exam works better than reviewing every evening.",
-          "respuesta": "false"
+          "enunciado": "Most university professors send text messages before every quiz.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Most university professors send text messages before every quiz.",
-          "respuesta": "not given"
+          "enunciado": "Studying for six hours the night before an exam works better than reviewing every evening.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What is much easier than trying to catch up later by yourself?",
           "respuesta": "attending lectures",
-          "aceptadas": ["attending every lecture", "attending class", "attending every lecture and lab"]
+          "aceptadas": [
+            "attending every lecture",
+            "attending class",
+            "attending every lecture and lab"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +88,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana asked everyone to start the weekly study group for their math class.",
-          "respuesta": "true"
+          "enunciado": "Lucas lives in a small apartment next to the university library.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day do the students hand in their math assignments?",
           "respuesta": "Friday",
-          "aceptadas": ["friday", "on friday"]
+          "aceptadas": [
+            "friday",
+            "on friday"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +124,11 @@
           "tipo": "completar_dato",
           "enunciado": "For how many hours does the study group meet every Tuesday?",
           "respuesta": "two hours",
-          "aceptadas": ["two", "2", "2 hours"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 hours"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +148,19 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Students must submit their research essay online before Friday at midnight.",
-          "respuesta": "true"
+          "enunciado": "Students have to hand in a paper essay in classroom fourteen.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many minutes long will each student's presentation be?",
           "respuesta": "five",
-          "aceptadas": ["5", "five minutes", "5 minutes", "five-minute"]
+          "aceptadas": [
+            "5",
+            "five minutes",
+            "5 minutes",
+            "five-minute"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +174,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Students have to hand in a paper essay in classroom fourteen.",
-          "respuesta": "false"
+          "enunciado": "Students must submit their research essay online before Friday at midnight.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -176,7 +196,12 @@
           "tipo": "completar_dato",
           "enunciado": "In which classroom will students give their presentations next Tuesday?",
           "respuesta": "classroom fourteen",
-          "aceptadas": ["fourteen", "14", "classroom 14", "room 14"]
+          "aceptadas": [
+            "fourteen",
+            "14",
+            "classroom 14",
+            "room 14"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +221,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Laura's first habit of learning fifty words every Sunday did not work well.",
-          "respuesta": "true"
+          "enunciado": "Laura won a full university scholarship in Toronto.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,7 +238,9 @@
           "tipo": "completar_dato",
           "enunciado": "Who was Laura's English tutor?",
           "respuesta": "Sarah",
-          "aceptadas": ["sarah"]
+          "aceptadas": [
+            "sarah"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -232,14 +259,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura won a full university scholarship in Toronto.",
-          "respuesta": "not given"
+          "enunciado": "Laura's first habit of learning fifty words every Sunday did not work well.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "For how many minutes did Laura practice English every morning?",
           "respuesta": "twenty-five",
-          "aceptadas": ["25", "twenty-five minutes", "25 minutes", "twenty five"]
+          "aceptadas": [
+            "25",
+            "twenty-five minutes",
+            "25 minutes",
+            "twenty five"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +301,24 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Diego hopes to graduate in June and apply for a teaching job in Ottawa.",
-          "respuesta": "true"
+          "enunciado": "Diego works fifteen hours a week at the store near campus.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Before which date must Diego submit his scholarship essay?",
           "respuesta": "April tenth",
-          "aceptadas": ["april 10", "april 10th", "10th of april", "april ten"]
+          "aceptadas": [
+            "april 10",
+            "april 10th",
+            "10th of april",
+            "april ten"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Elena told Diego to take three extra classes during his last semester.",
-          "respuesta": "false"
+          "enunciado": "Diego hopes to graduate in June and apply for a teaching job in Ottawa.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -302,7 +339,11 @@
           "tipo": "completar_dato",
           "enunciado": "How often did Elena promise to meet Diego to review his thesis progress?",
           "respuesta": "two weeks",
-          "aceptadas": ["every two weeks", "every 2 weeks", "2 weeks"]
+          "aceptadas": [
+            "every two weeks",
+            "every 2 weeks",
+            "2 weeks"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -329,7 +370,9 @@
           "tipo": "completar_dato",
           "enunciado": "What was the name of Mia's friendly campus tutor?",
           "respuesta": "Tom",
-          "aceptadas": ["tom"]
+          "aceptadas": [
+            "tom"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +408,10 @@
           "tipo": "completar_dato",
           "enunciado": "What grade did Mia get on her December final exam?",
           "respuesta": "ninety-one",
-          "aceptadas": ["91", "ninety one"]
+          "aceptadas": [
+            "91",
+            "ninety one"
+          ]
         },
         {
           "tipo": "opcion_multiple",

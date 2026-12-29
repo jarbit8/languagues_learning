@@ -385,6 +385,75 @@
           "respuesta": "on the second floor"
         }
       ]
+    },
+    {
+      "titulo": "Examen · La casa de Lucas",
+      "texto": "Lucas lives in a safe house in Halifax with his parents and their animal, a friendly dog. The house has two floors, a big roof and a small garden in front of the door. There is a garage next to the garden, and the garage is full. On the first floor there is a living room and a kitchen. In the living room there is a sofa in front of the TV, two chairs and a lamp behind the sofa. There is a family picture on the wall. In the kitchen the fridge is between the window and the door, and the table is always clean, never dirty. The stairs are next to the kitchen. On the second floor there are two bedrooms and a bathroom with a toilet and a mirror. Lucas keeps his address and letters on the table in his bedroom.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the garden?",
+          "opciones": [
+            "behind the garage",
+            "next to the kitchen",
+            "in front of the door"
+          ],
+          "respuesta": "in front of the door"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The garage is full.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What is on the living room wall? Write one word.",
+          "respuesta": "picture",
+          "aceptadas": [
+            "a picture",
+            "family picture",
+            "a family picture"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Where is the lamp?",
+          "opciones": [
+            "behind the sofa",
+            "under the table",
+            "near the fridge"
+          ],
+          "respuesta": "behind the sofa"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "There is a balcony on the second floor.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many bedrooms are on the second floor? Write the number in English.",
+          "respuesta": "two",
+          "aceptadas": [
+            "2"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The kitchen table is often dirty.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Lucas keep on his bedroom table?",
+          "opciones": [
+            "his key and a mirror",
+            "his address and letters",
+            "a lamp and a picture"
+          ],
+          "respuesta": "his address and letters"
+        }
+      ]
     }
   ]
 }

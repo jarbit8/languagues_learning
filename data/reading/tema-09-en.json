@@ -333,6 +333,74 @@
           "respuesta": "cooks and cleans"
         }
       ]
+    },
+    {
+      "titulo": "Examen · El día de Elena",
+      "texto": "Elena is a nurse in Vancouver, and she has a busy routine. Every day she wakes up at five forty-five and gets up quickly. First she brushes her teeth, takes a shower and gets dressed. She always makes the bed before breakfast. She has breakfast at home at six thirty, and then she walks to work. She arrives at seven fifteen and finishes at three o'clock. When she comes back home, she has lunch and rests for half an hour. She never takes a nap! In the afternoon she cleans and does her English homework. In the evening she cooks dinner and listens to music. On Sunday she goes out with her friends and runs in the morning. She goes to bed at ten o'clock.",
+      "preguntas": [
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Elena wake up?",
+          "respuesta": "5:45",
+          "aceptadas": [
+            "five forty-five",
+            "quarter to six"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena goes to work with a friend.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does Elena do after breakfast?",
+          "opciones": [
+            "she cleans home",
+            "she walks to work",
+            "she takes a nap"
+          ],
+          "respuesta": "she walks to work"
+        },
+        {
+          "tipo": "anota_la_hora",
+          "enunciado": "What time does Elena finish work?",
+          "respuesta": "3:00",
+          "aceptadas": [
+            "three",
+            "three o'clock"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena always makes the bed before breakfast.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What does Elena do on Sunday morning? Write one word.",
+          "respuesta": "runs",
+          "aceptadas": [
+            "run",
+            "she runs"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Elena takes a nap every day after lunch.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does she do in the evening?",
+          "opciones": [
+            "cooks and listens to music",
+            "walks and does her homework",
+            "rests and takes a short nap"
+          ],
+          "respuesta": "cooks and listens to music"
+        }
+      ]
     }
   ]
 }

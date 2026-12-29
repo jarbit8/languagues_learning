@@ -24,12 +24,14 @@
           "tipo": "completar_dato",
           "enunciado": "What is Mark's job in Winnipeg?",
           "respuesta": "accountant",
-          "aceptadas": ["an accountant"]
+          "aceptadas": [
+            "an accountant"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lucas and Mark have not seen each other in person since Lucas moved to Toronto.",
-          "respuesta": "false"
+          "enunciado": "Lucas and Mark call each other every Sunday evening for thirty minutes.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +45,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mark plans to move to Toronto next year to share an apartment with Lucas.",
-          "respuesta": "not given"
+          "enunciado": "Lucas and Mark have not seen each other in person since Lucas moved to Toronto.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What color was the backpack that both Lucas and Mark had on their first day?",
           "respuesta": "green",
-          "aceptadas": ["a green backpack"]
+          "aceptadas": [
+            "a green backpack"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +84,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "According to the text, truly strong relationships never have any arguments at all.",
-          "respuesta": "false"
+          "enunciado": "Talking to a family advisor always ends arguments in under ten minutes.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How should both people feel before talking in person after an argument?",
           "respuesta": "calm",
-          "aceptadas": ["feel calm"]
+          "aceptadas": [
+            "feel calm"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -106,14 +112,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Talking to a family advisor always ends arguments in under ten minutes.",
-          "respuesta": "not given"
+          "enunciado": "According to the text, truly strong relationships never have any arguments at all.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What should you do when an honest friend apologizes to you?",
           "respuesta": "forgive them",
-          "aceptadas": ["forgive", "make up", "forgive them and make up"]
+          "aceptadas": [
+            "forgive",
+            "make up",
+            "forgive them and make up"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +143,17 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Chloe and Kate have known each other since September 2016.",
-          "respuesta": "true"
+          "enunciado": "Chloe and Kate still meet in person every single day after work.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Kate share with Chloe on that rainy Tuesday in high school?",
           "respuesta": "her umbrella",
-          "aceptadas": ["umbrella", "an umbrella"]
+          "aceptadas": [
+            "umbrella",
+            "an umbrella"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +167,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Chloe and Kate still meet in person every single day after work.",
-          "respuesta": "false"
+          "enunciado": "Kate bought Chloe a white watch for their ten-year anniversary.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -169,14 +182,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Kate bought Chloe a white watch for their ten-year anniversary.",
-          "respuesta": "not given"
+          "enunciado": "Chloe and Kate have known each other since September 2016.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which day will Chloe and Kate celebrate together at their favorite café?",
           "respuesta": "Saturday",
-          "aceptadas": ["saturday", "this saturday", "on saturday"]
+          "aceptadas": [
+            "saturday",
+            "this saturday",
+            "on saturday"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -213,12 +230,14 @@
           "tipo": "completar_dato",
           "enunciado": "What is the name of Aunt Rosa's husband?",
           "respuesta": "Luis",
-          "aceptadas": ["luis"]
+          "aceptadas": [
+            "luis"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Diego and Aunt Rosa stopped talking often after she moved to Calgary in 2020.",
-          "respuesta": "false"
+          "enunciado": "Diego visited Aunt Rosa in Calgary for two weeks last winter.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -239,7 +258,13 @@
           "tipo": "completar_dato",
           "enunciado": "On which day do Diego and Aunt Rosa call each other every week?",
           "respuesta": "Sunday",
-          "aceptadas": ["sunday", "sundays", "sunday afternoon", "every sunday", "every sunday afternoon"]
+          "aceptadas": [
+            "sunday",
+            "sundays",
+            "sunday afternoon",
+            "every sunday",
+            "every sunday afternoon"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +294,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lisa and Alex moved into the apartment building after Sarah and Kevin.",
-          "respuesta": "false"
+          "enunciado": "The two couples have cooked dinner together every Saturday evening for two years.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did Lisa come to Sarah and Kevin's door to borrow one rainy evening?",
           "respuesta": "sugar",
-          "aceptadas": ["a cup of sugar", "some sugar"]
+          "aceptadas": [
+            "a cup of sugar",
+            "some sugar"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The two couples have cooked dinner together every Saturday evening for two years.",
-          "respuesta": "true"
+          "enunciado": "Sarah and Kevin plan to buy a spacious house outside Vancouver next year.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +323,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sarah and Kevin plan to buy a spacious house outside Vancouver next year.",
-          "respuesta": "not given"
+          "enunciado": "Lisa and Alex moved into the apartment building after Sarah and Kevin.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Since which year have Lisa and Alex lived in the apartment building?",
           "respuesta": "2019",
-          "aceptadas": ["since 2019", "in 2019"]
+          "aceptadas": [
+            "since 2019",
+            "in 2019"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -318,18 +349,22 @@
     },
     {
       "titulo": "Mantener vivas las amistades a distancia",
-      "texto": "Moving to another city or emigrating to a new country is an amazing adventure, but many people feel worried about losing their old friends back home. Can a strong friendship stay close when two buddies live far away in different countries for years? Friends who have lived abroad for a long time say yes, if both people make thoughtful effort every week! First, do not wait for big events to send a message. Sharing a quick photo of your coffee, a funny memory from school, or a short voice message once a week keeps your bond warm and real. Second, plan a good time each month for a longer phone call so you can really listen to each other calmly. Third, remember important dates like birthdays, graduations, and work milestones. Sending a kind message or a short paper letter shows your friend that you care no matter how far away you live. Finally, every time you travel back home, make time to meet your childhood friends in person, just for one quiet hour at a café. Distance can change your schedule, but it cannot break loyal trust!",
+      "texto": "Moving to another city or emigrating to a new country is an amazing adventure, but many people feel worried about losing their old friends back home. Can a strong friendship stay close when two buddies live far away in different countries for years? Friends who have lived abroad for a long time say yes, if both people make a thoughtful effort every week! First, do not wait for big events to send a message. Sharing a quick photo of your coffee, a funny memory from school, or a short voice message once a week keeps your bond warm and real. Second, plan a good time each month for a longer phone call so you can really listen to each other calmly. Third, remember important dates like birthdays, graduations, and work milestones. Sending a kind message or a short paper letter shows your friend that you care no matter how far away you live. Finally, every time you travel back home, make time to meet your childhood friends in person, just for one quiet hour at a café. Distance can change your schedule, but it cannot break loyal trust!",
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "The text says sharing small weekly updates like photos or voice messages keeps a bond warm.",
-          "respuesta": "true"
+          "enunciado": "The text says you should only message old friends when a big event comes.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How often does the text say you should plan a longer phone call?",
           "respuesta": "each month",
-          "aceptadas": ["once a month", "every month", "monthly"]
+          "aceptadas": [
+            "once a month",
+            "every month",
+            "monthly"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -343,8 +378,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says you should only message old friends when a big event comes.",
-          "respuesta": "false"
+          "enunciado": "The text says sharing small weekly updates like photos or voice messages keeps a bond warm.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +400,10 @@
           "tipo": "completar_dato",
           "enunciado": "What can distance change without breaking loyal trust?",
           "respuesta": "your schedule",
-          "aceptadas": ["schedule", "a schedule"]
+          "aceptadas": [
+            "schedule",
+            "a schedule"
+          ]
         },
         {
           "tipo": "opcion_multiple",

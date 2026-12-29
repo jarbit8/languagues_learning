@@ -8,6 +8,7 @@
       "texto": "store",
       "ejemplo": "The store is near my house.",
       "pron": "STOR",
+      "ipa": "/stɔːr/",
       "tambien": "shop — una tienda pequeña o especializada (a coffee shop); en Reino Unido, cualquier tienda"
     },
     {
@@ -15,28 +16,32 @@
       "es": "mercado",
       "texto": "market",
       "ejemplo": "I buy fruit at the market.",
-      "pron": "MAR-ket"
+      "pron": "MAR-ket",
+      "ipa": "/ˈmɑːrkɪt/"
     },
     {
       "id": "a1-t15-003",
       "es": "precio",
       "texto": "price",
       "ejemplo": "The price is high.",
-      "pron": "PRAIS"
+      "pron": "PRAIS",
+      "ipa": "/praɪs/"
     },
     {
       "id": "a1-t15-004",
       "es": "efectivo",
       "texto": "cash",
       "ejemplo": "I pay in cash.",
-      "pron": "KASH"
+      "pron": "KASH",
+      "ipa": "/kæʃ/"
     },
     {
       "id": "a1-t15-005",
       "es": "tarjeta",
       "texto": "card",
       "ejemplo": "Can I pay by card?",
-      "pron": "KARD"
+      "pron": "KARD",
+      "ipa": "/kɑːrd/"
     },
     {
       "id": "a1-t15-006",
@@ -53,7 +58,10 @@
       "es": "costar",
       "texto": "to cost",
       "ejemplo": "How much does it cost?",
-      "pron": "tu KAST"
+      "pron": "tu KAST",
+      "ipa": "/kɔːst/",
+      "pasado": "cost",
+      "participio": "cost"
     },
     {
       "id": "a1-t15-008",
@@ -72,6 +80,7 @@
       "literal": "¿cuánto es ello?",
       "ejemplo": "How much is it?",
       "pron": "jau MACH is it",
+      "ipa": "/haʊ mʌtʃ ɪz ɪt/",
       "rapido": "jau-MACH-iz-it",
       "tambien": "how much?"
     },
@@ -80,7 +89,8 @@
       "es": "cuántos",
       "texto": "how many",
       "ejemplo": "How many do you want?",
-      "pron": "jau ME-ni"
+      "pron": "jau ME-ni",
+      "ipa": "/haʊ ˈmeni/"
     },
     {
       "id": "a1-t15-011",
@@ -89,6 +99,7 @@
       "literal": "un lote de",
       "ejemplo": "There is a lot of fruit.",
       "pron": "a LAT ov",
+      "ipa": "/ə lɑːt əv/",
       "rapido": "a LO-dof",
       "tambien": "lots of"
     },
@@ -98,6 +109,7 @@
       "texto": "a little",
       "ejemplo": "A little sugar, please.",
       "pron": "a LI-tel",
+      "ipa": "/ə ˈlɪtəl/",
       "rapido": "a LI-dl"
     },
     {
@@ -105,28 +117,32 @@
       "es": "vuelto",
       "texto": "change",
       "ejemplo": "Here is your change.",
-      "pron": "CHEINCH"
+      "pron": "CHEINCH",
+      "ipa": "/tʃeɪndʒ/"
     },
     {
       "id": "a1-t15-014",
       "es": "recibo",
       "texto": "receipt",
       "ejemplo": "Can I have the receipt?",
-      "pron": "ri-SIT"
+      "pron": "ri-SIT",
+      "ipa": "/rɪˈsiːt/"
     },
     {
       "id": "a1-t15-015",
       "es": "cliente",
       "texto": "customer",
       "ejemplo": "The customer is happy.",
-      "pron": "KAS-to-mer"
+      "pron": "KAS-to-mer",
+      "ipa": "/ˈkʌstəmər/"
     },
     {
       "id": "a1-t15-016",
       "es": "necesitar",
       "texto": "to need",
       "ejemplo": "I need bread.",
-      "pron": "tu NID"
+      "pron": "tu NID",
+      "ipa": "/niːd/"
     },
     {
       "id": "a1-t15-017",
@@ -143,7 +159,8 @@
       "es": "descuento",
       "texto": "discount",
       "ejemplo": "There is a discount today.",
-      "pron": "DIS-kaunt"
+      "pron": "DIS-kaunt",
+      "ipa": "/ˈdɪskaʊnt/"
     },
     {
       "id": "a1-t15-019",
@@ -151,6 +168,7 @@
       "texto": "checkout",
       "ejemplo": "Pay at the checkout.",
       "pron": "CHEK-aut",
+      "ipa": "/ˈtʃekaʊt/",
       "tambien": "the register — la caja"
     },
     {
@@ -158,35 +176,40 @@
       "es": "gratis",
       "texto": "free",
       "ejemplo": "The bag is free.",
-      "pron": "FRI"
+      "pron": "FRI",
+      "ipa": "/friː/"
     },
     {
       "id": "a1-t15-021",
       "es": "sol (moneda)",
       "texto": "sol",
       "ejemplo": "It costs ten soles.",
-      "pron": "SOL"
+      "pron": "SOL",
+      "ipa": "/soʊl/"
     },
     {
       "id": "a1-t15-022",
       "es": "dólar",
       "texto": "dollar",
       "ejemplo": "Twenty dollars, please.",
-      "pron": "DA-ler"
+      "pron": "DA-ler",
+      "ipa": "/ˈdɑːlər/"
     },
     {
       "id": "a1-t15-023",
       "es": "euro",
       "texto": "euro",
       "ejemplo": "It costs five euros.",
-      "pron": "YU-rou"
+      "pron": "YU-rou",
+      "ipa": "/ˈjʊroʊ/"
     },
     {
       "id": "a1-t15-024",
       "es": "moneda",
       "texto": "coin",
       "ejemplo": "I have a coin.",
-      "pron": "KOIN"
+      "pron": "KOIN",
+      "ipa": "/kɔɪn/"
     },
     {
       "id": "a1-t15-025",
@@ -194,6 +217,7 @@
       "texto": "bill",
       "ejemplo": "A ten-dollar bill.",
       "pron": "BIL",
+      "ipa": "/bɪl/",
       "tambien": "banknote es la británica; un billete de cinco es a five-dollar bill"
     },
     {
@@ -201,14 +225,16 @@
       "es": "supermercado",
       "texto": "supermarket",
       "ejemplo": "I go to the supermarket.",
-      "pron": "SU-per-mar-ket"
+      "pron": "SU-per-mar-ket",
+      "ipa": "/ˈsuːpərˌmɑːrkɪt/"
     },
     {
       "id": "a1-t15-029",
       "es": "lista de compras",
       "texto": "shopping list",
       "ejemplo": "I have a shopping list.",
-      "pron": "SHA-ping LIST"
+      "pron": "SHA-ping LIST",
+      "ipa": "/ˈʃɑːpɪŋ lɪst/"
     },
     {
       "id": "a1-t15-031",
@@ -216,21 +242,24 @@
       "texto": "on sale",
       "literal": "sobre venta",
       "ejemplo": "This jacket is on sale.",
-      "pron": "an SEIL"
+      "pron": "an SEIL",
+      "ipa": "/ɑːn seɪl/"
     },
     {
       "id": "a1-t15-032",
       "es": "preferir",
       "texto": "to prefer",
       "ejemplo": "I prefer the cheap store.",
-      "pron": "tu pri-FÉR"
+      "pron": "tu pri-FÉR",
+      "ipa": "/prɪˈfɜːr/"
     },
     {
       "id": "a1-t15-033",
       "es": "calidad",
       "texto": "quality",
       "ejemplo": "The quality is good.",
-      "pron": "CUÁ-li-ti"
+      "pron": "CUÁ-li-ti",
+      "ipa": "/ˈkwɑːləti/"
     }
   ]
 }

@@ -397,6 +397,88 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Estudiando en el campus",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Mark, why are you in the classroom early?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Hi Olivia! I have a history exam at ten o'clock."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is history difficult this semester?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, it is easy, so I enjoy studying it."
+    },
+    {
+     "hablante": "A",
+     "texto": "Do you have your notes from class?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I forgot my notebook! Can you help me?"
+    },
+    {
+     "hablante": "A",
+     "texto": "Here are my notes. Read them before ten."
+    },
+    {
+     "hablante": "B",
+     "texto": "Thank you! You always help me pass."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿De qué materia es el examen de Mark?",
+     "opciones": [
+      "science",
+      "history",
+      "English"
+     ],
+     "respuesta": "history"
+    },
+    {
+     "tipo": "anota_la_hora",
+     "enunciado": "¿A qué hora es el examen?",
+     "respuesta": "10:00",
+     "aceptadas": [
+      "ten",
+      "ten o'clock"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Historia es difícil para Mark este semestre.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué olvidó Mark?",
+     "respuesta": "his notebook",
+     "aceptadas": [
+      "notebook",
+      "my notebook"
+     ]
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué le presta Olivia a Mark?",
+     "opciones": [
+      "her dictionary",
+      "her computer",
+      "her notes"
+     ],
+     "respuesta": "her notes"
+    }
+   ]
   }
  ]
 }

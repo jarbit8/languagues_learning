@@ -380,6 +380,83 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Carreras en la familia",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "What do you do, Elena?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I'm an accountant. I work at a big company."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is your job boring?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No! I'm very busy, and my salary is great."
+    },
+    {
+     "hablante": "A",
+     "texto": "And your brother Diego?"
+    },
+    {
+     "hablante": "B",
+     "texto": "He's a firefighter. He is very brave."
+    },
+    {
+     "hablante": "A",
+     "texto": "What about your sister?"
+    },
+    {
+     "hablante": "B",
+     "texto": "She is a waiter, and she studies to be a doctor."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cuál es la profesión de Elena?",
+     "opciones": [
+      "firefighter",
+      "doctor",
+      "accountant"
+     ],
+     "respuesta": "accountant"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Elena dice que su trabajo es aburrido.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿En qué trabaja el hermano de Elena?",
+     "respuesta": "firefighter",
+     "aceptadas": [
+      "a firefighter"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El salario de Elena es muy bueno.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué estudia la hermana de Elena?",
+     "opciones": [
+      "to be a nurse",
+      "to be a doctor",
+      "to be a lawyer"
+     ],
+     "respuesta": "to be a doctor"
+    }
+   ]
   }
  ]
 }

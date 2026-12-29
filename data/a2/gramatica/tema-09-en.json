@@ -57,8 +57,11 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "Everyone should ___ a doctor checkup every year. (get)",
-      "respuesta": "get"
+      "enunciado": "Everyone should ___ a doctor checkup every year. (verbo: hacerse / obtener)",
+      "respuesta": "get",
+      "aceptadas": [
+        "have"
+      ]
     },
     {
       "tipo": "opcion_multiple",
@@ -156,7 +159,7 @@
     },
     {
       "tipo": "hueco",
-      "enunciado": "Could you ___ the doctor about my allergy? (ask)",
+      "enunciado": "Could you ___ the doctor about my allergy? (verbo: preguntar)",
       "respuesta": "ask"
     },
     {
@@ -296,6 +299,63 @@
         22,
         23,
         24
+      ]
+    }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "You have a sore throat and a cough; you ___ drink cold juice today. (consejo negativo)",
+      "respuesta": "shouldn't",
+      "aceptadas": [
+        "should not"
+      ]
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "If your muscles are sore, you ___ take a warm shower and rest. (sugerencia amable)",
+      "respuesta": "could"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ I get a blood test before my appointment?",
+      "opciones": [
+        "Do should",
+        "Am should",
+        "Should"
+      ],
+      "respuesta": "Should"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ you prescribe something for my runny nose, Doctor?",
+      "opciones": [
+        "Could",
+        "Should",
+        "Must"
+      ],
+      "respuesta": "Could"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: ella debería tomar una pastilla después del almuerzo.",
+      "opciones": [
+        "She",
+        "should",
+        "take",
+        "a",
+        "pill",
+        "after",
+        "lunch"
+      ],
+      "respuesta": "She should take a pill after lunch"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "He don't should run when his ankle is injured.",
+      "respuesta": "He shouldn't run when his ankle is injured.",
+      "aceptadas": [
+        "He should not run when his ankle is injured."
       ]
     }
   ]

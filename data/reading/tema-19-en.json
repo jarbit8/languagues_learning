@@ -343,6 +343,76 @@
           "respuesta": "healthy and well"
         }
       ]
+    },
+    {
+      "titulo": "La semana de David",
+      "texto": "David is a teacher and is usually very healthy. He walks thirty minutes every morning and eats fruit and vegetables every day. On Tuesday morning David does not feel well: he has a bad cold, a strong cough and a fever of thirty-eight degrees. His head and his nose hurt, and his body is very tired. He talks to a nurse at the hospital. The nurse tells him he does not need an ambulance, but he must rest in bed, drink a lot of water and not go to school. His wife Rosa goes to the pharmacy near their house to buy medicine for his fever and headache. David has an allergy to one medicine, so Rosa asks the salesperson for a different one. On Wednesday there is no fever, but his shoulders and his back hurt a little from the bed. By Friday David feels well and goes back to his school.",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Rosa is a nurse at the hospital.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many degrees is David's fever on Tuesday?",
+          "respuesta": "thirty-eight",
+          "aceptadas": [
+            "thirty eight",
+            "38",
+            "thirty-eight degrees"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "Why does Rosa ask for a different medicine?",
+          "opciones": [
+            "David has an allergy",
+            "the medicine is expensive",
+            "the pharmacy is closed"
+          ],
+          "respuesta": "David has an allergy"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David needs an ambulance on Tuesday.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What hurts on Wednesday?",
+          "opciones": [
+            "his legs and his knees",
+            "his shoulders and his back",
+            "his stomach and his neck"
+          ],
+          "respuesta": "his shoulders and his back"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "David must drink a lot of water and rest in bed.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "What day does David go back to school?",
+          "respuesta": "Friday",
+          "aceptadas": [
+            "on friday",
+            "friday"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What does David usually do every morning?",
+          "opciones": [
+            "he goes to the pharmacy",
+            "he runs in the park",
+            "he walks thirty minutes"
+          ],
+          "respuesta": "he walks thirty minutes"
+        }
+      ]
     }
   ]
 }

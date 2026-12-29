@@ -374,6 +374,66 @@
           ]
         }
       ]
+    },
+    {
+      "titulo": "Examen · Los amigos de Kevin",
+      "texto": "Kevin has three good friends in Halifax: Mike, Sarah and Chloe. Mike is a tall man with short brown hair and big eyes. He is really strong and brave, and he is never angry. Sarah is a young woman with long blond hair. She is thin, smart and very hardworking, so she is really tired. Chloe is short and has curly red hair. She is not shy at all: she is funny, friendly and always happy. Kevin's favorite person in his family is his grandfather. His grandfather is old and bald, and he is very calm and kind. Kevin says his friends are different, but everyone is nice and no one is lazy.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cómo es Mike?",
+          "opciones": [
+            "short and bald",
+            "tall and strong",
+            "old and tired"
+          ],
+          "respuesta": "tall and strong"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sarah es muy trabajadora.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Cómo es el pelo de Chloe?",
+          "respuesta": "curly red",
+          "aceptadas": [
+            "curly",
+            "red",
+            "curly red hair",
+            "red hair"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Chloe es muy tímida.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Quién es la persona favorita de Kevin en su familia?",
+          "opciones": [
+            "his grandfather",
+            "his grandmother",
+            "his tall brother"
+          ],
+          "respuesta": "his grandfather"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Mike es más alto que Kevin.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Escribe un adjetivo de personalidad del abuelo.",
+          "respuesta": "calm",
+          "aceptadas": [
+            "kind"
+          ]
+        }
+      ]
     }
   ]
 }

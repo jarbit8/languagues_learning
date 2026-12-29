@@ -24,12 +24,16 @@
           "tipo": "completar_dato",
           "enunciado": "In which month was the series Winter released?",
           "respuesta": "October",
-          "aceptadas": ["october", "last october", "in october"]
+          "aceptadas": [
+            "october",
+            "last october",
+            "in october"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The writer says episode three is the fastest and most exciting episode in the season.",
-          "respuesta": "false"
+          "enunciado": "Season two of Winter has already started in Vancouver this winter.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Season two of Winter has already started in Vancouver this winter.",
-          "respuesta": "not given"
+          "enunciado": "The writer says episode three is the fastest and most exciting episode in the season.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What does the series soundtrack use for its unforgettable music?",
           "respuesta": "guitar",
-          "aceptadas": ["the guitar", "a guitar"]
+          "aceptadas": [
+            "the guitar",
+            "a guitar"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,19 +87,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Thriller fans say comedies are always full of surprising plots and smart endings.",
-          "respuesta": "false"
+          "enunciado": "Most couples in Canada stream two different movies every Friday night.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What do many directors today put in an exciting thriller plot?",
           "respuesta": "funny moments",
-          "aceptadas": ["comedy", "humor", "jokes"]
+          "aceptadas": [
+            "comedy",
+            "humor",
+            "jokes"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Trying a movie that is not usually your type can bring a great surprise.",
-          "respuesta": "true"
+          "enunciado": "Comedy movies earn more money at movie theaters in Canada than thrillers do.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -106,14 +117,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Comedy movies earn more money at movie theaters in Canada than thrillers do.",
-          "respuesta": "not given"
+          "enunciado": "Thriller fans say comedies are always full of surprising plots and smart endings.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "On which evening do many friends and couples choose a movie to stream together?",
           "respuesta": "Friday night",
-          "aceptadas": ["friday", "fridays", "on friday", "on friday night"]
+          "aceptadas": [
+            "friday",
+            "fridays",
+            "on friday",
+            "on friday night"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +149,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Joel stopped reading boring word lists after three weeks because he felt tired.",
-          "respuesta": "true"
+          "enunciado": "Joel already understands every single fast joke in English comedies without missing any.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who recommended streaming documentaries with subtitles and listening to podcasts to Joel?",
           "respuesta": "Maria",
-          "aceptadas": ["maria", "his coworker maria", "his coworker"]
+          "aceptadas": [
+            "maria",
+            "his coworker maria",
+            "his coworker"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +174,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel already understands every single fast joke in English comedies without missing any.",
-          "respuesta": "false"
+          "enunciado": "Joel stopped reading boring word lists after three weeks because he felt tired.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -176,7 +196,11 @@
           "tipo": "completar_dato",
           "enunciado": "After how many episodes did Joel realize subtitles helped him learn real words?",
           "respuesta": "two",
-          "aceptadas": ["2", "two episodes", "2 episodes"]
+          "aceptadas": [
+            "2",
+            "two episodes",
+            "2 episodes"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -196,8 +220,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Mia surprised Noah with tickets to a live comedy show in Montreal last Saturday.",
-          "respuesta": "true"
+          "enunciado": "Mia and Noah ate dinner at a French restaurant before the show started.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -213,7 +237,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many Canadian actors performed on stage that night?",
           "respuesta": "three",
-          "aceptadas": ["3", "three actors", "3 actors"]
+          "aceptadas": [
+            "3",
+            "three actors",
+            "3 actors"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -232,14 +260,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mia and Noah ate dinner at a French restaurant before the show started.",
-          "respuesta": "not given"
+          "enunciado": "Mia surprised Noah with tickets to a live comedy show in Montreal last Saturday.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many stars did Noah rate the live show on the walk back home?",
           "respuesta": "five",
-          "aceptadas": ["5", "five stars", "5 stars"]
+          "aceptadas": [
+            "5",
+            "five stars",
+            "5 stars"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -269,19 +301,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The text says you should only look at star numbers and never read written reviews.",
-          "respuesta": "false"
+          "enunciado": "Online movie reviews are usually more useful for documentaries than for comedies.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many honest written reviews does the text recommend reading?",
           "respuesta": "two or three",
-          "aceptadas": ["2 or 3", "two", "three"]
+          "aceptadas": [
+            "2 or 3",
+            "two",
+            "three"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "According to the text, a movie with five-star reviews might still not be your type.",
-          "respuesta": "true"
+          "enunciado": "Most young people write online reviews right away after leaving a movie theater.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +331,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Most young people write online reviews right away after leaving a movie theater.",
-          "respuesta": "not given"
+          "enunciado": "According to the text, a movie with five-star reviews might still not be your type.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Whose opinion does the writer say always matters most in the end?",
           "respuesta": "your own",
-          "aceptadas": ["your own opinion", "yours", "your opinion"]
+          "aceptadas": [
+            "your own opinion",
+            "yours",
+            "your opinion"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -329,7 +369,10 @@
           "tipo": "completar_dato",
           "enunciado": "What is the name of the Canadian director whose documentaries Claudia watched?",
           "respuesta": "Eric Lee",
-          "aceptadas": ["eric lee", "eric"]
+          "aceptadas": [
+            "eric lee",
+            "eric"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +408,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many minutes does each of Eric Lee's documentaries last?",
           "respuesta": "fifty",
-          "aceptadas": ["50", "fifty minutes", "50 minutes"]
+          "aceptadas": [
+            "50",
+            "fifty minutes",
+            "50 minutes"
+          ]
         },
         {
           "tipo": "opcion_multiple",

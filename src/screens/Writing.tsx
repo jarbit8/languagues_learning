@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { nivelEnCurso, temaEnCurso } from '../lib/progreso'
 import type { NivelCurso } from '../types'
 import { getWritingDeTema, getVocabPack } from '../data/packs'
+import { temasReservadosWritingExamen } from '../lib/curriculum'
 import { EscribirConsigna } from '../components/PasoWriting'
 import { marcarHecho, claveEscribir } from '../lib/avance'
 
@@ -115,7 +116,7 @@ export default function Writing() {
       )}
 
       {pack &&
-        (nivel === 'A2' || ![3, 7, 12, 17, 20, 22, 24].includes(temaSel)) &&
+        (nivel === 'A2' || !temasReservadosWritingExamen('A1').has(temaSel)) &&
         pack.consignas.filter((c) => c.tema === temaSel).length >= 3 && (
           <div className="flex flex-col gap-3">
             <button

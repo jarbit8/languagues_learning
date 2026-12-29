@@ -388,6 +388,84 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Examen · Conociendo a dos primos",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Tell me about your cousin Ben."
+    },
+    {
+     "hablante": "B",
+     "texto": "Ben is tall, young and strong. He has curly dark hair."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is he serious?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, he is really funny and friendly."
+    },
+    {
+     "hablante": "A",
+     "texto": "And your cousin Mia?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Mia is short with long red hair and small eyes."
+    },
+    {
+     "hablante": "A",
+     "texto": "Is she shy?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, she is shy, but she is very smart and kind."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cómo es el pelo de Ben?",
+     "opciones": [
+      "long and red",
+      "short and blond",
+      "curly and dark"
+     ],
+     "respuesta": "curly and dark"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Ben es serio.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿De qué color es el pelo de Mia?",
+     "respuesta": "red",
+     "aceptadas": [
+      "red hair",
+      "long red hair"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Mia es tímida pero muy inteligente.",
+     "respuesta": "verdadero"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Cómo tiene los ojos Mia?",
+     "opciones": [
+      "small",
+      "big",
+      "brown"
+     ],
+     "respuesta": "small"
+    }
+   ]
   }
  ]
 }

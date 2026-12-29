@@ -345,6 +345,75 @@
           "respuesta": "in March"
         }
       ]
+    },
+    {
+      "titulo": "El futuro de Olivia",
+      "texto": "Olivia is going to graduate from the university next July with a degree in computer science. She has a big plan for her future. First she is going to work for one year at a company in Lima to save money and learn more. Then she is going to apply for a better job abroad in Toronto, Canada. Her goal is to emigrate, be a permanent resident and later get Canadian citizenship. It is going to be hard, and she is not sure about the visa, so she practices English every night and will take an important exam in October. Maybe her brother Sam is going to move to Toronto too, and together they will find a small apartment near the subway. Her parents hope she will visit Peru every December. Olivia is ready for this new opportunity and is not going to change her dream.",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "When is Olivia going to graduate?",
+          "opciones": [
+            "next October",
+            "next December",
+            "next July"
+          ],
+          "respuesta": "next July"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Olivia is sure she will get the visa easily.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How long is Olivia going to work at a company in Lima?",
+          "respuesta": "one year",
+          "aceptadas": [
+            "for one year",
+            "1 year"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Sam studies computer science too.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What is Olivia going to do in October?",
+          "opciones": [
+            "take an important exam",
+            "move to Toronto with Sam",
+            "visit her parents in Peru"
+          ],
+          "respuesta": "take an important exam"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Olivia's goal is to get Canadian citizenship later.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "Where do Olivia and Sam want to find a small apartment?",
+          "respuesta": "near the subway",
+          "aceptadas": [
+            "in Toronto",
+            "near the subway in Toronto"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What do Olivia's parents hope?",
+          "opciones": [
+            "she will change her dream soon",
+            "she will visit every December",
+            "she will stay in Lima one year"
+          ],
+          "respuesta": "she will visit every December"
+        }
+      ]
     }
   ]
 }

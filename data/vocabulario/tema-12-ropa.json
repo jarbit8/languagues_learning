@@ -7,21 +7,24 @@
       "es": "ropa",
       "texto": "clothes",
       "ejemplo": "My clothes are new.",
-      "pron": "KLOUDS"
+      "pron": "KLOUDS",
+      "ipa": "/kloʊðz/"
     },
     {
       "id": "a1-t12-002",
       "es": "camisa",
       "texto": "shirt",
       "ejemplo": "He is wearing a white shirt.",
-      "pron": "SHERT"
+      "pron": "SHERT",
+      "ipa": "/ʃɜːrt/"
     },
     {
       "id": "a1-t12-003",
       "es": "polo",
       "texto": "t-shirt",
       "ejemplo": "This t-shirt is new.",
-      "pron": "TI-shert"
+      "pron": "TI-shert",
+      "ipa": "/ˈtiːʃɜːrt/"
     },
     {
       "id": "a1-t12-004",
@@ -29,6 +32,7 @@
       "texto": "pants",
       "ejemplo": "The pants are black.",
       "pron": "PANTS",
+      "ipa": "/pænts/",
       "tambien": "trousers es la británica; ojo, en británico pants son los calzoncillos"
     },
     {
@@ -36,63 +40,72 @@
       "es": "jean",
       "texto": "jeans",
       "ejemplo": "She is wearing jeans.",
-      "pron": "YINS"
+      "pron": "YINS",
+      "ipa": "/dʒiːnz/"
     },
     {
       "id": "a1-t12-006",
       "es": "vestido",
       "texto": "dress",
       "ejemplo": "Her dress is red.",
-      "pron": "DRES"
+      "pron": "DRES",
+      "ipa": "/dres/"
     },
     {
       "id": "a1-t12-007",
       "es": "falda",
       "texto": "skirt",
       "ejemplo": "The skirt is blue.",
-      "pron": "SKERT"
+      "pron": "SKERT",
+      "ipa": "/skɜːrt/"
     },
     {
       "id": "a1-t12-008",
       "es": "chaqueta",
       "texto": "jacket",
       "ejemplo": "I buy a jacket.",
-      "pron": "YA-ket"
+      "pron": "YA-ket",
+      "ipa": "/ˈdʒækɪt/"
     },
     {
       "id": "a1-t12-009",
       "es": "abrigo",
       "texto": "coat",
       "ejemplo": "I wear a coat in winter.",
-      "pron": "KOUT"
+      "pron": "KOUT",
+      "ipa": "/koʊt/"
     },
     {
       "id": "a1-t12-010",
       "es": "zapatos",
       "texto": "shoes",
       "ejemplo": "These shoes are new.",
-      "pron": "SHUS"
+      "pron": "SHUS",
+      "ipa": "/ʃuːz/"
     },
     {
       "id": "a1-t12-011",
       "es": "medias",
       "texto": "socks",
       "ejemplo": "My socks are white.",
-      "pron": "SAKS"
+      "pron": "SAKS",
+      "ipa": "/sɑːks/"
     },
     {
       "id": "a1-t12-012",
       "es": "sombrero, gorra",
       "texto": "hat",
       "ejemplo": "He is wearing a hat.",
-      "pron": "JAT"
+      "pron": "JAT",
+      "ipa": "/hæt/"
     },
     {
       "id": "a1-t12-013",
       "es": "suéter",
       "texto": "sweater",
       "ejemplo": "This sweater is cheap.",
-      "pron": "SUE-ter"
+      "pron": "SUE-ter",
+      "ipa": "/ˈswetər/"
     },
     {
       "id": "a1-t12-014",
@@ -111,6 +124,9 @@
       "literal": "poner sobre",
       "ejemplo": "Put on your jacket.",
       "pron": "tu put AN",
+      "ipa": "/pʊt ɑːn/",
+      "pasado": "put on",
+      "participio": "put on",
       "rapido": "pu-DON"
     },
     {
@@ -118,7 +134,8 @@
       "es": "nuevo",
       "texto": "new",
       "ejemplo": "My shoes are new.",
-      "pron": "NIU"
+      "pron": "NIU",
+      "ipa": "/nuː/"
     },
     {
       "id": "a1-t12-018",
@@ -135,63 +152,72 @@
       "es": "talla",
       "texto": "size",
       "ejemplo": "What size are you?",
-      "pron": "SAIS"
+      "pron": "SAIS",
+      "ipa": "/saɪz/"
     },
     {
       "id": "a1-t12-020",
       "es": "zapatillas",
       "texto": "sneakers",
       "ejemplo": "My sneakers are white.",
-      "pron": "SNI-kers"
+      "pron": "SNI-kers",
+      "ipa": "/ˈsniːkərz/"
     },
     {
       "id": "a1-t12-021",
       "es": "short",
       "texto": "shorts",
       "ejemplo": "In summer I wear shorts.",
-      "pron": "SHORTS"
+      "pron": "SHORTS",
+      "ipa": "/ʃɔːrts/"
     },
     {
       "id": "a1-t12-022",
       "es": "bufanda",
       "texto": "scarf",
       "ejemplo": "She has a red scarf.",
-      "pron": "SKARF"
+      "pron": "SKARF",
+      "ipa": "/skɑːrf/"
     },
     {
       "id": "a1-t12-023",
       "es": "guantes",
       "texto": "gloves",
       "ejemplo": "I wear gloves in winter.",
-      "pron": "GLAVS"
+      "pron": "GLAVS",
+      "ipa": "/ɡlʌvz/"
     },
     {
       "id": "a1-t12-024",
       "es": "cinturón",
       "texto": "belt",
       "ejemplo": "The belt is black.",
-      "pron": "BELT"
+      "pron": "BELT",
+      "ipa": "/belt/"
     },
     {
       "id": "a1-t12-025",
       "es": "blusa",
       "texto": "blouse",
       "ejemplo": "Her blouse is pink.",
-      "pron": "BLAUS"
+      "pron": "BLAUS",
+      "ipa": "/blaʊs/"
     },
     {
       "id": "a1-t12-026",
       "es": "barato",
       "texto": "cheap",
       "ejemplo": "This t-shirt is cheap.",
-      "pron": "CHIP"
+      "pron": "CHIP",
+      "ipa": "/tʃiːp/"
     },
     {
       "id": "a1-t12-027",
       "es": "caro",
       "texto": "expensive",
       "ejemplo": "The coat is expensive.",
-      "pron": "eks-PEN-siv"
+      "pron": "eks-PEN-siv",
+      "ipa": "/ɪkˈspensɪv/"
     },
     {
       "id": "a1-t12-028",
@@ -199,7 +225,8 @@
       "texto": "to try on",
       "literal": "intentar sobre",
       "ejemplo": "Can I try on this dress?",
-      "pron": "tu trai ON"
+      "pron": "tu trai ON",
+      "ipa": "/traɪ ɑːn/"
     },
     {
       "id": "a1-t12-029",
@@ -208,6 +235,9 @@
       "literal": "tomar fuera",
       "ejemplo": "Take off your hat.",
       "pron": "tu teik AF",
+      "ipa": "/teɪk ɔːf/",
+      "pasado": "took off",
+      "participio": "taken off",
       "rapido": "tei-KOF"
     },
     {
@@ -215,7 +245,8 @@
       "es": "elegante",
       "texto": "elegant",
       "ejemplo": "She is very elegant.",
-      "pron": "E-le-gant"
+      "pron": "E-le-gant",
+      "ipa": "/ˈeləɡənt/"
     },
     {
       "id": "a1-t12-031",
@@ -223,6 +254,7 @@
       "texto": "pajamas",
       "ejemplo": "I wear pajamas at night.",
       "pron": "pa-YA-mes",
+      "ipa": "/pəˈdʒæməz/",
       "tambien": "pyjamas es la grafía británica y canadiense"
     },
     {
@@ -230,7 +262,8 @@
       "es": "botas",
       "texto": "boots",
       "ejemplo": "I wear boots in winter.",
-      "pron": "BUTS"
+      "pron": "BUTS",
+      "ipa": "/buːts/"
     },
     {
       "id": "a1-t12-033",
@@ -238,6 +271,7 @@
       "texto": "to help",
       "ejemplo": "Can I help you?",
       "pron": "tu JELP",
+      "ipa": "/help/",
       "nota": "Can I help you? es lo primero que te dicen al entrar a una tienda."
     },
     {

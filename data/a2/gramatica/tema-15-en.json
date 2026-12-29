@@ -302,5 +302,55 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "We are ahead of schedule because Chloe has ___ printed every document. (ya)",
+      "respuesta": "already"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "Has the manager confirmed the final version of the checklist ___? (ya, al final de pregunta)",
+      "respuesta": "yet"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "My desk is tidy because I ___ organized all the folders.",
+      "opciones": [
+        "just have",
+        "already am",
+        "have just"
+      ],
+      "respuesta": "have just"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Have you double-checked the draft yet? — ___, I need five more minutes.",
+      "opciones": [
+        "Already not",
+        "Not yet",
+        "No yet"
+      ],
+      "respuesta": "Not yet"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: Mark todavía no ha firmado el formulario.",
+      "opciones": [
+        "Mark",
+        "hasn't",
+        "signed",
+        "the",
+        "form",
+        "yet"
+      ],
+      "respuesta": "Mark hasn't signed the form yet"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "We haven't completed the task list already.",
+      "respuesta": "We haven't completed the task list yet."
+    }
   ]
 }

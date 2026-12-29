@@ -9,7 +9,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many guests arrived for Elena's wedding?",
           "respuesta": "sixty",
-          "aceptadas": ["60", "sixty guests", "60 guests"]
+          "aceptadas": [
+            "60",
+            "sixty guests",
+            "60 guests"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -28,8 +32,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The wedding ceremony took place in a church.",
-          "respuesta": "false"
+          "enunciado": "Elena and her husband flew to Canada on Sunday.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +47,20 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Elena and her husband flew to Canada on Sunday.",
-          "respuesta": "not given"
+          "enunciado": "The wedding ceremony took place in a church.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did the guests arrive?",
           "respuesta": "two o'clock",
-          "aceptadas": ["two", "2", "2:00", "at two", "at two o'clock"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2:00",
+            "at two",
+            "at two o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -70,8 +80,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Joel's grandmother Rosa turned eighty years old.",
-          "respuesta": "true"
+          "enunciado": "Joel's aunt gave the speech after lunch.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -87,12 +97,17 @@
           "tipo": "completar_dato",
           "enunciado": "Where did the family throw the birthday party?",
           "respuesta": "the backyard",
-          "aceptadas": ["backyard", "his parents' backyard", "parents' backyard", "in the backyard"]
+          "aceptadas": [
+            "backyard",
+            "his parents' backyard",
+            "parents' backyard",
+            "in the backyard"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel's aunt gave the speech after lunch.",
-          "respuesta": "false"
+          "enunciado": "Joel's grandmother Rosa lives in Ottawa with her sister.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -113,7 +128,10 @@
           "tipo": "completar_dato",
           "enunciado": "What did Rosa make before blowing out the candles?",
           "respuesta": "a wish",
-          "aceptadas": ["wish", "made a wish"]
+          "aceptadas": [
+            "wish",
+            "made a wish"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -150,7 +168,10 @@
           "tipo": "completar_dato",
           "enunciado": "What gift did Sofia's parents give her?",
           "respuesta": "a watch",
-          "aceptadas": ["watch", "a beautiful watch"]
+          "aceptadas": [
+            "watch",
+            "a beautiful watch"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -176,7 +197,11 @@
           "tipo": "completar_dato",
           "enunciado": "Who gave the first speech at the graduation ceremony?",
           "respuesta": "the host",
-          "aceptadas": ["host", "university host", "the university host"]
+          "aceptadas": [
+            "host",
+            "university host",
+            "the university host"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -198,12 +223,15 @@
           "tipo": "completar_dato",
           "enunciado": "In which month does Arequipa celebrate its anniversary festival?",
           "respuesta": "August",
-          "aceptadas": ["august", "in August"]
+          "aceptadas": [
+            "august",
+            "in August"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lee visited Peru for the first time this year.",
-          "respuesta": "true"
+          "enunciado": "Maria's cousins danced in the traditional parade.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +260,19 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Maria's cousins danced in the traditional parade.",
-          "respuesta": "not given"
+          "enunciado": "Lee visited Peru for the first time this year.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did they walk back to Maria's parents' house?",
           "respuesta": "at eleven",
-          "aceptadas": ["eleven", "11", "11:00", "eleven o'clock"]
+          "aceptadas": [
+            "eleven",
+            "11",
+            "11:00",
+            "eleven o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +309,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many guests were at Lee's parents' house?",
           "respuesta": "ten",
-          "aceptadas": ["10", "ten guests", "10 guests"]
+          "aceptadas": [
+            "10",
+            "ten guests",
+            "10 guests"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Lee gave the speech and made the toast after dinner.",
-          "respuesta": "false"
+          "enunciado": "Ana cooked the sweet apple cake at home on Saturday morning.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -302,7 +339,13 @@
           "tipo": "completar_dato",
           "enunciado": "What time did Paul and Ana arrive at the house?",
           "respuesta": "five o'clock",
-          "aceptadas": ["five", "5", "5:00", "at five", "at five o'clock"]
+          "aceptadas": [
+            "five",
+            "5",
+            "5:00",
+            "at five",
+            "at five o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -324,7 +367,10 @@
           "tipo": "completar_dato",
           "enunciado": "Who invited Ben and Lucas to the New Year's Eve party?",
           "respuesta": "Emma",
-          "aceptadas": ["emma", "their friend Emma"]
+          "aceptadas": [
+            "emma",
+            "their friend Emma"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -365,7 +411,11 @@
           "tipo": "completar_dato",
           "enunciado": "Where did the guests go at eleven fifty-five?",
           "respuesta": "the balcony",
-          "aceptadas": ["balcony", "Emma's balcony", "onto Emma's balcony"]
+          "aceptadas": [
+            "balcony",
+            "Emma's balcony",
+            "onto Emma's balcony"
+          ]
         },
         {
           "tipo": "opcion_multiple",

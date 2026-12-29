@@ -33,6 +33,7 @@
       "texto": "weather forecast",
       "es": "pronóstico del clima",
       "pron": "UE-der FOR-kast",
+      "ipa": "/ˈweðər ˈfɔːrkæst/",
       "ejemplo": "The weather forecast says it might rain."
     },
     {
@@ -274,6 +275,7 @@
       "literal": "yo tomaré cuidado de eso",
       "ejemplo": "You look tired. I'll take care of it right away.",
       "pron": "ail teik KER ov it",
+      "ipa": "/aɪl teɪk ker əv ɪt/",
       "rapido": "al teik KE-ra-vit"
     },
     {
@@ -283,6 +285,7 @@
       "literal": "te dejaré saber",
       "ejemplo": "I'll check my calendar and I'll let you know.",
       "pron": "ail let yu NOU",
+      "ipa": "/aɪl let juː noʊ/",
       "rapido": "al le-cha NOU"
     },
     {
@@ -290,7 +293,8 @@
       "es": "en el futuro cercano",
       "texto": "in the near future",
       "ejemplo": "Joel might visit Vancouver in the near future.",
-      "pron": "in de nir FIU-cher"
+      "pron": "in de nir FIU-cher",
+      "ipa": "/ɪn ðə nɪr ˈfjuːtʃər/"
     },
     {
       "id": "a2-t20-034",
@@ -326,6 +330,7 @@
       "texto": "you never know",
       "ejemplo": "Bring an umbrella today; you never know.",
       "pron": "yu NE-ver nou",
+      "ipa": "/juː ˈnevər noʊ/",
       "rapido": "ya NE-ver nou"
     },
     {
@@ -346,6 +351,7 @@
       "literal": "volveré atrás hacia ti",
       "ejemplo": "I'm busy now, but I'll get back to you this afternoon.",
       "pron": "ail guet BAK tu yu",
+      "ipa": "/aɪl ɡet bæk tə juː/",
       "rapido": "al ge-BAK ta-ya"
     },
     {
@@ -353,6 +359,7 @@
       "texto": "probably not",
       "es": "probablemente no",
       "pron": "PRA-be-bli nat",
+      "ipa": "/ˈprɑːbəbli nɑːt/",
       "ejemplo": "Will it rain? Probably not."
     },
     {
@@ -362,6 +369,7 @@
       "literal": "más pronto o más tarde",
       "ejemplo": "Sooner or later, we will find a good answer.",
       "pron": "SU-ner or LEI-ter",
+      "ipa": "/ˈsuːnər ɔːr ˈleɪtər/",
       "rapido": "SU-ner or LEI-der"
     },
     {
@@ -370,6 +378,7 @@
       "texto": "I'm not so sure",
       "ejemplo": "I'm not so sure he'll show up on time.",
       "pron": "aim nat sou SHUR",
+      "ipa": "/aɪm nɑːt soʊ ʃʊr/",
       "tambien": "I'm not really sure"
     }
   ]

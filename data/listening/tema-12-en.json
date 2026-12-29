@@ -382,6 +382,84 @@
      "respuesta": "verdadero"
     }
    ]
+  },
+  {
+   "titulo": "Examen · Comprando para el trabajo",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "Good morning! Can I help you?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, a new blouse and a belt, please."
+    },
+    {
+     "hablante": "A",
+     "texto": "What size do you wear?"
+    },
+    {
+     "hablante": "B",
+     "texto": "I wear a size ten."
+    },
+    {
+     "hablante": "A",
+     "texto": "This white blouse is very elegant. Try it on!"
+    },
+    {
+     "hablante": "B",
+     "texto": "Thank you! Is it expensive?"
+    },
+    {
+     "hablante": "A",
+     "texto": "No, it's cheap. And this brown belt is cheap too."
+    },
+    {
+     "hablante": "B",
+     "texto": "Great! I take both. Do you have blue socks?"
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué busca comprar B al principio?",
+     "opciones": [
+      "a skirt and a hat",
+      "a coat and gloves",
+      "a blouse and a belt"
+     ],
+     "respuesta": "a blouse and a belt"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿Qué talla usa B?",
+     "respuesta": "ten",
+     "aceptadas": [
+      "size ten",
+      "10"
+     ]
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "La blusa blanca es cara.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿De qué color es el cinturón?",
+     "opciones": [
+      "brown",
+      "white",
+      "black"
+     ],
+     "respuesta": "brown"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Al final B pregunta por unos calcetines azules.",
+     "respuesta": "verdadero"
+    }
+   ]
   }
  ]
 }

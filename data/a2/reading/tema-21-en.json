@@ -24,12 +24,15 @@
           "tipo": "completar_dato",
           "enunciado": "Where in the car should drivers keep their practical emergency bag?",
           "respuesta": "the back",
-          "aceptadas": ["in the back", "back"]
+          "aceptadas": [
+            "in the back",
+            "back"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Packing a flashlight and extra water is only practical during winter trips.",
-          "respuesta": "false"
+          "enunciado": "Canadian mechanics tell drivers to check car tires every second Monday.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +46,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Canadian mechanics tell drivers to check car tires every second Monday.",
-          "respuesta": "not given"
+          "enunciado": "Packing a flashlight and extra water is only practical during winter trips.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What wise old saying does the guide tell drivers to remember?",
           "respuesta": "better safe",
-          "aceptadas": ["better safe than sorry"]
+          "aceptadas": [
+            "better safe than sorry"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +85,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Professor Smith's final online history exam starts at nine on Friday morning.",
-          "respuesta": "true"
+          "enunciado": "Professor Smith's final history exam lasts three full hours.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time should students log in on Friday morning on the safe side?",
           "respuesta": "eight forty-five",
-          "aceptadas": ["8:45", "at eight forty-five", "at 8:45"]
+          "aceptadas": [
+            "8:45",
+            "at eight forty-five",
+            "at 8:45"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -108,7 +117,9 @@
           "tipo": "completar_dato",
           "enunciado": "What should a student send a photo of if home wifi goes offline?",
           "respuesta": "error message",
-          "aceptadas": ["the error message"]
+          "aceptadas": [
+            "the error message"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -133,14 +144,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Checking faucets, locks, and heaters before moving in prevents maintenance issues.",
-          "respuesta": "true"
+          "enunciado": "Utilities and parking spots are always included in every Vancouver lease.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When should you take photos of the walls and floor when moving in?",
           "respuesta": "first day",
-          "aceptadas": ["the first day", "your first day", "very first day"]
+          "aceptadas": [
+            "the first day",
+            "your first day",
+            "very first day"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +169,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Utilities and parking spots are always included in every Vancouver lease.",
-          "respuesta": "false"
+          "enunciado": "Checking faucets, locks, and heaters before moving in prevents maintenance issues.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -171,7 +186,9 @@
           "tipo": "completar_dato",
           "enunciado": "How should you ask the landlord to fix a broken part before moving in?",
           "respuesta": "by email",
-          "aceptadas": ["email"]
+          "aceptadas": [
+            "email"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -206,14 +223,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "There was no cell phone signal in the forest during Mia and Noah's hike.",
-          "respuesta": "true"
+          "enunciado": "Noah forgot to bring his camera on the Quebec island trip.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many extra minutes did the safe lake detour take?",
           "respuesta": "thirty minutes",
-          "aceptadas": ["30", "thirty", "30 minutes"]
+          "aceptadas": [
+            "30",
+            "thirty",
+            "30 minutes"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -232,14 +253,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Noah forgot to bring his camera on the Quebec island trip.",
-          "respuesta": "not given"
+          "enunciado": "There was no cell phone signal in the forest during Mia and Noah's hike.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What time did Mia and Noah start walking on the waterfall trail?",
           "respuesta": "nine",
-          "aceptadas": ["9", "9:00", "nine in the morning"]
+          "aceptadas": [
+            "9",
+            "9:00",
+            "nine in the morning"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -259,8 +284,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Studying all night before an exam often causes tired students to make careless mistakes.",
-          "respuesta": "true"
+          "enunciado": "The guide recommends listening to quiet music while reviewing flashcards.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +301,16 @@
           "tipo": "completar_dato",
           "enunciado": "How many hours of sleep should students make sure to get?",
           "respuesta": "eight hours",
-          "aceptadas": ["8", "eight", "8 hours"]
+          "aceptadas": [
+            "8",
+            "eight",
+            "8 hours"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The guide says studying alone is always better than joining a study group.",
-          "respuesta": "false"
+          "enunciado": "Studying all night before an exam often causes tired students to make careless mistakes.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -302,7 +331,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many reliable classmates are good for a small study group?",
           "respuesta": "two three",
-          "aceptadas": ["two or three", "2 or 3", "2-3"]
+          "aceptadas": [
+            "two or three",
+            "2 or 3",
+            "2-3"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -339,7 +372,9 @@
           "tipo": "completar_dato",
           "enunciado": "In which Canadian city was the January ice storm?",
           "respuesta": "Winnipeg",
-          "aceptadas": ["winnipeg"]
+          "aceptadas": [
+            "winnipeg"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -365,7 +400,10 @@
           "tipo": "completar_dato",
           "enunciado": "At what time did the lights finally come back on?",
           "respuesta": "midnight",
-          "aceptadas": ["at midnight", "12:00"]
+          "aceptadas": [
+            "at midnight",
+            "12:00"
+          ]
         },
         {
           "tipo": "opcion_multiple",

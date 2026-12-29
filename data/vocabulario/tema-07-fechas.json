@@ -7,147 +7,168 @@
       "es": "lunes",
       "texto": "Monday",
       "ejemplo": "See you on Monday.",
-      "pron": "MAN-dei"
+      "pron": "MAN-dei",
+      "ipa": "/ˈmʌndeɪ/"
     },
     {
       "id": "a1-t07-002",
       "es": "martes",
       "texto": "Tuesday",
       "ejemplo": "I study on Tuesday.",
-      "pron": "TIUS-dei"
+      "pron": "TIUS-dei",
+      "ipa": "/ˈtuːzdeɪ/"
     },
     {
       "id": "a1-t07-003",
       "es": "miércoles",
       "texto": "Wednesday",
       "ejemplo": "Wednesday is my day off.",
-      "pron": "UENS-dei"
+      "pron": "UENS-dei",
+      "ipa": "/ˈwenzdeɪ/"
     },
     {
       "id": "a1-t07-004",
       "es": "jueves",
       "texto": "Thursday",
       "ejemplo": "Today is Thursday.",
-      "pron": "ZERS-dei"
+      "pron": "ZERS-dei",
+      "ipa": "/ˈθɜːrzdeɪ/"
     },
     {
       "id": "a1-t07-005",
       "es": "viernes",
       "texto": "Friday",
       "ejemplo": "On Friday I work.",
-      "pron": "FRAI-dei"
+      "pron": "FRAI-dei",
+      "ipa": "/ˈfraɪdeɪ/"
     },
     {
       "id": "a1-t07-006",
       "es": "sábado",
       "texto": "Saturday",
       "ejemplo": "On Saturday I am with my family.",
-      "pron": "SA-ter-dei"
+      "pron": "SA-ter-dei",
+      "ipa": "/ˈsætərdeɪ/"
     },
     {
       "id": "a1-t07-007",
       "es": "domingo",
       "texto": "Sunday",
       "ejemplo": "Sunday is for family.",
-      "pron": "SAN-dei"
+      "pron": "SAN-dei",
+      "ipa": "/ˈsʌndeɪ/"
     },
     {
       "id": "a1-t07-008",
       "es": "enero",
       "texto": "January",
       "ejemplo": "My birthday is in January.",
-      "pron": "YA-niu-e-ri"
+      "pron": "YA-niu-e-ri",
+      "ipa": "/ˈdʒænjueri/"
     },
     {
       "id": "a1-t07-009",
       "es": "febrero",
       "texto": "February",
       "ejemplo": "February is short.",
-      "pron": "FE-briu-e-ri"
+      "pron": "FE-briu-e-ri",
+      "ipa": "/ˈfebrueri/"
     },
     {
       "id": "a1-t07-010",
       "es": "marzo",
       "texto": "March",
       "ejemplo": "My birthday is in March.",
-      "pron": "MARCH"
+      "pron": "MARCH",
+      "ipa": "/mɑːrtʃ/"
     },
     {
       "id": "a1-t07-011",
       "es": "abril",
       "texto": "April",
       "ejemplo": "April is a month of spring.",
-      "pron": "EI-pril"
+      "pron": "EI-pril",
+      "ipa": "/ˈeɪprəl/"
     },
     {
       "id": "a1-t07-012",
       "es": "mayo",
       "texto": "May",
       "ejemplo": "May has thirty-one days.",
-      "pron": "MEI"
+      "pron": "MEI",
+      "ipa": "/meɪ/"
     },
     {
       "id": "a1-t07-013",
       "es": "junio",
       "texto": "June",
       "ejemplo": "In June it is summer in Canada.",
-      "pron": "YUN"
+      "pron": "YUN",
+      "ipa": "/dʒuːn/"
     },
     {
       "id": "a1-t07-014",
       "es": "julio",
       "texto": "July",
       "ejemplo": "July is a summer month.",
-      "pron": "yu-LAI"
+      "pron": "yu-LAI",
+      "ipa": "/dʒuˈlaɪ/"
     },
     {
       "id": "a1-t07-015",
       "es": "agosto",
       "texto": "August",
       "ejemplo": "In August I am in Peru.",
-      "pron": "O-gost"
+      "pron": "O-gost",
+      "ipa": "/ˈɔːɡəst/"
     },
     {
       "id": "a1-t07-016",
       "es": "septiembre",
       "texto": "September",
       "ejemplo": "September is a fall month.",
-      "pron": "sep-TEM-ber"
+      "pron": "sep-TEM-ber",
+      "ipa": "/sepˈtembər/"
     },
     {
       "id": "a1-t07-017",
       "es": "octubre",
       "texto": "October",
       "ejemplo": "My mother's birthday is in October.",
-      "pron": "ak-TOU-ber"
+      "pron": "ak-TOU-ber",
+      "ipa": "/ɑːkˈtoʊbər/"
     },
     {
       "id": "a1-t07-018",
       "es": "noviembre",
       "texto": "November",
       "ejemplo": "In November I work every day.",
-      "pron": "nou-VEM-ber"
+      "pron": "nou-VEM-ber",
+      "ipa": "/noʊˈvembər/"
     },
     {
       "id": "a1-t07-019",
       "es": "diciembre",
       "texto": "December",
       "ejemplo": "In December it is winter in Canada.",
-      "pron": "di-SEM-ber"
+      "pron": "di-SEM-ber",
+      "ipa": "/dɪˈsembər/"
     },
     {
       "id": "a1-t07-020",
       "es": "primavera",
       "texto": "spring",
       "ejemplo": "In spring my sister comes to Canada.",
-      "pron": "SPRING"
+      "pron": "SPRING",
+      "ipa": "/sprɪŋ/"
     },
     {
       "id": "a1-t07-021",
       "es": "verano",
       "texto": "summer",
       "ejemplo": "The summer has three months.",
-      "pron": "SA-mer"
+      "pron": "SA-mer",
+      "ipa": "/ˈsʌmər/"
     },
     {
       "id": "a1-t07-022",
@@ -155,6 +176,7 @@
       "texto": "fall",
       "ejemplo": "Fall is beautiful.",
       "pron": "FOL",
+      "ipa": "/fɔːl/",
       "tambien": "autumn es la británica; en EE.UU. y Canadá se dice fall"
     },
     {
@@ -162,77 +184,88 @@
       "es": "invierno",
       "texto": "winter",
       "ejemplo": "In winter the days are short.",
-      "pron": "UIN-ter"
+      "pron": "UIN-ter",
+      "ipa": "/ˈwɪntər/"
     },
     {
       "id": "a1-t07-024",
       "es": "día",
       "texto": "day",
       "ejemplo": "Have a nice day!",
-      "pron": "DEI"
+      "pron": "DEI",
+      "ipa": "/deɪ/"
     },
     {
       "id": "a1-t07-025",
       "es": "semana",
       "texto": "week",
       "ejemplo": "A week has seven days.",
-      "pron": "UIK"
+      "pron": "UIK",
+      "ipa": "/wiːk/"
     },
     {
       "id": "a1-t07-026",
       "es": "mes",
       "texto": "month",
       "ejemplo": "A month has four weeks.",
-      "pron": "MANZ"
+      "pron": "MANZ",
+      "ipa": "/mʌnθ/"
     },
     {
       "id": "a1-t07-027",
       "es": "fin de semana",
       "texto": "weekend",
       "ejemplo": "Have a good weekend!",
-      "pron": "uik-END"
+      "pron": "uik-END",
+      "ipa": "/ˈwiːkend/"
     },
     {
       "id": "a1-t07-028",
       "es": "hoy",
       "texto": "today",
       "ejemplo": "Today is Monday.",
-      "pron": "tu-DEI"
+      "pron": "tu-DEI",
+      "ipa": "/təˈdeɪ/"
     },
     {
       "id": "a1-t07-029",
       "es": "mañana (día)",
       "texto": "tomorrow",
       "ejemplo": "Tomorrow is Tuesday.",
-      "pron": "tu-MA-rou"
+      "pron": "tu-MA-rou",
+      "ipa": "/təˈmɑːroʊ/"
     },
     {
       "id": "a1-t07-030",
       "es": "fecha",
       "texto": "date",
       "ejemplo": "What is the date today?",
-      "pron": "DEIT"
+      "pron": "DEIT",
+      "ipa": "/deɪt/"
     },
     {
       "id": "a1-t07-031",
       "es": "anteayer",
       "texto": "the day before yesterday",
       "ejemplo": "I was at work the day before yesterday.",
-      "pron": "de DEI bi-FOR YES-ter-dei"
+      "pron": "de DEI bi-FOR YES-ter-dei",
+      "ipa": "/ðə deɪ bɪˈfɔːr ˈjestərdeɪ/"
     },
     {
       "id": "a1-t07-032",
       "es": "pasado mañana",
       "texto": "the day after tomorrow",
       "ejemplo": "My birthday is the day after tomorrow.",
-      "pron": "de DEI AF-ter tu-MA-rou"
+      "pron": "de DEI AF-ter tu-MA-rou",
+      "ipa": "/ðə deɪ ˈæftər təˈmɑːroʊ/"
     },
     {
       "id": "a1-t07-033",
       "es": "cuándo",
       "texto": "when",
       "ejemplo": "When is your birthday?",
-      "pron": "UEN"
+      "pron": "UEN",
+      "ipa": "/wen/"
     },
     {
       "id": "a1-t07-034",
@@ -240,6 +273,7 @@
       "texto": "first",
       "ejemplo": "My birthday is on May first.",
       "pron": "FERST",
+      "ipa": "/fɜːrst/",
       "nota": "En las fechas: May 1st se lee «May first». También sirve para ordenar: First, …"
     },
     {
@@ -248,6 +282,7 @@
       "texto": "second",
       "ejemplo": "Today is March second.",
       "pron": "SE-kond",
+      "ipa": "/ˈsekənd/",
       "nota": "Ojo: second también es el segundo del reloj (tema 8)."
     },
     {
@@ -255,7 +290,8 @@
       "es": "tercero (3.º)",
       "texto": "third",
       "ejemplo": "My birthday is on June third.",
-      "pron": "ZERD"
+      "pron": "ZERD",
+      "ipa": "/θɜːrd/"
     },
     {
       "id": "a1-t07-037",

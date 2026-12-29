@@ -3,7 +3,7 @@
   "textos": [
     {
       "titulo": "El viaje de Ana a Canadá",
-      "texto": "Last year Ana had her first trip abroad. She booked the flight in June and she bought a suitcase for the vacation. Two days before the departure she packed all her clothes: two sweaters, a coat, gloves and her boots, because in Canada it was very cold. In her bag she had her passport, her visa and the hotel reservation. On Monday she took a taxi to the airport at five in the morning. There she saw many passengers with a lot of luggage. She went to the gate at seven with her boarding pass and she took seat fourteen. The flight was eight hours. Ana never flew before this trip. The plane landed in Toronto in the afternoon. At immigration a worker read her passport and her visa. Then she went to customs with her suitcase: there was no problem. Her sister was in the arrival and she is a permanent resident there. Ana stayed two weeks and she bought a souvenir for her mother.",
+      "texto": "Last year Ana had her first trip abroad. She booked the flight in June and she bought a suitcase for the vacation. Two days before the departure she packed all her clothes: two sweaters, a coat, gloves and her boots, because in Canada it was very cold. In her bag she had her passport, her visa and the hotel reservation. On Monday she took a taxi to the airport at five in the morning. There she saw many passengers with a lot of luggage. She went to the gate at seven with her boarding pass and she took seat fourteen. The flight was eight hours. Ana never flew before this trip. The plane landed in Toronto in the afternoon. At immigration a worker read her passport and her visa. Then she went to customs with her suitcase: there was no problem. Her sister waited at the airport for her, and she is a permanent resident there. Ana stayed two weeks and she bought a souvenir for her mother.",
       "preguntas": [
         {
           "tipo": "completar_dato",
@@ -209,7 +209,7 @@
     },
     {
       "titulo": "Un vuelo con retraso",
-      "texto": "Last Saturday Laura had a flight at eleven, but there was a big delay. At the airport the screen was the same all morning: departure at two. Laura had her boarding pass, her passport and a small suitcase, and she was at the gate for three hours. Many passengers were tired and one tourist was very angry. Laura read a book and she listened to music. At one she had a sandwich and a cold soft drink in a café of the airport. Then the plane came and all the passengers went to their seats. Laura had seat twenty-two, near a window. The flight was four hours and the plane landed at six. At immigration there were many passengers, so Laura was there for one hour. At customs a worker opened her suitcase, but there was no problem: in it there were only clothes and a souvenir. Her friend was in the arrival at eight.",
+      "texto": "Last Saturday Laura had a flight at eleven, but there was a big delay. At the airport the screen was the same all morning: departure at two. Laura had her boarding pass, her passport and a small suitcase, and she was at the gate for three hours. Many passengers were tired and one tourist was very angry. Laura read a book and she listened to music. At one she had a sandwich and a cold soft drink in a café of the airport. Then the plane came and all the passengers went to their seats. Laura had seat twenty-two, near a window. The flight was four hours and the plane landed at six. At immigration there were many passengers, so Laura was there for one hour. At customs a worker opened her suitcase, but there was no problem: in it there were only clothes and a souvenir. Her friend waited for her at the airport at eight.",
       "preguntas": [
         {
           "tipo": "completar_dato",
@@ -279,7 +279,7 @@
     },
     {
       "titulo": "Examen · El viaje de Marie",
-      "texto": "Last year Marie had a trip abroad with her sister. She booked the flight in March and she packed her suitcase two days before the departure: clothes, a coat and her boots. In her bag she had her passport, her visa and the hotel reservation. On Friday she took the subway to the airport at six in the morning. There she took her boarding pass with the seat and the gate, and her suitcase went with the luggage of the other passengers. The flight was at nine, but there was a delay of two hours. It was seven hours in the plane and Marie never flew before. The plane landed in the afternoon. At immigration a worker read her passport, and at customs there was no problem. A guide was in the arrival with the tourists. Marie stayed three weeks in a small hotel near the city center: forty dollars every night. She bought a souvenir for her mother.",
+      "texto": "Last year Marie had a trip abroad with her sister. She booked the flight in March and she packed her suitcase two days before the departure: clothes, a coat and her boots. In her bag she had her passport, her visa and the hotel reservation. On Friday she took the subway to the airport at six in the morning. There she took her boarding pass with the seat and the gate, and her suitcase went with the luggage of the other passengers. The flight was at nine, but there was a delay of two hours. It was seven hours in the plane and Marie never flew before. The plane landed in the afternoon. At immigration a worker read her passport, and at customs there was no problem. A guide waited at the airport with the tourists. Marie stayed three weeks in a small hotel near the city center: forty dollars every night. She bought a souvenir for her mother.",
       "preguntas": [
         {
           "tipo": "completar_dato",
@@ -342,6 +342,74 @@
             "three weeks"
           ],
           "respuesta": "forty dollars"
+        }
+      ]
+    },
+    {
+      "titulo": "Las vacaciones de Noah en Montreal",
+      "texto": "Last month Noah took a vacation abroad to Montreal, Canada. He booked his flight and his hotel in April and packed one big suitcase with warm clothes, a coat and boots. On Tuesday his flight left Lima at nine in the morning. He had a boarding pass for seat twelve at gate five, and there was no delay. The flight was nine hours, so Noah slept and read a book on the plane. The plane landed in Montreal in the evening. At immigration a worker saw his passport and his visa, and customs was fast with no problem. After his arrival, Noah took a taxi to his hotel near the city center. He stayed in Montreal for ten days, met a friendly guide and visited three museums. Before his departure, he bought souvenirs for his parents and took many photos. It was a great trip!",
+      "preguntas": [
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah's flight had a long delay.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "When did Noah book his flight and hotel?",
+          "respuesta": "in April",
+          "aceptadas": [
+            "april"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What seat did Noah have on the plane?",
+          "opciones": [
+            "seat five",
+            "seat twelve",
+            "seat ten"
+          ],
+          "respuesta": "seat twelve"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah slept and read a book on the plane.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "How did Noah go to his hotel after his arrival?",
+          "opciones": [
+            "by bus",
+            "by subway",
+            "by taxi"
+          ],
+          "respuesta": "by taxi"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "The hotel in Montreal was very expensive.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "How many days did Noah stay in Montreal?",
+          "respuesta": "ten",
+          "aceptadas": [
+            "10",
+            "ten days"
+          ]
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "What did Noah buy before his departure?",
+          "opciones": [
+            "souvenirs for his parents",
+            "a warm coat and new boots",
+            "a big suitcase for Canada"
+          ],
+          "respuesta": "souvenirs for his parents"
         }
       ]
     }

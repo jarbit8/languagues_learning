@@ -259,6 +259,7 @@
       "texto": "by accident",
       "ejemplo": "I sent that message to my teacher by accident.",
       "pron": "bai AK-si-dent",
+      "ipa": "/baɪ ˈæksɪdənt/",
       "tambien": "by mistake"
     },
     {
@@ -277,6 +278,7 @@
       "literal": "ningún camino",
       "ejemplo": "I met our old teacher in Toronto yesterday. No way!",
       "pron": "nou UEI",
+      "ipa": "/noʊ weɪ/",
       "nota": "Reacción de sorpresa muy común en EE.UU. y Canadá."
     },
     {
@@ -285,6 +287,7 @@
       "texto": "You're kidding!",
       "ejemplo": "We won free concert tickets! You're kidding!",
       "pron": "yor KI-ding",
+      "ipa": "/jʊr ˈkɪdɪŋ/",
       "rapido": "yer KI-ding — la d suena suave",
       "tambien": "Are you kidding me? · No kidding!"
     },
@@ -294,6 +297,7 @@
       "texto": "Believe it or not",
       "ejemplo": "Believe it or not, I found my wallet on the bus.",
       "pron": "bi-LIV it or NAT",
+      "ipa": "/bɪˈliːv ɪt ɔːr nɑːt/",
       "rapido": "bi-LI-vi-tor-NAT"
     },
     {
@@ -302,6 +306,7 @@
       "texto": "Guess what?",
       "ejemplo": "Guess what? Ana got a scholarship in Canada!",
       "pron": "gues UAT",
+      "ipa": "/ɡes wʌt/",
       "rapido": "ges-UAT",
       "nota": "Frase clásica para empezar a contar una noticia o anécdota."
     },
@@ -312,6 +317,7 @@
       "literal": "todo de un repentino",
       "ejemplo": "We were talking quietly when, all of a sudden, the dog ran in.",
       "pron": "ol ov a SA-den",
+      "ipa": "/ɔːl əv ə ˈsʌdən/",
       "rapido": "o-lo-va SA-den",
       "tambien": "suddenly"
     },
@@ -321,6 +327,7 @@
       "texto": "at the same time",
       "ejemplo": "Paul and I said the same word at the same time.",
       "pron": "at da seim TAIM",
+      "ipa": "/æt ðə seɪm taɪm/",
       "rapido": "at-da-seim-TAIM"
     },
     {
@@ -330,6 +337,7 @@
       "literal": "explotar afuera riendo",
       "ejemplo": "When the cat sat on his keyboard, everyone burst out laughing.",
       "pron": "berst aut LA-fing",
+      "ipa": "/bɜːrst aʊt ˈlæfɪŋ/",
       "nota": "En pasado burst no cambia: everyone burst out laughing."
     },
     {
@@ -338,6 +346,7 @@
       "texto": "calm down",
       "ejemplo": "Calm down, everything is going to be fine.",
       "pron": "kam DAUN",
+      "ipa": "/kɑːm daʊn/",
       "nota": "La 'l' de calm es muda: KAM daun."
     },
     {
@@ -347,6 +356,7 @@
       "literal": "enloquecer afuera",
       "ejemplo": "I freaked out when my computer screen went black.",
       "pron": "frik AUT",
+      "ipa": "/friːk aʊt/",
       "rapido": "fri-KAUT",
       "nota": "Muy norteamericano e informal; sirve para pánico o emoción extrema."
     },
@@ -365,6 +375,7 @@
       "texto": "in a good mood",
       "ejemplo": "After the sunny picnic, everyone was in a good mood.",
       "pron": "in a gud MUD",
+      "ipa": "/ɪn ə ɡʊd muːd/",
       "nota": "Lo contrario es in a bad mood (de mal humor)."
     }
   ]

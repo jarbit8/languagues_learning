@@ -379,6 +379,80 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "Examen · La agenda de la semana",
+   "lineas": [
+    {
+     "hablante": "A",
+     "texto": "What is the date today, Lisa?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Today is Thursday, the tenth of September."
+    },
+    {
+     "hablante": "A",
+     "texto": "Oh! So tomorrow is Friday, the eleventh."
+    },
+    {
+     "hablante": "B",
+     "texto": "Yes, and the day after tomorrow is Saturday."
+    },
+    {
+     "hablante": "A",
+     "texto": "When is your sister's birthday?"
+    },
+    {
+     "hablante": "B",
+     "texto": "Her birthday is on the twentieth of March, in spring."
+    },
+    {
+     "hablante": "A",
+     "texto": "And do you work on the weekend?"
+    },
+    {
+     "hablante": "B",
+     "texto": "No, I work from Monday to Friday."
+    }
+   ],
+   "preguntas": [
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué día de la semana es hoy?",
+     "opciones": [
+      "Friday",
+      "Thursday",
+      "Saturday"
+     ],
+     "respuesta": "Thursday"
+    },
+    {
+     "tipo": "completar_dato",
+     "enunciado": "¿En qué mes estamos en la conversación?",
+     "respuesta": "September"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "El cumpleaños de la hermana de Lisa es en otoño.",
+     "respuesta": "falso"
+    },
+    {
+     "tipo": "opcion_multiple",
+     "enunciado": "¿Qué día del mes es el cumpleaños de la hermana?",
+     "opciones": [
+      "twentieth",
+      "eleventh",
+      "tenth"
+     ],
+     "respuesta": "twentieth"
+    },
+    {
+     "tipo": "vf",
+     "enunciado": "Lisa trabaja los fines de semana.",
+     "respuesta": "falso"
+    }
+   ]
   }
  ]
 }

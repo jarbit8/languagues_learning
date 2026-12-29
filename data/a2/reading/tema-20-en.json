@@ -7,8 +7,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "City planners expect more people will live in apartments close to downtown.",
-          "respuesta": "true"
+          "enunciado": "Vancouver will build three new subway bridges before next summer.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -24,7 +24,11 @@
           "tipo": "completar_dato",
           "enunciado": "What daily problem makes cities want to build faster subways?",
           "respuesta": "traffic jams",
-          "aceptadas": ["traffic", "jams", "a traffic jam"]
+          "aceptadas": [
+            "traffic",
+            "jams",
+            "a traffic jam"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -43,14 +47,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Vancouver will build three new subway bridges before next summer.",
-          "respuesta": "not given"
+          "enunciado": "City planners expect more people will live in apartments close to downtown.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What will greener cities bring along with quieter streets and a stronger economy?",
           "respuesta": "healthier air",
-          "aceptadas": ["clean air", "air"]
+          "aceptadas": [
+            "clean air",
+            "air"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -87,7 +94,10 @@
           "tipo": "completar_dato",
           "enunciado": "What kind of soup does Elena talk about eating for lunch downtown?",
           "respuesta": "fish soup",
-          "aceptadas": ["hot fish soup", "fish"]
+          "aceptadas": [
+            "hot fish soup",
+            "fish"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -108,7 +118,10 @@
           "tipo": "completar_dato",
           "enunciado": "When will Elena get back to Sarah about museum ticket prices?",
           "respuesta": "before noon",
-          "aceptadas": ["tomorrow", "tomorrow before noon"]
+          "aceptadas": [
+            "tomorrow",
+            "tomorrow before noon"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -140,7 +153,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many languages should students speak to help them succeed in the future economy?",
           "respuesta": "two languages",
-          "aceptadas": ["two", "2", "2 languages"]
+          "aceptadas": [
+            "two",
+            "2",
+            "2 languages"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -171,12 +188,16 @@
           "tipo": "completar_dato",
           "enunciado": "Within how many years does the passage say we never know what new software will arrive?",
           "respuesta": "ten years",
-          "aceptadas": ["10", "ten", "10 years"]
+          "aceptadas": [
+            "10",
+            "ten",
+            "10 years"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Canada will offer free computer science tuition to every teenager next year.",
-          "respuesta": "not given"
+          "enunciado": "The passage says software engineers are unlikely to find good jobs in the near future.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -206,19 +227,23 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mark's first flight had a four-hour delay because of a storm in Winnipeg.",
-          "respuesta": "true"
+          "enunciado": "Mark's older brother drove him to the Calgary airport at six in the morning.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Which wedding anniversary were Mark's parents celebrating?",
           "respuesta": "thirtieth",
-          "aceptadas": ["30th", "30", "thirty"]
+          "aceptadas": [
+            "30th",
+            "30",
+            "thirty"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mark had to pay a two-hundred-dollar extra fee for the earlier direct flight.",
-          "respuesta": "false"
+          "enunciado": "Mark's first flight had a four-hour delay because of a storm in Winnipeg.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +257,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Mark's older brother drove him to the Calgary airport at six in the morning.",
-          "respuesta": "not given"
+          "enunciado": "Mark had to pay a two-hundred-dollar extra fee for the earlier direct flight.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Who did Mark text right away after getting the new seat?",
           "respuesta": "his mom",
-          "aceptadas": ["mom", "his mother", "mother"]
+          "aceptadas": [
+            "mom",
+            "his mother",
+            "mother"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -259,8 +288,8 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Economy trends show that rent and food prices will probably keep growing.",
-          "respuesta": "true"
+          "enunciado": "The passage says saving fifty or eighty dollars a month does not matter at all.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -276,12 +305,16 @@
           "tipo": "completar_dato",
           "enunciado": "What two expensive Canadian cities does the passage mention at the start?",
           "respuesta": "Toronto Vancouver",
-          "aceptadas": ["toronto and vancouver", "toronto", "vancouver"]
+          "aceptadas": [
+            "toronto and vancouver",
+            "toronto",
+            "vancouver"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "The passage says saving fifty or eighty dollars a month does not matter at all.",
-          "respuesta": "false"
+          "enunciado": "Most Canadian students save half of their summer paychecks every year.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -295,14 +328,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Most Canadian students save half of their summer paychecks every year.",
-          "respuesta": "not given"
+          "enunciado": "Economy trends show that rent and food prices will probably keep growing.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What kind of account should you put your monthly savings into?",
           "respuesta": "savings account",
-          "aceptadas": ["a savings account", "another savings account"]
+          "aceptadas": [
+            "a savings account",
+            "another savings account"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -332,18 +368,22 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Chloe thinks remote work helps employees save time in traffic and money on lunch.",
-          "respuesta": "true"
+          "enunciado": "Chloe moved to Montreal from Toronto two years ago.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many years into the future are Chloe and David talking about?",
           "respuesta": "five years",
-          "aceptadas": ["5", "five", "5 years"]
+          "aceptadas": [
+            "5",
+            "five",
+            "5 years"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "David believes full-time remote work makes training new interns much easier.",
+          "enunciado": "Chloe hates working from home and wants to go to the office every weekday.",
           "respuesta": "false"
         },
         {
@@ -358,14 +398,18 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Chloe moved to Montreal from Toronto two years ago.",
-          "respuesta": "not given"
+          "enunciado": "David believes full-time remote work makes training new interns much easier.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where are Chloe and David talking over hot coffee?",
           "respuesta": "downtown Montreal",
-          "aceptadas": ["montreal", "in montreal", "in downtown montreal"]
+          "aceptadas": [
+            "montreal",
+            "in montreal",
+            "in downtown montreal"
+          ]
         },
         {
           "tipo": "opcion_multiple",

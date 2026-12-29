@@ -64,7 +64,7 @@
     },
     {
       "titulo": "El calendario de Laura",
-      "texto": "When is your birthday, Laura? It is in February, in winter. And your brother? His birthday is in August, in summer. What day is today? Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday. On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend. Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January. And the date of the weekend? Saturday and Sunday, of course! Very well, Laura.",
+      "texto": "When is your birthday, Laura? It is in February, in winter. And your brother? His birthday is in August, in summer. What day is today? Today is Monday. Tomorrow is Tuesday and the day after tomorrow is Wednesday. On Thursday and on Friday Laura works in the office. On Saturday and on Sunday she is with her family: that is the weekend. Most months have thirty or thirty-one days and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January. And the date of the weekend? Saturday and Sunday, of course! Very well, Laura.",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -98,10 +98,10 @@
         },
         {
           "tipo": "completar_dato",
-          "enunciado": "¿Cuántas semanas tiene un mes según el texto?",
-          "respuesta": "four",
+          "enunciado": "¿Cuántos días tiene cada semana según el texto?",
+          "respuesta": "seven",
           "aceptadas": [
-            "4"
+            "7"
           ]
         },
         {
@@ -156,7 +156,7 @@
         },
         {
           "hablante": "Laura",
-          "texto": "Every month has four weeks and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January."
+          "texto": "Most months have thirty or thirty-one days and every week has seven days. January, February, March, April, May, June, July, August, September, October, November and December: twelve months in one year. Spring is in March and April. Summer is in June and July. Fall is in September and October. Winter is in December and January."
         },
         {
           "hablante": "A",
@@ -230,7 +230,7 @@
     },
     {
       "titulo": "Una fecha importante",
-      "texto": "When is the date? It is Monday. Today is a good day. Tomorrow is Tuesday and the day before yesterday was Saturday. In June Ana's family comes to Canada. June is in summer here, but in Peru June is in winter. The seasons are not the same! Every year Ana is in Peru in December, in the summer of Peru. Her weekend is Saturday and Sunday, but she works on Saturday too. One week has seven days and one month has four weeks. In one month it is July, and in two months it is August. Ana is very happy: the date is here!",
+      "texto": "When is the date? It is Monday. Today is a good day. Tomorrow is Tuesday and the day before yesterday was Saturday. In June Ana's family comes to Canada. June is in summer here, but in Peru June is in winter. The seasons are not the same! Every year Ana is in Peru in December, in the summer of Peru. Her weekend is Saturday and Sunday, but she works on Saturday too. One week has seven days and most months have thirty or thirty-one days. In one month it is July, and in two months it is August. Ana is very happy: the date is here!",
       "preguntas": [
         {
           "tipo": "completar_dato",
@@ -279,19 +279,19 @@
         },
         {
           "tipo": "opcion_multiple",
-          "enunciado": "¿Cuántas semanas tiene un mes?",
+          "enunciado": "¿En qué mes está Ana en Perú todos los años?",
           "opciones": [
-            "seven",
-            "four",
-            "twelve"
+            "June",
+            "December",
+            "August"
           ],
-          "respuesta": "four"
+          "respuesta": "December"
         }
       ]
     },
     {
       "titulo": "Examen · El calendario de Marie",
-      "texto": "Marie works from Monday to Thursday. On Friday she is with her family and on Saturday and Sunday she is with her friends: that is her weekend. Her birthday is in November, in the fall. Her brother's birthday is in July, in summer. The year has twelve months and four seasons: spring in March, April and May; summer in June, July and August; fall in September, October and November; winter in December, January and February. Today is Friday, tomorrow is Saturday and the day after tomorrow is Sunday. The day before yesterday was Wednesday, a day of work. Every week has seven days and every month has four weeks. In one month it is December!",
+      "texto": "Marie works from Monday to Thursday. On Friday she is with her family and on Saturday and Sunday she is with her friends: that is her weekend. Her birthday is in November, in the fall. Her brother's birthday is in July, in summer. The year has twelve months and four seasons: spring in March, April and May; summer in June, July and August; fall in September, October and November; winter in December, January and February. Today is Friday, tomorrow is Saturday and the day after tomorrow is Sunday. The day before yesterday was Wednesday, a day of work. Every week has seven days and most months have thirty or thirty-one days. In one month it is December!",
       "preguntas": [
         {
           "tipo": "opcion_multiple",
@@ -335,7 +335,7 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Un mes tiene cuatro semanas.",
+          "enunciado": "La mayoría de los meses tienen treinta o treinta y un días.",
           "respuesta": "verdadero"
         },
         {
@@ -347,6 +347,72 @@
             "Wednesday"
           ],
           "respuesta": "Wednesday"
+        }
+      ]
+    },
+    {
+      "titulo": "Examen · El calendario de Carlos",
+      "texto": "Carlos is a programmer in Calgary. He works from Tuesday to Saturday, so his weekend is Sunday and Monday. On Sunday he is with his parents, and on Monday he studies English with his friend Noah. Today is Wednesday, the fifth of April. Tomorrow is Thursday, and the day before yesterday was Monday, his day with Noah. Carlos's birthday is on the thirtieth of October, in the fall. Noah's birthday is in January, in winter. In Canada, spring is in March, April and May, and summer is in June, July and August. Most months have thirty or thirty-one days, and every week has seven days. In two months it is June, and Carlos is very happy!",
+      "preguntas": [
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Qué días trabaja Carlos?",
+          "opciones": [
+            "Monday to Friday",
+            "Sunday to Thursday",
+            "Tuesday to Saturday"
+          ],
+          "respuesta": "Tuesday to Saturday"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Carlos estudia inglés los lunes con Noah.",
+          "respuesta": "verdadero"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué día de la semana es hoy en el texto?",
+          "respuesta": "Wednesday"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿En qué mes es el cumpleaños de Carlos?",
+          "opciones": [
+            "October",
+            "January",
+            "April"
+          ],
+          "respuesta": "October"
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Noah también es programador.",
+          "respuesta": "no dice"
+        },
+        {
+          "tipo": "completar_dato",
+          "enunciado": "¿Qué día del mes es el cumpleaños de Carlos?",
+          "respuesta": "thirtieth",
+          "aceptadas": [
+            "30",
+            "30th",
+            "the thirtieth"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "El cumpleaños de Noah es en verano.",
+          "respuesta": "falso"
+        },
+        {
+          "tipo": "opcion_multiple",
+          "enunciado": "¿Cuántos días tienen la mayoría de los meses?",
+          "opciones": [
+            "twenty or twenty-one",
+            "thirty or thirty-one",
+            "twelve or twenty"
+          ],
+          "respuesta": "thirty or thirty-one"
         }
       ]
     }

@@ -7,42 +7,48 @@
       "es": "país",
       "texto": "country",
       "ejemplo": "Peru is my country.",
-      "pron": "KAN-tri"
+      "pron": "KAN-tri",
+      "ipa": "/ˈkʌntri/"
     },
     {
       "id": "a1-t03-002",
       "es": "Perú",
       "texto": "Peru",
       "ejemplo": "I am from Peru.",
-      "pron": "pe-RU"
+      "pron": "pe-RU",
+      "ipa": "/pəˈruː/"
     },
     {
       "id": "a1-t03-003",
       "es": "Canadá",
       "texto": "Canada",
       "ejemplo": "I live in Canada.",
-      "pron": "KA-na-da"
+      "pron": "KA-na-da",
+      "ipa": "/ˈkænədə/"
     },
     {
       "id": "a1-t03-004",
       "es": "Francia",
       "texto": "France",
       "ejemplo": "She is from France.",
-      "pron": "FRANS"
+      "pron": "FRANS",
+      "ipa": "/fræns/"
     },
     {
       "id": "a1-t03-005",
       "es": "Inglaterra",
       "texto": "England",
       "ejemplo": "He lives in England.",
-      "pron": "ING-land"
+      "pron": "ING-land",
+      "ipa": "/ˈɪŋɡlənd/"
     },
     {
       "id": "a1-t03-006",
       "es": "España",
       "texto": "Spain",
       "ejemplo": "They are from Spain.",
-      "pron": "SPEIN"
+      "pron": "SPEIN",
+      "ipa": "/speɪn/"
     },
     {
       "id": "a1-t03-007",
@@ -50,6 +56,7 @@
       "texto": "the United States",
       "ejemplo": "I come from the United States.",
       "pron": "de yu-NAI-ted STEITS",
+      "ipa": "/ðə juːˈnaɪtɪd steɪts/",
       "tambien": "the US · the USA"
     },
     {
@@ -57,49 +64,56 @@
       "es": "nacionalidad",
       "texto": "nationality",
       "ejemplo": "What is your nationality?",
-      "pron": "na-sho-NA-li-ti"
+      "pron": "na-sho-NA-li-ti",
+      "ipa": "/ˌnæʃəˈnæləti/"
     },
     {
       "id": "a1-t03-009",
       "es": "peruano",
       "texto": "Peruvian",
       "ejemplo": "I am Peruvian.",
-      "pron": "pe-RU-vian"
+      "pron": "pe-RU-vian",
+      "ipa": "/pəˈruːviən/"
     },
     {
       "id": "a1-t03-011",
       "es": "canadiense",
       "texto": "Canadian",
       "ejemplo": "Paul is Canadian.",
-      "pron": "ka-NEI-dian"
+      "pron": "ka-NEI-dian",
+      "ipa": "/kəˈneɪdiən/"
     },
     {
       "id": "a1-t03-012",
       "es": "francés (idioma y nacionalidad)",
       "texto": "French",
       "ejemplo": "Paul is French and he speaks French.",
-      "pron": "FRENCH"
+      "pron": "FRENCH",
+      "ipa": "/frentʃ/"
     },
     {
       "id": "a1-t03-013",
       "es": "inglés (idioma y nacionalidad)",
       "texto": "English",
       "ejemplo": "She is English and she speaks English.",
-      "pron": "ING-glish"
+      "pron": "ING-glish",
+      "ipa": "/ˈɪŋɡlɪʃ/"
     },
     {
       "id": "a1-t03-014",
       "es": "idioma",
       "texto": "language",
       "ejemplo": "Spanish is my language.",
-      "pron": "LAN-guich"
+      "pron": "LAN-guich",
+      "ipa": "/ˈlæŋɡwɪdʒ/"
     },
     {
       "id": "a1-t03-017",
       "es": "español (idioma)",
       "texto": "Spanish",
       "ejemplo": "Spanish is the language of Peru.",
-      "pron": "SPA-nish"
+      "pron": "SPA-nish",
+      "ipa": "/ˈspænɪʃ/"
     },
     {
       "id": "a1-t03-018",
@@ -127,7 +141,10 @@
       "es": "venir de",
       "texto": "to come from",
       "ejemplo": "I come from Peru.",
-      "pron": "tu KAM from"
+      "pron": "tu KAM from",
+      "ipa": "/kʌm frʌm/",
+      "pasado": "came from",
+      "participio": "come from"
     },
     {
       "id": "a1-t03-021",
@@ -135,6 +152,7 @@
       "texto": "city",
       "ejemplo": "Arequipa is a nice city.",
       "pron": "SI-ti",
+      "ipa": "/ˈsɪti/",
       "rapido": "SI-di"
     },
     {
@@ -142,7 +160,8 @@
       "es": "dónde",
       "texto": "where",
       "ejemplo": "Where is Arequipa?",
-      "pron": "UER"
+      "pron": "UER",
+      "ipa": "/wer/"
     },
     {
       "id": "a1-t03-023",
@@ -151,6 +170,7 @@
       "literal": "¿dónde eres tú de?",
       "ejemplo": "Where are you from?",
       "pron": "UER ar yu FROM",
+      "ipa": "/wer ɑːr juː frʌm/",
       "rapido": "UER-ya-from",
       "tambien": "where you from? — se comen el are"
     },
@@ -159,42 +179,48 @@
       "es": "vivo en",
       "texto": "I live in",
       "ejemplo": "I live in Peru.",
-      "pron": "ai LIV in"
+      "pron": "ai LIV in",
+      "ipa": "/aɪ lɪv ɪn/"
     },
     {
       "id": "a1-t03-025",
       "es": "mundo",
       "texto": "world",
       "ejemplo": "There are many countries in the world.",
-      "pron": "UERLD"
+      "pron": "UERLD",
+      "ipa": "/wɜːrld/"
     },
     {
       "id": "a1-t03-026",
       "es": "capital",
       "texto": "capital",
       "ejemplo": "Paris is the capital of France.",
-      "pron": "KA-pi-tal"
+      "pron": "KA-pi-tal",
+      "ipa": "/ˈkæpɪtəl/"
     },
     {
       "id": "a1-t03-027",
       "es": "América",
       "texto": "America",
       "ejemplo": "Peru is in America.",
-      "pron": "a-ME-ri-ka"
+      "pron": "a-ME-ri-ka",
+      "ipa": "/əˈmerɪkə/"
     },
     {
       "id": "a1-t03-028",
       "es": "Europa",
       "texto": "Europe",
       "ejemplo": "France is in Europe.",
-      "pron": "YU-rop"
+      "pron": "YU-rop",
+      "ipa": "/ˈjʊrəp/"
     },
     {
       "id": "a1-t03-029",
       "es": "extranjero",
       "texto": "foreigner",
       "ejemplo": "I am a foreigner here.",
-      "pron": "FO-ri-ner"
+      "pron": "FO-ri-ner",
+      "ipa": "/ˈfɔːrənər/"
     },
     {
       "id": "a1-t03-030",
@@ -203,6 +229,9 @@
       "literal": "ser nacido en",
       "ejemplo": "I was born in Peru.",
       "pron": "tu bi BORN in",
+      "ipa": "/biː bɔːrn ɪn/",
+      "pasado": "was born in",
+      "participio": "been born in",
       "nota": "I was born = nací. Es una fórmula fija: el pasado (was) se explica en el tema 22."
     },
     {
@@ -210,7 +239,8 @@
       "es": "alemán",
       "texto": "German",
       "ejemplo": "He speaks German.",
-      "pron": "YER-man"
+      "pron": "YER-man",
+      "ipa": "/ˈdʒɜːrmən/"
     },
     {
       "id": "a1-t03-034",
@@ -218,6 +248,7 @@
       "texto": "American",
       "ejemplo": "Paul is American.",
       "pron": "a-ME-ri-kan",
+      "ipa": "/əˈmerɪkən/",
       "nota": "En inglés American es la nacionalidad de Estados Unidos, no de todo el continente."
     },
     {
@@ -226,6 +257,7 @@
       "texto": "and",
       "ejemplo": "I speak Spanish and English.",
       "pron": "AND",
+      "ipa": "/ænd/",
       "rapido": "n — en la frase casi solo suena la n: Spanish 'n' English"
     },
     {
@@ -233,14 +265,16 @@
       "es": "pero",
       "texto": "but",
       "ejemplo": "I speak English, but not French.",
-      "pron": "BAT"
+      "pron": "BAT",
+      "ipa": "/bʌt/"
     },
     {
       "id": "a1-t03-037",
       "es": "o",
       "texto": "or",
       "ejemplo": "Is she from Spain or from France?",
-      "pron": "OR"
+      "pron": "OR",
+      "ipa": "/ɔːr/"
     },
     {
       "id": "a1-t03-038",

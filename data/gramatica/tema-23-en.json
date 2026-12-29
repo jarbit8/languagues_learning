@@ -44,7 +44,7 @@
   },
   {
    "tipo": "hueco",
-   "enunciado": "I ___ a museum yesterday. (see → saw)",
+   "enunciado": "I ___ a museum yesterday. (see, pasado)",
    "respuesta": "saw"
   },
   {
@@ -228,6 +228,58 @@
     19,
     20
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Our flight ___ at six o'clock yesterday. (leave)",
+   "respuesta": "left"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "We ___ delicious food on vacation. (eat)",
+   "respuesta": "ate"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Lucas ___ his passport in his bag.",
+   "opciones": [
+    "found",
+    "finded",
+    "finding"
+   ],
+   "respuesta": "found"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "When did Maria ___ from Canada?",
+   "opciones": [
+    "came",
+    "comes",
+    "come"
+   ],
+   "respuesta": "come"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ella no tomó un taxi al aeropuerto.",
+   "opciones": [
+    "She",
+    "didn't",
+    "take",
+    "a",
+    "taxi",
+    "to",
+    "the",
+    "airport"
+   ],
+   "respuesta": "She didn't take a taxi to the airport"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Did you saw the guide at the border?",
+   "respuesta": "Did you see the guide at the border?"
   }
  ]
 }

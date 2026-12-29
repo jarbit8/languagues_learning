@@ -9,7 +9,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time did Ana and Laura wake up?",
           "respuesta": "six thirty",
-          "aceptadas": ["6:30", "at six thirty", "at 6:30", "half past six"]
+          "aceptadas": [
+            "6:30",
+            "at six thirty",
+            "at 6:30",
+            "half past six"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -28,8 +33,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ana and Laura bought one-way tickets for the ferry.",
-          "respuesta": "false"
+          "enunciado": "Laura bought a red hat at the souvenir store.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -43,14 +48,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Laura bought a red hat at the souvenir store.",
-          "respuesta": "not given"
+          "enunciado": "Ana and Laura bought one-way tickets for the ferry.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What did they drink at the café in the afternoon?",
           "respuesta": "cold juice",
-          "aceptadas": ["juice"]
+          "aceptadas": [
+            "juice"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -80,14 +87,16 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Ben and Lucas built their tent near the river.",
-          "respuesta": "true"
+          "enunciado": "Ben and Lucas swam in the cold river after lunch.",
+          "respuesta": "not given"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "What color was their tent?",
           "respuesta": "green",
-          "aceptadas": ["a green tent"]
+          "aceptadas": [
+            "a green tent"
+          ]
         },
         {
           "tipo": "vfnd",
@@ -113,7 +122,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many pictures did they take at the waterfall?",
           "respuesta": "thirty",
-          "aceptadas": ["30", "thirty pictures", "30 pictures"]
+          "aceptadas": [
+            "30",
+            "thirty pictures",
+            "30 pictures"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -133,14 +146,18 @@
       "preguntas": [
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia took the road trip with her sister.",
-          "respuesta": "true"
+          "enunciado": "Sofia used sunscreen on Saturday morning.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How many hours did they drive on Friday?",
           "respuesta": "four",
-          "aceptadas": ["4", "four hours", "4 hours"]
+          "aceptadas": [
+            "4",
+            "four hours",
+            "4 hours"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -154,8 +171,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Sofia used sunscreen on Saturday morning.",
-          "respuesta": "false"
+          "enunciado": "Sofia took the road trip with her sister.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -176,7 +193,9 @@
           "tipo": "completar_dato",
           "enunciado": "What did they eat on their way back to Lima?",
           "respuesta": "chicken soup",
-          "aceptadas": ["soup"]
+          "aceptadas": [
+            "soup"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -198,12 +217,14 @@
           "tipo": "completar_dato",
           "enunciado": "What color was the first trail Joel and Lee walked on?",
           "respuesta": "blue",
-          "aceptadas": ["the blue trail"]
+          "aceptadas": [
+            "the blue trail"
+          ]
         },
         {
           "tipo": "vfnd",
-          "enunciado": "Joel and Lee arrived at the parking lot at nine o'clock.",
-          "respuesta": "false"
+          "enunciado": "It rained heavily while they were in the forest.",
+          "respuesta": "not given"
         },
         {
           "tipo": "opcion_multiple",
@@ -217,8 +238,8 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "There was no internet on Lee's phone in the valley.",
-          "respuesta": "true"
+          "enunciado": "Joel and Lee arrived at the parking lot at nine o'clock.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -232,14 +253,17 @@
         },
         {
           "tipo": "vfnd",
-          "enunciado": "It rained heavily while they were in the forest.",
-          "respuesta": "not given"
+          "enunciado": "There was no internet on Lee's phone in the valley.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "How long did it take them to see the parking lot after reading the map?",
           "respuesta": "one hour",
-          "aceptadas": ["an hour", "1 hour"]
+          "aceptadas": [
+            "an hour",
+            "1 hour"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -271,17 +295,22 @@
           "tipo": "completar_dato",
           "enunciado": "How much did Maria's round-trip ticket cost?",
           "respuesta": "twenty-five dollars",
-          "aceptadas": ["25 dollars", "$25", "25", "twenty-five"]
+          "aceptadas": [
+            "25 dollars",
+            "$25",
+            "25",
+            "twenty-five"
+          ]
+        },
+        {
+          "tipo": "vfnd",
+          "enunciado": "Maria paid fifteen dollars for her lunch near the beach.",
+          "respuesta": "not given"
         },
         {
           "tipo": "vfnd",
           "enunciado": "Maria arrived in the town on the coast at ten o'clock.",
           "respuesta": "true"
-        },
-        {
-          "tipo": "vfnd",
-          "enunciado": "Maria rode a bike in the town on the coast.",
-          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -302,7 +331,10 @@
           "tipo": "completar_dato",
           "enunciado": "What did Maria buy for her parents?",
           "respuesta": "two souvenirs",
-          "aceptadas": ["souvenirs", "two small souvenirs"]
+          "aceptadas": [
+            "souvenirs",
+            "two small souvenirs"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -329,7 +361,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many hours did the bus ride take?",
           "respuesta": "three",
-          "aceptadas": ["3", "three hours", "3 hours"]
+          "aceptadas": [
+            "3",
+            "three hours",
+            "3 hours"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -365,7 +401,12 @@
           "tipo": "completar_dato",
           "enunciado": "What time did the students get back to campus?",
           "respuesta": "at nine",
-          "aceptadas": ["nine", "9", "9:00", "nine o'clock"]
+          "aceptadas": [
+            "nine",
+            "9",
+            "9:00",
+            "nine o'clock"
+          ]
         },
         {
           "tipo": "opcion_multiple",

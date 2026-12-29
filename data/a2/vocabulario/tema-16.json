@@ -48,6 +48,7 @@
       "texto": "close friend",
       "es": "amigo cercano / íntimo",
       "pron": "klous frend",
+      "ipa": "/kloʊs frend/",
       "ejemplo": "Paul has been my close friend for ten years."
     },
     {
@@ -266,20 +267,23 @@
       "es": "desde entonces",
       "texto": "since then",
       "ejemplo": "We met in 2019 and have been friends since then.",
-      "pron": "sins DEN"
+      "pron": "sins DEN",
+      "ipa": "/sɪns ðen/"
     },
     {
       "id": "a2-t16-032",
       "es": "durante años / por años",
       "texto": "for years",
       "ejemplo": "Laura and Maria have known each other for years.",
-      "pron": "for YIRS"
+      "pron": "for YIRS",
+      "ipa": "/fɔːr jɪrz/"
     },
     {
       "id": "a2-t16-033",
       "texto": "for ages",
       "es": "hace muchísimo tiempo",
       "pron": "for EI-yes",
+      "ipa": "/fɔːr ˈeɪdʒɪz/",
       "ejemplo": "We have known each other for ages."
     },
     {
@@ -287,6 +291,7 @@
       "texto": "since childhood",
       "es": "desde la infancia",
       "pron": "sins CHAILD-jud",
+      "ipa": "/sɪns ˈtʃaɪldhʊd/",
       "ejemplo": "We have been best friends since childhood."
     },
     {
@@ -295,7 +300,8 @@
       "texto": "how long...?",
       "literal": "¿qué tan largo...?",
       "ejemplo": "How long have you known your best friend?",
-      "pron": "jau LONG"
+      "pron": "jau LONG",
+      "ipa": "/haʊ lɔːŋ/"
     },
     {
       "id": "a2-t16-036",
@@ -312,6 +318,7 @@
       "texto": "old friend",
       "es": "viejo amigo",
       "pron": "ould frend",
+      "ipa": "/oʊld frend/",
       "ejemplo": "I met an old friend downtown today."
     },
     {
@@ -335,14 +342,16 @@
       "es": "en persona",
       "texto": "in person",
       "ejemplo": "We talked online for months before meeting in person.",
-      "pron": "in PER-sen"
+      "pron": "in PER-sen",
+      "ipa": "/ɪn ˈpɜːrsən/"
     },
     {
       "id": "a2-t16-041",
       "es": "toda mi vida",
       "texto": "all my life",
       "ejemplo": "I have loved soccer all my life.",
-      "pron": "ol mai LAIF"
+      "pron": "ol mai LAIF",
+      "ipa": "/ɔːl maɪ laɪf/"
     },
     {
       "id": "a2-t16-042",
@@ -351,6 +360,7 @@
       "literal": "no importa qué",
       "ejemplo": "A loyal friend helps you no matter what.",
       "pron": "nou MA-ter uat",
+      "ipa": "/noʊ ˈmætər wʌt/",
       "rapido": "nou-MA-der-uat — la t suena d"
     }
   ]

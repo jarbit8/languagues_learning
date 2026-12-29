@@ -34,12 +34,12 @@
  "ejercicios": [
   {
    "tipo": "hueco",
-   "enunciado": "I know ___. (a él: him)",
+   "enunciado": "I know ___. (a él, pronombre objeto)",
    "respuesta": "him"
   },
   {
    "tipo": "hueco",
-   "enunciado": "She helps ___. (a mí: me)",
+   "enunciado": "She helps ___. (a mí, pronombre objeto)",
    "respuesta": "me"
   },
   {
@@ -216,6 +216,57 @@
     16,
     17
    ]
+  }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Our teacher gives ___ good notes in class. (a nosotros, pronombre objeto)",
+   "respuesta": "us"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "I practice every day ___ I want to pass the exam. (razón)",
+   "respuesta": "because"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "Laura is my classmate; I study with ___ at the library.",
+   "opciones": [
+    "she",
+    "hers",
+    "her"
+   ],
+   "respuesta": "her"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "The homework is difficult, ___ we finish it on time.",
+   "opciones": [
+    "but",
+    "or",
+    "so"
+   ],
+   "respuesta": "but"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ellos nos enseñan ciencia en la universidad.",
+   "opciones": [
+    "They",
+    "teach",
+    "us",
+    "science",
+    "at",
+    "the",
+    "university"
+   ],
+   "respuesta": "They teach us science at the university"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "I don't understand she in class.",
+   "respuesta": "I don't understand her in class."
   }
  ]
 }

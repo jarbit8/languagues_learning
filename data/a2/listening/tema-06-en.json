@@ -4,15 +4,42 @@
     {
       "titulo": "Fiesta de cumpleaños sorpresa",
       "lineas": [
-        { "hablante": "Ana", "texto": "Hi, Paul! We threw a surprise party for my mom last night!" },
-        { "hablante": "Paul", "texto": "Awesome! Tell me everything! How did the celebration go?" },
-        { "hablante": "Ana", "texto": "First, my sister and I decorated the living room with pink balloons." },
-        { "hablante": "Paul", "texto": "Did many guests come?" },
-        { "hablante": "Ana", "texto": "Yes, twenty guests gathered quietly before my mom got back from work." },
-        { "hablante": "Paul", "texto": "What happened when she opened the door?" },
-        { "hablante": "Ana", "texto": "Everyone clapped and said, 'Happy Birthday!' She cried happy tears." },
-        { "hablante": "Paul", "texto": "And after that?" },
-        { "hablante": "Ana", "texto": "After that, we ate dinner, and finally she made a wish and blew out the candles on her cake." }
+        {
+          "hablante": "Ana",
+          "texto": "Hi, Paul! We threw a surprise party for my mom last night!"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Awesome! Tell me everything! How did the celebration go?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "First, my sister and I decorated the living room with pink balloons."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Did many guests come?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Yes, twenty guests gathered quietly before my mom got back from work."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "What happened when she opened the door?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Everyone clapped and said, 'Happy Birthday!' She cried happy tears."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "And after that?"
+        },
+        {
+          "hablante": "Ana",
+          "texto": "After that, we ate dinner, and finally she made a wish and blew out the candles on her cake."
+        }
       ],
       "preguntas": [
         {
@@ -29,7 +56,11 @@
           "tipo": "completar_dato",
           "enunciado": "How many guests gathered in the living room?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty guests", "20 guests"]
+          "aceptadas": [
+            "20",
+            "twenty guests",
+            "20 guests"
+          ]
         },
         {
           "tipo": "vf",
@@ -56,28 +87,61 @@
     {
       "titulo": "La boda de mi prima",
       "lineas": [
-        { "hablante": "Laura", "texto": "Ben, did you enjoy your cousin's wedding?" },
-        { "hablante": "Ben", "texto": "Yes, it was special! At first, it was cloudy." },
-        { "hablante": "Laura", "texto": "Did it rain during the ceremony?" },
-        { "hablante": "Ben", "texto": "No, the sun came out over the garden." },
-        { "hablante": "Laura", "texto": "How did the bride and groom look?" },
-        { "hablante": "Ben", "texto": "So happy! Right after, all the guests clapped and took pictures." },
-        { "hablante": "Laura", "texto": "Was there a speech at dinner?" },
-        { "hablante": "Ben", "texto": "Yes! First my uncle gave a speech, then he made a toast." },
-        { "hablante": "Laura", "texto": "What did everyone do in the end?" },
-        { "hablante": "Ben", "texto": "Everyone said, 'Cheers!' and danced until midnight." }
+        {
+          "hablante": "Laura",
+          "texto": "Ben, did you enjoy your cousin's wedding?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes, it was special! At first, it was cloudy."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Did it rain during the ceremony?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "No, the sun came out over the garden."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "How did the bride and groom look?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "So happy! Right after, all the guests clapped and took pictures."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Was there a speech at dinner?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes! First my uncle gave a speech, then he made a toast."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "What did everyone do in the end?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Everyone said, 'Cheers!' and danced until midnight."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "It rained during the wedding ceremony outdoors.",
-          "respuesta": "falso"
+          "enunciado": "Guests danced until midnight.",
+          "respuesta": "verdadero"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where did the wedding ceremony take place?",
           "respuesta": "the garden",
-          "aceptadas": ["garden", "in the garden"]
+          "aceptadas": [
+            "garden",
+            "in the garden"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -91,8 +155,8 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Guests danced until midnight.",
-          "respuesta": "verdadero"
+          "enunciado": "It rained during the wedding ceremony outdoors.",
+          "respuesta": "falso"
         },
         {
           "tipo": "opcion_multiple",
@@ -109,16 +173,46 @@
     {
       "titulo": "Ceremonia de graduación",
       "lineas": [
-        { "hablante": "Emma", "texto": "Lucas, congratulations to your brother on his graduation!" },
-        { "hablante": "Lucas", "texto": "Thank you! My family is so proud of him." },
-        { "hablante": "Emma", "texto": "How was the ceremony at the university?" },
-        { "hablante": "Lucas", "texto": "First, the students walked in wearing black coats and hats." },
-        { "hablante": "Emma", "texto": "Did the host call every student's name?" },
-        { "hablante": "Lucas", "texto": "Yes! When they called his name, my mom clapped hard!" },
-        { "hablante": "Emma", "texto": "What did you do right after?" },
-        { "hablante": "Lucas", "texto": "We took photos and gave him a nice watch as a gift." },
-        { "hablante": "Emma", "texto": "Did you celebrate downtown?" },
-        { "hablante": "Lucas", "texto": "Yes, in the end we had dinner downtown." }
+        {
+          "hablante": "Emma",
+          "texto": "Lucas, congratulations to your brother on his graduation!"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Thank you! My family is so proud of him."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "How was the ceremony at the university?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "First, the students walked in wearing black coats and hats."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Did the host call every student's name?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Yes! When they called his name, my mom clapped hard!"
+        },
+        {
+          "hablante": "Emma",
+          "texto": "What did you do right after?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "We took photos and gave him a nice watch as a gift."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Did you celebrate downtown?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Yes, in the end we had dinner downtown."
+        }
       ],
       "preguntas": [
         {
@@ -135,7 +229,10 @@
           "tipo": "completar_dato",
           "enunciado": "What gift did the family give Lucas's brother?",
           "respuesta": "a watch",
-          "aceptadas": ["watch", "a nice watch"]
+          "aceptadas": [
+            "watch",
+            "a nice watch"
+          ]
         },
         {
           "tipo": "vf",
@@ -162,23 +259,57 @@
     {
       "titulo": "Año Nuevo en la plaza",
       "lineas": [
-        { "hablante": "Sofia", "texto": "Lee, how did you celebrate New Year's Eve in Toronto?" },
-        { "hablante": "Lee", "texto": "It was awesome! First, I invited six friends to my apartment." },
-        { "hablante": "Sofia", "texto": "Were you the host for dinner?" },
-        { "hablante": "Lee", "texto": "Yes! I cooked pasta and salad, and everyone brought snacks and dessert." },
-        { "hablante": "Sofia", "texto": "Did you stay in at midnight?" },
-        { "hablante": "Lee", "texto": "No! After dinner, we put on warm coats and walked to the city square." },
-        { "hablante": "Sofia", "texto": "Was there a big crowd outdoors?" },
-        { "hablante": "Lee", "texto": "Yes, hundreds of people gathered to watch the fireworks at midnight." },
-        { "hablante": "Sofia", "texto": "That sounds like a great tradition!" },
-        { "hablante": "Lee", "texto": "Right after the fireworks, we made a toast and said, 'Cheers!'" }
+        {
+          "hablante": "Sofia",
+          "texto": "Lee, how did you celebrate New Year's Eve in Toronto?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "It was awesome! First, I invited six friends to my apartment."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Were you the host for dinner?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes! I cooked pasta and salad, and everyone brought snacks and dessert."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Did you stay in at midnight?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "No! After dinner, we put on warm coats and walked to the city square."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "Was there a big crowd outdoors?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes, hundreds of people gathered to watch the fireworks at midnight."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "That sounds like a great tradition!"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Right after the fireworks, we made a toast and said, 'Cheers!'"
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "How many friends did Lee invite to his apartment?",
           "respuesta": "six",
-          "aceptadas": ["6", "six friends", "6 friends"]
+          "aceptadas": [
+            "6",
+            "six friends",
+            "6 friends"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -192,13 +323,13 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Lee and his friends stayed in his apartment at midnight.",
-          "respuesta": "falso"
+          "enunciado": "Hundreds of people gathered in the square for the fireworks.",
+          "respuesta": "verdadero"
         },
         {
           "tipo": "vf",
-          "enunciado": "Hundreds of people gathered in the square for the fireworks.",
-          "respuesta": "verdadero"
+          "enunciado": "Lee and his friends stayed in his apartment at midnight.",
+          "respuesta": "falso"
         },
         {
           "tipo": "opcion_multiple",
@@ -215,22 +346,52 @@
     {
       "titulo": "El festival y el desfile",
       "lineas": [
-        { "hablante": "Maria", "texto": "Joel, did you go to the city anniversary festival in Arequipa?" },
-        { "hablante": "Joel", "texto": "Yes! It is my favorite celebration of the year." },
-        { "hablante": "Maria", "texto": "What did you do first?" },
-        { "hablante": "Joel", "texto": "First, my cousins and I woke up early to watch the traditional parade." },
-        { "hablante": "Maria", "texto": "Did people wear traditional clothes and dance?" },
-        { "hablante": "Joel", "texto": "Yes, the music and dances were awesome! Everyone clapped along the street." },
-        { "hablante": "Maria", "texto": "What did you do after that?" },
-        { "hablante": "Joel", "texto": "After that, we gathered at my aunt's house for traditional Peruvian food." },
-        { "hablante": "Maria", "texto": "And at night?" },
-        { "hablante": "Joel", "texto": "Finally, we watched beautiful fireworks from the big square." }
+        {
+          "hablante": "Maria",
+          "texto": "Joel, did you go to the city anniversary festival in Arequipa?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Yes! It is my favorite celebration of the year."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "What did you do first?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "First, my cousins and I woke up early to watch the traditional parade."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Did people wear traditional clothes and dance?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Yes, the music and dances were awesome! Everyone clapped along the street."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "What did you do after that?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "After that, we gathered at my aunt's house for traditional Peruvian food."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "And at night?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Finally, we watched beautiful fireworks from the big square."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Joel went to the festival in Arequipa with his cousins.",
-          "respuesta": "verdadero"
+          "enunciado": "Joel watched the fireworks from his balcony.",
+          "respuesta": "falso"
         },
         {
           "tipo": "opcion_multiple",
@@ -246,12 +407,16 @@
           "tipo": "completar_dato",
           "enunciado": "Where did they eat traditional Peruvian food?",
           "respuesta": "aunt's house",
-          "aceptadas": ["his aunt's house", "at his aunt's house", "the aunt's house"]
+          "aceptadas": [
+            "his aunt's house",
+            "at his aunt's house",
+            "the aunt's house"
+          ]
         },
         {
           "tipo": "vf",
-          "enunciado": "Joel watched the fireworks from his balcony.",
-          "respuesta": "falso"
+          "enunciado": "Joel went to the festival in Arequipa with his cousins.",
+          "respuesta": "verdadero"
         },
         {
           "tipo": "opcion_multiple",
@@ -268,23 +433,56 @@
     {
       "titulo": "Día de Acción de Gracias en Canadá",
       "lineas": [
-        { "hablante": "Ana", "texto": "Ben, did you celebrate Thanksgiving in October in Canada?" },
-        { "hablante": "Ben", "texto": "Yes! My Canadian friend Lee sent me a warm invitation." },
-        { "hablante": "Ana", "texto": "Did you bring a gift for the host?" },
-        { "hablante": "Ben", "texto": "Of course! I bought flowers and a sweet apple cake." },
-        { "hablante": "Ana", "texto": "What happened when you arrived?" },
-        { "hablante": "Ben", "texto": "At first I was shy, because I did not know all the guests." },
-        { "hablante": "Ana", "texto": "Did you feel better after that?" },
-        { "hablante": "Ben", "texto": "Yes! Lee's parents were very kind. We ate a big traditional dinner." },
-        { "hablante": "Ana", "texto": "Did someone make a toast?" },
-        { "hablante": "Ben", "texto": "Right after dinner, Lee's dad made a special toast, and we said, 'Cheers!'" }
+        {
+          "hablante": "Ana",
+          "texto": "Ben, did you celebrate Thanksgiving in October in Canada?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes! My Canadian friend Lee sent me a warm invitation."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Did you bring a gift for the host?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Of course! I bought flowers and a sweet apple cake."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "What happened when you arrived?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "At first I was shy, because I did not know all the guests."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Did you feel better after that?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes! Lee's parents were very kind. We ate a big traditional dinner."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Did someone make a toast?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Right after dinner, Lee's dad made a special toast, and we said, 'Cheers!'"
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "Who sent Ben an invitation for Thanksgiving?",
           "respuesta": "Lee",
-          "aceptadas": ["lee", "his friend Lee"]
+          "aceptadas": [
+            "lee",
+            "his friend Lee"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -303,8 +501,8 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Thanksgiving in Canada is in October.",
-          "respuesta": "verdadero"
+          "enunciado": "Ben arrived at Lee's parents' house with no gift for the host.",
+          "respuesta": "falso"
         },
         {
           "tipo": "opcion_multiple",

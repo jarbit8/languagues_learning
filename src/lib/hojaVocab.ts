@@ -51,7 +51,14 @@ export async function guardarHoja(ids: string[]): Promise<void> {
 export async function filasParaCalificar(hoja: HojaVocab): Promise<{ id: string; yaRespondida: boolean }[]> {
   const ids = hoja.ids.filter(existeConcepto)
   const filas = await db.palabras.bulkGet(ids)
-  return ids.map((id, i) => ({ id, yaRespondida: !filas[i] || (filas[i]!.ultimoExamen ?? 0) > hoja.impresa }))
+  return ids.map((id, i) => ({
+    id,
+    yaRespondida:
+      !filas[i] ||
+      Boolean(filas[i]!.descartada) ||
+      filas[i]!.estado === 'nueva' ||
+      (filas[i]!.ultimoExamen ?? 0) > hoja.impresa
+  }))
 }
 
 export async function calificarHoja(hoja: HojaVocab, falladas: Set<string>): Promise<{ aciertos: number; total: number }> {

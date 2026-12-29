@@ -174,5 +174,53 @@
     14
    ]
   }
+ ],
+ "ejerciciosExamen": [
+  {
+   "tipo": "hueco",
+   "enunciado": "Toronto is ___ Canadian city. (artículo indefinido)",
+   "respuesta": "a"
+  },
+  {
+   "tipo": "hueco",
+   "enunciado": "This is ___ American word. (artículo indefinido)",
+   "respuesta": "an"
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "¿Cuál oración usa bien los artículos con países?",
+   "opciones": [
+    "Laura is from Spain.",
+    "Laura is from the Spain.",
+    "Laura is from a Spain."
+   ],
+   "respuesta": "Laura is from Spain."
+  },
+  {
+   "tipo": "opcion_multiple",
+   "enunciado": "___ is Lucas from? — He is from France.",
+   "opciones": [
+    "What",
+    "Where",
+    "Who"
+   ],
+   "respuesta": "Where"
+  },
+  {
+   "tipo": "ordenar",
+   "enunciado": "Ordena: ¿hablas español?",
+   "opciones": [
+    "Do",
+    "you",
+    "speak",
+    "Spanish"
+   ],
+   "respuesta": "Do you speak Spanish"
+  },
+  {
+   "tipo": "corregir_error",
+   "enunciado": "Lima is the capital of the Peru.",
+   "respuesta": "Lima is the capital of Peru."
+  }
  ]
 }

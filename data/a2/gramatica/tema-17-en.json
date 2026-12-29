@@ -303,5 +303,56 @@
         24
       ]
     }
+  ],
+  "ejerciciosExamen": [
+    {
+      "tipo": "hueco",
+      "enunciado": "My wireless connection ___ offline twenty minutes ago. (go)",
+      "respuesta": "went"
+    },
+    {
+      "tipo": "hueco",
+      "enunciado": "So far this week, our office laptop has ___ three times. (freeze)",
+      "respuesta": "frozen"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "___ did your cell phone show that error message?",
+      "opciones": [
+        "How long",
+        "When",
+        "Since"
+      ],
+      "respuesta": "When"
+    },
+    {
+      "tipo": "opcion_multiple",
+      "enunciado": "Lisa ___ all her work to cloud storage last night.",
+      "opciones": [
+        "uploaded",
+        "has uploaded",
+        "uploading"
+      ],
+      "respuesta": "uploaded"
+    },
+    {
+      "tipo": "ordenar",
+      "enunciado": "Ordena: reinicié mi dispositivo hace diez minutos.",
+      "opciones": [
+        "I",
+        "rebooted",
+        "my",
+        "device",
+        "ten",
+        "minutes",
+        "ago"
+      ],
+      "respuesta": "I rebooted my device ten minutes ago"
+    },
+    {
+      "tipo": "corregir_error",
+      "enunciado": "Noah has bought a new charger cable yesterday.",
+      "respuesta": "Noah bought a new charger cable yesterday."
+    }
   ]
 }

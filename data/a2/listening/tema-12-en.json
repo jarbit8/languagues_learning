@@ -4,16 +4,46 @@
     {
       "titulo": "Preparando el examen parcial de matemáticas",
       "lineas": [
-        { "hablante": "Ana", "texto": "Hi, Paul! Are you reviewing for next Wednesday's math midterm?" },
-        { "hablante": "Paul", "texto": "Yes, Ana! I missed two lectures with the flu, so I fell behind." },
-        { "hablante": "Ana", "texto": "Don't panic! You still have five days to catch up." },
-        { "hablante": "Paul", "texto": "I tried figuring out the last assignment, but it was very challenging." },
-        { "hablante": "Ana", "texto": "Do you want to study with our study group at the library Saturday?" },
-        { "hablante": "Paul", "texto": "Yes! Studying with friends helps me keep my focus." },
-        { "hablante": "Ana", "texto": "Great! We plan to review our notes and practice quiz questions." },
-        { "hablante": "Paul", "texto": "I promise to bring my notebook and avoid staying up late." },
-        { "hablante": "Ana", "texto": "Smart habit! Sleeping well helps you remember everything." },
-        { "hablante": "Paul", "texto": "Thanks, Ana! I hope to pass the midterm with a high grade." }
+        {
+          "hablante": "Ana",
+          "texto": "Hi, Paul! Are you reviewing for next Wednesday's math midterm?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes, Ana! I missed two lectures with the flu, so I fell behind."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Don't panic! You still have five days to catch up."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "I tried figuring out the last assignment, but it was very challenging."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Do you want to study with our study group at the library Saturday?"
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Yes! Studying with friends helps me keep my focus."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Great! We plan to review our notes and practice quiz questions."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "I promise to bring my notebook and avoid staying up late."
+        },
+        {
+          "hablante": "Ana",
+          "texto": "Smart habit! Sleeping well helps you remember everything."
+        },
+        {
+          "hablante": "Paul",
+          "texto": "Thanks, Ana! I hope to pass the midterm with a high grade."
+        }
       ],
       "preguntas": [
         {
@@ -28,14 +58,17 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "The math midterm is next Wednesday.",
-          "respuesta": "true"
+          "enunciado": "Paul found the last math assignment very easy.",
+          "respuesta": "false"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "Where will the study group meet on Saturday?",
           "respuesta": "the library",
-          "aceptadas": ["library", "at the library"]
+          "aceptadas": [
+            "library",
+            "at the library"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -49,36 +82,70 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Paul found the last math assignment very easy.",
-          "respuesta": "false"
+          "enunciado": "The math midterm is next Wednesday.",
+          "respuesta": "true"
         }
       ]
     },
     {
       "titulo": "Reunión con el asesor académico",
       "lineas": [
-        { "hablante": "Laura", "texto": "Good afternoon, Mr. Ben! Thanks for meeting about next semester." },
-        { "hablante": "Ben", "texto": "Welcome, Laura! As your advisor, I am happy to help." },
-        { "hablante": "Laura", "texto": "My major is computer science, and I hope to graduate next December." },
-        { "hablante": "Ben", "texto": "Great! You need to attend four classes and two science labs." },
-        { "hablante": "Laura", "texto": "Are the labs challenging? I enjoy learning by doing real projects." },
-        { "hablante": "Ben", "texto": "Yes, you will love them! Remember to read every syllabus first." },
-        { "hablante": "Laura", "texto": "Tuition is expensive this year. How can I afford it?" },
-        { "hablante": "Ben", "texto": "Your grades are high, so decide to apply for a scholarship." },
-        { "hablante": "Laura", "texto": "Really? When must I submit the scholarship essay?" },
-        { "hablante": "Ben", "texto": "Before May fifteenth! Start writing early, and I can review it." }
+        {
+          "hablante": "Laura",
+          "texto": "Good afternoon, Mr. Ben! Thanks for meeting about next semester."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Welcome, Laura! As your advisor, I am happy to help."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "My major is computer science, and I hope to graduate next December."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Great! You need to attend four classes and two science labs."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Are the labs challenging? I enjoy learning by doing real projects."
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Yes, you will love them! Remember to read every syllabus first."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Tuition is expensive this year. How can I afford it?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Your grades are high, so decide to apply for a scholarship."
+        },
+        {
+          "hablante": "Laura",
+          "texto": "Really? When must I submit the scholarship essay?"
+        },
+        {
+          "hablante": "Ben",
+          "texto": "Before May fifteenth! Start writing early, and I can review it."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Laura's major is history.",
-          "respuesta": "false"
+          "enunciado": "Ben says he can review Laura's scholarship essay.",
+          "respuesta": "true"
         },
         {
           "tipo": "completar_dato",
           "enunciado": "When does Laura hope to graduate?",
           "respuesta": "next December",
-          "aceptadas": ["december", "in december", "next december"]
+          "aceptadas": [
+            "december",
+            "in december",
+            "next december"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -102,31 +169,65 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Ben says he can review Laura's scholarship essay.",
-          "respuesta": "true"
+          "enunciado": "Laura's major is history.",
+          "respuesta": "false"
         }
       ]
     },
     {
       "titulo": "Hábitos para mejorar el inglés",
       "lineas": [
-        { "hablante": "Emma", "texto": "Lucas, your English improved so much! How did you do it?" },
-        { "hablante": "Lucas", "texto": "Thanks, Emma! I built a simple study habit every evening." },
-        { "hablante": "Emma", "texto": "What do you do? Do you learn long word lists by heart?" },
-        { "hablante": "Lucas", "texto": "No, I avoid learning lists by heart because I forget them quickly." },
-        { "hablante": "Emma", "texto": "Then what works better for you?" },
-        { "hablante": "Lucas", "texto": "Using flashcards for twenty minutes and practicing speaking helps a lot." },
-        { "hablante": "Emma", "texto": "I feel shy about making a mistake in class." },
-        { "hablante": "Lucas", "texto": "Making a mistake is okay! Keep practicing, and you will see real progress." },
-        { "hablante": "Emma", "texto": "Do you enjoy watching English movies to build your knowledge?" },
-        { "hablante": "Lucas", "texto": "Yes! Little by little, learning becomes fun, and it's worth it." }
+        {
+          "hablante": "Emma",
+          "texto": "Lucas, your English improved so much! How did you do it?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Thanks, Emma! I built a simple study habit every evening."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "What do you do? Do you learn long word lists by heart?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "No, I avoid learning lists by heart because I forget them quickly."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Then what works better for you?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Using flashcards for twenty minutes and practicing speaking helps a lot."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "I feel shy about making a mistake in class."
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Making a mistake is okay! Keep practicing, and you will see real progress."
+        },
+        {
+          "hablante": "Emma",
+          "texto": "Do you enjoy watching English movies to build your knowledge?"
+        },
+        {
+          "hablante": "Lucas",
+          "texto": "Yes! Little by little, learning becomes fun, and it's worth it."
+        }
       ],
       "preguntas": [
         {
           "tipo": "completar_dato",
           "enunciado": "For how many minutes does Lucas use flashcards every evening?",
           "respuesta": "twenty",
-          "aceptadas": ["20", "twenty minutes", "20 minutes"]
+          "aceptadas": [
+            "20",
+            "twenty minutes",
+            "20 minutes"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -140,13 +241,13 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Emma feels shy about making mistakes when speaking in class.",
-          "respuesta": "true"
+          "enunciado": "Lucas hates watching movies in English.",
+          "respuesta": "false"
         },
         {
           "tipo": "vf",
-          "enunciado": "Lucas hates watching movies in English.",
-          "respuesta": "false"
+          "enunciado": "Emma feels shy about making mistakes when speaking in class.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -163,16 +264,46 @@
     {
       "titulo": "Ensayo de historia y presentación oral",
       "lineas": [
-        { "hablante": "Maria", "texto": "Joel, did you finish writing your history essay for Professor Lee?" },
-        { "hablante": "Joel", "texto": "Not yet! I still need to review the last part before I submit it." },
-        { "hablante": "Maria", "texto": "Remember to hand it in online before midnight tonight!" },
-        { "hablante": "Joel", "texto": "I promise to submit it by nine. Did you finish yours?" },
-        { "hablante": "Maria", "texto": "Yes, I handed mine in yesterday. Taking good notes in lectures helped." },
-        { "hablante": "Joel", "texto": "Smart! Now I also have to practice my presentation for Thursday." },
-        { "hablante": "Maria", "texto": "Do you enjoy giving presentations in front of the class?" },
-        { "hablante": "Joel", "texto": "Not really, I get nervous. Could you listen tomorrow afternoon?" },
-        { "hablante": "Maria", "texto": "Of course! Practicing with a classmate helps you feel calm and motivated." },
-        { "hablante": "Joel", "texto": "Thanks, Maria! Let's meet in classroom twelve at three." }
+        {
+          "hablante": "Maria",
+          "texto": "Joel, did you finish writing your history essay for Professor Lee?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Not yet! I still need to review the last part before I submit it."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Remember to hand it in online before midnight tonight!"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "I promise to submit it by nine. Did you finish yours?"
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Yes, I handed mine in yesterday. Taking good notes in lectures helped."
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Smart! Now I also have to practice my presentation for Thursday."
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Do you enjoy giving presentations in front of the class?"
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Not really, I get nervous. Could you listen tomorrow afternoon?"
+        },
+        {
+          "hablante": "Maria",
+          "texto": "Of course! Practicing with a classmate helps you feel calm and motivated."
+        },
+        {
+          "hablante": "Joel",
+          "texto": "Thanks, Maria! Let's meet in classroom twelve at three."
+        }
       ],
       "preguntas": [
         {
@@ -199,7 +330,13 @@
           "tipo": "completar_dato",
           "enunciado": "Which classroom will Maria and Joel meet in tomorrow?",
           "respuesta": "classroom twelve",
-          "aceptadas": ["twelve", "12", "classroom 12", "room 12", "room twelve"]
+          "aceptadas": [
+            "twelve",
+            "12",
+            "classroom 12",
+            "room 12",
+            "room twelve"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -216,22 +353,52 @@
     {
       "titulo": "Buscando un tutor para la tesis",
       "lineas": [
-        { "hablante": "Sofia", "texto": "Lee, writing my university thesis is more challenging than I thought!" },
-        { "hablante": "Lee", "texto": "I understand, Sofia. Doing big research takes time and focus." },
-        { "hablante": "Sofia", "texto": "I feel confused with my notes, and I don't want to fall behind." },
-        { "hablante": "Lee", "texto": "Did you think about finding a campus tutor?" },
-        { "hablante": "Sofia", "texto": "A tutor? Did working with a tutor help you last semester?" },
-        { "hablante": "Lee", "texto": "Yes! I met my tutor Elena every Tuesday and Friday at the library." },
-        { "hablante": "Sofia", "texto": "What did she help you do?" },
-        { "hablante": "Lee", "texto": "She helped me figure out my research question and avoid big mistakes." },
-        { "hablante": "Sofia", "texto": "That is so useful! I will email the campus tutor office today." },
-        { "hablante": "Lee", "texto": "Great plan! Getting a strong thesis grade is really worth it." }
+        {
+          "hablante": "Sofia",
+          "texto": "Lee, writing my university thesis is more challenging than I thought!"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "I understand, Sofia. Doing big research takes time and focus."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "I feel confused with my notes, and I don't want to fall behind."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Did you think about finding a campus tutor?"
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "A tutor? Did working with a tutor help you last semester?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Yes! I met my tutor Elena every Tuesday and Friday at the library."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "What did she help you do?"
+        },
+        {
+          "hablante": "Lee",
+          "texto": "She helped me figure out my research question and avoid big mistakes."
+        },
+        {
+          "hablante": "Sofia",
+          "texto": "That is so useful! I will email the campus tutor office today."
+        },
+        {
+          "hablante": "Lee",
+          "texto": "Great plan! Getting a strong thesis grade is really worth it."
+        }
       ],
       "preguntas": [
         {
           "tipo": "vf",
-          "enunciado": "Sofia is finding it challenging to write her university thesis.",
-          "respuesta": "true"
+          "enunciado": "Lee met his tutor at a café downtown.",
+          "respuesta": "false"
         },
         {
           "tipo": "opcion_multiple",
@@ -247,12 +414,14 @@
           "tipo": "completar_dato",
           "enunciado": "Who was Lee's campus tutor last semester?",
           "respuesta": "Elena",
-          "aceptadas": ["elena"]
+          "aceptadas": [
+            "elena"
+          ]
         },
         {
           "tipo": "vf",
-          "enunciado": "Lee met his tutor at a café downtown.",
-          "respuesta": "false"
+          "enunciado": "Sofia is finding it challenging to write her university thesis.",
+          "respuesta": "true"
         },
         {
           "tipo": "opcion_multiple",
@@ -269,16 +438,46 @@
     {
       "titulo": "Prueba corta y planes para el examen final",
       "lineas": [
-        { "hablante": "Elena", "texto": "David, how did your Wednesday English quiz go?" },
-        { "hablante": "David", "texto": "Very well! I made only one small mistake, so I passed." },
-        { "hablante": "Elena", "texto": "Awesome! You looked really stressed before the quiz." },
-        { "hablante": "David", "texto": "I was, because I forgot to hand in my Tuesday homework." },
-        { "hablante": "Elena", "texto": "Oh no! Did the professor let you submit it later?" },
-        { "hablante": "David", "texto": "Yes, I promised to submit it before three today, and I did." },
-        { "hablante": "Elena", "texto": "What a relief! Do you want to review for the final exam?" },
-        { "hablante": "David", "texto": "Yes! I want to avoid feeling exhausted during final exam week." },
-        { "hablante": "Elena", "texto": "Me too. Let's keep reviewing one part every week together." },
-        { "hablante": "David", "texto": "Great! Staying motivated little by little is the best way to learn." }
+        {
+          "hablante": "Elena",
+          "texto": "David, how did your Wednesday English quiz go?"
+        },
+        {
+          "hablante": "David",
+          "texto": "Very well! I made only one small mistake, so I passed."
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Awesome! You looked really stressed before the quiz."
+        },
+        {
+          "hablante": "David",
+          "texto": "I was, because I forgot to hand in my Tuesday homework."
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Oh no! Did the professor let you submit it later?"
+        },
+        {
+          "hablante": "David",
+          "texto": "Yes, I promised to submit it before three today, and I did."
+        },
+        {
+          "hablante": "Elena",
+          "texto": "What a relief! Do you want to review for the final exam?"
+        },
+        {
+          "hablante": "David",
+          "texto": "Yes! I want to avoid feeling exhausted during final exam week."
+        },
+        {
+          "hablante": "Elena",
+          "texto": "Me too. Let's keep reviewing one part every week together."
+        },
+        {
+          "hablante": "David",
+          "texto": "Great! Staying motivated little by little is the best way to learn."
+        }
       ],
       "preguntas": [
         {
@@ -300,7 +499,14 @@
           "tipo": "completar_dato",
           "enunciado": "Before what time did David promise to submit his homework today?",
           "respuesta": "three o'clock",
-          "aceptadas": ["three", "3", "3:00", "3 pm", "3:00 pm", "at three"]
+          "aceptadas": [
+            "three",
+            "3",
+            "3:00",
+            "3 pm",
+            "3:00 pm",
+            "at three"
+          ]
         },
         {
           "tipo": "opcion_multiple",
@@ -314,8 +520,8 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "Elena and David plan to start reviewing early for the final exam.",
-          "respuesta": "true"
+          "enunciado": "David's professor did not let him submit his Tuesday homework late.",
+          "respuesta": "false"
         }
       ]
     }
