@@ -9,6 +9,7 @@ import Aprendidas from './Aprendidas'
 import Pronunciacion from './Pronunciacion'
 import Expresiones from './Expresiones'
 import Abreviaciones from './Abreviaciones'
+import YoutubeTema from '../components/YoutubeTema'
 
 type Sub = 'vocab' | 'gram' | 'expresiones' | 'abreviaciones' | 'sabidas' | 'pronunciar'
 
@@ -60,6 +61,8 @@ export default function Aprender() {
           </button>
         ))}
       </div>
+
+      {tema && (sub === 'vocab' || sub === 'gram') && <YoutubeTema tema={tema} nivel={nivel} />}
 
       {sub === 'sabidas' ? (
         <Aprendidas />
