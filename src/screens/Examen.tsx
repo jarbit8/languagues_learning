@@ -232,12 +232,29 @@ export default function Examen() {
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
-              Faltan bloques: {gf.bloquesFaltantes.join(', ')}
+              {[
+                gf.bloquesFaltantes.length > 0 && `Faltan bloques: ${gf.bloquesFaltantes.join(', ')}`,
+                gf.temasUltimoBloqueFaltantes.length > 0 &&
+                  `Faltan temas finales: ${gf.temasUltimoBloqueFaltantes.join(', ')}`
+              ]
+                .filter(Boolean)
+                .join(' · ')}
             </p>
           )}
         </div>
         <span className="text-slate-400">›</span>
       </button>
+
+      <Link to="/repaso" className="tarjeta flex items-center gap-3 text-left">
+        <span className="icono-tile">📚</span>
+        <div className="flex-1">
+          <p className="font-semibold">Repaso semanal (sábados · 3 h)</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Vocabulario ES → EN, gramática acumulativa, L/R extra, errores y roleplay
+          </p>
+        </div>
+        <span className="text-slate-400">›</span>
+      </Link>
 
       <Link to="/aprender" className="text-center text-sm text-slate-500 underline dark:text-slate-400">
         Ir a estudiar el tema

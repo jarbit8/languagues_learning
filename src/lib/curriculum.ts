@@ -40,29 +40,62 @@ export function enunciadoListeningEnIngles(nivel: NivelCurso): boolean {
   return nivel !== 'A1'
 }
 
-// Versión actual del mapa de bloques (2 = 5 bloques por nivel: 4+5+5+5+5, 2026-12-29).
-export const VERSION_BLOQUES = 2
+// Versión actual del mapa de bloques (3 = plan 9 semanas: A1 4 bloques 19 jornadas + A2 5 bloques 24 jornadas, 2026-12-29).
+export const VERSION_BLOQUES = 3
 
-// Bloques semanales del plan verano 2026–2027 (10 semanas exactas: lun 28 dic → dom 7 mar):
-//   - A1 (5 bloques = 24 temas, Semanas 1–5 · 28 dic → 31 ene): 4 + 5 + 5 + 5 + 5
-//     (Sem 1: 28–31 dic [1 ene libre], Sem 2–4: 5 días + Sáb repaso + Dom examen, Sem 5: T20–T24 + Sáb Repaso/B5 + Dom 31 ene Final A1)
-//   - A2 (5 bloques = 24 temas, Semanas 6–10 · 1 feb → 7 mar): 4 + 5 + 5 + 5 + 5
-//     (Sem 6: 1, 3–5 feb [2 feb cumpleaños libre], Sem 7–9: 5 días + Sáb repaso + Dom examen, Sem 10: T20–T24 + Sáb Repaso/B5 + Dom 7 mar Final A2)
+// Bloques semanales del plan verano de 9 semanas (mar 29 dic 2026 → dom 28 feb 2027):
+//   - A1 (4 bloques = 24 temas en 19 jornadas · Semanas 1–4 · 29 dic → 24 ene):
+//       * B1 (4 jornadas · 29 dic–1 ene): T1, T2, T3, T4 → Sáb 2 Repaso · Dom 3 Ex. B1
+//       * B2 (5 jornadas · 4–8 ene):      T5, T6, [T7+T8], T9, [T10+T11] → Sáb 9 Repaso · Dom 10 Ex. B2
+//       * B3 (5 jornadas · 11–15 ene):    T12, [T13+T14], T15, [T16+T17], T18 → Sáb 16 Repaso · Dom 17 Ex. B3
+//       * B4 (5 jornadas · 18–22 ene):    T19, [T20+T21], T22, T23, T24 → Sáb 23 Repaso · Dom 24 FINAL A1 (integrado con B4)
+//   - A2 (5 bloques = 24 temas en 24 jornadas · Semanas 5–9 · 25 ene → 28 feb, 2 feb 🎂 libre):
+//       * B1 (5 días · 25–29 ene):        T1–T5 → Sáb 30 Repaso · Dom 31 Ex. B1
+//       * B2 (4 días · 1, 3–5 feb):       T6–T9 → Sáb 6 Repaso · Dom 7 Ex. B2
+//       * B3 (5 días · 8–12 feb):         T10–T14 → Sáb 13 Repaso · Dom 14 Ex. B3
+//       * B4 (5 días · 15–19 feb):        T15–T19 → Sáb 20 Repaso · Dom 21 Ex. B4
+//       * B5 (5 días · 22–26 feb):        T20–T24 → Sáb 27 Repaso · Dom 28 FINAL A2 (integrado con B5)
 export const BLOQUES_POR_NIVEL: Record<NivelCurso, number[][]> = {
   A1: [
     [1, 2, 3, 4],
-    [5, 6, 7, 8, 9],
-    [10, 11, 12, 13, 14],
-    [15, 16, 17, 18, 19],
-    [20, 21, 22, 23, 24]
+    [5, 6, 7, 8, 9, 10, 11],
+    [12, 13, 14, 15, 16, 17, 18],
+    [19, 20, 21, 22, 23, 24]
   ],
   A2: [
-    [1, 2, 3, 4],
-    [5, 6, 7, 8, 9],
+    [1, 2, 3, 4, 5],
+    [6, 7, 8, 9],
     [10, 11, 12, 13, 14],
     [15, 16, 17, 18, 19],
     [20, 21, 22, 23, 24]
   ]
+}
+
+// Jornadas semanales por bloque en modo 9 semanas (cada elemento es un día con 1 o 2 temas afines).
+// En A1 solo se emparejan 5 duplas temáticas ligeras (T7+T8, T10+T11, T13+T14, T16+T17, T20+T21);
+// Semana 1 (T1–T4), pasado/futuro (T22–T24) y todo A2 van estrictamente a 1 tema por día.
+export const JORNADAS_POR_BLOQUE: Record<NivelCurso, number[][][]> = {
+  A1: [
+    [[1], [2], [3], [4]],
+    [[5], [6], [7, 8], [9], [10, 11]],
+    [[12], [13, 14], [15], [16, 17], [18]],
+    [[19], [20, 21], [22], [23], [24]]
+  ],
+  A2: [
+    [[1], [2], [3], [4], [5]],
+    [[6], [7], [8], [9]],
+    [[10], [11], [12], [13], [14]],
+    [[15], [16], [17], [18], [19]],
+    [[20], [21], [22], [23], [24]]
+  ]
+}
+
+export function jornadasDeBloque(bloque: number, nivel: NivelCurso = 'A1'): number[][] {
+  return JORNADAS_POR_BLOQUE[nivel][bloque - 1] ?? temasDeBloque(bloque, nivel).map((t) => [t])
+}
+
+export function totalJornadasSemanales(nivel: NivelCurso = 'A1'): number {
+  return JORNADAS_POR_BLOQUE[nivel].reduce((s, b) => s + b.length, 0)
 }
 
 export function bloquesDeNivel(nivel: NivelCurso = 'A1'): number[] {
@@ -85,7 +118,6 @@ export function bloqueDeTema(tema: number, nivel: NivelCurso = 'A1'): number {
 
 // Reserva dinámica de temas cuya consigna secundaria (índice 1 en A1 de 3 consignas)
 // la usan el Examen de Bloque (último tema de cada bloque) o el Examen Final (tema 20).
-// Así cambiar los bloques nunca deja visibles consignas oficiales en práctica libre.
 export function temasReservadosWritingExamen(nivel: NivelCurso = 'A1'): Set<number> {
   const reservados = new Set<number>([20])
   for (const b of bloquesDeNivel(nivel)) {

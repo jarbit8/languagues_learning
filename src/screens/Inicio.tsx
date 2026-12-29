@@ -92,12 +92,15 @@ export default function Inicio() {
       )}
 
       {data.estadoPlan.modoHoy === 'repaso_bloque' && (
-        <div className="tarjeta border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200">
-          <p className="font-bold">📚 Sábado · Repaso total Bloque {data.estadoPlan.bloqueHoy} + Vocabulario</p>
-          <p className="mt-0.5 opacity-90">
-            Repasa los temas de esta semana, barre tus repasos SRS, practica ES → EN en Aprendido y revisa tu cuaderno de errores.
+        <Link
+          to="/repaso"
+          className="tarjeta flex flex-col gap-1 border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200"
+        >
+          <p className="font-bold">📚 Sábado · Repaso Semanal Bloque {data.estadoPlan.bloqueHoy} (3 h) ›</p>
+          <p className="opacity-90">
+            Toca aquí para abrir tu sesión guiada: examen frío, SRS ES → EN, gramática acumulativa, L/R extra, errores y roleplay.
           </p>
-        </div>
+        </Link>
       )}
 
       {data.estadoPlan.modoHoy === 'examen_bloque' && (
@@ -221,6 +224,19 @@ export default function Inicio() {
         {data.repasos > 0 && (
           <span className="rounded-full bg-rose-500 px-2 py-0.5 text-xs font-bold text-white">{data.repasos}</span>
         )}
+        <span className="text-slate-400">›</span>
+      </Link>
+
+      <Link to="/repaso" className="tarjeta flex items-center gap-3 transition active:scale-[0.99]">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-500 text-2xl shadow-lg shadow-sky-500/25">
+          📚
+        </span>
+        <div className="flex-1">
+          <p className="font-bold">Repaso semanal (sábados)</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Sesión guiada de 3 h: SRS, gramática acumulativa, L/R extra, errores y roleplay
+          </p>
+        </div>
         <span className="text-slate-400">›</span>
       </Link>
     </div>

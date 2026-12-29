@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { Link } from 'react-router-dom'
 import { inicioDeHoy } from '../lib/fechas'
 import {
   nivelEnCurso,
@@ -166,8 +167,8 @@ export default function Temario() {
                 : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
             }`}
           >
-            ⚡ Semanal (10 sem)
-            <span className="block text-[10px] font-normal opacity-80">1 tema/día · 5 bloques · Sáb repaso · Dom ex.</span>
+            ⚡ Semanal (9 sem)
+            <span className="block text-[10px] font-normal opacity-80">29 dic → 28 feb · Sáb repaso · Dom ex.</span>
           </button>
           <button
             onClick={() => void aplicarModoPlan('normal', nivel)}
@@ -340,47 +341,67 @@ export default function Temario() {
             })}
 
             {repasoYSolo && fb.repaso && (
-              <div className="tarjeta flex items-center gap-3 ring-1 ring-sky-300/60 dark:ring-sky-500/30">
+              <Link
+                to="/repaso"
+                className="tarjeta flex items-center gap-3 ring-1 ring-sky-300/60 transition active:scale-[0.99] dark:ring-sky-500/30"
+              >
                 <span className="icono-tile">📚</span>
                 <div className="flex-1">
-                  <p className="font-semibold leading-snug">Repaso total bloque {bloque} + vocabulario</p>
+                  <p className="font-semibold leading-snug">Repaso semanal bloque {bloque} (3 h) ›</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Temas {temas[0]}–{temas.at(-1)} · SRS, ES → EN y cuaderno de errores
+                    Temas {temas[0]}–{temas.at(-1)} · SRS, gramática acumulativa, L/R extra, errores y roleplay
                   </p>
                 </div>
                 <span className="text-[11px] font-semibold text-sky-600 dark:text-sky-400">
                   {fechaConDia(fb.repaso)}
                 </span>
-              </div>
+              </Link>
             )}
 
-            <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
-              <span className="icono-tile">🧩</span>
-              <div className="flex-1">
-                <p className="font-semibold leading-snug">
-                  {repasoConExamen
-                    ? `Repaso + Examen bloque ${bloque} (${nivel})`
-                    : `Examen del bloque ${bloque} (${nivel})`}
-                </p>
-                <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Temas {temas[0]} a {temas.at(-1)} · incluye vocabulario del bloque
-                </p>
-              </div>
-              <div className="flex shrink-0 flex-col items-end gap-0.5">
-                <span
-                  className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
-                    ESTADO_BADGE[est === 'disponible' ? 'en_curso' : est]
-                  }`}
-                >
-                  {est === 'aprobado' ? 'Aprobado ✓' : est === 'disponible' ? 'Disponible' : 'Bloqueado 🔒'}
+            {fb?.integradoEnFinal ? (
+              <div className="tarjeta flex items-center gap-3 ring-1 ring-emerald-300/70 dark:ring-emerald-500/30">
+                <span className="icono-tile">🏆</span>
+                <div className="flex-1">
+                  <p className="font-semibold leading-snug">
+                    Bloque {bloque} integrado en el Examen Final {nivel}
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Aprueba los temas {temas[0]}–{temas.at(-1)} y rinde directamente el Final {nivel} el domingo (evita 2 exámenes seguidos)
+                  </p>
+                </div>
+                <span className="text-[11px] font-semibold text-sky-600 dark:text-sky-400">
+                  {fechaConDia(fb.examen)}
                 </span>
-                {fb && (
-                  <span className="text-[10px] font-semibold text-sky-600 dark:text-sky-400">
-                    {fechaConDia(fb.examen)}
-                  </span>
-                )}
               </div>
-            </div>
+            ) : (
+              <div className="tarjeta flex items-center gap-3 ring-1 ring-amber-300/70 dark:ring-amber-400/30">
+                <span className="icono-tile">🧩</span>
+                <div className="flex-1">
+                  <p className="font-semibold leading-snug">
+                    {repasoConExamen
+                      ? `Repaso + Examen bloque ${bloque} (${nivel})`
+                      : `Examen del bloque ${bloque} (${nivel})`}
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Temas {temas[0]} a {temas.at(-1)} · incluye vocabulario del bloque
+                  </p>
+                </div>
+                <div className="flex shrink-0 flex-col items-end gap-0.5">
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
+                      ESTADO_BADGE[est === 'disponible' ? 'en_curso' : est]
+                    }`}
+                  >
+                    {est === 'aprobado' ? 'Aprobado ✓' : est === 'disponible' ? 'Disponible' : 'Bloqueado 🔒'}
+                  </span>
+                  {fb && (
+                    <span className="text-[10px] font-semibold text-sky-600 dark:text-sky-400">
+                      {fechaConDia(fb.examen)}
+                    </span>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         )
       })}

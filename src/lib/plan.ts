@@ -1,7 +1,7 @@
 import { db } from '../db'
 import { vocabPacksPorNivel } from '../data/packs'
 import { UN_DIA, inicioDeHoy } from './fechas'
-import { idPlanDe, bloquesDeNivel, totalBloquesDeNivel, temasDeBloque } from './curriculum'
+import { idPlanDe, bloquesDeNivel, totalBloquesDeNivel, temasDeBloque, jornadasDeBloque, totalJornadasSemanales } from './curriculum'
 import { sincronizarPronto } from './autosync'
 import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 
@@ -9,26 +9,27 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 // Sigue siendo una GUÍA: nunca bloquea ni desbloquea temas ni exámenes (regla 1: avance por dominio).
 //
 // Soporta dos ritmos editables desde Progreso → Temario:
-//   - Semanal 10 sem (por defecto, 2026-12-29): arranca lunes 28 dic 2026 con 5 bloques por nivel:
-//       * A1 (Sem 1–5 · 28 dic → 31 ene): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab,
-//         Dom = Examen del bloque + Vocab; Sem 5 cierra B5 el sáb 30 ene y Final A1 el dom 31 ene.
-//       * A2 (Sem 6–10 · 1 feb → 7 mar): 5 bloques (4+5+5+5+5 = 24 temas), Sáb = Repaso + Vocab,
-//         Dom = Examen + Vocab; Sem 10 cierra B5 el sáb 6 mar y Final A2 el dom 7 mar.
-//       * 2 únicos descansos absolutos: 1 ene (Año Nuevo) y 2 feb (Cumpleaños 🎂).
+//   - Semanal 9 sem (por defecto, 2026-12-29): arranca martes 29 dic 2026 → dom 28 feb 2027:
+//       * A1 (Sem 1–4 · 29 dic → 24 ene): 4 bloques en 19 jornadas (4+5+5+5; 5 pares ligeros en Sem 1–3 y
+//         T20–T24 a 1 tema/día en Sem 4). Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Sem 4 cierra
+//         con Sáb 23 Repaso Semanal y Dom 24 ene Examen Final A1 (integrado con B4).
+//       * A2 (Sem 5–9 · 25 ene → 28 feb): 5 bloques en 24 jornadas (5+4+5+5+5, 1 tema/día intacto).
+//         Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Sem 9 cierra con Sáb 27 Repaso Semanal y
+//         Dom 28 feb Examen Final A2 (integrado con B5).
+//       * Descanso absoluto por defecto: mar 2 feb 2027 (Cumpleaños 🎂).
 //       * Rutina diaria L–V (3 h): 35 m examen frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m mamá.
 //   - Normal (para tu mamá o semestre UCSP): 2 días/tema, examen de bloque en día aparte y todos los días activos.
 
 export const ID_PLAN = 'a1'
-export const VERSION_PLAN = 2
+export const VERSION_PLAN = 3
 
-// Arranque por defecto del plan verano de 10 semanas: lunes 28 de diciembre de 2026.
-export const INICIO_A1 = new Date(2026, 11, 28).getTime()
+// Arranque por defecto del plan verano de 9 semanas: martes 29 de diciembre de 2026.
+export const INICIO_A1 = new Date(2026, 11, 29).getTime()
 
 export const DIAS_POR_TEMA = 1
 export const DIAS_FINAL = 2
 
 export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
-  { desde: new Date(2027, 0, 1).getTime(), hasta: new Date(2027, 0, 1).getTime(), motivo: 'Año Nuevo' },
   { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
 ]
 
@@ -48,7 +49,7 @@ export function diasDeTemasYBloques(
   nivel: NivelCurso = 'A1'
 ): number {
   const dpt = diasPorTemaDe(plan)
-  if (esModoSemanal(plan)) return totalTemas(nivel)
+  if (esModoSemanal(plan)) return totalJornadasSemanales(nivel)
   return totalTemas(nivel) * dpt + (plan.bloqueEnDiaTema ? 0 : totalBloques(nivel))
 }
 
@@ -146,6 +147,8 @@ export function diaActual(plan: PlanCalendario, ahora = Date.now()): number {
 export interface FechasBloque {
   repaso?: number
   examen: number
+  /** En modo semanal 9 sem, el último bloque del nivel se integra con el Examen Final del domingo. */
+  integradoEnFinal?: boolean
 }
 
 export interface MapaCalendarioNivel {
@@ -154,7 +157,9 @@ export interface MapaCalendarioNivel {
   final: { desde: number; hasta: number }
 }
 
-// Calcula el calendario completo de un nivel respetando los bloques semanales variables (A1: 6, A2: 5).
+// Calcula el calendario completo de un nivel respetando las jornadas semanales (A1: 4 bloques / 19 jornadas;
+// A2: 5 bloques / 24 jornadas). En modo semanal, TODOS los sábados son Repaso Semanal (3 h) y los domingos
+// son Examen de Bloque — el último bloque del nivel se integra con el Examen Final del domingo.
 export function calendarioNivel(plan: PlanCalendario, nivel: NivelCurso = 'A1'): MapaCalendarioNivel {
   const temasMap: Record<number, { desde: number; hasta: number }> = {}
   const bloquesMap: Record<number, FechasBloque> = {}
@@ -178,46 +183,51 @@ export function calendarioNivel(plan: PlanCalendario, nivel: NivelCurso = 'A1'):
   for (let idx = 0; idx < bloques.length; idx++) {
     const b = bloques[idx]
     const esUltimo = idx === bloques.length - 1
-    const lista = temasDeBloque(b, nivel)
     let ultimoHasta = cursor
 
-    for (const t of lista) {
-      const desde = avanzarHabil()
-      let hasta = desde
-      for (let d = 1; d < dpt; d++) hasta = avanzarHabil()
-      temasMap[t] = { desde, hasta }
-      ultimoHasta = hasta
-    }
-
     if (semanal) {
-      // Sábado = Repaso total del bloque + Vocabulario · Domingo = Examen del bloque + Vocabulario.
-      // Si el bloque termina antes del jueves (ej. A1 B6 el mar 26 ene), su examen cae el siguiente
-      // día hábil (mié 27 ene) para dejar jue–vie al Examen Final A1.
-      // Si el ÚLTIMO bloque del nivel cae en fin de semana (ej. A2 B5 vie 5 mar), Sáb = Repaso + Ex. B5
-      // y Dom = Examen Final A2 (cerrando exacto el 7 mar).
+      // Cada jornada puede tener 1 tema (mayoría y todo A2) o un par temático ligero en A1.
+      for (const jornada of jornadasDeBloque(b, nivel)) {
+        const dia = avanzarHabil()
+        for (const t of jornada) temasMap[t] = { desde: dia, hasta: dia }
+        ultimoHasta = dia
+      }
       const sig = siguienteNoPausa(plan, ultimoHasta)
       if (esSabado(sig)) {
+        const dom = siguienteNoPausa(plan, sig)
         if (esUltimo) {
-          bloquesMap[b] = { repaso: sig, examen: sig }
+          // Sábado = Repaso Semanal del último bloque · Domingo = Final del nivel (integrado con último bloque).
+          bloquesMap[b] = { repaso: sig, examen: dom, integradoEnFinal: true }
         } else {
-          const dom = siguienteNoPausa(plan, sig)
           bloquesMap[b] = { repaso: sig, examen: dom }
         }
       } else {
         const diaEx = avanzarHabil()
         bloquesMap[b] = { examen: diaEx }
       }
-    } else if (plan.bloqueEnDiaTema) {
-      bloquesMap[b] = { examen: ultimoHasta }
     } else {
-      const diaEx = avanzarHabil()
-      bloquesMap[b] = { examen: diaEx }
+      const lista = temasDeBloque(b, nivel)
+      for (const t of lista) {
+        const desde = avanzarHabil()
+        let hasta = desde
+        for (let d = 1; d < dpt; d++) hasta = avanzarHabil()
+        temasMap[t] = { desde, hasta }
+        ultimoHasta = hasta
+      }
+      if (plan.bloqueEnDiaTema) {
+        bloquesMap[b] = { examen: ultimoHasta }
+      } else {
+        const diaEx = avanzarHabil()
+        bloquesMap[b] = { examen: diaEx }
+      }
     }
   }
 
   const ultimoBloque = bloquesMap[bloques[bloques.length - 1]]
   let final: { desde: number; hasta: number }
-  if (semanal && ultimoBloque && esSabado(ultimoBloque.examen)) {
+  if (semanal && ultimoBloque?.integradoEnFinal) {
+    final = { desde: ultimoBloque.examen, hasta: ultimoBloque.examen }
+  } else if (semanal && ultimoBloque && esSabado(ultimoBloque.examen)) {
     const dom = siguienteNoPausa(plan, ultimoBloque.examen)
     final = { desde: dom, hasta: dom }
   } else {

@@ -119,7 +119,7 @@ export const escenariosA1: Record<number, string[]> = {
     'contar un viaje entero: el vuelo, el hotel y lo que compraste'
   ],
   24: [
-    'contar tu plan de emigrar a Canadá y tus metas a futuro',
+    'contar tu plan de vivir en EE.UU. o Canadá y tus metas a futuro',
     'hablar de lo que vas a hacer el próximo año y de tu sueño',
     'explicar tus planes y tus metas para los próximos años'
   ]
@@ -237,8 +237,8 @@ export const escenariosA2: Record<number, string[]> = {
     'resolver una situación difícil de servicio al cliente manteniendo tono educado y claro'
   ],
   23: [
-    'pedir información práctica en una ciudad canadiense (transporte, banco, trámites) con preguntas indirectas',
-    'preguntar horarios, requisitos y direcciones de forma cortés a un local en Canadá',
+    'pedir información práctica en una ciudad de EE.UU. o Canadá (transporte, banco, trámites) con preguntas indirectas',
+    'preguntar horarios, requisitos y direcciones de forma cortés a un local en EE.UU. o Canadá',
     'desenvolverte en una oficina de información usando Could you tell me... y Do you know...'
   ],
   24: [

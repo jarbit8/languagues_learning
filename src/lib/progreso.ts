@@ -367,17 +367,38 @@ export async function registrarExamenBloque(
   return { notas, promedio, promedioHabilidades, aprobado }
 }
 
-// --- Examen final por nivel (atómico + validación estricta de bloques aprobados) ---
+// --- Examen final por nivel (atómico + integrado con el último bloque) ---
+// Para evitar rendir dos exámenes largos el mismo domingo (cierre de B4/B5 + Final), el Examen
+// Final se habilita en cuanto estén aprobados los bloques previos (B1..B(N-1)) Y TODOS los temas
+// del último bloque (o el último bloque ya aprobado). Al aprobar el Final, el último bloque queda
+// certificado en la misma transacción atómica.
 
 export async function estadoExamenFinal(
   nivel?: NivelCurso
-): Promise<{ disponible: boolean; bloquesFaltantes: number[] }> {
+): Promise<{ disponible: boolean; bloquesFaltantes: number[]; temasUltimoBloqueFaltantes: number[] }> {
   const n = nivel ?? (await nivelEnCurso())
   const bloques = bloquesDeNivel(n)
-  if (!(await nivelDesbloqueado(n))) return { disponible: false, bloquesFaltantes: bloques }
-  const progresos = await db.progresoBloque.bulkGet(bloques.map((b) => claveBloque(n, b)))
-  const bloquesFaltantes = bloques.filter((_, i) => progresos[i]?.estado !== 'aprobado')
-  return { disponible: bloquesFaltantes.length === 0, bloquesFaltantes }
+  const ultimoBloque = bloques[bloques.length - 1]
+  if (!(await nivelDesbloqueado(n))) {
+    return { disponible: false, bloquesFaltantes: bloques, temasUltimoBloqueFaltantes: [] }
+  }
+  const previos = bloques.slice(0, -1)
+  const progPrevios = await db.progresoBloque.bulkGet(previos.map((b) => claveBloque(n, b)))
+  const bloquesFaltantes = previos.filter((_, i) => progPrevios[i]?.estado !== 'aprobado')
+
+  const progUltimo = await db.progresoBloque.get(claveBloque(n, ultimoBloque))
+  let temasUltimoBloqueFaltantes: number[] = []
+  if (progUltimo?.estado !== 'aprobado') {
+    const temasUlt = temasDeBloque(ultimoBloque, n)
+    const progTemas = await db.progresoTema.bulkGet(temasUlt.map((t) => claveTema(n, t)))
+    temasUltimoBloqueFaltantes = temasUlt.filter((_, i) => progTemas[i]?.estado !== 'aprobado')
+  }
+
+  return {
+    disponible: bloquesFaltantes.length === 0 && temasUltimoBloqueFaltantes.length === 0,
+    bloquesFaltantes,
+    temasUltimoBloqueFaltantes
+  }
 }
 
 function baseProgresoNivel(nivel: NivelCurso): ProgresoNivel {
@@ -390,7 +411,7 @@ export async function getProgresoNivel(nivel?: NivelCurso): Promise<ProgresoNive
 }
 
 // Gate: 85% vocabulario, 80% gramática, ≥70% en cada destreza y ≥80% promedio habilidades (sin redondeo).
-// Además valida que todos los bloques del nivel estén aprobados antes de aceptar la certificación.
+// Valida todos los bloques previos + todos los temas del último bloque; al aprobar certifica también el último bloque.
 export async function registrarExamenFinal(
   notaVocab: number,
   notaGramatica: number,
@@ -411,8 +432,9 @@ export async function registrarExamenFinal(
     writing: notasHab.writing,
     speaking: notasHab.speaking
   }
+  const ultimoBloque = bloquesDeNivel(n).at(-1)
 
-  await db.transaction('rw', [db.progresoNivel, db.historialExamenes], async () => {
+  await db.transaction('rw', [db.progresoNivel, db.progresoBloque, db.historialExamenes], async () => {
     const pr = (await db.progresoNivel.get(n)) ?? baseProgresoNivel(n)
     pr.intentos = (pr.intentos ?? 0) + 1
     pr.mejorNotas = combinarMejorHistorico(pr.mejorNotas, notasCompletas)
@@ -424,6 +446,21 @@ export async function registrarExamenFinal(
       pr.notasHab = { ...notasHab }
       pr.attemptId = attemptId
       pr.ultimaFecha = ahora
+      if (ultimoBloque) {
+        const claveUlt = claveBloque(n, ultimoBloque)
+        const prB = (await db.progresoBloque.get(claveUlt)) ?? baseProgresoBloque(ultimoBloque, n)
+        if (prB.estado !== 'aprobado') {
+          prB.estado = 'aprobado'
+          prB.notas = notasCompletas
+          prB.notasAprobacion = notasCompletas
+          prB.mejorNotas = combinarMejorHistorico(prB.mejorNotas, notasCompletas)
+          prB.attemptId = attemptId
+          prB.ultimaFecha = ahora
+          prB.versionBloques = VERSION_BLOQUES
+          prB.intentos = Math.max(1, prB.intentos ?? 0)
+          await db.progresoBloque.put(prB)
+        }
+      }
     } else if (pr.estado !== 'aprobado') {
       pr.notaVocab = notaVocab
       pr.notaGramatica = notaGramatica

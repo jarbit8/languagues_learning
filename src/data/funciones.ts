@@ -51,7 +51,7 @@ export const funcionesA2: Record<number, string> = {
   20: 'hacer predicciones, promesas y decisiones espontáneas con will y might',
   21: 'explicar consecuencias y soluciones prácticas con primer condicional',
   22: 'hacer reclamos y pedir ayuda con cortesía en atención al cliente',
-  23: 'pedir información en la vida cotidiana en Canadá con preguntas indirectas',
+  23: 'pedir información en la vida cotidiana en EE.UU. y Canadá con preguntas indirectas',
   24: 'integrar tiempos verbales para hablar de tus metas personales y profesionales'
 }
 
@@ -60,17 +60,16 @@ export const funciones = funcionesA1
 export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
     1: 'Primeros pasos y familia (Sem 1 · 4 días)',
-    2: 'Personas, fechas y rutina (Sem 2 · 5 días)',
-    3: 'Casa, ropa y comida (Sem 3 · 5 días)',
-    4: 'Compras, ciudad, clima y salud (Sem 4 · 5 días)',
-    5: 'Hobbies, pasado, viajes y futuro (Sem 5 · 5 días)'
+    2: 'Personas, fechas, rutina y casa (Sem 2 · 5 días)',
+    3: 'Ropa, comida, ciudad y clima (Sem 3 · 5 días)',
+    4: 'Salud, hobbies, pasado y futuro (Sem 4 · 5 días)'
   },
   A2: {
-    1: 'Pasado y recuerdos (Sem 6 · 4 días)',
-    2: 'Anécdotas, vivienda y salud (Sem 7 · 5 días)',
-    3: 'Dinero, trabajo y Present Perfect (Sem 8 · 5 días)',
-    4: 'Experiencias, cultura y planes (Sem 9 · 5 días)',
-    5: 'Futuro, condicional y Canadá (Sem 10 · 5 días)'
+    1: 'Pasado, recuerdos y anécdotas (Sem 5 · 5 días)',
+    2: 'Celebraciones, vivienda y salud (Sem 6 · 4 días)',
+    3: 'Dinero, trabajo y Present Perfect (Sem 7 · 5 días)',
+    4: 'Experiencias, cultura y planes (Sem 8 · 5 días)',
+    5: 'Futuro, condicional y EE.UU./Canadá (Sem 9 · 5 días)'
   }
 }
 
@@ -79,14 +78,13 @@ export const nombresBloque = nombresBloquePorNivel.A1
 export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
     1: 'Verbo to be, números, edad, países, idiomas y familia (T1–T4)',
-    2: 'Descripciones, trabajos, fechas, años, hora y rutina Present Simple (T5–T9)',
-    3: 'There is/are, demostrativos, Present Continuous, some/any y would like (T10–T14)',
-    4: 'Precios, can, direcciones, clima y síntomas con have (T15–T19)',
-    5: 'Like + -ing, pronombres, Past Simple regular/irregular, going to y cierre A1 (T20–T24)'
+    2: 'Descripciones, trabajos, fechas/horas, rutina, there is/are y colores (T5–T11)',
+    3: 'Present Continuous, some/any, would like, precios, can, direcciones y clima (T12–T18)',
+    4: 'Síntomas con have, like + -ing, pronombres, Past Simple, going to y cierre A1 (T19–T24)'
   },
   A2: {
-    1: 'Past Simple consolidado, was/were, ago, irregulares y Past Continuous (T1–T4)',
-    2: 'When/while, conectores, comparativos, obligaciones y consejos (T5–T9)',
+    1: 'Past Simple, was/were, ago, irregulares, Past Continuous y when/while (T1–T5)',
+    2: 'Conectores narrativos, comparativos/superlativos, obligaciones y consejos (T6–T9)',
     3: 'Cuantificadores, habilidades, infinitivo/gerundio y Present Perfect (T10–T14)',
     4: 'Just/already/yet, for/since, Present Perfect vs Past y planes futuros (T15–T19)',
     5: 'Will/might, First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T20–T24)'
