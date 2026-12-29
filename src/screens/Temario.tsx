@@ -30,7 +30,6 @@ import {
   quitarPausa,
   getPlan,
   fijarInicio,
-  aplicarModoPlan,
   esModoSemanal,
   PLAN_POR_DEFECTO
 } from '../lib/plan'
@@ -157,35 +156,17 @@ export default function Temario() {
           </span>
         </div>
 
-        {/* Selector de ritmo (Semanal 11 sem vs Normal 2 días/tema) */}
-        <div className="grid grid-cols-2 gap-1.5 text-xs">
-          <button
-            onClick={() => void aplicarModoPlan('intensivo', nivel)}
-            className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
-              esSemanal
-                ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
-                : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
-            }`}
-          >
-            ⚡ Semanal (9 sem)
-            <span className="block text-[10px] font-normal opacity-80">29 dic → 28 feb · Sáb repaso · Dom ex.</span>
-          </button>
-          <button
-            onClick={() => void aplicarModoPlan('normal', nivel)}
-            className={`rounded-xl px-2.5 py-2 text-left ring-1 transition ${
-              !esSemanal
-                ? 'bg-indigo-600 font-bold text-white ring-indigo-600'
-                : 'bg-slate-50 text-slate-600 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-white/10'
-            }`}
-          >
-            📘 Normal
-            <span className="block text-[10px] font-normal opacity-80">2 días/tema · ritmo pausado</span>
-          </button>
+        {/* Plan único: Intensivo 9 semanas (29 dic → 28 feb) */}
+        <div className="rounded-xl bg-indigo-600 px-3 py-2 text-xs text-white">
+          <p className="font-bold">⚡ Plan Intensivo · 9 semanas (29 dic → 28 feb)</p>
+          <p className="mt-0.5 text-[11px] opacity-90">
+            L–V: vocabulario + gramática + práctica + examen en la noche · Sáb: repaso total · Dom: examen de bloque.
+          </p>
         </div>
 
         {esSemanal && (
           <p className="rounded-xl bg-slate-100 px-2.5 py-1.5 text-[11px] text-slate-600 dark:bg-slate-800/80 dark:text-slate-300">
-            ⏱️ <b>L–V (3 h inglés):</b> 35 m ex. frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m con tu mamá.
+            ⏱️ <b>Rutina L–V:</b> mañana examen frío del tema anterior · vocabulario completo + examen en la noche · gramática · conversación con IA y con tu mamá.
           </p>
         )}
 

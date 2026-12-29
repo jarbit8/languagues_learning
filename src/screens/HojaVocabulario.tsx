@@ -66,14 +66,15 @@ export default function HojaVocabulario({
     <div className="flex flex-col gap-4">
       <div className="flex flex-col gap-3 print:hidden">
         {volver}
-        <h1 className="text-2xl font-extrabold tracking-tight">Examen diario en papel</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight">Examen de vocabulario (noche)</h1>
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          Escribe a mano qué significa cada palabra. Mañana entras a Examen → Calificar la hoja y tocas las que
-          fallaste: las acertadas suben de estrella y las falladas vuelven a salir esa misma noche.
+          Escribe a mano qué significa cada palabra. Luego entras a Exámenes → Calificar la hoja y tocas las que
+          fallaste: las acertadas quedan listas hasta el repaso del sábado y las falladas vuelven a salir hasta que las
+          domines.
         </p>
         {palabras.length === 0 ? (
           <p className="tarjeta text-sm text-slate-500 dark:text-slate-400">
-            Hoy no hay palabras. Marca palabras nuevas o espera a que venzan tus repasos.
+            Hoy no hay palabras pendientes. Marca las palabras del tema de hoy para generar tu hoja.
           </p>
         ) : (
           <button onClick={() => void imprimir()} className="btn-primary">

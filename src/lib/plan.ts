@@ -262,26 +262,38 @@ export async function getPlan(nivel: NivelCurso = 'A1'): Promise<PlanEstudio> {
   const idA1 = idPlanDe('A1')
   const guardadoA1 = await db.plan.get(idA1)
   const planA1: PlanEstudio = guardadoA1
-    ? { ...guardadoA1, pausas: (guardadoA1.pausas ?? []).filter(laPusoElUsuario) }
+    ? {
+        ...guardadoA1,
+        diasPorTema: 1,
+        findesSoloVocab: true,
+        bloqueEnDiaTema: false,
+        pausas: (guardadoA1.pausas ?? []).filter(laPusoElUsuario)
+      }
     : PLAN_POR_DEFECTO
 
   if (nivel === 'A1') return planA1
 
-  // Para A2: si el usuario fijó un plan propio, se usa; si no, arranca automáticamente
-  // el siguiente día hábil tras terminar el Examen Final de A1 (lunes 1 de febrero de 2027).
+  // Para A2: si el usuario fijó un plan propio, se usa en modo intensivo; si no, arranca
+  // automáticamente el siguiente día hábil tras terminar el Examen Final de A1 (lun 25 ene 2027).
   const idA2 = idPlanDe(nivel)
   const guardadoA2 = await db.plan.get(idA2)
   if (guardadoA2) {
-    return { ...guardadoA2, pausas: (guardadoA2.pausas ?? []).filter(laPusoElUsuario) }
+    return {
+      ...guardadoA2,
+      diasPorTema: 1,
+      findesSoloVocab: true,
+      bloqueEnDiaTema: false,
+      pausas: (guardadoA2.pausas ?? []).filter(laPusoElUsuario)
+    }
   }
   const finA1 = fechasExamenFinal(planA1, 'A1').hasta
   const inicioA2 = siguienteHabil(planA1, finA1)
   return {
     id: idA2,
     fechaInicio: inicioA2,
-    diasPorTema: planA1.diasPorTema,
-    findesSoloVocab: planA1.findesSoloVocab,
-    bloqueEnDiaTema: planA1.bloqueEnDiaTema,
+    diasPorTema: 1,
+    findesSoloVocab: true,
+    bloqueEnDiaTema: false,
     pausas: planA1.pausas
   }
 }

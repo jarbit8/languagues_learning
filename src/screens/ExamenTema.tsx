@@ -4,6 +4,7 @@ import { db } from '../db'
 import type { NivelCurso, NotasBloque } from '../types'
 import { construirExamenTema, type ModoExamenTema } from '../lib/examenTema'
 import { listeningDeTema, readingDeTema, consignaDeTema, promptHablarExamen } from '../lib/examenHabilidades'
+import { registrarResultado } from '../lib/srs'
 import { evaluarTema, formatPct, nuevoAttemptId, porcentajeExacto, registrarExamenTema } from '../lib/progreso'
 import { reproducirDialogo, detener } from '../lib/listening'
 import ExamRunner from '../components/ExamRunner'
@@ -12,9 +13,10 @@ import { EvaluacionSpeakingExamen } from '../components/PasoSpeakingExamen'
 import { EscribirConsigna } from '../components/PasoWriting'
 import TextoLeible from '../components/TextoLeible'
 
-type Paso = 'gramatica' | 'listening' | 'reading' | 'writing' | 'speaking' | 'resultado'
+type Paso = 'vocab' | 'gramatica' | 'listening' | 'reading' | 'writing' | 'speaking' | 'resultado'
 
 const SIGUIENTE: Record<Exclude<Paso, 'resultado'>, Paso> = {
+  vocab: 'gramatica',
   gramatica: 'listening',
   listening: 'reading',
   reading: 'writing',
@@ -32,7 +34,7 @@ export default function ExamenTema({
   onSalir: () => void
 }) {
   const [modo] = useState<ModoExamenTema>('intensivo')
-  const [paso, setPaso] = useState<Paso>('gramatica')
+  const [paso, setPaso] = useState<Paso>('vocab')
   const [notas, setNotas] = useState<NotasBloque>({})
   const [enPreguntas, setEnPreguntas] = useState(false)
   const [aprobado, setAprobado] = useState(false)
@@ -55,6 +57,21 @@ export default function ExamenTema({
       return
     }
     setPaso(SIGUIENTE[seccion])
+  }
+
+  if (paso === 'vocab') {
+    return (
+      <ExamRunner
+        key={paso}
+        preguntas={examen.vocab}
+        etiqueta={`${nivel} · Tema ${tema} · Vocabulario`}
+        tiempoSegundos={examen.vocab.length * 20}
+        onAnswer={(p, ok) => {
+          if (p.palabraId) void registrarResultado(p.palabraId, ok)
+        }}
+        onFinish={(aciertos, total) => guardarNota('vocab', porcentajeExacto(aciertos, total))}
+      />
+    )
   }
 
   if (paso === 'gramatica') {
@@ -182,6 +199,7 @@ export default function ExamenTema({
 
   const { promedioHabilidades } = evaluarTema(notas)
   const FILAS: [string, number | undefined, number][] = [
+    ['Vocabulario (mín. 80%)', notas.vocab, 80],
     ['Gramática (mín. 80%)', notas.gramatica, 80],
     ['Listening (mín. 60%)', notas.listening, 60],
     ['Reading (mín. 60%)', notas.reading, 60],
@@ -200,7 +218,7 @@ export default function ExamenTema({
         <span className="text-center text-sm text-slate-500 dark:text-slate-400">
           {aprobado
             ? 'Tema siguiente desbloqueado'
-            : 'Necesitas 80% en gramática, mínimo 60% en cada destreza y 75% de promedio en destrezas'}
+            : 'Necesitas 80% en vocabulario y gramática, mínimo 60% en cada destreza y 75% de promedio en destrezas'}
         </span>
       </div>
       <div className="tarjeta grid grid-cols-2 gap-3 text-center text-sm">

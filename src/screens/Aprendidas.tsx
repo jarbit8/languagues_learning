@@ -12,31 +12,26 @@ const CLASE: Record<EstadoPalabra, string> = {
   nueva: 'bg-slate-100 text-slate-500 dark:bg-slate-700 dark:text-slate-300',
   marcada: 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-200',
   fallada: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-200',
-  aprendida: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-200',
+  aprendida: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-200',
   dominada: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-200'
 }
 
 const TEXTO: Record<EstadoPalabra, string> = {
   nueva: 'nueva',
-  marcada: '📌 marcada',
-  fallada: '❌ fallada',
-  aprendida: 'aprendida',
-  dominada: '🏆 dominada'
+  marcada: '📌 vista hoy',
+  fallada: '❌ por repasar',
+  aprendida: '✅ lista',
+  dominada: '✅ lista'
 }
 
 function insignia(p: PalabraEstado) {
-  const caja = Number.isFinite(p.cajaSRS) ? Math.min(5, Math.max(1, p.cajaSRS)) : 1
-  const texto = p.estado === 'aprendida' ? `${'⭐'.repeat(caja)} aprendida` : TEXTO[p.estado]
-  return { texto, clase: CLASE[p.estado] }
+  return { texto: TEXTO[p.estado], clase: CLASE[p.estado] }
 }
 
 function cuando(p: PalabraEstado): string {
-  if (p.estado === 'dominada') return 'memoria de largo plazo ✓'
-  if (p.proximoRepaso === undefined) return ''
-  const dias = Math.round((p.proximoRepaso - new Date().setHours(0, 0, 0, 0)) / 86400000)
-  if (dias <= 0) return 'toca hoy'
-  if (dias === 1) return 'vuelve mañana'
-  return `vuelve en ${dias} días`
+  if (p.estado === 'fallada') return 'sale en tu examen'
+  if (p.estado === 'marcada') return 'examen en la noche'
+  return 'repaso el sábado'
 }
 
 export default function Aprendidas() {
@@ -70,7 +65,9 @@ export default function Aprendidas() {
     .filter((t) => t.conceptos.length > 0)
 
   const total = temas.reduce((n, t) => n + t.conceptos.length, 0)
-  const dominadas = palabras.filter((p) => p.estado === 'dominada' && existeConcepto(p.id)).length
+  const listas = palabras.filter(
+    (p) => (p.estado === 'aprendida' || p.estado === 'dominada') && existeConcepto(p.id)
+  ).length
   // Se excluyen tarjetas con elipsis ("I'm … years old") porque `normaliza` no elimina `…`
   // y serían imposibles de escribir exactamente en un teclado.
   const elegiblesProduccion = palabras.filter((p) => {
@@ -124,7 +121,7 @@ export default function Aprendidas() {
             <span className="text-5xl">{pct >= 80 ? '🔥' : pct >= 60 ? '👍' : '💪'}</span>
             <span className="text-5xl font-black">{pct}%</span>
             <span className="text-sm text-slate-500 dark:text-slate-400">
-              {resProduccion.aciertos} de {resProduccion.total} producidas en inglés (práctica libre, no penaliza tu SRS)
+              {resProduccion.aciertos} de {resProduccion.total} producidas en inglés (práctica libre)
             </span>
           </div>
           <button onClick={iniciarProduccionActiva} className="btn-primary">
@@ -169,8 +166,8 @@ export default function Aprendidas() {
           <p className="text-[11px] uppercase tracking-wide text-slate-400">marcadas</p>
         </div>
         <div>
-          <p className="text-xl font-black">{dominadas}</p>
-          <p className="text-[11px] uppercase tracking-wide text-slate-400">dominadas</p>
+          <p className="text-xl font-black">{listas}</p>
+          <p className="text-[11px] uppercase tracking-wide text-slate-400">listas</p>
         </div>
         <div>
           <p className="text-xl font-black">{errores.filter((e) => !e.dominado).length}</p>
@@ -184,7 +181,7 @@ export default function Aprendidas() {
           <p className="text-xs text-slate-500 dark:text-slate-400">
             Los exámenes oficiales siguen siendo siempre Inglés → Español. Esta tanda rápida de {tamTanda}{' '}
             {tamTanda === 1 ? 'palabra' : 'palabras'} entrena el músculo inverso para que no te quedes en blanco al
-            hablar o escribir (prioriza tus palabras más flojas, sin bajar estrellas).
+            hablar o escribir (prioriza tus palabras por repasar).
           </p>
           <button onClick={iniciarProduccionActiva} className="btn-primary">
             ⚡ Practicar {tamTanda} {tamTanda === 1 ? 'palabra' : 'palabras'} (ES → EN)

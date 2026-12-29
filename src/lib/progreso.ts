@@ -113,7 +113,8 @@ export async function estadoExamenTema(tema: number, nivel?: NivelCurso): Promis
   const desbloqueado = await nivelDesbloqueado(n)
   const resumen = await resumenVocabTema(tema, n)
   const pr = await db.progresoTema.get(claveTema(n, tema))
-  const minimoVocab = Math.min(10, resumen.total)
+  // Exige ver y marcar TODAS las palabras del tema + completar la gramática.
+  const minimoVocab = resumen.total
   const faltaGramatica = !pr?.gramaticaCompletada
   const faltaVocab = resumen.aprendidas < minimoVocab
   return {
@@ -129,19 +130,26 @@ export async function estadoExamenTema(tema: number, nivel?: NivelCurso): Promis
 // --- Reglas únicas de calificación sin redondeo tramposo (DB === UI) ---
 
 export function evaluarTema(notas: NotasBloque) {
+  const v = notas.vocab
   const g = notas.gramatica
   const l = notas.listening
   const r = notas.reading
   const w = notas.writing
   const s = notas.speaking
   const completas =
-    g !== undefined && l !== undefined && r !== undefined && w !== undefined && s !== undefined
+    v !== undefined &&
+    g !== undefined &&
+    l !== undefined &&
+    r !== undefined &&
+    w !== undefined &&
+    s !== undefined
   const promedioExacto = completas ? (l + r + w + s) / 4 : 0
-  const notaExacta = completas ? (g + l + r + w + s) / 5 : 0
+  const notaExacta = completas ? (v + g + l + r + w + s) / 6 : 0
   const promedioHabilidades = Math.round(promedioExacto * 100) / 100
   const nota = Math.round(notaExacta * 100) / 100
   const aprobado =
     completas &&
+    v >= 80 &&
     g >= 80 &&
     l >= 60 &&
     r >= 60 &&
@@ -276,6 +284,8 @@ export async function mapaTemas(nivel?: NivelCurso): Promise<{ tema: number; est
 export interface EstadoExamenBloque {
   disponible: boolean
   temasFaltantes: number[]
+  vocabFaltantes: number
+  vocabTotal: number
 }
 
 export async function estadoExamenBloque(
@@ -283,13 +293,23 @@ export async function estadoExamenBloque(
   nivel?: NivelCurso
 ): Promise<EstadoExamenBloque> {
   const n = nivel ?? (await nivelEnCurso())
-  if (!(await nivelDesbloqueado(n))) {
-    return { disponible: false, temasFaltantes: temasDeBloque(bloque, n) }
-  }
   const temas = temasDeBloque(bloque, n)
+  const idsBloque = temas.flatMap((t) => (getVocabPack(t, n)?.conceptos ?? []).map((c) => c.id))
+  const vocabTotal = idsBloque.length
+  if (!(await nivelDesbloqueado(n))) {
+    return { disponible: false, temasFaltantes: temas, vocabFaltantes: vocabTotal, vocabTotal }
+  }
   const progresos = await db.progresoTema.bulkGet(temas.map((t) => claveTema(n, t)))
   const temasFaltantes = temas.filter((_, i) => progresos[i]?.estado !== 'aprobado')
-  return { disponible: temasFaltantes.length === 0, temasFaltantes }
+  const estadosVocab = await db.palabras.bulkGet(idsBloque)
+  const marcadas = estadosVocab.filter((e) => e && !e.descartada && e.estado !== 'nueva').length
+  const vocabFaltantes = Math.max(0, vocabTotal - marcadas)
+  return {
+    disponible: temasFaltantes.length === 0 && vocabFaltantes === 0,
+    temasFaltantes,
+    vocabFaltantes,
+    vocabTotal
+  }
 }
 
 function baseProgresoBloque(bloque: number, nivel: NivelCurso): ProgresoBloque {

@@ -152,11 +152,11 @@ export default function Examen() {
       >
         <span className="icono-tile">🖨️</span>
         <div className="flex-1">
-          <p className="font-semibold">Examen diario</p>
+          <p className="font-semibold">Examen de vocabulario (noche)</p>
           <p className="text-sm text-slate-500 dark:text-slate-400">
             {info.pendientes > 0
-              ? `${info.pendientes} ${info.pendientes === 1 ? 'palabra' : 'palabras'} · en papel, y al día siguiente marcas las que fallaste`
-              : 'Nada por hoy. Marca palabras nuevas o espera a que venzan tus repasos.'}
+              ? `${info.pendientes} ${info.pendientes === 1 ? 'palabra' : 'palabras'} · en papel; las acertadas quedan listas hasta el sábado`
+              : 'Nada pendiente hoy. Marca las palabras del tema para generar tu hoja de la noche.'}
           </p>
         </div>
         <span className="text-slate-400">›</span>
@@ -176,14 +176,14 @@ export default function Examen() {
           </p>
           {gt.disponible ? (
             <p className="text-sm text-emerald-600 dark:text-emerald-400">
-              Disponible · 5 secciones · 80% gramática, mín. 60% cada destreza, 75% promedio
+              Disponible · 6 secciones · 80% vocab y gramática, mín. 60% cada destreza, 75% promedio
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
               Falta:{' '}
               {[
-                gt.faltaGramatica && 'terminar la gramática del tema',
-                gt.faltaVocab && `marcar al menos ${gt.minimoVocab} palabras (${gt.aprendidas}/${gt.minimoVocab})`
+                gt.faltaVocab && `marcar todo el vocabulario del tema (${gt.aprendidas}/${gt.total})`,
+                gt.faltaGramatica && 'terminar la gramática del tema'
               ]
                 .filter(Boolean)
                 .join(' y ')}
@@ -209,7 +209,12 @@ export default function Examen() {
             </p>
           ) : (
             <p className="text-sm text-slate-500 dark:text-slate-400">
-              Faltan temas: {gb.temasFaltantes.join(', ')}
+              {[
+                gb.temasFaltantes.length > 0 && `Faltan temas: ${gb.temasFaltantes.join(', ')}`,
+                gb.vocabFaltantes > 0 && `Faltan ${gb.vocabFaltantes} palabras del bloque por marcar`
+              ]
+                .filter(Boolean)
+                .join(' · ')}
             </p>
           )}
         </div>

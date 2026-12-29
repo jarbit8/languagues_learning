@@ -80,7 +80,7 @@ export default function Inicio() {
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
           <p className="font-bold">🚀 Tu plan arranca el {fechaConDia(data.plan.fechaInicio)}</p>
           <p className="mt-0.5 opacity-90">
-            Rutina diaria (3 h): 35 m examen frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m con tu mamá.
+            Rutina diaria: vocabulario completo + examen en la noche · mañana examen del tema · gramática · conversación con IA y con tu mamá.
           </p>
         </div>
       )}
@@ -141,7 +141,7 @@ export default function Inicio() {
 
       {data.estadoPlan.modoHoy === 'tema' && data.semanal && (
         <div className="rounded-2xl bg-slate-100/90 px-3 py-2 text-[11px] text-slate-600 dark:bg-slate-800/70 dark:text-slate-300">
-          ⏱️ <b>Hoy (3 h):</b> 35 m ex. frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m con tu mamá.
+          ⏱️ <b>Hoy:</b> examen frío del tema anterior · vocabulario completo + examen en la noche · gramática · conversación con IA y con tu mamá.
         </div>
       )}
 
@@ -212,12 +212,12 @@ export default function Inicio() {
           📝
         </span>
         <div className="flex-1">
-          <p className="font-bold">Examen diario</p>
+          <p className="font-bold">Examen de vocabulario (noche)</p>
           <p className="text-sm text-slate-500 dark:text-slate-400">
             {data.hoja
               ? `✏️ Califica la hoja del ${nombreDeHoja(data.hoja.fecha)}`
-              : `${data.hoy > 0 ? `${data.hoy} palabras nuevas` : 'Solo repasos'}${
-                  data.repasos > 0 ? ` · ${data.repasos} repasos vencidos` : ''
+              : `${data.hoy > 0 ? `${data.hoy} palabras vistas hoy` : 'Sin palabras nuevas hoy'}${
+                  data.repasos > 0 ? ` · ${data.repasos} por repasar` : ''
                 }`}
           </p>
         </div>
