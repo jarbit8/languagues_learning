@@ -289,7 +289,7 @@
       "id": "a1-t02-035",
       "es": "sesenta",
       "texto": "sixty",
-      "ejemplo": "My phone number has a sixty.",
+      "ejemplo": "He is sixty years old.",
       "pron": "SIKS-ti",
       "ipa": "/ˈsɪksti/"
     },
@@ -323,7 +323,7 @@
       "es": "mil",
       "pron": "ZAU-send",
       "ipa": "/ˈθaʊzənd/",
-      "ejemplo": "Two thousand is a number."
+      "ejemplo": "The number is two thousand."
     },
     {
       "id": "a1-t02-040",
@@ -331,7 +331,7 @@
       "es": "millón",
       "pron": "MIL-ien",
       "ipa": "/ˈmɪljən/",
-      "ejemplo": "One million is a number."
+      "ejemplo": "The number is one million."
     }
   ]
 }

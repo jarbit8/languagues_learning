@@ -17,6 +17,7 @@ import ExamenBloque from './ExamenBloque'
 import ExamenTema from './ExamenTema'
 import ExamenFinal from './ExamenFinal'
 import HojaVocabulario from './HojaVocabulario'
+import HojaTemaPapel from './HojaTemaPapel'
 import CalificarHoja from './CalificarHoja'
 import { hojaPendiente, nombreDeHoja } from '../lib/hojaVocab'
 
@@ -26,6 +27,7 @@ type Vista =
   | { modo: 'bloque'; bloque: number; nivel: NivelCurso }
   | { modo: 'final'; nivel: NivelCurso }
   | { modo: 'papel' }
+  | { modo: 'tema_papel'; tema: number; nivel: NivelCurso }
   | { modo: 'calificar'; hoja: HojaVocab }
   | { modo: 'fin'; titulo: string; aciertos: number; total: number; nota?: string }
 
@@ -63,6 +65,16 @@ export default function Examen() {
       <HojaVocabulario
         onSalir={() => setVista({ modo: 'hub' })}
         onCalificar={(hoja) => setVista({ modo: 'calificar', hoja })}
+      />
+    )
+  }
+
+  if (vista.modo === 'tema_papel') {
+    return (
+      <HojaTemaPapel
+        tema={vista.tema}
+        nivel={vista.nivel}
+        onSalir={() => setVista({ modo: 'hub' })}
       />
     )
   }
@@ -189,6 +201,20 @@ export default function Examen() {
                 .join(' y ')}
             </p>
           )}
+        </div>
+        <span className="text-slate-400">›</span>
+      </button>
+
+      <button
+        onClick={() => setVista({ modo: 'tema_papel', tema: info.tema, nivel: info.nivel })}
+        className="tarjeta flex items-center gap-3 text-left"
+      >
+        <span className="icono-tile">🖨️</span>
+        <div className="flex-1">
+          <p className="font-semibold">Imprimir tema {info.tema} en papel ({info.nivel})</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Modo Práctica o Examen: vocabulario, gramática, reading, writing y hoja de soluciones
+          </p>
         </div>
         <span className="text-slate-400">›</span>
       </button>
