@@ -330,7 +330,7 @@ export default function Temario() {
                 <div className="flex-1">
                   <p className="font-semibold leading-snug">Repaso semanal bloque {bloque} (3 h) ›</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Temas {temas[0]}–{temas.at(-1)} · SRS, gramática acumulativa, L/R extra, errores y roleplay
+                    Temas {temas[0]}–{temas.at(-1)} · vocabulario, gramática acumulativa, L/R extra, errores y roleplay
                   </p>
                 </div>
                 <span className="text-[11px] font-semibold text-sky-600 dark:text-sky-400">

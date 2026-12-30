@@ -98,7 +98,7 @@ export default function Inicio() {
         >
           <p className="font-bold">📚 Sábado · Repaso Semanal Bloque {data.estadoPlan.bloqueHoy} (3 h) ›</p>
           <p className="opacity-90">
-            Toca aquí para abrir tu sesión guiada: examen frío, SRS ES → EN, gramática acumulativa, L/R extra, errores y roleplay.
+            Toca aquí para abrir tu sesión guiada: examen frío, vocabulario ES → EN, gramática acumulativa, L/R extra, errores y roleplay.
           </p>
         </Link>
       )}
@@ -134,7 +134,7 @@ export default function Inicio() {
         <div className="tarjeta border border-sky-300/70 bg-sky-50 text-xs text-sky-900 dark:border-sky-500/30 dark:bg-sky-950/30 dark:text-sky-200">
           <p className="font-bold">📚 Fin de semana · Vocabulario y respiro</p>
           <p className="mt-0.5 opacity-90">
-            Barre repasos SRS, practica ES → EN en Aprendido y repasa tu cuaderno de errores antes del siguiente bloque.
+            Repasa tu vocabulario del bloque, practica ES → EN en Aprendido y revisa tu cuaderno de errores antes del siguiente bloque.
           </p>
         </div>
       )}
@@ -234,7 +234,7 @@ export default function Inicio() {
         <div className="flex-1">
           <p className="font-bold">Repaso semanal (sábados)</p>
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Sesión guiada de 3 h: SRS, gramática acumulativa, L/R extra, errores y roleplay
+            Sesión guiada de 3 h: vocabulario del bloque, gramática acumulativa, L/R extra, errores y roleplay
           </p>
         </div>
         <span className="text-slate-400">›</span>

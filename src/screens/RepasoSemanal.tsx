@@ -50,7 +50,7 @@ type VistaActiva =
 
 const PASOS_SABADO = [
   { id: 'frio', titulo: '1. Examen frío del último tema', mins: 35 },
-  { id: 'srs', titulo: '2. Vocabulario SRS y producción ES → EN', mins: 30 },
+  { id: 'srs', titulo: '2. Vocabulario del bloque y producción ES → EN', mins: 30 },
   { id: 'gram', titulo: '3. Gramática acumulativa del bloque', mins: 30 },
   { id: 'lr', titulo: '4. Listening y Reading extra inéditos', mins: 25 },
   { id: 'err', titulo: '5. Writing y cuaderno de errores', mins: 30 },
@@ -137,7 +137,7 @@ export default function RepasoSemanal() {
           <span className="text-5xl">{pct >= 80 ? '🔥' : pct >= 60 ? '👍' : '💪'}</span>
           <span className="text-5xl font-black">{formatPct(pct)}</span>
           <span className="text-sm text-slate-500 dark:text-slate-400">
-            {vista.aciertos} de {vista.total} correctas · práctica de repaso (no penaliza tu SRS)
+            {vista.aciertos} de {vista.total} correctas · práctica de repaso semanal
           </span>
         </div>
         <button onClick={() => setVista(null)} className="btn-primary">
@@ -425,7 +425,7 @@ export default function RepasoSemanal() {
             onChange={() => marcarPaso('srs')}
             className="h-4 w-4"
           />
-          <span className="flex-1">2. Vocabulario SRS y producción activa</span>
+          <span className="flex-1">2. Vocabulario del bloque y producción activa</span>
           <span className="text-xs font-semibold text-slate-400">30 min</span>
         </label>
         <p className="text-xs text-slate-500 dark:text-slate-400">
@@ -440,7 +440,7 @@ export default function RepasoSemanal() {
             to="/examen"
             className="btn bg-slate-100 text-xs font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
           >
-            🖨️ Hoja SRS
+            🖨️ Hoja de vocabulario
           </Link>
         </div>
       </div>
