@@ -160,11 +160,11 @@ for (const [nivel, dir] of [['A1', join(DATA, 'gramatica')], ['A2', join(DATA, '
 
 // === 3. Cero solapamiento entre Tema, Bloque y Final (Plan 2027: A1 4 bloques, A2 5 bloques) ===
 const BLOQUES_POR_NIVEL = {
-  A1: [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10, 11, 12], [13, 14, 15, 16, 17, 18, 19], [20, 21, 22, 23, 24]],
+  A1: [[1, 2, 3, 4], [5, 6, 7, 8, 9, 10, 11], [12, 13, 14, 15, 16, 17, 18], [19, 20, 21, 22, 23, 24]],
   A2: [[1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14], [15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
 }
 const JORNADAS_POR_NIVEL = {
-  A1: [5, 5, 5, 5],
+  A1: [4, 5, 5, 5],
   A2: [4, 5, 5, 5, 5]
 }
 const FINAL_L = new Set([2, 6, 10, 14, 18, 22])
@@ -257,7 +257,7 @@ const diaMas = (t, n = 1) => {
   d.setHours(0, 0, 0, 0)
   return d.getTime()
 }
-const pausasVerano = new Set([dLocal(2027, 2, 2)])
+const pausasVerano = new Set([dLocal(2027, 1, 8), dLocal(2027, 2, 2)])
 const esHabil = (t) => {
   const dow = new Date(t).getDay()
   return !pausasVerano.has(t) && dow !== 0 && dow !== 6
@@ -305,12 +305,17 @@ if (iso(inicioA2) !== '2027-02-01') fail('calendario', `Inicio A2 dio ${iso(inic
 if (iso(calA2.bloques[1].examen) !== '2027-02-07') fail('calendario', `A2 Ex B1 dio ${iso(calA2.bloques[1].examen)}, esperado 2027-02-07`)
 if (iso(calA2.final) !== '2027-03-07') fail('calendario', `Final A2 dio ${iso(calA2.final)}, esperado 2027-03-07`)
 
-// Simulación exacta B1 UCSP (8 mar → 20 jun 2027, pausa 2–10 may, 69 sesiones).
+// Simulación exacta B1 UCSP (lun 8 mar libre → mar 9 mar → dom 20 jun 2027, break 2–10 may, 68 sesiones).
+const b1LibreMar = dLocal(2027, 3, 8)
 const b1PausaDesde = dLocal(2027, 5, 2)
 const b1PausaHasta = dLocal(2027, 5, 10)
-const libreB1 = (t) => (t >= b1PausaDesde && t <= b1PausaHasta ? diaMas(b1PausaHasta) : t)
+const libreB1 = (t) => {
+  if (t === b1LibreMar) return diaMas(t)
+  if (t >= b1PausaDesde && t <= b1PausaHasta) return diaMas(b1PausaHasta)
+  return t
+}
 const bloquesB1 = [[1,2,3,4,5],[6,7,8,9,10],[11,12,13,14,15],[16,17,18,19,20],[21,22,23,24]]
-const sesB1 = [3,3,3,3,3, 3,3,3,3,3, 3,3,3,3,2, 3,3,3,3,3, 3,3,2,2]
+const sesB1 = [3,3,3,3,2, 3,3,3,3,3, 3,3,3,3,2, 3,3,3,3,3, 3,3,2,2]
 let curB1 = dLocal(2027, 3, 8)
 const examB1 = {}
 let totalSesB1 = 0
@@ -331,7 +336,8 @@ bloquesB1.forEach((lista, bi) => {
   examB1[bi + 1] = diaMas(sab)
   curB1 = diaMas(sab, 2)
 })
-if (totalSesB1 !== 69) fail('calendario', `B1 sesiones dio ${totalSesB1}, esperado 69`)
+if (totalSesB1 !== 68) fail('calendario', `B1 sesiones dio ${totalSesB1}, esperado 68`)
+if (iso(examB1[1]) !== '2027-03-28') fail('calendario', `B1 Ex B1 dio ${iso(examB1[1])}, esperado 2027-03-28`)
 if (iso(examB1[3]) !== '2027-05-16') fail('calendario', `B1 Ex B3 dio ${iso(examB1[3])}, esperado 2027-05-16`)
 if (iso(examB1[5]) !== '2027-06-20') fail('calendario', `Final B1 dio ${iso(examB1[5])}, esperado 2027-06-20`)
 

@@ -60,10 +60,10 @@ export const funciones = funcionesA1
 
 export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Primeros pasos, familia y descripciones (Sem 1 · 5 días)',
-    2: 'Trabajos, fechas, rutina, casa y ropa (Sem 2 · 5 días)',
-    3: 'Comida, compras, ciudad, clima y salud (Sem 3 · 5 días)',
-    4: 'Hobbies, universidad, pasado y futuro (Sem 4 · 5 días)'
+    1: 'Primeros pasos y familia (Sem 1 · 4 días · vie 8 ene libre)',
+    2: 'Personas, fechas, rutina y casa (Sem 2 · 5 días)',
+    3: 'Ropa, comida, ciudad y clima (Sem 3 · 5 días)',
+    4: 'Salud, hobbies, pasado y futuro (Sem 4 · 5 días)'
   },
   A2: {
     1: 'Pasado simple, recuerdos e imprevistos (Sem 5 · 4 días · 2 feb 🎂 libre)',
@@ -79,10 +79,10 @@ export const nombresBloque = nombresBloquePorNivel.A1
 
 export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Verbo to be, números, edad, países, familia y descripciones (T1–T5)',
-    2: 'Trabajos, fechas/horas, rutina, there is/are, colores y Present Continuous (T6–T12)',
-    3: 'Some/any, would like, precios, can, direcciones, clima y síntomas con have (T13–T19)',
-    4: 'Like + -ing, pronombres, Past Simple regular/irregular, going to y cierre A1 (T20–T24)'
+    1: 'Verbo to be, números, edad, países, idiomas y familia (T1–T4)',
+    2: 'Descripciones, trabajos, fechas/horas, rutina, there is/are y colores (T5–T11)',
+    3: 'Present Continuous, some/any, would like, precios, can, direcciones y clima (T12–T18)',
+    4: 'Síntomas con have, like + -ing, pronombres, Past Simple, going to y cierre A1 (T19–T24)'
   },
   A2: {
     1: 'Past Simple, was/were, ago, irregulares y Past Continuous (T1–T4)',

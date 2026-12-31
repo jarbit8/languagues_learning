@@ -7,17 +7,20 @@ export const esSemestre = (nivel: NivelCurso): nivel is 'B1' => nivel === 'B1'
 const fecha = (mes: number, dia: number) => new Date(2027, mes - 1, dia).getTime()
 
 // Plan universitario UCSP 2027 para B1:
-//   - Arranca lunes 8 de marzo de 2027 (día hábil siguiente al Final A2 del dom 7 mar)
+//   - Semana 1 de 4 días: lun 8 mar libre (sin tema) → arranca contenido mar 9 mar 2027
 //   - Break parciales UCSP: domingo 2 de mayo → lunes 10 de mayo de 2027 (inclusive)
-//   - 5 bloques (T1–5, T6–10, T11–15, T16–20, T21–24) en 69 sesiones L–V de 60 min:
-//       * B1 (T1–5 · 15 ses):  lun 8 mar → vie 26 mar · Sáb 27 Repaso · Dom 28 mar Ex. B1
+//   - 5 bloques (T1–5, T6–10, T11–15, T16–20, T21–24) en 68 sesiones L–V de 60 min:
+//       * B1 (T1–5 · 14 ses):  lun 8 mar libre · mar 9 mar → vie 26 mar · Sáb 27 Repaso · Dom 28 mar Ex. B1
 //       * B2 (T6–10 · 15 ses): lun 29 mar → vie 16 abr · Sáb 17 Repaso · Dom 18 abr Ex. B2
 //       * B3 (T11–15 · 14 ses): lun 19 abr → vie 30 abr · ⏸ 2–10 may · mar 11 → vie 14 may · Sáb 15 · Dom 16 may Ex. B3
 //       * B4 (T16–20 · 15 ses): lun 17 may → vie 4 jun · Sáb 5 Repaso · Dom 6 jun Ex. B4
 //       * B5 (T21–24 · 10 ses): lun 7 jun → vie 18 jun · Sáb 19 Repaso · Dom 20 jun 🏆 FINAL B1 (integrado con B5)
 export const PLAN_B1_2027 = {
   inicio: fecha(3, 8),
-  pausas: [{ desde: fecha(5, 2), hasta: fecha(5, 10), motivo: 'Break parciales UCSP' }] as PausaPlan[],
+  pausas: [
+    { desde: fecha(3, 8), hasta: fecha(3, 8), motivo: 'Sin tema · Sem 1 B1 de 4 días' },
+    { desde: fecha(5, 2), hasta: fecha(5, 10), motivo: 'Break parciales UCSP' }
+  ] as PausaPlan[],
   minutos: 60,
   bloques: [
     [1, 2, 3, 4, 5],
@@ -27,14 +30,14 @@ export const PLAN_B1_2027 = {
     [21, 22, 23, 24]
   ],
   sesiones: [
-    3, 3, 3, 3, 3, // B1 (15)
+    3, 3, 3, 3, 2, // B1 (14: Sem 1 de 4 días sin lun 8 mar + 2 semanas de 5 días)
     3, 3, 3, 3, 3, // B2 (15)
     3, 3, 3, 3, 2, // B3 (14: 10 antes de parciales + 4 después del 10 may)
     3, 3, 3, 3, 3, // B4 (15)
     3, 3, 2, 2     // B5 (10 → cierra dom 20 jun)
   ],
   nombresBloque: {
-    1: 'Campus y cambios de rutina (3 sem · 8–28 mar)',
+    1: 'Campus y cambios de rutina (9–28 mar · lun 8 libre)',
     2: 'Viajes, alojamiento y servicios (3 sem · 29 mar–18 abr)',
     3: 'Trabajo en equipo y proyectos (19 abr–16 may · break parciales)',
     4: 'Historias, noticias y decisiones (3 sem · 17 may–6 jun)',

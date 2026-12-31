@@ -20,7 +20,7 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 //       Dom 20 jun = Final B1 (integrado con B5).
 
 export const ID_PLAN = 'a1'
-export const VERSION_PLAN = 5
+export const VERSION_PLAN = 6
 
 // Arranque definitivo del plan 2027: lunes 4 de enero de 2027.
 export const INICIO_A1 = new Date(2027, 0, 4).getTime()
@@ -28,8 +28,9 @@ export const INICIO_A1 = new Date(2027, 0, 4).getTime()
 export const DIAS_POR_TEMA = 1
 export const DIAS_FINAL = 2
 
-// Único día libre en verano: martes 2 de febrero de 2027 (Cumpleaños 🎂).
+// Días sin tema en verano (1ra semana de 4 días en A1 y A2): vie 8 ene + mar 2 feb (Cumpleaños 🎂).
 export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
+  { desde: new Date(2027, 0, 8).getTime(), hasta: new Date(2027, 0, 8).getTime(), motivo: 'Sin tema · cierre Sem 1 A1' },
   { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
 ]
 

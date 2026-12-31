@@ -129,7 +129,7 @@ export default function Temario() {
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
           {semestreB1 ? (
             <>
-              📅 <b>Plan B1 2027 establecido (UCSP):</b> arranca el <b>lun 8 mar</b> con <b>60 min L–V</b>, pausa de parciales{' '}
+              📅 <b>Plan B1 2027 establecido (UCSP):</b> lun 8 mar libre · arranca temas el <b>mar 9 mar</b> con <b>60 min L–V</b>, break parciales{' '}
               <b>2–10 may</b> y Final B1 el <b>dom 20 jun 2027</b>. El contenido completo de B1 se pulirá al cerrar A2.
             </>
           ) : (
@@ -175,9 +175,9 @@ export default function Temario() {
         {/* Resumen del Plan 2027 */}
         {semestreB1 ? (
           <div className="rounded-xl bg-indigo-700 px-3 py-2.5 text-xs text-white">
-            <p className="font-bold">🎓 Plan Universitario B1 · 8 mar → 20 jun 2027</p>
+            <p className="font-bold">🎓 Plan Universitario B1 · 9 mar → 20 jun 2027 (lun 8 mar libre)</p>
             <p className="mt-0.5 text-[11px] opacity-90">
-              {PLAN_B1_2027.minutos} min L–V ({estado.totalDias} sesiones) · break parciales UCSP 2–10 may · Sáb repaso (60 min) · Dom examen al cierre de cada bloque.
+              {PLAN_B1_2027.minutos} min L–V ({estado.totalDias} sesiones · 1ra sem 4 días) · break parciales UCSP 2–10 may · Sáb repaso (60 min) · Dom examen.
             </p>
             <details className="mt-2 text-[11px]">
               <summary className="cursor-pointer font-bold">Ver las {estado.totalDias} sesiones día por día</summary>
@@ -192,9 +192,9 @@ export default function Temario() {
           </div>
         ) : (
           <div className="rounded-xl bg-indigo-600 px-3 py-2 text-xs text-white">
-            <p className="font-bold">⚡ Plan Verano 2027 · 9 semanas (4 ene → 7 mar · 🎂 2 feb libre)</p>
+            <p className="font-bold">⚡ Plan Verano 2027 · 9 semanas (4 ene → 7 mar)</p>
             <p className="mt-0.5 text-[11px] opacity-90">
-              A1: 4 sem (4–31 ene) · A2: 5 sem (1 feb–7 mar, mar 2 feb libre) · Sáb repaso · Dom examen.
+              1ra semana de 4 días en cada nivel: vie 8 ene (A1) y 🎂 mar 2 feb (A2) sin tema · Sáb repaso · Dom examen.
             </p>
           </div>
         )}
