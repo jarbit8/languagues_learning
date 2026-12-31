@@ -8,6 +8,7 @@ import type { ErrorPropio, NivelCurso } from '../types'
 export function vocabularioDesbloqueado(tema: number, nivel: NivelCurso = 'A1'): string {
   const pack = getVocabPack(tema, nivel)
   const palabrasTema = (pack?.conceptos ?? []).map((c) => c.texto)
+  if (nivel === 'B1') return `Nivel A1–A2 dominado. Vocabulario activo B1 del tema ${tema}: ${palabrasTema.join(', ')}`
   const prefijo =
     nivel === 'A2'
       ? `Nivel A1 completo ya dominado${tema > 1 ? ` + A2 T1–T${tema - 1}` : ''}. Vocabulario activo del tema ${tema}: `
@@ -73,7 +74,12 @@ export function construirSystemPrompt(
   nivel: NivelCurso = 'A1',
   errores?: ErrorPropio[]
 ): string {
-  const limiteFrase = nivel === 'A2' ? 'Frases naturales A2 (máx 14 palabras)' : 'Frases cortas A1 (máx 9 palabras)'
+  const limiteFrase =
+    nivel === 'B1'
+      ? 'Pide narraciones conectadas, un ejemplo y una justificación (B1)'
+      : nivel === 'A2'
+        ? 'Frases naturales A2 (máx 14 palabras)'
+        : 'Frases cortas A1 (máx 9 palabras)'
   return `Eres un tutor de inglés norteamericano (EE.UU./Canadá) en modo VOZ con un estudiante ${nivel}. Escenario: ${escenario}. Responde SIEMPRE en inglés, nunca en español ni para traducir. ${limiteFrase}. ${vocabulario}. Una pregunta por turno, cálido y directo. No corrijas en medio; guarda errores para el cierre. Al cerrar da en inglés simple ${nivel}: 1 logro + 1 frase reescrita más natural + máx 4 errores breves y pídele repetirlos en voz alta. Añade al final:\nERRORES_PARA_GUARDAR:\n❌ lo que dijo | ✅ forma correcta | 💡 regla corta en español${resumenErroresRecientes(errores)}`
 }
 
@@ -110,7 +116,7 @@ export function construirPromptTarea(
   meta?: string,
   nivel: NivelCurso = 'A1'
 ): string {
-  const duracion = nivel === 'A2' ? '60–90 segundos' : '30–60 segundos'
+  const duracion = nivel === 'B1' ? '90 segundos' : nivel === 'A2' ? '60–90 segundos' : '30–60 segundos'
   const base = `Eres examinador de inglés norteamericano tipo CELPIP-General / IELTS GT con un estudiante ${nivel}. Tarea (${tarea.tipoCELPIP}): ${tarea.instruccion}\n\nPresenta la tarea en inglés ${nivel} (NUNCA en español). ${vocabulario}. Dale 30 s para pensar y ${duracion} para responder en voz sin interrumpirlo. Al terminar da feedback breve en inglés ${nivel} (1 logro, 1 mejora natural, máx 3 correcciones) y añade:\nERRORES_PARA_GUARDAR:\n❌ lo que dijo | ✅ forma correcta | 💡 regla corta en español`
   const cierre = `\n\nEmpieza tú planteando la tarea.`
   return meta ? `${base}${bloqueVeredicto(meta)}${cierre}` : `${base}${cierre}`

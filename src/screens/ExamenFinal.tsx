@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Concepto, NivelCurso, Pregunta } from '../types'
 import { claveScopeUid } from '../db'
+import { totalBloquesDeNivel, nivelSiguiente } from '../lib/curriculum'
 import {
   construirVocabFinal,
   construirVocabFinalRepresentativo,
@@ -249,7 +250,7 @@ export default function ExamenFinal({
         <h1 className="text-2xl font-extrabold tracking-tight">Examen final {nivel}</h1>
         <div className="tarjeta flex flex-col gap-2 text-sm">
           <p>
-            Vocabulario balanceado de los 5 bloques + gramática de los 24 temas + las 4 habilidades (Listening y Reading
+            Vocabulario balanceado de los {totalBloquesDeNivel(nivel)} bloques + gramática de los 24 temas + las 4 habilidades (Listening y Reading
             pieza por pieza).
           </p>
           <p>
@@ -294,7 +295,7 @@ export default function ExamenFinal({
             >
               <p className="font-bold">⚡ Intensivo · Recomendado (~2 h)</p>
               <p className="mt-0.5 opacity-80">
-                100 palabras (5 bloques + débiles), 24 gramática (1 por tema), 3 diálogos, 3 lecturas, 1 Writing, 1
+                100 palabras ({totalBloquesDeNivel(nivel)} bloques + débiles), 24 gramática (1 por tema), 3 diálogos, 3 lecturas, 1 Writing, 1
                 Speaking.
               </p>
             </button>
@@ -590,9 +591,9 @@ export default function ExamenFinal({
       </div>
       {aprobadoFinal ? (
         <p className="tarjeta text-center text-sm text-emerald-600 dark:text-emerald-400">
-          {nivel === 'A1'
-            ? 'Nivel A1 certificado. ¡Nivel A2 desbloqueado! 🎓🚀'
-            : 'Nivel A2 certificado. ¡Terminaste el nivel completo! 🎓'}
+          {nivelSiguiente(nivel)
+            ? `Nivel ${nivel} certificado. ¡Siguiente meta: ${nivelSiguiente(nivel)}! 🎓🚀`
+            : `Nivel ${nivel} certificado. ¡Terminaste el nivel completo! 🎓`}
         </p>
       ) : (
         <p className="tarjeta text-center text-sm text-slate-500 dark:text-slate-400">

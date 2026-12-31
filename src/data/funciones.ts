@@ -1,4 +1,5 @@
 import type { NivelCurso } from '../types'
+import { PLAN_B1_2027, metaTemaB1 } from '../lib/semestre'
 
 // Función comunicativa de cada tema (qué aprendes a hacer), por nivel.
 export const funcionesA1: Record<number, string> = {
@@ -59,40 +60,43 @@ export const funciones = funcionesA1
 
 export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Primeros pasos y familia (Sem 1 · 4 días)',
-    2: 'Personas, fechas, rutina y casa (Sem 2 · 5 días)',
-    3: 'Ropa, comida, ciudad y clima (Sem 3 · 5 días)',
-    4: 'Salud, hobbies, pasado y futuro (Sem 4 · 5 días)'
+    1: 'Primeros pasos, familia y descripciones (Sem 1 · 5 días)',
+    2: 'Trabajos, fechas, rutina, casa y ropa (Sem 2 · 5 días)',
+    3: 'Comida, compras, ciudad, clima y salud (Sem 3 · 5 días)',
+    4: 'Hobbies, universidad, pasado y futuro (Sem 4 · 5 días)'
   },
   A2: {
     1: 'Pasado, recuerdos y anécdotas (Sem 5 · 5 días)',
-    2: 'Celebraciones, vivienda y salud (Sem 6 · 4 días)',
-    3: 'Dinero, trabajo y Present Perfect (Sem 7 · 5 días)',
-    4: 'Experiencias, cultura y planes (Sem 8 · 5 días)',
-    5: 'Futuro, condicional y EE.UU./Canadá (Sem 9 · 5 días)'
-  }
+    2: 'Celebraciones, vivienda, salud y dinero (Sem 6 · 5 días)',
+    3: 'Trabajo, universidad y Present Perfect (Sem 7 · 5 días)',
+    4: 'Duración, tecnología, cultura y futuro (Sem 8 · 5 días)',
+    5: 'Condicional, EE.UU./Canadá y consolidación (Sem 9 · 5 días)'
+  },
+  B1: PLAN_B1_2027.nombresBloque
 }
 
 export const nombresBloque = nombresBloquePorNivel.A1
 
 export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>> = {
   A1: {
-    1: 'Verbo to be, números, edad, países, idiomas y familia (T1–T4)',
-    2: 'Descripciones, trabajos, fechas/horas, rutina, there is/are y colores (T5–T11)',
-    3: 'Present Continuous, some/any, would like, precios, can, direcciones y clima (T12–T18)',
-    4: 'Síntomas con have, like + -ing, pronombres, Past Simple, going to y cierre A1 (T19–T24)'
+    1: 'Verbo to be, números, edad, países, familia y descripciones (T1–T5)',
+    2: 'Trabajos, fechas/horas, rutina, there is/are, colores y Present Continuous (T6–T12)',
+    3: 'Some/any, would like, precios, can, direcciones, clima y síntomas con have (T13–T19)',
+    4: 'Like + -ing, pronombres, Past Simple regular/irregular, going to y cierre A1 (T20–T24)'
   },
   A2: {
     1: 'Past Simple, was/were, ago, irregulares, Past Continuous y when/while (T1–T5)',
-    2: 'Conectores narrativos, comparativos/superlativos, obligaciones y consejos (T6–T9)',
-    3: 'Cuantificadores, habilidades, infinitivo/gerundio y Present Perfect (T10–T14)',
-    4: 'Just/already/yet, for/since, Present Perfect vs Past y planes futuros (T15–T19)',
-    5: 'Will/might, First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T20–T24)'
-  }
+    2: 'Conectores narrativos, comparativos/superlativos, obligaciones, consejos y cuantificadores (T6–T10)',
+    3: 'Habilidades, infinitivo/gerundio, Present Perfect y ever/never/just/already/yet (T11–T15)',
+    4: 'For/since, Present Perfect vs Past, opiniones, going to y will/might (T16–T20)',
+    5: 'First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T21–T24)'
+  },
+  B1: PLAN_B1_2027.gramaticaBloque
 }
 
 export const gramaticaBloque = gramaticaBloquePorNivel.A1
 
 export function funcionDe(tema: number, nivel: NivelCurso = 'A1'): string {
+  if (nivel === 'B1') return metaTemaB1(tema)?.funcion ?? ''
   return (nivel === 'A2' ? funcionesA2 : funcionesA1)[tema] ?? ''
 }

@@ -89,6 +89,13 @@ const TAREA_POR_BLOQUE: Record<NivelCurso, Record<number, string>> = {
     3: 'comparar',
     4: 'planes',
     5: 'problema'
+  },
+  B1: {
+    1: 'experiencia',
+    2: 'problema',
+    3: 'consejo',
+    4: 'opinion',
+    5: 'planes'
   }
 }
 

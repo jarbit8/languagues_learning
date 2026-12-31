@@ -8,6 +8,7 @@ import Hablar from './screens/Hablar'
 import Progreso from './screens/Progreso'
 import HojaDePractica from './screens/HojaDePractica'
 import RepasoSemanal from './screens/RepasoSemanal'
+import Norteamerica from './screens/Norteamerica'
 import { arrancarSincronizacion, leerEstado, suscribir } from './lib/autosync'
 
 export default function App() {
@@ -32,6 +33,7 @@ export default function App() {
               <Route path="/aprender" element={<Aprender />} />
               <Route path="/examen" element={<Examen />} />
               <Route path="/hablar" element={<Hablar />} />
+              <Route path="/norteamerica" element={<Norteamerica />} />
               <Route path="/progreso" element={<Progreso />} />
               <Route path="/hoja" element={<HojaDePractica />} />
               <Route path="/repaso" element={<RepasoSemanal />} />

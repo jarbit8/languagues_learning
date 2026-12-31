@@ -110,6 +110,14 @@ const POR_NIVEL: Record<NivelCurso, PacksNivel> = {
     listening: listar(listeningA2Modules).sort((a, b) => a.tema - b.tema),
     reading: listar(readingA2Modules).sort((a, b) => a.tema - b.tema),
     writing: listar(writingA2Modules).sort((a, b) => a.bloque - b.bloque)
+  },
+  // B1: plan universitario 2027 (8 mar → 20 jun) ya configurado; contenido completo se construye al cerrar A2.
+  B1: {
+    vocab: [],
+    gramatica: [],
+    listening: [],
+    reading: [],
+    writing: []
   }
 }
 

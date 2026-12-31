@@ -79,6 +79,10 @@ export function getVelocidad() {
   return velocidadGuardada
 }
 
+export function detener() {
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel()
+}
+
 export function hablar(texto: string, rate = velocidadGuardada) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return
   const u = new SpeechSynthesisUtterance(texto)

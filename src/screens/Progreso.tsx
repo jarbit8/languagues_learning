@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import Temario from './Temario'
 import Cuenta from '../components/Cuenta'
 import { reiniciarCurso } from '../lib/reinicio'
@@ -84,6 +85,14 @@ export default function Progreso() {
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-extrabold tracking-tight">Progreso</h1>
       <Cuenta />
+      <Link to="/norteamerica" className="tarjeta flex items-center gap-3 ring-1 ring-indigo-300/60 transition active:scale-[0.99] dark:ring-indigo-500/30">
+        <span className="icono-tile">🌎</span>
+        <div className="flex-1">
+          <p className="text-sm font-bold">EE. UU. y Canadá · inglés práctico</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400">120 expresiones · visas, empleo, vivienda, software y metas CLB 9–10</p>
+        </div>
+        <span className="text-slate-400">›</span>
+      </Link>
       <Temario />
       <ReiniciarCurso />
     </div>

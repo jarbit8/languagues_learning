@@ -64,6 +64,7 @@ export default function ExamenTema({
       <ExamRunner
         key={paso}
         preguntas={examen.vocab}
+        ocultarPistas
         etiqueta={`${nivel} · Tema ${tema} · Vocabulario`}
         tiempoSegundos={examen.vocab.length * 20}
         onAnswer={(p, ok) => {

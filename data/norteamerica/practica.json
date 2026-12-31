@@ -1,0 +1,674 @@
+[
+  {
+    "titulo": "Identidad y formularios",
+    "practica": "Complete a sample form. Spell a surname and explain how a mailing address differs from a home address.",
+    "tarjetas": [
+      {
+        "texto": "given name",
+        "es": "nombre de pila",
+        "ejemplo": "Please enter your given name exactly as it appears on your passport."
+      },
+      {
+        "texto": "family name",
+        "es": "apellido",
+        "ejemplo": "Does your passport show one family name or two?"
+      },
+      {
+        "texto": "middle name",
+        "es": "segundo nombre",
+        "ejemplo": "My middle name appears on my birth certificate."
+      },
+      {
+        "texto": "date of birth",
+        "es": "fecha de nacimiento",
+        "ejemplo": "Could you confirm your date of birth?"
+      },
+      {
+        "texto": "country of citizenship",
+        "es": "país de nacionalidad",
+        "ejemplo": "The form asks for my country of citizenship."
+      },
+      {
+        "texto": "mailing address",
+        "es": "dirección postal",
+        "ejemplo": "My mailing address is different from my home address."
+      },
+      {
+        "texto": "current address",
+        "es": "dirección actual",
+        "ejemplo": "Should I list my current address here?"
+      },
+      {
+        "texto": "postal code",
+        "es": "código postal",
+        "ejemplo": "What is the postal code for this address?"
+      },
+      {
+        "texto": "ZIP code",
+        "es": "código postal estadounidense",
+        "ejemplo": "The US address is missing a ZIP code."
+      },
+      {
+        "texto": "expiration date",
+        "es": "fecha de vencimiento",
+        "ejemplo": "I checked the expiration date before reserving my flight."
+      }
+    ]
+  },
+  {
+    "titulo": "Visa de visitante de EE. UU.",
+    "practica": "Explain the purpose of a fictional trip, who will pay and when you plan to return. Ask for clarification if a question is unclear.",
+    "tarjetas": [
+      {
+        "texto": "purpose of travel",
+        "es": "motivo del viaje",
+        "ejemplo": "The purpose of travel is a family visit."
+      },
+      {
+        "texto": "length of stay",
+        "es": "duración de la estadía",
+        "ejemplo": "The proposed length of stay is ten days."
+      },
+      {
+        "texto": "travel itinerary",
+        "es": "itinerario de viaje",
+        "ejemplo": "My travel itinerary includes Portland and Seattle."
+      },
+      {
+        "texto": "return flight",
+        "es": "vuelo de regreso",
+        "ejemplo": "The return flight leaves on Friday."
+      },
+      {
+        "texto": "travel expenses",
+        "es": "gastos de viaje",
+        "ejemplo": "How will you cover your travel expenses?"
+      },
+      {
+        "texto": "family ties",
+        "es": "vínculos familiares",
+        "ejemplo": "They asked about family ties back home."
+      },
+      {
+        "texto": "confirmation page",
+        "es": "página de confirmación",
+        "ejemplo": "I saved the DS-160 confirmation page."
+      },
+      {
+        "texto": "consular officer",
+        "es": "funcionario consular",
+        "ejemplo": "The consular officer asked a follow-up question."
+      },
+      {
+        "texto": "supporting documents",
+        "es": "documentos de respaldo",
+        "ejemplo": "Where can I find the list of supporting documents?"
+      },
+      {
+        "texto": "nonimmigrant visa",
+        "es": "visa de no inmigrante",
+        "ejemplo": "Which nonimmigrant visa category is mentioned here?"
+      }
+    ]
+  },
+  {
+    "titulo": "Residencia y trabajo en EE. UU.",
+    "practica": "Compare an employment offer with permission to work. Ask which agency issued a sample notice and what it requests.",
+    "tarjetas": [
+      {
+        "texto": "lawful permanent resident",
+        "es": "residente permanente legal",
+        "ejemplo": "My uncle is a lawful permanent resident."
+      },
+      {
+        "texto": "green card",
+        "es": "tarjeta de residencia permanente",
+        "ejemplo": "The notice refers to a green card."
+      },
+      {
+        "texto": "petition",
+        "es": "petición",
+        "ejemplo": "The employer filed a petition."
+      },
+      {
+        "texto": "petitioner",
+        "es": "peticionario",
+        "ejemplo": "The petitioner received a notice."
+      },
+      {
+        "texto": "beneficiary",
+        "es": "beneficiario",
+        "ejemplo": "Who is the beneficiary of the petition?"
+      },
+      {
+        "texto": "work authorization",
+        "es": "autorización de trabajo",
+        "ejemplo": "The employer asked about work authorization."
+      },
+      {
+        "texto": "employment verification",
+        "es": "verificación de empleo",
+        "ejemplo": "Who handles employment verification?"
+      },
+      {
+        "texto": "priority date",
+        "es": "fecha de prioridad",
+        "ejemplo": "Where can I find the priority date?"
+      },
+      {
+        "texto": "adjustment of status",
+        "es": "ajuste de estatus",
+        "ejemplo": "The guide has a section on adjustment of status."
+      },
+      {
+        "texto": "naturalization",
+        "es": "naturalización",
+        "ejemplo": "The workshop explains naturalization and citizenship."
+      }
+    ]
+  },
+  {
+    "titulo": "Canadá · Express Entry",
+    "practica": "Read a sample invitation. Separate what it says about the profile, the invitation and the actual application.",
+    "tarjetas": [
+      {
+        "texto": "permanent residence",
+        "es": "residencia permanente",
+        "ejemplo": "I am learning about permanent residence in Canada."
+      },
+      {
+        "texto": "eligibility criteria",
+        "es": "criterios de elegibilidad",
+        "ejemplo": "Where are the eligibility criteria listed?"
+      },
+      {
+        "texto": "skilled work experience",
+        "es": "experiencia laboral calificada",
+        "ejemplo": "My letter describes my skilled work experience."
+      },
+      {
+        "texto": "language test results",
+        "es": "resultados del examen de idioma",
+        "ejemplo": "When do my language test results expire?"
+      },
+      {
+        "texto": "educational credential assessment",
+        "es": "evaluación de credenciales educativas",
+        "ejemplo": "I asked about an educational credential assessment."
+      },
+      {
+        "texto": "proof of funds",
+        "es": "comprobante de fondos",
+        "ejemplo": "The checklist mentions proof of funds."
+      },
+      {
+        "texto": "candidate pool",
+        "es": "grupo de candidatos",
+        "ejemplo": "How does a profile enter the candidate pool?"
+      },
+      {
+        "texto": "ranking score",
+        "es": "puntaje de clasificación",
+        "ejemplo": "How is the ranking score calculated?"
+      },
+      {
+        "texto": "invitation to apply",
+        "es": "invitación a presentar una solicitud",
+        "ejemplo": "She received an invitation to apply."
+      },
+      {
+        "texto": "provincial nomination",
+        "es": "nominación provincial",
+        "ejemplo": "He is reading about a provincial nomination."
+      }
+    ]
+  },
+  {
+    "titulo": "Expediente y seguimiento",
+    "practica": "Ask about two missing documents, the submission deadline and how to confirm receipt. Use invented details.",
+    "tarjetas": [
+      {
+        "texto": "document checklist",
+        "es": "lista de documentos",
+        "ejemplo": "I compared my file with the document checklist."
+      },
+      {
+        "texto": "certified translation",
+        "es": "traducción certificada",
+        "ejemplo": "Is a certified translation required here?"
+      },
+      {
+        "texto": "police certificate",
+        "es": "certificado policial",
+        "ejemplo": "The police certificate is listed on page two."
+      },
+      {
+        "texto": "biometrics",
+        "es": "datos biométricos",
+        "ejemplo": "How do I schedule a biometrics appointment?"
+      },
+      {
+        "texto": "reference letter",
+        "es": "carta de referencia",
+        "ejemplo": "The reference letter describes my duties."
+      },
+      {
+        "texto": "employment history",
+        "es": "historial laboral",
+        "ejemplo": "I checked the dates in my employment history."
+      },
+      {
+        "texto": "processing time",
+        "es": "tiempo de procesamiento",
+        "ejemplo": "The estimated processing time may change."
+      },
+      {
+        "texto": "application number",
+        "es": "número de solicitud",
+        "ejemplo": "The message includes an application number."
+      },
+      {
+        "texto": "request for evidence",
+        "es": "solicitud de pruebas",
+        "ejemplo": "What does this request for evidence mean?"
+      },
+      {
+        "texto": "acknowledgment of receipt",
+        "es": "acuse de recibo",
+        "ejemplo": "I saved the acknowledgment of receipt."
+      }
+    ]
+  },
+  {
+    "titulo": "Universidad y estudios",
+    "practica": "Ask an admissions advisor about course prerequisites, a transcript and the cost of attending for one semester.",
+    "tarjetas": [
+      {
+        "texto": "admission requirements",
+        "es": "requisitos de admisión",
+        "ejemplo": "I checked the admission requirements."
+      },
+      {
+        "texto": "official transcript",
+        "es": "certificado oficial de notas",
+        "ejemplo": "Can my university send an official transcript?"
+      },
+      {
+        "texto": "letter of acceptance",
+        "es": "carta de aceptación",
+        "ejemplo": "My letter of acceptance lists a start date."
+      },
+      {
+        "texto": "tuition fees",
+        "es": "costos de enseñanza",
+        "ejemplo": "Do tuition fees include lab access?"
+      },
+      {
+        "texto": "prerequisite",
+        "es": "requisito previo",
+        "ejemplo": "Is calculus a prerequisite?"
+      },
+      {
+        "texto": "transfer credits",
+        "es": "créditos convalidados",
+        "ejemplo": "How many transfer credits count toward the degree?"
+      },
+      {
+        "texto": "financial aid",
+        "es": "ayuda económica",
+        "ejemplo": "The college offers financial aid."
+      },
+      {
+        "texto": "study permit",
+        "es": "permiso de estudios",
+        "ejemplo": "I found the Canadian study permit page."
+      },
+      {
+        "texto": "academic advisor",
+        "es": "asesor académico",
+        "ejemplo": "I booked a meeting with my academic advisor."
+      },
+      {
+        "texto": "enrollment verification",
+        "es": "constancia de matrícula",
+        "ejemplo": "Where can I request enrollment verification?"
+      }
+    ]
+  },
+  {
+    "titulo": "Vivienda y suministros",
+    "practica": "Call a landlord. Ask about the deposit, included services and what to do if an appliance breaks.",
+    "tarjetas": [
+      {
+        "texto": "rental agreement",
+        "es": "contrato de alquiler",
+        "ejemplo": "May I read the rental agreement?"
+      },
+      {
+        "texto": "security deposit",
+        "es": "depósito de garantía",
+        "ejemplo": "When is the security deposit due?"
+      },
+      {
+        "texto": "utilities included",
+        "es": "servicios incluidos",
+        "ejemplo": "Are utilities included in the rent?"
+      },
+      {
+        "texto": "tenant",
+        "es": "inquilino",
+        "ejemplo": "The tenant requested a repair."
+      },
+      {
+        "texto": "move-in date",
+        "es": "fecha de mudanza",
+        "ejemplo": "Can we change the move-in date?"
+      },
+      {
+        "texto": "notice period",
+        "es": "plazo de preaviso",
+        "ejemplo": "What is the notice period?"
+      },
+      {
+        "texto": "proof of address",
+        "es": "comprobante de domicilio",
+        "ejemplo": "I brought a bill as proof of address."
+      },
+      {
+        "texto": "renter's insurance",
+        "es": "seguro para inquilinos",
+        "ejemplo": "What does renter's insurance cover?"
+      },
+      {
+        "texto": "maintenance request",
+        "es": "solicitud de mantenimiento",
+        "ejemplo": "I submitted a maintenance request."
+      },
+      {
+        "texto": "vacancy",
+        "es": "vacante / disponibilidad",
+        "ejemplo": "Do you have a vacancy for September?"
+      }
+    ]
+  },
+  {
+    "titulo": "Banca, pagos y nómina",
+    "practica": "Compare two sample bank accounts and explain why gross pay differs from the amount deposited.",
+    "tarjetas": [
+      {
+        "texto": "checking account",
+        "es": "cuenta corriente",
+        "ejemplo": "Does this checking account have a monthly fee?"
+      },
+      {
+        "texto": "chequing account",
+        "es": "cuenta corriente canadiense",
+        "ejemplo": "My Canadian bank calls it a chequing account."
+      },
+      {
+        "texto": "direct deposit",
+        "es": "depósito directo",
+        "ejemplo": "Can I set up direct deposit?"
+      },
+      {
+        "texto": "pay stub",
+        "es": "boleta de pago",
+        "ejemplo": "My pay stub lists the hours worked."
+      },
+      {
+        "texto": "gross pay",
+        "es": "sueldo bruto",
+        "ejemplo": "Gross pay is listed before deductions."
+      },
+      {
+        "texto": "take-home pay",
+        "es": "sueldo neto",
+        "ejemplo": "My take-home pay went up."
+      },
+      {
+        "texto": "deductions",
+        "es": "deducciones",
+        "ejemplo": "Could you explain these deductions?"
+      },
+      {
+        "texto": "overdraft fee",
+        "es": "comisión por sobregiro",
+        "ejemplo": "The statement shows an overdraft fee."
+      },
+      {
+        "texto": "credit history",
+        "es": "historial crediticio",
+        "ejemplo": "The bank asked about my credit history."
+      },
+      {
+        "texto": "tax return",
+        "es": "declaración de impuestos",
+        "ejemplo": "I kept a copy of my tax return."
+      }
+    ]
+  },
+  {
+    "titulo": "Salud y citas",
+    "practica": "Describe a fictional scheduling problem at a clinic. Ask about coverage and a follow-up appointment.",
+    "tarjetas": [
+      {
+        "texto": "health coverage",
+        "es": "cobertura médica",
+        "ejemplo": "When does my health coverage start?"
+      },
+      {
+        "texto": "walk-in clinic",
+        "es": "clínica sin cita previa",
+        "ejemplo": "Is there a walk-in clinic nearby?"
+      },
+      {
+        "texto": "primary care provider",
+        "es": "profesional de atención primaria",
+        "ejemplo": "How do I contact my primary care provider?"
+      },
+      {
+        "texto": "referral",
+        "es": "derivación médica",
+        "ejemplo": "Does the clinic need a referral?"
+      },
+      {
+        "texto": "prescription refill",
+        "es": "reposición de receta",
+        "ejemplo": "I called about a prescription refill."
+      },
+      {
+        "texto": "insurance claim",
+        "es": "reclamo al seguro",
+        "ejemplo": "Can I check the status of my insurance claim?"
+      },
+      {
+        "texto": "out-of-pocket costs",
+        "es": "gastos de bolsillo",
+        "ejemplo": "What are the out-of-pocket costs?"
+      },
+      {
+        "texto": "deductible",
+        "es": "deducible",
+        "ejemplo": "Could you explain my deductible?"
+      },
+      {
+        "texto": "follow-up appointment",
+        "es": "cita de seguimiento",
+        "ejemplo": "I'd like to schedule a follow-up appointment."
+      },
+      {
+        "texto": "emergency contact",
+        "es": "contacto de emergencia",
+        "ejemplo": "I need to update my emergency contact."
+      }
+    ]
+  },
+  {
+    "titulo": "Empleo y entrevistas",
+    "practica": "Answer a recruiter's question about a project using the situation, your action and a measurable result.",
+    "tarjetas": [
+      {
+        "texto": "job posting",
+        "es": "anuncio de empleo",
+        "ejemplo": "I found the job posting online."
+      },
+      {
+        "texto": "cover letter",
+        "es": "carta de presentación",
+        "ejemplo": "My cover letter describes a recent project."
+      },
+      {
+        "texto": "resume",
+        "es": "currículum",
+        "ejemplo": "Could I send you my resume?"
+      },
+      {
+        "texto": "job duties",
+        "es": "funciones del puesto",
+        "ejemplo": "The job duties include testing software."
+      },
+      {
+        "texto": "relevant experience",
+        "es": "experiencia pertinente",
+        "ejemplo": "I gained relevant experience in the lab."
+      },
+      {
+        "texto": "salary range",
+        "es": "rango salarial",
+        "ejemplo": "What is the salary range?"
+      },
+      {
+        "texto": "benefits package",
+        "es": "paquete de beneficios",
+        "ejemplo": "Could we discuss the benefits package?"
+      },
+      {
+        "texto": "probationary period",
+        "es": "período de prueba",
+        "ejemplo": "How long is the probationary period?"
+      },
+      {
+        "texto": "paid time off",
+        "es": "tiempo libre remunerado",
+        "ejemplo": "How does paid time off work?"
+      },
+      {
+        "texto": "start date",
+        "es": "fecha de inicio",
+        "ejemplo": "I can confirm my start date tomorrow."
+      }
+    ]
+  },
+  {
+    "titulo": "Ingeniería de software",
+    "practica": "Present a search benchmark in English. Discuss the trade-off between latency, memory use and recall on unseen data.",
+    "tarjetas": [
+      {
+        "texto": "trade-off",
+        "es": "equilibrio entre ventajas y desventajas / disyuntiva",
+        "ejemplo": "There is a trade-off between speed and accuracy."
+      },
+      {
+        "texto": "query latency",
+        "es": "latencia de consulta",
+        "ejemplo": "We measured query latency on a single core."
+      },
+      {
+        "texto": "memory usage",
+        "es": "uso de memoria",
+        "ejemplo": "The index reduced memory usage."
+      },
+      {
+        "texto": "throughput",
+        "es": "rendimiento por unidad de tiempo",
+        "ejemplo": "Throughput doubled under the same load."
+      },
+      {
+        "texto": "recall",
+        "es": "exhaustividad / sensibilidad",
+        "ejemplo": "We measured recall against exact search results."
+      },
+      {
+        "texto": "baseline",
+        "es": "línea base",
+        "ejemplo": "The team compared the model with a baseline."
+      },
+      {
+        "texto": "edge case",
+        "es": "caso límite",
+        "ejemplo": "I added a test for an edge case."
+      },
+      {
+        "texto": "code review",
+        "es": "revisión de código",
+        "ejemplo": "The code review uncovered a bug."
+      },
+      {
+        "texto": "pull request",
+        "es": "solicitud de incorporación de cambios",
+        "ejemplo": "I opened a pull request with a fix."
+      },
+      {
+        "texto": "rollout",
+        "es": "despliegue gradual",
+        "ejemplo": "The rollout will begin next week."
+      }
+    ]
+  },
+  {
+    "titulo": "Conversación y trámites",
+    "practica": "Ask for clarification, correct a misunderstanding, request a written answer and summarize the next step.",
+    "tarjetas": [
+      {
+        "texto": "Could you spell that?",
+        "es": "¿Podría deletrearlo?",
+        "ejemplo": "Could you spell that? I want to write it down."
+      },
+      {
+        "texto": "Could you clarify that?",
+        "es": "¿Podría aclararlo?",
+        "ejemplo": "Could you clarify that? I'm not sure I follow."
+      },
+      {
+        "texto": "If I understand correctly",
+        "es": "si entiendo bien",
+        "ejemplo": "If I understand correctly, I need a copy."
+      },
+      {
+        "texto": "as far as I know",
+        "es": "hasta donde sé",
+        "ejemplo": "As far as I know, the office is open."
+      },
+      {
+        "texto": "on behalf of",
+        "es": "en nombre de",
+        "ejemplo": "I'm calling on behalf of my team."
+      },
+      {
+        "texto": "in writing",
+        "es": "por escrito",
+        "ejemplo": "May I have that in writing?"
+      },
+      {
+        "texto": "get back to me",
+        "es": "responderme",
+        "ejemplo": "Could you get back to me by Friday?"
+      },
+      {
+        "texto": "follow up on",
+        "es": "dar seguimiento a",
+        "ejemplo": "I'd like to follow up on my application."
+      },
+      {
+        "texto": "look into",
+        "es": "investigar / revisar",
+        "ejemplo": "Could you look into this charge?"
+      },
+      {
+        "texto": "double-check",
+        "es": "volver a comprobar",
+        "ejemplo": "Let me double-check the date."
+      }
+    ]
+  }
+]

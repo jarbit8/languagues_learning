@@ -1,6 +1,6 @@
 // Tipos compartidos. El contenido vive en /data (JSON); Dexie solo guarda estado.
 
-export type NivelCurso = 'A1' | 'A2'
+export type NivelCurso = 'A1' | 'A2' | 'B1'
 
 export interface Concepto {
   id: string

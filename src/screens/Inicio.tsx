@@ -78,9 +78,9 @@ export default function Inicio() {
 
       {data.estadoPlan.modoHoy === 'antes_de_empezar' && (
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
-          <p className="font-bold">🚀 Tu plan arranca el {fechaConDia(data.plan.fechaInicio)}</p>
+          <p className="font-bold">🚀 Plan 2027 · Arrancas el {fechaConDia(data.plan.fechaInicio)}</p>
           <p className="mt-0.5 opacity-90">
-            Rutina diaria: vocabulario completo + examen en la noche · mañana examen del tema · gramática · conversación con IA y con tu mamá.
+            A1 (4–31 ene) · A2 (1 feb–7 mar) · B1 UCSP (8 mar–20 jun). Toca Progreso para ver tu calendario completo.
           </p>
         </div>
       )}
@@ -235,6 +235,19 @@ export default function Inicio() {
           <p className="font-bold">Repaso semanal (sábados)</p>
           <p className="text-sm text-slate-500 dark:text-slate-400">
             Sesión guiada de 3 h: vocabulario del bloque, gramática acumulativa, L/R extra, errores y roleplay
+          </p>
+        </div>
+        <span className="text-slate-400">›</span>
+      </Link>
+
+      <Link to="/norteamerica" className="tarjeta flex items-center gap-3 transition active:scale-[0.99]">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 text-2xl shadow-lg shadow-emerald-500/25">
+          🌎
+        </span>
+        <div className="flex-1">
+          <p className="font-bold">Inglés para EE. UU. y Canadá</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            120 expresiones prácticas: visas, universidad, empleo, software y guía CLB 9–10
           </p>
         </div>
         <span className="text-slate-400">›</span>

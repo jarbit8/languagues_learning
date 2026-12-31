@@ -343,6 +343,7 @@ async function vaciarLocal(uid?: string): Promise<void> {
   try {
     localStorage.removeItem(`idiomas:examenFinal:progreso:${scope}:A1`)
     localStorage.removeItem(`idiomas:examenFinal:progreso:${scope}:A2`)
+    localStorage.removeItem(`idiomas:examenFinal:progreso:${scope}:B1`)
     if (!uid) {
       localStorage.removeItem('idiomas:examenFinal:progreso')
       localStorage.removeItem('idiomas:examenFinal:progreso:A1')

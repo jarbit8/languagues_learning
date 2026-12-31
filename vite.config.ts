@@ -41,7 +41,7 @@ export default defineConfig({
       manifest: {
         name: 'English',
         short_name: 'English',
-        description: 'Aprende inglés norteamericano (A1 y A2) a tu ritmo',
+        description: 'Plan de inglés norteamericano 2027 (A1, A2 y B1) con EE.UU. y Canadá',
         lang: 'es',
         theme_color: '#0c0f1e',
         background_color: '#0c0f1e',

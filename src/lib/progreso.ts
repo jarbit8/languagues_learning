@@ -2,7 +2,7 @@ import { db } from '../db'
 import { sincronizarPronto } from './autosync'
 import { vocabPacksPorNivel, getVocabPack, nivelTieneContenido } from '../data/packs'
 import { esHoy, inicioDeHoy, UN_DIA } from './fechas'
-import { bloquesDeNivel, temasDeBloque, claveTema, claveBloque, VERSION_BLOQUES } from './curriculum'
+import { NIVELES, bloquesDeNivel, temasDeBloque, claveTema, claveBloque, VERSION_BLOQUES } from './curriculum'
 import type {
   ProgresoTema,
   ProgresoBloque,
@@ -47,13 +47,16 @@ function combinarMejorHistorico(prev?: NotasBloque, actual?: NotasBloque): Notas
 export async function nivelDesbloqueado(nivel: NivelCurso): Promise<boolean> {
   if (nivel === 'A1') return true
   if (!nivelTieneContenido(nivel)) return false
-  const a1 = await db.progresoNivel.get('A1')
-  return a1?.estado === 'aprobado'
+  const anteriores = NIVELES.slice(0, NIVELES.indexOf(nivel))
+  const previos = await db.progresoNivel.bulkGet(anteriores)
+  return anteriores.length > 0 && previos.every((p) => p?.estado === 'aprobado')
 }
 
 export async function nivelEnCurso(): Promise<NivelCurso> {
-  if (await nivelDesbloqueado('A2')) return 'A2'
-  return 'A1'
+  const filas = await db.progresoNivel.bulkGet(NIVELES)
+  const i = NIVELES.findIndex((n, idx) => !nivelTieneContenido(n) || filas[idx]?.estado !== 'aprobado')
+  if (i === -1) return NIVELES[NIVELES.length - 1]
+  return nivelTieneContenido(NIVELES[i]) ? NIVELES[i] : NIVELES[Math.max(0, i - 1)]
 }
 
 export async function temaEnCurso(nivel?: NivelCurso): Promise<number> {

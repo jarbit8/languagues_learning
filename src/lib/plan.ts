@@ -2,36 +2,34 @@ import { db } from '../db'
 import { vocabPacksPorNivel } from '../data/packs'
 import { UN_DIA, inicioDeHoy } from './fechas'
 import { idPlanDe, bloquesDeNivel, totalBloquesDeNivel, temasDeBloque, jornadasDeBloque, totalJornadasSemanales } from './curriculum'
+import { PLAN_B1_2027, esSemestre, calendarioSemestreB1, tareaDelDiaB1 } from './semestre'
 import { sincronizarPronto } from './autosync'
 import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 
-// Cronograma flexible y multinivel (A1 + A2).
+// Plan de Estudio 2027 definitivo (A1 → A2 → B1).
 // Sigue siendo una GUÍA: nunca bloquea ni desbloquea temas ni exámenes (regla 1: avance por dominio).
 //
-// Soporta dos ritmos editables desde Progreso → Temario:
-//   - Semanal 9 sem (por defecto, 2026-12-29): arranca martes 29 dic 2026 → dom 28 feb 2027:
-//       * A1 (Sem 1–4 · 29 dic → 24 ene): 4 bloques en 19 jornadas (4+5+5+5; 5 pares ligeros en Sem 1–3 y
-//         T20–T24 a 1 tema/día en Sem 4). Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Sem 4 cierra
-//         con Sáb 23 Repaso Semanal y Dom 24 ene Examen Final A1 (integrado con B4).
-//       * A2 (Sem 5–9 · 25 ene → 28 feb): 5 bloques en 24 jornadas (5+4+5+5+5, 1 tema/día intacto).
-//         Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Sem 9 cierra con Sáb 27 Repaso Semanal y
-//         Dom 28 feb Examen Final A2 (integrado con B5).
-//       * Descanso absoluto por defecto: mar 2 feb 2027 (Cumpleaños 🎂).
-//       * Rutina diaria L–V (3 h): 35 m examen frío + 25 m SRS · 45 m gramática · 45 m práctica · 30 m mamá.
-//   - Normal (para tu mamá o semestre UCSP): 2 días/tema, examen de bloque en día aparte y todos los días activos.
+//   - A1 (Verano · 4 semanas · 0 descansos · lun 4 ene → dom 31 ene 2027):
+//       4 bloques × 5 días L–V = 20 jornadas (B1 y B4 a 1 tema/día; 4 pares ligeros en B2–B3).
+//       Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Dom 31 ene = Final A1 (integrado con B4).
+//   - A2 (Verano · 5 semanas · 0 descansos · lun 1 feb → dom 7 mar 2027):
+//       5 bloques × 5 días L–V = 25 jornadas (24 temas a 1/día + vie 5 mar consolidación pre-Final).
+//       Sáb = Repaso Semanal (3 h), Dom = Examen de Bloque; Dom 7 mar = Final A2 (integrado con B5).
+//   - B1 (Semestre UCSP · lun 8 mar → dom 20 jun 2027 · 60 min L–V):
+//       5 bloques en 69 sesiones L–V con break de parciales UCSP del dom 2 may al lun 10 may.
+//       Dom 20 jun = Final B1 (integrado con B5).
 
 export const ID_PLAN = 'a1'
-export const VERSION_PLAN = 3
+export const VERSION_PLAN = 4
 
-// Arranque por defecto del plan verano de 9 semanas: martes 29 de diciembre de 2026.
-export const INICIO_A1 = new Date(2026, 11, 29).getTime()
+// Arranque definitivo del plan 2027: lunes 4 de enero de 2027.
+export const INICIO_A1 = new Date(2027, 0, 4).getTime()
 
 export const DIAS_POR_TEMA = 1
 export const DIAS_FINAL = 2
 
-export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
-  { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
-]
+// Cero descansos en verano (ni cumpleaños 2 feb). El break de parciales vive en B1 (2–10 may).
+export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = []
 
 export const totalTemas = (nivel: NivelCurso = 'A1') => vocabPacksPorNivel(nivel).length || 24
 export const totalBloques = (nivel: NivelCurso = 'A1') => totalBloquesDeNivel(nivel)
@@ -48,6 +46,7 @@ export function diasDeTemasYBloques(
   plan: Pick<PlanEstudio, 'diasPorTema' | 'findesSoloVocab' | 'bloqueEnDiaTema'> = PLAN_POR_DEFECTO,
   nivel: NivelCurso = 'A1'
 ): number {
+  if (esSemestre(nivel)) return totalJornadasSemanales(nivel)
   const dpt = diasPorTemaDe(plan)
   if (esModoSemanal(plan)) return totalJornadasSemanales(nivel)
   return totalTemas(nivel) * dpt + (plan.bloqueEnDiaTema ? 0 : totalBloques(nivel))
@@ -144,23 +143,33 @@ export function diaActual(plan: PlanCalendario, ahora = Date.now()): number {
   return dia
 }
 
+export interface SesionSemestre {
+  bloque: number
+  tema: number
+  paso: number
+  total: number
+}
+
 export interface FechasBloque {
+  /** Día hábil dedicado a consolidación/repaso general antes del fin de semana (ej. vie 5 mar en A2 B5). */
+  consolidacion?: number
   repaso?: number
   examen: number
-  /** En modo semanal 9 sem, el último bloque del nivel se integra con el Examen Final del domingo. */
+  /** El último bloque del nivel se integra con el Examen Final del domingo. */
   integradoEnFinal?: boolean
 }
 
 export interface MapaCalendarioNivel {
+  sesiones?: Record<number, SesionSemestre>
   temas: Record<number, { desde: number; hasta: number }>
   bloques: Record<number, FechasBloque>
   final: { desde: number; hasta: number }
 }
 
-// Calcula el calendario completo de un nivel respetando las jornadas semanales (A1: 4 bloques / 19 jornadas;
-// A2: 5 bloques / 24 jornadas). En modo semanal, TODOS los sábados son Repaso Semanal (3 h) y los domingos
-// son Examen de Bloque — el último bloque del nivel se integra con el Examen Final del domingo.
+// Calcula el calendario completo de un nivel respetando sus jornadas semanales:
+// A1 (4 bloques / 20 jornadas), A2 (5 bloques / 25 jornadas), B1 (5 bloques / 69 sesiones UCSP).
 export function calendarioNivel(plan: PlanCalendario, nivel: NivelCurso = 'A1'): MapaCalendarioNivel {
+  if (esSemestre(nivel)) return calendarioSemestreB1(plan.fechaInicio, plan.pausas ?? [])
   const temasMap: Record<number, { desde: number; hasta: number }> = {}
   const bloquesMap: Record<number, FechasBloque> = {}
   const bloques = bloquesDeNivel(nivel)
@@ -184,26 +193,30 @@ export function calendarioNivel(plan: PlanCalendario, nivel: NivelCurso = 'A1'):
     const b = bloques[idx]
     const esUltimo = idx === bloques.length - 1
     let ultimoHasta = cursor
+    let diaConsolidacion: number | undefined
 
     if (semanal) {
-      // Cada jornada puede tener 1 tema (mayoría y todo A2) o un par temático ligero en A1.
+      // Cada jornada puede tener 1 tema, un par temático ligero en A1 o `[]` (consolidación pre-Final).
       for (const jornada of jornadasDeBloque(b, nivel)) {
         const dia = avanzarHabil()
-        for (const t of jornada) temasMap[t] = { desde: dia, hasta: dia }
+        if (jornada.length === 0) {
+          diaConsolidacion = dia
+        } else {
+          for (const t of jornada) temasMap[t] = { desde: dia, hasta: dia }
+        }
         ultimoHasta = dia
       }
       const sig = siguienteNoPausa(plan, ultimoHasta)
       if (esSabado(sig)) {
         const dom = siguienteNoPausa(plan, sig)
         if (esUltimo) {
-          // Sábado = Repaso Semanal del último bloque · Domingo = Final del nivel (integrado con último bloque).
-          bloquesMap[b] = { repaso: sig, examen: dom, integradoEnFinal: true }
+          bloquesMap[b] = { consolidacion: diaConsolidacion, repaso: sig, examen: dom, integradoEnFinal: true }
         } else {
-          bloquesMap[b] = { repaso: sig, examen: dom }
+          bloquesMap[b] = { consolidacion: diaConsolidacion, repaso: sig, examen: dom }
         }
       } else {
         const diaEx = avanzarHabil()
-        bloquesMap[b] = { examen: diaEx }
+        bloquesMap[b] = { consolidacion: diaConsolidacion, examen: diaEx }
       }
     } else {
       const lista = temasDeBloque(b, nivel)
@@ -259,6 +272,26 @@ export function fechasExamenFinal(plan: PlanCalendario, nivel: NivelCurso = 'A1'
 }
 
 export async function getPlan(nivel: NivelCurso = 'A1'): Promise<PlanEstudio> {
+  if (esSemestre(nivel)) {
+    const id = idPlanDe(nivel)
+    const guardado = await db.plan.get(id)
+    if (guardado) {
+      return {
+        ...guardado,
+        diasPorTema: 1,
+        findesSoloVocab: true,
+        bloqueEnDiaTema: false,
+        pausas: (guardado.pausas ?? []).filter(laPusoElUsuario)
+      }
+    }
+    return {
+      ...PLAN_POR_DEFECTO,
+      id,
+      fechaInicio: PLAN_B1_2027.inicio,
+      pausas: PLAN_B1_2027.pausas.map((p) => ({ ...p }))
+    }
+  }
+
   const idA1 = idPlanDe('A1')
   const guardadoA1 = await db.plan.get(idA1)
   const planA1: PlanEstudio = guardadoA1
@@ -274,7 +307,7 @@ export async function getPlan(nivel: NivelCurso = 'A1'): Promise<PlanEstudio> {
   if (nivel === 'A1') return planA1
 
   // Para A2: si el usuario fijó un plan propio, se usa en modo intensivo; si no, arranca
-  // automáticamente el siguiente día hábil tras terminar el Examen Final de A1 (lun 25 ene 2027).
+  // automáticamente el lunes siguiente al Examen Final de A1 (lun 1 feb 2027).
   const idA2 = idPlanDe(nivel)
   const guardadoA2 = await db.plan.get(idA2)
   if (guardadoA2) {
@@ -342,10 +375,11 @@ export async function aplicarModoPlan(
 }
 
 export async function anadirPausa(desde: number, hasta: number, motivo?: string, nivel: NivelCurso = 'A1') {
+  if (!Number.isFinite(desde) || !Number.isFinite(hasta) || hasta < desde) return
   const plan = await getPlan(nivel)
   const pausa: PausaPlan = { desde: inicioDeHoy(desde), hasta: inicioDeHoy(hasta) }
   if (motivo) pausa.motivo = motivo
-  const pausas = [...(plan.pausas ?? []), pausa].sort((a, b) => a.desde - b.desde)
+  const pausas = [...(plan.pausas ?? []).filter((p) => p.desde !== pausa.desde), pausa].sort((a, b) => a.desde - b.desde)
   await db.plan.put({ ...plan, id: idPlanDe(nivel), pausas, versionPlan: VERSION_PLAN, actualizado: Date.now() })
   sincronizarPronto()
 }
@@ -378,6 +412,7 @@ export interface EstadoPlan {
   fechaFin: number
   terminado: boolean
   modoHoy: ModoHoyPlan
+  tarea?: string
   bloqueHoy?: number
   soloVocabHoy: boolean
   enPausaHoy: boolean
@@ -392,7 +427,9 @@ export function estadoDelPlan(
   const hoy = inicioDeHoy(ahora)
   const cal = calendarioNivel(plan, nivel)
   const totalDias = diasDeTemasYBloques(plan, nivel)
-  const dia = diaActual(plan, ahora)
+  const dia = cal.sesiones
+    ? Math.max(1, Object.keys(cal.sesiones).filter((d) => Number(d) <= hoy).length)
+    : diaActual(plan, ahora)
   const fechaFin = cal.final.hasta
   const enPausaHoy = enPausa(plan, hoy)
   const soloVocabHoy = esDiaSoloVocab(plan, hoy)
@@ -419,11 +456,14 @@ export function estadoDelPlan(
         bloqueHoy = b
         break
       }
-      if (fb.repaso && hoy === fb.repaso) {
+      if ((fb.repaso && hoy === fb.repaso) || (fb.consolidacion && hoy === fb.consolidacion)) {
         modoHoy = 'repaso_bloque'
         bloqueHoy = b
         break
       }
+    }
+    if (cal.sesiones && modoHoy === 'tema' && !cal.sesiones[hoy]) {
+      modoHoy = 'solo_vocab'
     }
     if (modoHoy === 'tema' && soloVocabHoy) {
       modoHoy = 'solo_vocab'
@@ -436,6 +476,7 @@ export function estadoDelPlan(
     fechaFin,
     terminado: hoy > fechaFin,
     modoHoy,
+    tarea: esSemestre(nivel) && cal.sesiones?.[hoy] ? tareaDelDiaB1(cal.sesiones[hoy]) : undefined,
     bloqueHoy,
     soloVocabHoy,
     enPausaHoy

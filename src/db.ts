@@ -460,6 +460,98 @@ export class IdiomasDB extends Dexie {
           }
         }
       })
+    // v15 (2026-12-31): Plan de Estudio 2027 definitivo (A1 4 sem 4–31 ene, A2 5 sem 1 feb–7 mar,
+    // 0 descansos en verano; B1 universitario 8 mar–20 jun con break parciales 2–10 may).
+    // Preserva intactos palabras, progresoTema, historialExamenes y erroresPropios.
+    this.version(15)
+      .stores({
+        palabras: 'id, estado, proximoRepaso, fechaAprendida',
+        progresoTema: 'temaId, estado, nivel',
+        progresoBloque: 'bloqueId, estado, nivel',
+        progresoNivel: 'id, estado',
+        historialExamenes: '++id, tipo, fecha',
+        practicaPron: 'id',
+        plan: 'id',
+        abreviaciones: 'id',
+        hojasVocab: 'id',
+        erroresPropios: 'id, fecha'
+      })
+      .upgrade(async (tx) => {
+        const INICIO_V4 = new Date(2027, 0, 4).getTime()
+        const VIEJOS_INICIOS = new Set([
+          new Date(2026, 11, 21).getTime(),
+          new Date(2026, 11, 22).getTime(),
+          new Date(2026, 11, 28).getTime(),
+          new Date(2026, 11, 29).getTime()
+        ])
+        await tx
+          .table('plan')
+          .toCollection()
+          .modify((p: PlanEstudio) => {
+            if ((p.versionPlan ?? 1) >= 4) return
+            if (p.id === 'a1' && VIEJOS_INICIOS.has(p.fechaInicio)) {
+              p.fechaInicio = INICIO_V4
+              p.pausas = []
+              p.actualizado = Date.now()
+            } else if (p.id === 'a2') {
+              p.fechaInicio = new Date(2027, 1, 1).getTime()
+              p.pausas = []
+              p.actualizado = Date.now()
+            }
+            p.versionPlan = 4
+          })
+
+        const BLOQUES_A1_V4: Record<number, number[]> = {
+          1: [1, 2, 3, 4, 5],
+          2: [6, 7, 8, 9, 10, 11, 12],
+          3: [13, 14, 15, 16, 17, 18, 19],
+          4: [20, 21, 22, 23, 24]
+        }
+        const BLOQUES_A2_V4: Record<string, number[]> = {
+          'A2:1': [1, 2, 3, 4, 5],
+          'A2:2': [6, 7, 8, 9, 10],
+          'A2:3': [11, 12, 13, 14, 15],
+          'A2:4': [16, 17, 18, 19, 20],
+          'A2:5': [21, 22, 23, 24]
+        }
+        const temas = (await tx.table('progresoTema').toArray()) as ProgresoTema[]
+        const aprobadosA1 = new Set(
+          temas.filter((t) => t.estado === 'aprobado' && typeof t.temaId === 'number').map((t) => t.temaId as number)
+        )
+        const aprobadosA2 = new Set(
+          temas
+            .filter((t) => t.estado === 'aprobado' && typeof t.temaId === 'string' && t.temaId.startsWith('A2:'))
+            .map((t) => Number((t.temaId as string).slice(3)))
+        )
+        const bloques = (await tx.table('progresoBloque').toArray()) as ProgresoBloque[]
+        for (const b of bloques) {
+          if ((b.versionBloques ?? 1) >= 4) continue
+          if (typeof b.bloqueId === 'number') {
+            const req = BLOQUES_A1_V4[b.bloqueId]
+            if (!req) {
+              await tx.table('progresoBloque').delete(b.bloqueId)
+              continue
+            }
+            const ok = req.every((t) => aprobadosA1.has(t))
+            await tx.table('progresoBloque').put({
+              ...b,
+              estado: b.estado === 'aprobado' && ok ? 'aprobado' : 'en_curso',
+              notas: b.estado === 'aprobado' && ok ? b.notas : undefined,
+              versionBloques: 4
+            })
+          } else {
+            const req = BLOQUES_A2_V4[b.bloqueId]
+            if (!req) continue
+            const ok = req.every((t) => aprobadosA2.has(t))
+            await tx.table('progresoBloque').put({
+              ...b,
+              estado: b.estado === 'aprobado' && ok ? 'aprobado' : 'en_curso',
+              notas: b.estado === 'aprobado' && ok ? b.notas : undefined,
+              versionBloques: 4
+            })
+          }
+        }
+      })
   }
 }
 

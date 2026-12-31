@@ -10,7 +10,8 @@ import {
   getProgresoBloque,
   getProgresoNivel
 } from '../lib/progreso'
-import { bloquesDeNivel, temasDeBloque, NIVELES } from '../lib/curriculum'
+import { bloquesDeNivel, temasDeBloque, NIVELES, nivelAnterior, nivelSiguiente } from '../lib/curriculum'
+import { esSemestre, PLAN_B1_2027, metaTemaB1, tareaDelDiaB1 } from '../lib/semestre'
 import {
   getVocabPack,
   getGramatica,
@@ -95,7 +96,8 @@ export default function Temario() {
 
   const packsNivel = vocabPacksPorNivel(nivel)
   const totalPalabras = packsNivel.reduce((n, p) => n + p.conceptos.length, 0)
-  const esSemanal = esModoSemanal(plan)
+  const semestreB1 = esSemestre(nivel)
+  const esSemanal = esModoSemanal(plan) && !semestreB1
   const nombresBloque = nombresBloquePorNivel[nivel]
   const gramaticaBloque = gramaticaBloquePorNivel[nivel]
   const finalEtiqueta =
@@ -105,23 +107,37 @@ export default function Temario() {
 
   return (
     <div className="flex flex-col gap-5">
-      {/* Selector de nivel para inspeccionar el plan completo A1 → A2 */}
-      <div className="segmentado grid-cols-2">
+      {/* Selector de nivel para inspeccionar el Plan 2027 completo A1 → A2 → B1 */}
+      <div className="segmentado grid-cols-3">
         {NIVELES.map((n) => (
           <button
             key={n}
-            onClick={() => setNivelVista(n)}
+            onClick={() => {
+              setNivelVista(n)
+              setDesde('')
+              setHasta('')
+              setMotivo('')
+            }}
             className={`segmento py-2 text-sm font-bold ${nivel === n ? 'segmento-activo' : ''}`}
           >
-            Nivel {n} {!nivelTieneContenido(n) ? '(en construcción)' : n === 'A2' && !datos?.desbloqueado && nivel === 'A2' ? '🔒' : ''}
+            Nivel {n} {!nivelTieneContenido(n) ? '📅' : n !== 'A1' && !datos?.desbloqueado && nivel === n ? '🔒' : ''}
           </button>
         ))}
       </div>
 
-      {nivel === 'A2' && !datos?.desbloqueado && (
+      {nivel !== 'A1' && !datos?.desbloqueado && (
         <div className="tarjeta border border-indigo-200 bg-indigo-50/70 text-xs text-indigo-900 dark:border-indigo-500/30 dark:bg-indigo-950/30 dark:text-indigo-200">
-          🔒 <b>Nivel A2 bloqueado por dominio:</b> se desbloquea automáticamente en cuanto apruebes el{' '}
-          <b>Examen Final A1</b>. Aquí ya puedes ver el temario completo y tus fechas exactas del plan.
+          {semestreB1 ? (
+            <>
+              📅 <b>Plan B1 2027 establecido (UCSP):</b> arranca el <b>lun 8 mar</b> con <b>60 min L–V</b>, pausa de parciales{' '}
+              <b>2–10 may</b> y Final B1 el <b>dom 20 jun 2027</b>. El contenido completo de B1 se pulirá al cerrar A2.
+            </>
+          ) : (
+            <>
+              🔒 <b>Nivel {nivel} bloqueado por dominio:</b> se desbloquea automáticamente al aprobar el{' '}
+              <b>Examen Final {nivelAnterior(nivel)}</b>. Aquí ya puedes ver el temario completo y tus fechas exactas del plan 2027.
+            </>
+          )}
         </div>
       )}
 
@@ -136,8 +152,8 @@ export default function Temario() {
           <p className="text-[11px] uppercase tracking-wide text-slate-400">temas {nivel}</p>
         </div>
         <div className="px-1">
-          <p className="text-xl font-black">{totalPalabras}</p>
-          <p className="text-[11px] uppercase tracking-wide text-slate-400">palabras</p>
+          <p className="text-xl font-black">{semestreB1 ? `${estado.totalDias} ses.` : totalPalabras}</p>
+          <p className="text-[11px] uppercase tracking-wide text-slate-400">{semestreB1 ? 'sesiones L–V' : 'palabras'}</p>
         </div>
       </div>
 
@@ -156,13 +172,32 @@ export default function Temario() {
           </span>
         </div>
 
-        {/* Plan único: Intensivo 9 semanas (29 dic → 28 feb) */}
-        <div className="rounded-xl bg-indigo-600 px-3 py-2 text-xs text-white">
-          <p className="font-bold">⚡ Plan Intensivo · 9 semanas (29 dic → 28 feb)</p>
-          <p className="mt-0.5 text-[11px] opacity-90">
-            L–V: vocabulario + gramática + práctica + examen en la noche · Sáb: repaso total · Dom: examen de bloque.
-          </p>
-        </div>
+        {/* Resumen del Plan 2027 */}
+        {semestreB1 ? (
+          <div className="rounded-xl bg-indigo-700 px-3 py-2.5 text-xs text-white">
+            <p className="font-bold">🎓 Plan Universitario B1 · 8 mar → 20 jun 2027</p>
+            <p className="mt-0.5 text-[11px] opacity-90">
+              {PLAN_B1_2027.minutos} min L–V ({estado.totalDias} sesiones) · break parciales UCSP 2–10 may · Sáb repaso (60 min) · Dom examen al cierre de cada bloque.
+            </p>
+            <details className="mt-2 text-[11px]">
+              <summary className="cursor-pointer font-bold">Ver las {estado.totalDias} sesiones día por día</summary>
+              <ol className="mt-2 max-h-60 space-y-1.5 overflow-y-auto rounded-lg bg-indigo-950/40 p-2">
+                {Object.entries(cal.sesiones ?? {}).map(([d, sesion]) => (
+                  <li key={d}>
+                    <b>{fechaConDia(Number(d))}</b> · {tareaDelDiaB1(sesion)}
+                  </li>
+                ))}
+              </ol>
+            </details>
+          </div>
+        ) : (
+          <div className="rounded-xl bg-indigo-600 px-3 py-2 text-xs text-white">
+            <p className="font-bold">⚡ Plan Verano 2027 · 9 semanas (4 ene → 7 mar · 0 descansos)</p>
+            <p className="mt-0.5 text-[11px] opacity-90">
+              A1: 4 sem (4–31 ene) · A2: 5 sem (1 feb–7 mar) · 5 días L–V por bloque · Sáb repaso · Dom examen.
+            </p>
+          </div>
+        )}
 
         {esSemanal && (
           <p className="rounded-xl bg-slate-100 px-2.5 py-1.5 text-[11px] text-slate-600 dark:bg-slate-800/80 dark:text-slate-300">
@@ -216,6 +251,7 @@ export default function Temario() {
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <input
               type="date"
+              aria-label="Inicio del descanso"
               value={desde}
               onChange={(e) => setDesde(e.target.value)}
               className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
@@ -223,6 +259,8 @@ export default function Temario() {
             <span className="text-slate-400">→</span>
             <input
               type="date"
+              aria-label="Fin del descanso"
+              min={desde}
               value={hasta}
               onChange={(e) => setHasta(e.target.value)}
               className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
@@ -235,7 +273,7 @@ export default function Temario() {
               className="rounded-lg border border-slate-300 bg-white px-2 py-1 dark:border-slate-600 dark:bg-slate-900"
             />
             <button
-              disabled={!desde || !hasta}
+              disabled={!desde || !hasta || hasta < desde}
               onClick={() => {
                 void anadirPausa(aFecha(desde), aFecha(hasta), motivo.trim() || undefined, nivel)
                 setDesde('')
@@ -266,6 +304,7 @@ export default function Temario() {
             </div>
             {temas.map((tema) => {
               const pack = getVocabPack(tema, nivel)
+              const metaB1 = semestreB1 ? metaTemaB1(tema) : undefined
               const estTema = estadoDe(tema)
               const rango = cal.temas[tema]
               const fechaEtiqueta = !rango
@@ -280,12 +319,12 @@ export default function Temario() {
                       {tema}
                     </span>
                     <div className="flex-1">
-                      <p className="font-semibold leading-snug">{pack?.titulo ?? `Tema ${tema}`}</p>
+                      <p className="font-semibold leading-snug">{pack?.titulo ?? metaB1?.titulo ?? `Tema ${tema}`}</p>
                       <p className="text-xs text-slate-500 dark:text-slate-400">{funcionDe(tema, nivel)}</p>
                     </div>
                     <div className="flex shrink-0 flex-col items-end gap-0.5">
                       <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${ESTADO_BADGE[estTema]}`}>
-                        {ESTADO_TEXTO[estTema]}
+                        {semestreB1 ? 'Plan 2027' : ESTADO_TEXTO[estTema]}
                       </span>
                       <span className="text-[10px] text-sky-600 dark:text-sky-400">{fechaEtiqueta}</span>
                     </div>
@@ -293,11 +332,12 @@ export default function Temario() {
 
                   {(() => {
                     const gram = getGramatica(tema, nivel)
-                    if (!gram) return null
+                    const tituloGram = gram?.titulo ?? metaB1?.gramatica
+                    if (!tituloGram) return null
                     return (
                       <div className="flex items-start gap-2 rounded-lg bg-indigo-50 px-2.5 py-1.5 dark:bg-indigo-950/40">
                         <span className="text-sm leading-none">📘</span>
-                        <p className="flex-1 text-xs font-medium text-indigo-900 dark:text-indigo-100">{gram.titulo}</p>
+                        <p className="flex-1 text-xs font-medium text-indigo-900 dark:text-indigo-100">{tituloGram}</p>
                       </div>
                     )
                   })()}
@@ -321,14 +361,31 @@ export default function Temario() {
               )
             })}
 
+            {fb?.consolidacion && (
+              <div className="tarjeta flex items-center gap-3 ring-1 ring-violet-300/60 dark:ring-violet-500/30">
+                <span className="icono-tile">✨</span>
+                <div className="flex-1">
+                  <p className="font-semibold leading-snug">Consolidación pre-Final {nivel}</p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Examen frío del T24 + repaso de vocabulario débil, cuaderno de errores y roleplay con tu mamá
+                  </p>
+                </div>
+                <span className="text-[11px] font-semibold text-sky-600 dark:text-sky-400">
+                  {fechaConDia(fb.consolidacion)}
+                </span>
+              </div>
+            )}
+
             {repasoYSolo && fb.repaso && (
               <Link
-                to="/repaso"
+                to={semestreB1 ? '/progreso' : '/repaso'}
                 className="tarjeta flex items-center gap-3 ring-1 ring-sky-300/60 transition active:scale-[0.99] dark:ring-sky-500/30"
               >
                 <span className="icono-tile">📚</span>
                 <div className="flex-1">
-                  <p className="font-semibold leading-snug">Repaso semanal bloque {bloque} (3 h) ›</p>
+                  <p className="font-semibold leading-snug">
+                    Repaso semanal bloque {bloque} ({semestreB1 ? '60 min' : '3 h'}) ›
+                  </p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
                     Temas {temas[0]}–{temas.at(-1)} · vocabulario, gramática acumulativa, L/R extra, errores y roleplay
                   </p>
@@ -396,9 +453,9 @@ export default function Temario() {
             <p className="text-xs text-slate-500 dark:text-slate-400">
               {datos?.progresoNivel?.estado === 'aprobado'
                 ? 'Certificado ✓'
-                : nivel === 'A1'
-                  ? 'Al aprobar se desbloquea el nivel A2'
-                  : 'Certifica nivel A2 completo'}
+                : nivelSiguiente(nivel)
+                  ? `Al aprobar se desbloquea el nivel ${nivelSiguiente(nivel)}`
+                  : 'Cierra el Plan 2027 (B1 UCSP)'}
             </p>
           </div>
           <span className="text-xs font-semibold text-sky-600 dark:text-sky-400">{finalEtiqueta}</span>

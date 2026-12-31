@@ -158,14 +158,14 @@ for (const [nivel, dir] of [['A1', join(DATA, 'gramatica')], ['A2', join(DATA, '
   }
 }
 
-// === 3. Cero solapamiento entre Tema, Bloque y Final (A1: 4 bloques, A2: 5 bloques) ===
+// === 3. Cero solapamiento entre Tema, Bloque y Final (Plan 2027: A1 4 bloques, A2 5 bloques) ===
 const BLOQUES_POR_NIVEL = {
-  A1: [[1, 2, 3, 4], [5, 6, 7, 8, 9, 10, 11], [12, 13, 14, 15, 16, 17, 18], [19, 20, 21, 22, 23, 24]],
-  A2: [[1, 2, 3, 4, 5], [6, 7, 8, 9], [10, 11, 12, 13, 14], [15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
+  A1: [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10, 11, 12], [13, 14, 15, 16, 17, 18, 19], [20, 21, 22, 23, 24]],
+  A2: [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10], [11, 12, 13, 14, 15], [16, 17, 18, 19, 20], [21, 22, 23, 24]]
 }
 const JORNADAS_POR_NIVEL = {
-  A1: [4, 5, 5, 5],
-  A2: [5, 4, 5, 5, 5]
+  A1: [5, 5, 5, 5],
+  A2: [5, 5, 5, 5, 5]
 }
 const FINAL_L = new Set([2, 6, 10, 14, 18, 22])
 const FINAL_R = new Set([3, 7, 11, 15, 19, 23])
@@ -244,31 +244,37 @@ if (a2Dial11 === a2DialTotal) {
   fail('vf-patron', `A2 Listening: los ${a2DialTotal} diálogos siguen encerrados en el molde exacto 1T+1F`)
 }
 
-// === 5. Matemática exacta del calendario de 9 semanas (29 dic 2026 → 28 feb 2027) ===
+// === 5. Matemática exacta del Plan 2027 (A1 4 ene→31 ene · A2 1 feb→7 mar · B1 8 mar→20 jun, break 2–10 may) ===
 const UN_DIA = 86400000
 const dLocal = (y, m, d) => new Date(y, m - 1, d).getTime()
 const iso = (t) => {
   const d = new Date(t)
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
-const pausas = new Set([dLocal(2027, 2, 2)])
+const diaMas = (t, n = 1) => {
+  const d = new Date(t)
+  d.setDate(d.getDate() + n)
+  d.setHours(0, 0, 0, 0)
+  return d.getTime()
+}
+const pausasVerano = new Set()
 const esHabil = (t) => {
   const dow = new Date(t).getDay()
-  return !pausas.has(t) && dow !== 0 && dow !== 6
+  return !pausasVerano.has(t) && dow !== 0 && dow !== 6
 }
 const sigNoPausa = (t) => {
-  let f = t + UN_DIA
-  while (pausas.has(f)) f += UN_DIA
+  let f = diaMas(t)
+  while (pausasVerano.has(f)) f = diaMas(f)
   return f
 }
 const sigHabil = (t) => {
-  let f = t + UN_DIA
-  while (!esHabil(f)) f += UN_DIA
+  let f = diaMas(t)
+  while (!esHabil(f)) f = diaMas(f)
   return f
 }
 function simularNivel(inicio, jornadasPorBloque) {
   let cur = inicio
-  while (!esHabil(cur)) cur += UN_DIA
+  while (!esHabil(cur)) cur = diaMas(cur)
   let primero = true
   const av = () => {
     if (primero) { primero = false; return cur }
@@ -289,15 +295,57 @@ function simularNivel(inicio, jornadasPorBloque) {
   const final = bloques[jornadasPorBloque.length].examen
   return { bloques, final }
 }
-const calA1 = simularNivel(dLocal(2026, 12, 29), JORNADAS_POR_NIVEL.A1)
+const calA1 = simularNivel(dLocal(2027, 1, 4), JORNADAS_POR_NIVEL.A1)
 const inicioA2 = sigHabil(calA1.final)
 const calA2 = simularNivel(inicioA2, JORNADAS_POR_NIVEL.A2)
 
-if (iso(calA1.bloques[1].examen) !== '2027-01-03') fail('calendario', `A1 Ex B1 dio ${iso(calA1.bloques[1].examen)}, esperado 2027-01-03`)
-if (iso(calA1.final) !== '2027-01-24') fail('calendario', `Final A1 dio ${iso(calA1.final)}, esperado 2027-01-24`)
-if (iso(inicioA2) !== '2027-01-25') fail('calendario', `Inicio A2 dio ${iso(inicioA2)}, esperado 2027-01-25`)
-if (iso(calA2.bloques[2].examen) !== '2027-02-07') fail('calendario', `A2 Ex B2 dio ${iso(calA2.bloques[2].examen)}, esperado 2027-02-07`)
-if (iso(calA2.final) !== '2027-02-28') fail('calendario', `Final A2 dio ${iso(calA2.final)}, esperado 2027-02-28`)
+if (iso(calA1.bloques[1].examen) !== '2027-01-10') fail('calendario', `A1 Ex B1 dio ${iso(calA1.bloques[1].examen)}, esperado 2027-01-10`)
+if (iso(calA1.final) !== '2027-01-31') fail('calendario', `Final A1 dio ${iso(calA1.final)}, esperado 2027-01-31`)
+if (iso(inicioA2) !== '2027-02-01') fail('calendario', `Inicio A2 dio ${iso(inicioA2)}, esperado 2027-02-01`)
+if (iso(calA2.bloques[1].examen) !== '2027-02-07') fail('calendario', `A2 Ex B1 dio ${iso(calA2.bloques[1].examen)}, esperado 2027-02-07`)
+if (iso(calA2.final) !== '2027-03-07') fail('calendario', `Final A2 dio ${iso(calA2.final)}, esperado 2027-03-07`)
+
+// Simulación exacta B1 UCSP (8 mar → 20 jun 2027, pausa 2–10 may, 69 sesiones).
+const b1PausaDesde = dLocal(2027, 5, 2)
+const b1PausaHasta = dLocal(2027, 5, 10)
+const libreB1 = (t) => (t >= b1PausaDesde && t <= b1PausaHasta ? diaMas(b1PausaHasta) : t)
+const bloquesB1 = [[1,2,3,4,5],[6,7,8,9,10],[11,12,13,14,15],[16,17,18,19,20],[21,22,23,24]]
+const sesB1 = [3,3,3,3,3, 3,3,3,3,3, 3,3,3,3,2, 3,3,3,3,3, 3,3,2,2]
+let curB1 = dLocal(2027, 3, 8)
+const examB1 = {}
+let totalSesB1 = 0
+bloquesB1.forEach((lista, bi) => {
+  for (const t of lista) {
+    for (let k = 0; k < sesB1[t - 1]; k++) {
+      curB1 = libreB1(curB1)
+      while ([0, 6].includes(new Date(curB1).getDay())) curB1 = libreB1(diaMas(curB1))
+      totalSesB1++
+      curB1 = diaMas(curB1)
+    }
+  }
+  let sab = diaMas(curB1, (6 - new Date(curB1).getDay() + 7) % 7)
+  while (libreB1(sab) !== sab || libreB1(diaMas(sab)) !== diaMas(sab)) {
+    const sig = libreB1(diaMas(sab))
+    sab = diaMas(sig, (6 - new Date(sig).getDay() + 7) % 7)
+  }
+  examB1[bi + 1] = diaMas(sab)
+  curB1 = diaMas(sab, 2)
+})
+if (totalSesB1 !== 69) fail('calendario', `B1 sesiones dio ${totalSesB1}, esperado 69`)
+if (iso(examB1[3]) !== '2027-05-16') fail('calendario', `B1 Ex B3 dio ${iso(examB1[3])}, esperado 2027-05-16`)
+if (iso(examB1[5]) !== '2027-06-20') fail('calendario', `Final B1 dio ${iso(examB1[5])}, esperado 2027-06-20`)
+
+// Validar módulo Norteamérica (120 expresiones EE.UU./Canadá).
+const naPath = join(DATA, 'norteamerica', 'practica.json')
+if (!existsSync(naPath)) {
+  fail('norteamerica', 'Falta data/norteamerica/practica.json')
+} else {
+  const na = readJson(naPath)
+  const naTarjetas = na.flatMap((g) => g.tarjetas ?? [])
+  if (na.length !== 12 || naTarjetas.length !== 120) {
+    fail('norteamerica', `Esperados 12 grupos / 120 fichas, encontrados ${na.length} / ${naTarjetas.length}`)
+  }
+}
 
 // === 6. Regresiones del código fuente (verificar que no se reintroduzca mezclaNotas ni redondeo) ===
 const syncSrc = readFileSync(join(RAIZ, 'src', 'lib', 'sync.ts'), 'utf8')
@@ -324,7 +372,7 @@ console.log(`  - Tarjetas con "/" validadas: ${tarjetasConBarra}`)
 console.log(`  - Ejercicios inéditos de examen (A1+A2): ${totalExamenGram}`)
 console.log(`  - A2 Reading VFND: global=${JSON.stringify(a2VfndGlobal)}, last=NG ${a2LastNg}/${a2ReadTotal}, T→F→NG ${a2SeqTfn}/${a2ReadTotal}, molde 1-1-1 ${a2Fixed111}/${a2ReadTotal}`)
 console.log(`  - A2 Listening VF: molde 1T+1F ${a2Dial11}/${a2DialTotal}`)
-console.log(`  - Calendario 9 sem: A1 2026-12-29 → Final ${iso(calA1.final)} · A2 ${iso(inicioA2)} → Final ${iso(calA2.final)}`)
+console.log(`  - Plan 2027: A1 2027-01-04 → Final ${iso(calA1.final)} · A2 ${iso(inicioA2)} → Final ${iso(calA2.final)} · B1 2027-03-08 (break 05-02..10, ${totalSesB1} ses) → Final ${iso(examB1[5])}`)
 
 if (fallos.length === 0) {
   console.log('\nOK — todas las pruebas de integridad y regresiones P0/P1 pasaron.')

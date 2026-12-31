@@ -29,7 +29,8 @@ export function vocesDialogo(): SpeechSynthesisVoice[] {
 }
 
 // Rate progresivo: primera mitad del nivel más pausada, segunda mitad más natural.
-export function rateListening(tema: number, nivel: 'A1' | 'A2' = 'A1'): number {
+export function rateListening(tema: number, nivel: NivelCurso = 'A1'): number {
+  if (nivel === 'B1') return tema <= 12 ? 1 : 1.04
   if (nivel === 'A2') return tema <= 12 ? 0.95 : 1.02
   return tema <= 12 ? 0.85 : 0.95
 }
