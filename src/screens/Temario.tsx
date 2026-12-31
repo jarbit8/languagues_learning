@@ -18,8 +18,7 @@ import {
   getListening,
   getReading,
   getWritingDeTema,
-  vocabPacksPorNivel,
-  nivelTieneContenido
+  vocabPacksPorNivel
 } from '../data/packs'
 import { funcionDe, nombresBloquePorNivel, gramaticaBloquePorNivel } from '../data/funciones'
 import {
@@ -59,7 +58,9 @@ export default function Temario() {
 
   const datos = useLiveQuery(async () => {
     const mapa = await mapaTemas(nivel)
-    const desbloqueado = await nivelDesbloqueado(nivel)
+    const listaDesb = await Promise.all(NIVELES.map(async (n) => [n, await nivelDesbloqueado(n)] as const))
+    const desbloqueados = Object.fromEntries(listaDesb) as Record<NivelCurso, boolean>
+    const desbloqueado = desbloqueados[nivel]
     const progresoNivel = await getProgresoNivel(nivel)
     const listaBloques = bloquesDeNivel(nivel)
     const estadosBloque = await Promise.all(
@@ -69,7 +70,7 @@ export default function Temario() {
       })
     )
     const plan = await getPlan(nivel)
-    return { mapa, desbloqueado, progresoNivel, estadosBloque, plan }
+    return { mapa, desbloqueado, desbloqueados, progresoNivel, estadosBloque, plan }
   }, [nivel])
 
   const plan = datos?.plan ?? PLAN_POR_DEFECTO
@@ -120,7 +121,8 @@ export default function Temario() {
             }}
             className={`segmento py-2 text-sm font-bold ${nivel === n ? 'segmento-activo' : ''}`}
           >
-            Nivel {n} {!nivelTieneContenido(n) ? '📅' : n !== 'A1' && !datos?.desbloqueado && nivel === n ? '🔒' : ''}
+            Nivel {n}
+            {n !== 'A1' && !datos?.desbloqueados?.[n] ? ' 🔒' : ''}
           </button>
         ))}
       </div>
