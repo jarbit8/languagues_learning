@@ -552,6 +552,70 @@ export class IdiomasDB extends Dexie {
           }
         }
       })
+    // v16 (2026-12-31): mantiene el Plan 2027 (A1 4–31 ene, A2 1 feb–7 mar, B1 8 mar–20 jun)
+    // dejando libre el martes 2 de febrero (Cumpleaños 🎂) → A2 queda 4+5+5+5+5 = 24 días exactos.
+    this.version(16)
+      .stores({
+        palabras: 'id, estado, proximoRepaso, fechaAprendida',
+        progresoTema: 'temaId, estado, nivel',
+        progresoBloque: 'bloqueId, estado, nivel',
+        progresoNivel: 'id, estado',
+        historialExamenes: '++id, tipo, fecha',
+        practicaPron: 'id',
+        plan: 'id',
+        abreviaciones: 'id',
+        hojasVocab: 'id',
+        erroresPropios: 'id, fecha'
+      })
+      .upgrade(async (tx) => {
+        const CUMPLE = new Date(2027, 1, 2).getTime()
+        const PAUSA_CUMPLE = { desde: CUMPLE, hasta: CUMPLE, motivo: 'Cumpleaños 🎂' }
+        await tx
+          .table('plan')
+          .toCollection()
+          .modify((p: PlanEstudio) => {
+            if ((p.versionPlan ?? 1) >= 5) return
+            if (p.id === 'a1' || p.id === 'a2') {
+              const yaTiene = (p.pausas ?? []).some((x) => x.desde === CUMPLE)
+              if (!yaTiene) {
+                p.pausas = [...(p.pausas ?? []), PAUSA_CUMPLE].sort((a, b) => a.desde - b.desde)
+                p.actualizado = Date.now()
+              }
+            }
+            p.versionPlan = 5
+          })
+
+        const BLOQUES_A2_V5: Record<string, number[]> = {
+          'A2:1': [1, 2, 3, 4],
+          'A2:2': [5, 6, 7, 8, 9],
+          'A2:3': [10, 11, 12, 13, 14],
+          'A2:4': [15, 16, 17, 18, 19],
+          'A2:5': [20, 21, 22, 23, 24]
+        }
+        const temas = (await tx.table('progresoTema').toArray()) as ProgresoTema[]
+        const aprobadosA2 = new Set(
+          temas
+            .filter((t) => t.estado === 'aprobado' && typeof t.temaId === 'string' && t.temaId.startsWith('A2:'))
+            .map((t) => Number((t.temaId as string).slice(3)))
+        )
+        const bloques = (await tx.table('progresoBloque').toArray()) as ProgresoBloque[]
+        for (const b of bloques) {
+          if ((b.versionBloques ?? 1) >= 5) continue
+          if (typeof b.bloqueId === 'string') {
+            const req = BLOQUES_A2_V5[b.bloqueId]
+            if (!req) continue
+            const ok = req.every((t) => aprobadosA2.has(t))
+            await tx.table('progresoBloque').put({
+              ...b,
+              estado: b.estado === 'aprobado' && ok ? 'aprobado' : 'en_curso',
+              notas: b.estado === 'aprobado' && ok ? b.notas : undefined,
+              versionBloques: 5
+            })
+          } else {
+            await tx.table('progresoBloque').put({ ...b, versionBloques: 5 })
+          }
+        }
+      })
   }
 }
 

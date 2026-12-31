@@ -20,7 +20,7 @@ import type { NivelCurso, PausaPlan, PlanEstudio } from '../types'
 //       Dom 20 jun = Final B1 (integrado con B5).
 
 export const ID_PLAN = 'a1'
-export const VERSION_PLAN = 4
+export const VERSION_PLAN = 5
 
 // Arranque definitivo del plan 2027: lunes 4 de enero de 2027.
 export const INICIO_A1 = new Date(2027, 0, 4).getTime()
@@ -28,8 +28,10 @@ export const INICIO_A1 = new Date(2027, 0, 4).getTime()
 export const DIAS_POR_TEMA = 1
 export const DIAS_FINAL = 2
 
-// Cero descansos en verano (ni cumpleaños 2 feb). El break de parciales vive en B1 (2–10 may).
-export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = []
+// Único día libre en verano: martes 2 de febrero de 2027 (Cumpleaños 🎂).
+export const PAUSAS_VERANO_POR_DEFECTO: PausaPlan[] = [
+  { desde: new Date(2027, 1, 2).getTime(), hasta: new Date(2027, 1, 2).getTime(), motivo: 'Cumpleaños 🎂' }
+]
 
 export const totalTemas = (nivel: NivelCurso = 'A1') => vocabPacksPorNivel(nivel).length || 24
 export const totalBloques = (nivel: NivelCurso = 'A1') => totalBloquesDeNivel(nivel)

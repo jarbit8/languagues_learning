@@ -66,11 +66,11 @@ export const nombresBloquePorNivel: Record<NivelCurso, Record<number, string>> =
     4: 'Hobbies, universidad, pasado y futuro (Sem 4 · 5 días)'
   },
   A2: {
-    1: 'Pasado, recuerdos y anécdotas (Sem 5 · 5 días)',
-    2: 'Celebraciones, vivienda, salud y dinero (Sem 6 · 5 días)',
-    3: 'Trabajo, universidad y Present Perfect (Sem 7 · 5 días)',
-    4: 'Duración, tecnología, cultura y futuro (Sem 8 · 5 días)',
-    5: 'Condicional, EE.UU./Canadá y consolidación (Sem 9 · 5 días)'
+    1: 'Pasado simple, recuerdos e imprevistos (Sem 5 · 4 días · 2 feb 🎂 libre)',
+    2: 'Anécdotas, vivienda y salud (Sem 6 · 5 días)',
+    3: 'Dinero, trabajo y Present Perfect (Sem 7 · 5 días)',
+    4: 'Experiencias, tecnología, cultura y planes (Sem 8 · 5 días)',
+    5: 'Futuro, condicional y EE.UU./Canadá (Sem 9 · 5 días)'
   },
   B1: PLAN_B1_2027.nombresBloque
 }
@@ -85,11 +85,11 @@ export const gramaticaBloquePorNivel: Record<NivelCurso, Record<number, string>>
     4: 'Like + -ing, pronombres, Past Simple regular/irregular, going to y cierre A1 (T20–T24)'
   },
   A2: {
-    1: 'Past Simple, was/were, ago, irregulares, Past Continuous y when/while (T1–T5)',
-    2: 'Conectores narrativos, comparativos/superlativos, obligaciones, consejos y cuantificadores (T6–T10)',
-    3: 'Habilidades, infinitivo/gerundio, Present Perfect y ever/never/just/already/yet (T11–T15)',
-    4: 'For/since, Present Perfect vs Past, opiniones, going to y will/might (T16–T20)',
-    5: 'First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T21–T24)'
+    1: 'Past Simple, was/were, ago, irregulares y Past Continuous (T1–T4)',
+    2: 'When/while, conectores narrativos, comparativos, obligaciones y consejos (T5–T9)',
+    3: 'Cuantificadores, habilidades, infinitivo/gerundio y Present Perfect (T10–T14)',
+    4: 'Just/already/yet, for/since, Present Perfect vs Past, opiniones y planes (T15–T19)',
+    5: 'Will/might, First Conditional, peticiones corteses, preguntas indirectas y cierre A2 (T20–T24)'
   },
   B1: PLAN_B1_2027.gramaticaBloque
 }

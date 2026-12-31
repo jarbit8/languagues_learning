@@ -161,11 +161,11 @@ for (const [nivel, dir] of [['A1', join(DATA, 'gramatica')], ['A2', join(DATA, '
 // === 3. Cero solapamiento entre Tema, Bloque y Final (Plan 2027: A1 4 bloques, A2 5 bloques) ===
 const BLOQUES_POR_NIVEL = {
   A1: [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10, 11, 12], [13, 14, 15, 16, 17, 18, 19], [20, 21, 22, 23, 24]],
-  A2: [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10], [11, 12, 13, 14, 15], [16, 17, 18, 19, 20], [21, 22, 23, 24]]
+  A2: [[1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14], [15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
 }
 const JORNADAS_POR_NIVEL = {
   A1: [5, 5, 5, 5],
-  A2: [5, 5, 5, 5, 5]
+  A2: [4, 5, 5, 5, 5]
 }
 const FINAL_L = new Set([2, 6, 10, 14, 18, 22])
 const FINAL_R = new Set([3, 7, 11, 15, 19, 23])
@@ -257,7 +257,7 @@ const diaMas = (t, n = 1) => {
   d.setHours(0, 0, 0, 0)
   return d.getTime()
 }
-const pausasVerano = new Set()
+const pausasVerano = new Set([dLocal(2027, 2, 2)])
 const esHabil = (t) => {
   const dow = new Date(t).getDay()
   return !pausasVerano.has(t) && dow !== 0 && dow !== 6

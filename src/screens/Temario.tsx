@@ -192,9 +192,9 @@ export default function Temario() {
           </div>
         ) : (
           <div className="rounded-xl bg-indigo-600 px-3 py-2 text-xs text-white">
-            <p className="font-bold">⚡ Plan Verano 2027 · 9 semanas (4 ene → 7 mar · 0 descansos)</p>
+            <p className="font-bold">⚡ Plan Verano 2027 · 9 semanas (4 ene → 7 mar · 🎂 2 feb libre)</p>
             <p className="mt-0.5 text-[11px] opacity-90">
-              A1: 4 sem (4–31 ene) · A2: 5 sem (1 feb–7 mar) · 5 días L–V por bloque · Sáb repaso · Dom examen.
+              A1: 4 sem (4–31 ene) · A2: 5 sem (1 feb–7 mar, mar 2 feb libre) · Sáb repaso · Dom examen.
             </p>
           </div>
         )}
